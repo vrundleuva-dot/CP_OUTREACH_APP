@@ -1,0 +1,686 @@
+{
+  "entity": {
+    "createdTime": 1794313613555,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325349,
+      "deployedBy": 3,
+      "entityVersion": 63,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af2d9ccdb79c463202a0d85",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325355,
+    "modifiedTime": 1796129325355,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_o22KU",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ false }}"
+                },
+                "variableId": "var_pljTa"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_4yYq7"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_8c71v",
+              "payload": {
+                "description": "{{ (e_6af2d9ccdb79c463202a0d85['error'] || {})['message'] || 'Please try again.' }}",
+                "title": "Couldn't update the accounts",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_GUaWT"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_xTNoc",
+              "payload": {
+                "description": "{{ ((((e_6b06a340466277122d073bc3['data'] || {})['properties'] || {})['salesforceEnabled']) !== true) ? 'Saved in the app (Salesforce not connected)' : ((((e_6af2d9ccdb79c463202a0d85['data'] || {})['sfStatus']) || '') === 'pending' ? 'Saved; syncing to Salesforce' : ((((e_6af2d9ccdb79c463202a0d85['data'] || {})['sfStatus']) || '') === 'disabled' ? 'Saved in the app (Salesforce not connected)' : '')) }}",
+                "title": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['succeeded'] || 0 }} account(s) updated{{ (((e_6af2d9ccdb79c463202a0d85['data'] || {})['skipped'] || 0) > 0) ? (', ' + ((e_6af2d9ccdb79c463202a0d85['data'] || {})['skipped']) + ' skipped') : '' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": ""
+                      },
+                      "property": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['error'] || '' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['failed'] || 0 }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "GT",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['succeeded'] || 0 }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_YkJwP"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_joTX9",
+              "payload": {
+                "description": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['failureReason'] || '' }}",
+                "title": "{{ ((e_6af2d9ccdb79c463202a0d85['data'] || {})['succeeded'] || 0) }} updated, {{ ((e_6af2d9ccdb79c463202a0d85['data'] || {})['failed'] || 0) }} failed, {{ ((e_6af2d9ccdb79c463202a0d85['data'] || {})['skipped'] || 0) }} skipped",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": ""
+                      },
+                      "property": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['error'] || '' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "GT",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['failed'] || 0 }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_HYOYk"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_RJNUW",
+              "payload": {
+                "modalId": "b_TIqrW",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "reassign_owner"
+                      },
+                      "property": "{{ var_jRgoX['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_xys2M"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_edku1",
+              "payload": {
+                "modalId": "b_9YvfV",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "add_to_sequence"
+                      },
+                      "property": "{{ var_jRgoX['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_GFdUH"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_7A2HT",
+              "payload": {
+                "modalId": "b_DhoJx",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "update_tier_rating_stage"
+                      },
+                      "property": "{{ var_jRgoX['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_kCYAO"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_X1Wce",
+              "payload": {
+                "modalId": "b_CWFxV",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "tags"
+                      },
+                      "property": "{{ var_jRgoX['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_7qK7Z"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_gZV0Q",
+              "payload": {
+                "modalId": "b_QHpi6",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "crm_resync"
+                      },
+                      "property": "{{ var_jRgoX['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Bo9Bd"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_uUrDg",
+              "payload": {
+                "blockId": "b_C9wT2",
+                "methodName": "resetForm",
+                "methodPayload": {
+                  "resetToDefault": false
+                }
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "reassign_owner"
+                      },
+                      "property": "{{ var_jRgoX['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_dLUFf"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_E4XuW",
+              "payload": {
+                "blockId": "b_nk7xI",
+                "methodName": "resetForm",
+                "methodPayload": {
+                  "resetToDefault": false
+                }
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "add_to_sequence"
+                      },
+                      "property": "{{ var_jRgoX['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_sMgbl"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_5fubE",
+              "payload": {
+                "blockId": "b_UFuKm",
+                "methodName": "resetForm",
+                "methodPayload": {
+                  "resetToDefault": false
+                }
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "update_tier_rating_stage"
+                      },
+                      "property": "{{ var_jRgoX['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_KKwnb"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_xK3Id",
+              "payload": {
+                "blockId": "b_1rQk3",
+                "methodName": "resetForm",
+                "methodPayload": {
+                  "resetToDefault": false
+                }
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "tags"
+                      },
+                      "property": "{{ var_jRgoX['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_9djN9"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_RhycW",
+              "payload": {
+                "dataSourceId": "e_6a4e5851ac1c9e6504841516",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_E8vwh"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_vzfUo",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ false }}"
+                },
+                "variableId": "var_pljTa"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Uxz8G"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_SER0P",
+              "payload": {
+                "description": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['error'] || 'Please try again.' }}",
+                "title": "Couldn't update the accounts",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": ""
+                      },
+                      "property": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['error'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_QsySI"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_T65I2",
+              "payload": {
+                "description": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['skipReason'] || '' }}",
+                "title": "No accounts needed updating",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": ""
+                      },
+                      "property": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['error'] || '' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['failed'] || 0 }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['succeeded'] || 0 }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "GT",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['skipped'] || 0 }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ (func_mUE3B['value'] || {})['isActing'] ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_hxQYY"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_JcEEZ",
+              "payload": {
+                "description": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['skipReason'] || (e_6af2d9ccdb79c463202a0d85['data'] || {})['failureReason'] || '' }}",
+                "title": "Couldn't update the accounts",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": ""
+                      },
+                      "property": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['error'] || '' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['failed'] || 0 }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['succeeded'] || 0 }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "GT",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['skipped'] || 0 }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (func_mUE3B['value'] || {})['isActing'] ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_JSj5N"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_isF4z",
+              "payload": {
+                "description": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['sfMessage'] || '' }}",
+                "title": "Saved in the app, but Salesforce refused the change",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "refused"
+                      },
+                      "property": "{{ (e_6af2d9ccdb79c463202a0d85['data'] || {})['sfStatus'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_roqPP"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3227
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.action"
+        },
+        {
+          "p": "inputs.parameters.accountIds"
+        },
+        {
+          "p": "inputs.parameters.ownerId"
+        },
+        {
+          "p": "inputs.parameters.ownerEmail"
+        },
+        {
+          "p": "inputs.parameters.tier"
+        },
+        {
+          "p": "inputs.parameters.rating"
+        },
+        {
+          "p": "inputs.parameters.stage"
+        },
+        {
+          "p": "inputs.parameters.tags"
+        },
+        {
+          "p": "inputs.parameters.sequenceId"
+        },
+        {
+          "p": "inputs.parameters.personas"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_3sbyU",
+          "p": [
+            "func_3sbyU['value']['action']",
+            "func_3sbyU['value']['accountIds']",
+            "func_3sbyU['value']['ownerId']",
+            "func_3sbyU['value']['ownerEmail']",
+            "func_3sbyU['value']['tier']",
+            "func_3sbyU['value']['rating']",
+            "func_3sbyU['value']['stage']",
+            "func_3sbyU['value']['tags']",
+            "func_3sbyU['value']['sequenceId']",
+            "func_3sbyU['value']['personas']"
+          ]
+        },
+        {
+          "id": "func_mUE3B",
+          "p": [
+            "func_mUE3B['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af2d21a4af7464ef197173e",
+        "executeOnSameVM": false,
+        "parameters": {
+          "accountIds": "{{ func_3sbyU['value']['accountIds'] }}",
+          "action": "{{ func_3sbyU['value']['action'] }}",
+          "ownerEmail": "{{ func_3sbyU['value']['ownerEmail'] }}",
+          "ownerId": "{{ func_3sbyU['value']['ownerId'] }}",
+          "personas": "{{ func_3sbyU['value']['personas'] }}",
+          "rating": "{{ func_3sbyU['value']['rating'] }}",
+          "sequenceId": "{{ func_3sbyU['value']['sequenceId'] }}",
+          "stage": "{{ func_3sbyU['value']['stage'] }}",
+          "tags": "{{ func_3sbyU['value']['tags'] }}",
+          "tier": "{{ func_3sbyU['value']['tier'] }}",
+          "viewAs": "{{ (func_mUE3B['value'] || {})['ownerEmail'] || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "bulkAccountActionDS",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 63
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af2d9ccdb79c463202a0d85",
+  "key": "e_data_source:e_6af2d9ccdb79c463202a0d85",
+  "schemaVersion": 1,
+  "version": 63
+}

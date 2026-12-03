@@ -1,0 +1,88 @@
+{
+  "entity": {
+    "createdTime": 1793135514008,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328916,
+      "deployedBy": 3,
+      "entityVersion": 161,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adcfda80881d2257a421243",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328921,
+    "modifiedTime": 1796129328921,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16458
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.page.limit"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_GISod",
+          "p": [
+            "func_GISod['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.timeZone"
+        ],
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": "{{ Math.max(200, (func_GISod['value'] || []).length) }}",
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ func_GISod['value'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "queueProspectZones",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 161
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adcfda80881d2257a421243",
+  "key": "e_data_source:e_6adcfda80881d2257a421243",
+  "schemaVersion": 1,
+  "version": 161
+}

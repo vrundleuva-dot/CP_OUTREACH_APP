@@ -1,0 +1,247 @@
+{
+  "entity": {
+    "createdTime": 1794355240185,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325075,
+      "deployedBy": 3,
+      "entityVersion": 57,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af31e628d8b477b073416b2",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325080,
+    "modifiedTime": 1796129325080,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_UrnBd",
+              "payload": {
+                "position": "bottom-center",
+                "title": "Couldn't save your meeting defaults.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_2HByY"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_update_record_by_id"
+      },
+      "dP": [
+        {
+          "p": "inputs.recordId"
+        },
+        {
+          "p": "inputs.record.owner_id"
+        },
+        {
+          "p": "inputs.record.displayName"
+        },
+        {
+          "p": "inputs.record.roleTitle"
+        },
+        {
+          "p": "inputs.record.welcomeMessage"
+        },
+        {
+          "p": "inputs.record.companyName"
+        },
+        {
+          "p": "inputs.record.logoAssetUrl"
+        },
+        {
+          "p": "inputs.record.accentColor"
+        },
+        {
+          "p": "inputs.record.hostPanelColor"
+        },
+        {
+          "p": "inputs.record.videoEnabled"
+        },
+        {
+          "p": "inputs.record.phoneCallNote"
+        },
+        {
+          "p": "inputs.record.durationMinutes"
+        },
+        {
+          "p": "inputs.record.minNoticeHours"
+        },
+        {
+          "p": "inputs.record.bufferMinutes"
+        },
+        {
+          "p": "inputs.record.meetingHours"
+        },
+        {
+          "p": "inputs.record.defaultMeetingText"
+        },
+        {
+          "p": "inputs.record.reminderMinutesBefore"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6aeae4c6336f1b3fe2162928",
+          "p": [
+            "e_6aeae4c6336f1b3fe2162928['data']['id']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        },
+        {
+          "id": "b_uadwI",
+          "p": [
+            "b_uadwI['value']"
+          ]
+        },
+        {
+          "id": "b_mAKBr",
+          "p": [
+            "b_mAKBr['value']"
+          ]
+        },
+        {
+          "id": "b_AHCYh",
+          "p": [
+            "b_AHCYh['value']"
+          ]
+        },
+        {
+          "id": "e_6ae25ce018c68d63d6ea3948",
+          "p": [
+            "e_6ae25ce018c68d63d6ea3948['data']"
+          ]
+        },
+        {
+          "id": "var_kZU3i",
+          "p": [
+            "var_kZU3i['value']"
+          ]
+        },
+        {
+          "id": "var_xPdlE",
+          "p": [
+            "var_xPdlE['value']"
+          ]
+        },
+        {
+          "id": "var_q6L8q",
+          "p": [
+            "var_q6L8q['value']"
+          ]
+        },
+        {
+          "id": "b_jehqg",
+          "p": [
+            "b_jehqg['value']"
+          ]
+        },
+        {
+          "id": "b_y3jnO",
+          "p": [
+            "b_y3jnO['value']"
+          ]
+        },
+        {
+          "id": "b_3FKIZ",
+          "p": [
+            "b_3FKIZ['value']"
+          ]
+        },
+        {
+          "id": "b_gCNbR",
+          "p": [
+            "b_gCNbR['value']"
+          ]
+        },
+        {
+          "id": "b_K1rP0",
+          "p": [
+            "b_K1rP0['value']"
+          ]
+        },
+        {
+          "id": "func_sv1E9",
+          "p": [
+            "func_sv1E9['value']"
+          ]
+        },
+        {
+          "id": "b_UExFS",
+          "p": [
+            "b_UExFS['value']"
+          ]
+        },
+        {
+          "id": "b_WxA7q",
+          "p": [
+            "b_WxA7q['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "OBJ_sdr_booking_profile",
+        "record": {
+          "accentColor": "{{ var_xPdlE['value'] }}",
+          "bufferMinutes": "{{ Number(b_K1rP0['value']) }}",
+          "companyName": "{{ (e_6ae25ce018c68d63d6ea3948['data'] || {})['companyName'] }}",
+          "cornerStyle": "rounded",
+          "defaultMeetingText": "{{ b_UExFS['value'] || '' }}",
+          "displayName": "{{ b_uadwI['value'] }}",
+          "durationMinutes": "{{ Number(b_3FKIZ['value']) }}",
+          "hostPanelColor": "{{ var_q6L8q['value'] }}",
+          "isPublished": true,
+          "logoAssetUrl": "{{ var_kZU3i['value'] }}",
+          "meetingHours": "{{ func_sv1E9['value'] }}",
+          "minNoticeHours": "{{ Number(b_gCNbR['value']) }}",
+          "owner_id": "{{ userContext['id'] }}",
+          "phoneCallNote": "{{ b_y3jnO['value'] || 'I will call you.' }}",
+          "reminderMinutesBefore": "{{ Number(b_WxA7q['value']) }}",
+          "roleTitle": "{{ b_mAKBr['value'] }}",
+          "typography": "sans",
+          "videoEnabled": "{{ b_jehqg['value'] }}",
+          "welcomeMessage": "{{ b_AHCYh['value'] }}"
+        },
+        "recordId": "{{ e_6aeae4c6336f1b3fe2162928['data']['id'] }}",
+        "upsert": true
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6ae2589195bd7673ce589bbf",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "saveMeetingReminderDefaults",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 57
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af31e628d8b477b073416b2",
+  "key": "e_data_source:e_6af31e628d8b477b073416b2",
+  "schemaVersion": 1,
+  "version": 57
+}

@@ -1,0 +1,182 @@
+{
+  "entity": {
+    "createdTime": 1794313613684,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325708,
+      "deployedBy": 3,
+      "entityVersion": 59,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af2c9628650c21ecc17d617",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325715,
+    "modifiedTime": 1796129325715,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_z3FAY",
+              "payload": {
+                "description": "{{ e_6af2c9628650c21ecc17d617['error']['message'] || 'Please try again.' }}",
+                "title": "Couldn't link the sequence",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_QYybM"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_vOGSg",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlModal",
+                  "id": "act_MqWMJ",
+                  "payload": {
+                    "modalId": "b_Gg65M",
+                    "operation": "hide"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_2r0E9",
+                  "payload": {
+                    "dataSourceId": "e_6af2c955db79c46320292089",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_BmBPT",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ [] }}"
+                    },
+                    "variableId": "var_2I8A6"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "{{ (var_2I8A6['value'] || []).length > 1 ? 'Prospects enrolled' : 'Prospect enrolled' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6af2c9628650c21ecc17d617['data']['res'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Nh1yi"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_R8BjE",
+              "payload": {
+                "title": "{{ e_6af2c9628650c21ecc17d617['data']['message'] || 'Some sequences could not be added.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6af2c9628650c21ecc17d617['data']['res'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Z29Gq"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3227
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectid"
+        },
+        {
+          "p": "inputs.parameters.recordArray"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId']"
+          ]
+        },
+        {
+          "id": "var_2I8A6",
+          "p": [
+            "var_2I8A6['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a58ccf12cabf850a03d441e",
+        "executeOnSameVM": false,
+        "parameters": {
+          "prospectid": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}",
+          "recordArray": "{{ var_2I8A6['value'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "tasksLinkSequence",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 59
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af2c9628650c21ecc17d617",
+  "key": "e_data_source:e_6af2c9628650c21ecc17d617",
+  "schemaVersion": 1,
+  "version": 59
+}

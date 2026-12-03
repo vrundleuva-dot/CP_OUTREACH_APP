@@ -1,0 +1,82 @@
+{
+  "entity": {
+    "createdTime": 1792148217245,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335455,
+      "deployedBy": 3,
+      "entityVersion": 180,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a43e4baaf3d5c1cca72af18",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335461,
+    "modifiedTime": 1796129335461,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 2230
+      },
+      "dP": [
+        {
+          "p": "inputs.searchField.expression"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_aunHl",
+          "p": [
+            "b_aunHl['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_account_object",
+        "page": {
+          "limit": 2000000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_aunHl['value'] }}",
+          "fields": [
+            "properties_accountName",
+            "properties_industry"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a43e4baaf3d5c1cca72aefc",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "accounts_object",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 180
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a43e4baaf3d5c1cca72af18",
+  "key": "e_data_source:e_6a43e4baaf3d5c1cca72af18",
+  "schemaVersion": 1,
+  "version": 180
+}

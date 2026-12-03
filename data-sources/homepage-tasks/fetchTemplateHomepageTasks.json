@@ -1,0 +1,91 @@
+{
+  "entity": {
+    "createdTime": 1793195585377,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327183,
+      "deployedBy": 3,
+      "entityVersion": 153,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae1e4d941396c4fb6bf075c",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327189,
+    "modifiedTime": 1796129327189,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ b_yG0Up['data']['taskType'] }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3187
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.parameters.taskType"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_yG0Up",
+          "p": [
+            "b_yG0Up['data']['taskType']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a55fbe75ace31237e967e37",
+        "parameters": {
+          "taskType": "{{ b_yG0Up['data']['taskType'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchTemplateHomepageTasks",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 153
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae1e4d941396c4fb6bf075c",
+  "key": "e_data_source:e_6ae1e4d941396c4fb6bf075c",
+  "schemaVersion": 1,
+  "version": 153
+}

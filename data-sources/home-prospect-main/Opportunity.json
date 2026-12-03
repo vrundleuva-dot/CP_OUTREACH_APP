@@ -1,0 +1,110 @@
+{
+  "entity": {
+    "createdTime": 1792148216453,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334068,
+      "deployedBy": 3,
+      "entityVersion": 221,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4f732cd92545720039872c",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334073,
+    "modifiedTime": 1796129334073,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 659
+      },
+      "dpOn": [],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "OBJ_cm_opportunity",
+        "page": {
+          "limit": 20,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Opportunity",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const counts = {};\n\ndata.objects.forEach(obj => {\n  const accountName = obj?.properties?.account_name;\n  if (accountName) {\n    counts[accountName] = (counts[accountName] || 0) + 1;\n  }\n});\n\nreturn counts;",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "properties": {
+          "Alta Warehousing & Logistics": {
+            "type": "integer"
+          },
+          "City Of Racine": {
+            "type": "integer"
+          },
+          "DHL Express [SAMPLE]": {
+            "type": "integer"
+          },
+          "Dusty Transportion LLC": {
+            "type": "integer"
+          },
+          "Munters Corporation": {
+            "type": "integer"
+          },
+          "PROTEK PROPERTY SOLUTIONS, INC": {
+            "type": "integer"
+          },
+          "Toms Thumb Fresh Market, L_L_C_": {
+            "type": "integer"
+          },
+          "Walmart(SAMPLE)": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 221
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4f732cd92545720039872c",
+  "key": "e_data_source:e_6a4f732cd92545720039872c",
+  "schemaVersion": 1,
+  "version": 221
+}

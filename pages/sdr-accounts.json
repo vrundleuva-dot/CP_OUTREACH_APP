@@ -1,0 +1,1832 @@
+{
+  "entity": {
+    "createdTime": 1792148213605,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129304334,
+      "deployedBy": 3,
+      "entityVersion": 97,
+      "version": 122
+    },
+    "entityType": "e_component",
+    "id": "e_6aca0f951188472afba3e5dd",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129304342,
+    "modifiedTime": 1796129304342,
+    "ownerUserId": 3,
+    "properties": {
+      "blocks": {
+        "b_3dNzv": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-tertiary",
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Start tracking a company in your book of business."
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "text9",
+          "dpOn": [],
+          "id": "b_3dNzv",
+          "parentId": "b_nklcQ",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_4v2dv": {
+          "additional": {
+            "customCSS": "[data-block-id='b_4v2dv'] {\n  /* Add your custom styles here */\n  background-color: #D97757;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "md",
+              "styles": {
+                "width": {
+                  "custom": "135px"
+                }
+              },
+              "variant": "solid"
+            },
+            "componentType": "Button",
+            "content": {
+              "contentMode": "text",
+              "type": "default",
+              "value": "+ Add Account"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "button4",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlModal",
+                "executionType": "delay",
+                "id": "act_open_ai_prospect_modal",
+                "payload": {
+                  "modalId": "b_QWlPC",
+                  "operation": "show"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_open_ai_prospect_modal"
+            },
+            {
+              "action": {
+                "actionType": "controlModal",
+                "id": "act_idupe",
+                "payload": {
+                  "modalId": "b_EPUEQ",
+                  "operation": "show"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_mSe3h"
+            }
+          ],
+          "id": "b_4v2dv",
+          "parentId": "b_cD5Dv",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_5GeV7": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#FDFCFBFF"
+                },
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "pb-0",
+                    "l": "ps-xl",
+                    "r": "pe-xl",
+                    "t": "pt-xl"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_PQO2F",
+                "b_cD5Dv",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "header1",
+          "dpOn": [],
+          "id": "b_5GeV7",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_7VTvw": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#1A1A1AFF"
+              },
+              "preserveNewline": true,
+              "styles": {
+                "padding": {
+                  "custom": {
+                    "b": "pb-0",
+                    "l": "ps-0",
+                    "r": "pe-0",
+                    "t": "pt-0"
+                  }
+                }
+              },
+              "variant": "text-xl",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Accounts"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "text6",
+          "dpOn": [],
+          "id": "b_7VTvw",
+          "parentId": "b_PQO2F",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_8y3RJ": {
+          "additional": {
+            "customCSS": "[data-block-id='b_8y3RJ'] {\n  flex: 1;\n  min-width: 0;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "description": {
+                "color": "text-quaternary",
+                "variant": "text-sm",
+                "weight": "regular"
+              },
+              "label": {
+                "color": "text-tertiary",
+                "truncate": true,
+                "variant": "text-sm",
+                "weight": "medium"
+              },
+              "styles": {
+                "borderColor": "border-tertiary",
+                "borderRadius": {
+                  "all": "rounded-md"
+                },
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "overflow": {
+                  "all": "overflow-hidden"
+                },
+                "padding": {
+                  "all": "p-lg"
+                },
+                "width": "w-auto"
+              },
+              "value": {
+                "color": "text-warning-primary",
+                "variant": "display-sm",
+                "weight": "semi-bold"
+              }
+            },
+            "componentType": "StatCard",
+            "content": {
+              "addOns": {
+                "trend": {
+                  "appearance": {
+                    "label": {
+                      "variant": "text-xs",
+                      "weight": "medium"
+                    },
+                    "signDisplay": "ARROWS",
+                    "styles": {
+                      "padding": {
+                        "custom": {
+                          "b": "pb-xxs",
+                          "l": "ps-sm",
+                          "r": "pe-sm",
+                          "t": "pt-xxs"
+                        }
+                      }
+                    }
+                  },
+                  "content": {
+                    "decimalPlaces": 2,
+                    "enableTrendColor": true,
+                    "invertTrend": false,
+                    "thresholdValue": 0,
+                    "type": "PERCENT",
+                    "value": 9.9
+                  }
+                }
+              },
+              "currencyCode": "USD",
+              "decimalPlaces": 2,
+              "description": "Score 50-74",
+              "enableTrendColor": false,
+              "invertTrend": false,
+              "label": "AT RISK",
+              "notation": "compact",
+              "style": "decimal",
+              "thresholdValue": 0,
+              "type": "NUMBER",
+              "value": "{{ e_6aca18971188472afbae7d2c['data']['total'] }}"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6aca18971188472afbae7d2c"
+          ],
+          "displayName": "statCard3",
+          "dpOn": [
+            {
+              "id": "e_6aca18971188472afbae7d2c",
+              "p": [
+                "e_6aca18971188472afbae7d2c['data']['total']"
+              ]
+            }
+          ],
+          "id": "b_8y3RJ",
+          "parentId": "b_CkXss",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_AUmxy": {
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "md",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "ghost"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "Cancel"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "button7",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlModal",
+                "id": "act_QKDd2",
+                "payload": {
+                  "modalId": "b_EPUEQ",
+                  "operation": "hide"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_iwFzT"
+            }
+          ],
+          "id": "b_AUmxy",
+          "parentId": "b_YXBFw",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_CCs8X": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-secondary",
+              "variant": "text-xs",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "\u2014"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "text3",
+          "dpOn": [],
+          "id": "b_CCs8X",
+          "parentId": "b_g0otp",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_CkXss": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "12px"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": true
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_VP0Iw",
+                "b_WMLaN",
+                "b_8y3RJ",
+                "b_Jk7uz",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stack2",
+          "dpOn": [],
+          "id": "b_CkXss",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_EPUEQ": {
+          "component": {
+            "appearance": {
+              "styles": {
+                "borderRadius": {
+                  "all": "rounded-md"
+                }
+              },
+              "width": {
+                "custom": "560px"
+              }
+            },
+            "componentType": "Modal",
+            "content": {
+              "hideOnClickOutside": true,
+              "hideOnEscape": true,
+              "pageId": "",
+              "variant": "card"
+            },
+            "slots": {
+              "body": {
+                "blockId": "b_wFSkx",
+                "wrappedInLayout": true
+              },
+              "footer": {
+                "blockId": "b_YXBFw",
+                "wrappedInLayout": true
+              },
+              "header": {
+                "blockId": "b_nklcQ",
+                "wrappedInLayout": true
+              }
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "modal1",
+          "dpOn": [],
+          "id": "b_EPUEQ",
+          "parentId": "root_id",
+          "v": 0
+        },
+        "b_Jk7uz": {
+          "additional": {
+            "customCSS": "[data-block-id='b_Jk7uz'] {\n  flex: 1;\n  min-width: 0;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "description": {
+                "color": "text-quaternary",
+                "variant": "text-sm",
+                "weight": "regular"
+              },
+              "label": {
+                "color": "text-tertiary",
+                "truncate": true,
+                "variant": "text-sm",
+                "weight": "medium"
+              },
+              "styles": {
+                "borderColor": "border-tertiary",
+                "borderRadius": {
+                  "all": "rounded-md"
+                },
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "overflow": {
+                  "all": "overflow-hidden"
+                },
+                "padding": {
+                  "all": "p-lg"
+                },
+                "width": "w-auto"
+              },
+              "value": {
+                "color": "text-primary",
+                "variant": "display-sm",
+                "weight": "semi-bold"
+              }
+            },
+            "componentType": "StatCard",
+            "content": {
+              "addOns": {
+                "trend": {
+                  "appearance": {
+                    "label": {
+                      "variant": "text-xs",
+                      "weight": "medium"
+                    },
+                    "signDisplay": "ARROWS",
+                    "styles": {
+                      "padding": {
+                        "custom": {
+                          "b": "pb-xxs",
+                          "l": "ps-sm",
+                          "r": "pe-sm",
+                          "t": "pt-xxs"
+                        }
+                      }
+                    }
+                  },
+                  "content": {
+                    "decimalPlaces": 2,
+                    "enableTrendColor": true,
+                    "invertTrend": false,
+                    "thresholdValue": 0,
+                    "type": "PERCENT",
+                    "value": 9.9
+                  }
+                }
+              },
+              "currencyCode": "USD",
+              "decimalPlaces": 2,
+              "description": "{{ 'Across ' + (e_6aca18971188472afbae7d2b['data']['total'] || 0) + ' open opps' }}",
+              "enableTrendColor": false,
+              "invertTrend": false,
+              "label": "PIPELINE VALUE",
+              "notation": "standard",
+              "style": "decimal",
+              "thresholdValue": 0,
+              "type": "CURRENCY",
+              "value": "{{ (e_6aca1897937520128a44acd1['data']['objects'] || []).reduce((s, r) => s + (r.properties && r.properties.pipeline_amount ? Number(r.properties.pipeline_amount) : 0), 0) }}"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            },
+            {
+              "p": "content.description"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6aca1897937520128a44acd1",
+            "e_6aca18971188472afbae7d2b"
+          ],
+          "displayName": "statCard4",
+          "dpOn": [
+            {
+              "id": "e_6aca1897937520128a44acd1",
+              "p": [
+                "e_6aca1897937520128a44acd1['data']['objects']"
+              ]
+            },
+            {
+              "id": "e_6aca18971188472afbae7d2b",
+              "p": [
+                "e_6aca18971188472afbae7d2b['data']['total']"
+              ]
+            }
+          ],
+          "id": "b_Jk7uz",
+          "parentId": "b_CkXss",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_NFF5O": {
+          "component": {
+            "appearance": {
+              "styles": {
+                "height": {
+                  "custom": "36px"
+                }
+              }
+            },
+            "componentType": "Module",
+            "content": {
+              "moduleId": "e_6a5a6c4d6454dc4d22ff7bfa",
+              "moduleInterfaceRecordId": "ai-sdr"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "module2",
+          "dpOn": [],
+          "id": "b_NFF5O",
+          "parentId": "b_cD5Dv",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_PQO2F": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {},
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_7VTvw",
+                "b_ZgDzB",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stack12",
+          "dpOn": [],
+          "id": "b_PQO2F",
+          "parentId": "b_5GeV7",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_ReVgB": {
+          "component": {
+            "appearance": {
+              "featured": {
+                "color": "white"
+              },
+              "size": "sm",
+              "transparent": {
+                "color": "text-white"
+              },
+              "variant": "transparent"
+            },
+            "componentType": "Icon",
+            "content": {
+              "icon": "SvgStars01"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "icon2",
+          "dpOn": [],
+          "id": "b_ReVgB",
+          "parentId": "b_wEzi9",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_VP0Iw": {
+          "additional": {
+            "customCSS": "[data-block-id='b_VP0Iw'] {\n  flex: 1;\n  min-width: 0;\n  border-left: 3px solid #2563eb;\n  padding-left: 12px;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "description": {
+                "color": "text-quaternary",
+                "variant": "text-sm",
+                "weight": "regular"
+              },
+              "label": {
+                "color": "text-tertiary",
+                "truncate": true,
+                "variant": "text-sm",
+                "weight": "medium"
+              },
+              "styles": {
+                "borderColor": "border-tertiary",
+                "borderRadius": {
+                  "all": "rounded-md"
+                },
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "overflow": {
+                  "all": "overflow-hidden"
+                },
+                "padding": {
+                  "all": "p-lg"
+                },
+                "width": "w-auto"
+              },
+              "value": {
+                "color": "text-primary",
+                "variant": "display-sm",
+                "weight": "semi-bold"
+              }
+            },
+            "componentType": "StatCard",
+            "content": {
+              "addOns": {
+                "trend": {
+                  "appearance": {
+                    "label": {
+                      "variant": "text-xs",
+                      "weight": "medium"
+                    },
+                    "signDisplay": "ARROWS",
+                    "styles": {
+                      "padding": {
+                        "custom": {
+                          "b": "pb-xxs",
+                          "l": "ps-sm",
+                          "r": "pe-sm",
+                          "t": "pt-xxs"
+                        }
+                      }
+                    }
+                  },
+                  "content": {
+                    "decimalPlaces": 2,
+                    "enableTrendColor": true,
+                    "invertTrend": false,
+                    "thresholdValue": 0,
+                    "type": "PERCENT",
+                    "value": 9.9
+                  }
+                }
+              },
+              "decimalPlaces": 2,
+              "description": "{{ ((e_6aca1897937520128a44acd1['data']['objects'] || []).filter(r => r.createdTime && (Date.now() - r.createdTime) < 2592000000).length) + ' this month' }}",
+              "enableTrendColor": false,
+              "invertTrend": false,
+              "label": "TOTAL ACCOUNTS",
+              "notation": "compact",
+              "style": "decimal",
+              "thresholdValue": 0,
+              "type": "NUMBER",
+              "value": "{{ e_6aca18971188472afbae7d30['data']['total'] }}"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            },
+            {
+              "p": "content.description"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6aca18971188472afbae7d30",
+            "e_6aca1897937520128a44acd1"
+          ],
+          "displayName": "statCard1",
+          "dpOn": [
+            {
+              "id": "e_6aca18971188472afbae7d30",
+              "p": [
+                "e_6aca18971188472afbae7d30['data']['total']"
+              ]
+            },
+            {
+              "id": "e_6aca1897937520128a44acd1",
+              "p": [
+                "e_6aca1897937520128a44acd1['data']['objects']"
+              ]
+            }
+          ],
+          "id": "b_VP0Iw",
+          "parentId": "b_CkXss",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_WMLaN": {
+          "additional": {
+            "customCSS": "[data-block-id='b_WMLaN'] {\n  flex: 1;\n  min-width: 0;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "description": {
+                "color": "text-quaternary",
+                "variant": "text-sm",
+                "weight": "regular"
+              },
+              "label": {
+                "color": "text-tertiary",
+                "truncate": true,
+                "variant": "text-sm",
+                "weight": "medium"
+              },
+              "styles": {
+                "borderColor": "border-tertiary",
+                "borderRadius": {
+                  "all": "rounded-md"
+                },
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "overflow": {
+                  "all": "overflow-hidden"
+                },
+                "padding": {
+                  "all": "p-lg"
+                },
+                "width": "w-auto"
+              },
+              "value": {
+                "color": "text-success-primary",
+                "variant": "display-sm",
+                "weight": "semi-bold"
+              }
+            },
+            "componentType": "StatCard",
+            "content": {
+              "addOns": {
+                "trend": {
+                  "appearance": {
+                    "label": {
+                      "variant": "text-xs",
+                      "weight": "medium"
+                    },
+                    "signDisplay": "ARROWS",
+                    "styles": {
+                      "padding": {
+                        "custom": {
+                          "b": "pb-xxs",
+                          "l": "ps-sm",
+                          "r": "pe-sm",
+                          "t": "pt-xxs"
+                        }
+                      }
+                    }
+                  },
+                  "content": {
+                    "decimalPlaces": 2,
+                    "enableTrendColor": true,
+                    "invertTrend": false,
+                    "thresholdValue": 0,
+                    "type": "PERCENT",
+                    "value": 9.9
+                  }
+                }
+              },
+              "decimalPlaces": 2,
+              "description": "Score \u2265 75",
+              "enableTrendColor": false,
+              "invertTrend": false,
+              "label": "HEALTHY",
+              "notation": "compact",
+              "style": "decimal",
+              "thresholdValue": 0,
+              "type": "NUMBER",
+              "value": "{{ e_6aca18971188472afbae7d2e['data']['total'] }}"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6aca18971188472afbae7d2e"
+          ],
+          "displayName": "statCard2",
+          "dpOn": [
+            {
+              "id": "e_6aca18971188472afbae7d2e",
+              "p": [
+                "e_6aca18971188472afbae7d2e['data']['total']"
+              ]
+            }
+          ],
+          "id": "b_WMLaN",
+          "parentId": "b_CkXss",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_YXBFw": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-end",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "padding": {
+                  "all": "p-lg"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_AUmxy",
+                "b_xbrPw",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "footer1",
+          "dpOn": [],
+          "id": "b_YXBFw",
+          "parentId": "b_EPUEQ",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_ZgDzB": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#A0A0A0FF"
+              },
+              "styles": {
+                "padding": {
+                  "l": "ps-0"
+                }
+              },
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Companies in your book of business"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "text7",
+          "dpOn": [],
+          "id": "b_ZgDzB",
+          "parentId": "b_PQO2F",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cD5Dv": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_4v2dv",
+                "b_wEzi9",
+                "b_NFF5O",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stack13",
+          "dpOn": [],
+          "id": "b_cD5Dv",
+          "parentId": "b_5GeV7",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_g0otp": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "margin": {
+                  "x": "mx-xs"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_CCs8X",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "healthCustomCell",
+          "dpOn": [],
+          "id": "b_g0otp",
+          "parentId": "b_uw5Yu",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_gq4cc": {
+          "component": {
+            "appearance": {
+              "layout": "column",
+              "styles": {
+                "gap": {
+                  "all": "16px"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": {
+                  "custom": "100%"
+                }
+              }
+            },
+            "componentType": "Form",
+            "content": {
+              "fieldsType": "manual",
+              "resetFormWhenHidden": false,
+              "schema": {
+                "layout": {
+                  "health_score": {
+                    "ua:fieldType": "INTEGER",
+                    "ua:width": "100%",
+                    "ui:label": "Health Score",
+                    "ui:options": {
+                      "blockClipboard": false
+                    }
+                  },
+                  "industry": {
+                    "ua:disableClearable": false,
+                    "ua:fieldType": "SINGLE_SELECT_DROPDOWN",
+                    "ua:hideTagsInDropdown": true,
+                    "ua:width": "100%",
+                    "ui:label": "Industry",
+                    "ui:options": {
+                      "ua:styles": {
+                        "listbox": {}
+                      }
+                    }
+                  },
+                  "name": {
+                    "ua:fieldType": "STRING",
+                    "ua:width": "100%",
+                    "ui:label": "Company Name",
+                    "ui:options": {
+                      "blockClipboard": false
+                    }
+                  },
+                  "opp_count": {
+                    "ua:fieldType": "INTEGER",
+                    "ua:width": "50%",
+                    "ui:label": "Opportunities",
+                    "ui:options": {
+                      "blockClipboard": false
+                    }
+                  },
+                  "pipeline_amount": {
+                    "ua:fieldType": "INTEGER",
+                    "ua:width": "100%",
+                    "ui:label": "Pipeline Amount ($)",
+                    "ui:options": {
+                      "blockClipboard": false
+                    }
+                  },
+                  "prospect_count": {
+                    "ua:fieldType": "INTEGER",
+                    "ua:width": "50%",
+                    "ui:label": "Prospects",
+                    "ui:options": {
+                      "blockClipboard": false
+                    }
+                  },
+                  "status": {
+                    "ua:disableClearable": false,
+                    "ua:fieldType": "SINGLE_SELECT_DROPDOWN",
+                    "ua:hideTagsInDropdown": true,
+                    "ua:width": "100%",
+                    "ui:label": "Status",
+                    "ui:options": {
+                      "ua:styles": {
+                        "listbox": {}
+                      }
+                    }
+                  },
+                  "ui:order": [
+                    "name",
+                    "industry",
+                    "health_score",
+                    "prospect_count",
+                    "opp_count",
+                    "pipeline_amount",
+                    "status"
+                  ]
+                },
+                "schema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "health_score": {
+                      "default": 75,
+                      "title": "Health Score",
+                      "type": "integer"
+                    },
+                    "industry": {
+                      "format": "single-select",
+                      "oneOf": [
+                        {
+                          "const": "Technology",
+                          "title": "Technology"
+                        },
+                        {
+                          "const": "Finance",
+                          "title": "Finance"
+                        },
+                        {
+                          "const": "Healthcare",
+                          "title": "Healthcare"
+                        },
+                        {
+                          "const": "Retail",
+                          "title": "Retail"
+                        },
+                        {
+                          "const": "Manufacturing",
+                          "title": "Manufacturing"
+                        },
+                        {
+                          "const": "Media",
+                          "title": "Media"
+                        },
+                        {
+                          "const": "Other",
+                          "title": "Other"
+                        }
+                      ],
+                      "title": "Industry",
+                      "type": "string"
+                    },
+                    "name": {
+                      "title": "Company Name",
+                      "type": "string"
+                    },
+                    "opp_count": {
+                      "title": "Opportunities",
+                      "type": "integer"
+                    },
+                    "pipeline_amount": {
+                      "title": "Pipeline Amount ($)",
+                      "type": "integer"
+                    },
+                    "prospect_count": {
+                      "title": "Prospects",
+                      "type": "integer"
+                    },
+                    "status": {
+                      "format": "single-select",
+                      "oneOf": [
+                        {
+                          "const": "Prospect",
+                          "title": "Prospect"
+                        },
+                        {
+                          "const": "Active",
+                          "title": "Active"
+                        },
+                        {
+                          "const": "Churned",
+                          "title": "Churned"
+                        }
+                      ],
+                      "title": "Status",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "name"
+                  ],
+                  "type": "object"
+                }
+              },
+              "source": "custom"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "form1",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "id": "act_vcGZo",
+                "payload": {
+                  "dataSourceId": "e_6aca1d6c937520128a4a3a4f",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onSubmit",
+              "id": "evt_Ieoti"
+            }
+          ],
+          "id": "b_gq4cc",
+          "parentId": "b_wFSkx",
+          "v": 0
+        },
+        "b_nklcQ": {
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "styles": {
+                "borderColor": "border-tertiary",
+                "borderRadius": {
+                  "custom": {
+                    "bl": "rounded-bs-none",
+                    "br": "rounded-be-none",
+                    "tl": "rounded-ts-md",
+                    "tr": "rounded-te-md"
+                  }
+                },
+                "borderWidth": {
+                  "b": "border-b"
+                },
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-xs"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "p-sm",
+                    "l": "p-lg",
+                    "r": "p-lg",
+                    "t": "p-lg"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_uYZMp",
+                "b_3dNzv",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "header11",
+          "dpOn": [],
+          "id": "b_nklcQ",
+          "parentId": "b_EPUEQ",
+          "v": 0
+        },
+        "b_uYZMp": {
+          "component": {
+            "appearance": {
+              "variant": "text-lg",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Add account"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "text8",
+          "dpOn": [],
+          "id": "b_uYZMp",
+          "parentId": "b_nklcQ",
+          "v": 0
+        },
+        "b_uw5Yu": {
+          "component": {
+            "appearance": {
+              "gridLineAxis": "xBetween",
+              "gridLineColor": {
+                "custom": "var(--border-secondary)"
+              },
+              "headerAppearance": {
+                "styles": {
+                  "backgroundColor": "transparent",
+                  "color": "text-secondary"
+                }
+              },
+              "rowHeight": "comfortable",
+              "styles": {
+                "gap": {
+                  "all": "gap-md"
+                }
+              }
+            },
+            "componentType": "Table",
+            "content": {
+              "addOns": {
+                "layoutMode": "grid",
+                "topToolbar": {
+                  "enabled": true,
+                  "primaryActions": [
+                    {
+                      "id": "search_1",
+                      "type": "search"
+                    },
+                    {
+                      "id": "filterSort_1",
+                      "type": "filterAndSort"
+                    },
+                    {
+                      "id": "colVis_1",
+                      "type": "columnVisibility"
+                    },
+                    {
+                      "id": "rowH_1",
+                      "type": "rowHeight"
+                    }
+                  ]
+                }
+              },
+              "bulkActions": [],
+              "columns": [
+                {
+                  "columnComponentProps": {
+                    "appearance": {
+                      "align": "center",
+                      "width": 80
+                    }
+                  },
+                  "fieldKey": {
+                    "key": "health_score",
+                    "path": "health_score"
+                  },
+                  "id": "_health",
+                  "label": "Health",
+                  "type": "CUSTOM"
+                },
+                {
+                  "addOns": {
+                    "fallbackValue": "\u2014"
+                  },
+                  "columnComponentProps": {
+                    "appearance": {
+                      "description": {
+                        "color": "text-tertiary",
+                        "variant": "text-xs",
+                        "weight": "regular"
+                      },
+                      "grow": true,
+                      "title": {
+                        "color": "text-primary",
+                        "variant": "text-sm",
+                        "weight": "medium"
+                      }
+                    }
+                  },
+                  "fieldKey": {
+                    "key": "name",
+                    "path": "name"
+                  },
+                  "id": "_company",
+                  "label": "Account",
+                  "type": "TEXT_DESCRIPTION"
+                },
+                {
+                  "addOns": {
+                    "colorMapping": {
+                      "Active": "success",
+                      "At Risk": "warning",
+                      "Churning": "error"
+                    },
+                    "labelMapping": {}
+                  },
+                  "columnComponentProps": {
+                    "appearance": {
+                      "width": 120
+                    }
+                  },
+                  "fieldKey": {
+                    "key": "status",
+                    "path": "status"
+                  },
+                  "id": "_status",
+                  "label": "Status",
+                  "type": "TAG"
+                },
+                {
+                  "addOns": {
+                    "maximumFractionDigits": 1,
+                    "notation": "compact"
+                  },
+                  "columnComponentProps": {
+                    "appearance": {
+                      "align": "right",
+                      "width": 140
+                    }
+                  },
+                  "fieldKey": {
+                    "key": "pipeline_value",
+                    "path": "pipeline_value"
+                  },
+                  "id": "_pipeline",
+                  "label": "Pipeline",
+                  "type": "NUMBER"
+                },
+                {
+                  "columnComponentProps": {
+                    "appearance": {
+                      "width": 160
+                    }
+                  },
+                  "fieldKey": {
+                    "key": "owner_name",
+                    "path": "owner_name"
+                  },
+                  "id": "_owner",
+                  "label": "Owner",
+                  "type": "TEXT"
+                }
+              ],
+              "data": "{{ [{\"id\":1,\"name\":\"Alice\",\"role\":\"Developer\",\"cTm\":1726499972961,\"tags\":[\"AWS\",\"CI/CD\"],\"site\":\"https://tech.alice.dev\",\"bio\":\"Cloud expert focusing on AWS and automation.\"},{\"id\":2,\"name\":\"Bob\",\"role\":\"Designer\",\"cTm\":1716499972961,\"tags\":[\"UI\",\"UX\"],\"site\":\"https://designhub.io/bob\",\"bio\":\"Specializes in creating seamless UI/UX experiences.\"},{\"id\":3,\"name\":\"Charlie\",\"role\":\"Product Manager\",\"cTm\":1706499972961,\"tags\":[\"Agile\",\"Scrum\"],\"site\":\"https://pmexpert.net/charlie\",\"bio\":\"Drives product delivery using Agile methodologies.\"},{\"id\":4,\"name\":\"David\",\"role\":\"QA Engineer\",\"cTm\":1696499972961,\"tags\":[\"Testing\",\"Automation\"],\"site\":\"https://qa.davidlee.io\",\"bio\":\"Focused on test automation and reliability.\"},{\"id\":5,\"name\":\"Eve\",\"role\":\"Backend Developer\",\"cTm\":1686499972961,\"tags\":[\"Node.js\",\"Database\"],\"site\":\"https://backenddevs.com/eve\",\"bio\":\"Backend systems expert with focus on Node.js.\"},{\"id\":6,\"name\":\"Frank\",\"role\":\"Frontend Developer\",\"cTm\":1676499972961,\"tags\":[\"React\",\"JavaScript\"],\"site\":\"https://frontendpro.frank.dev\",\"bio\":\"Creates dynamic and responsive frontend apps.\"},{\"id\":7,\"name\":\"Grace\",\"role\":\"Data Scientist\",\"cTm\":1666499972961,\"tags\":[\"ML\",\"Python\"],\"site\":\"https://grace-data.io\",\"bio\":\"Works with machine learning to extract insights.\"},{\"id\":8,\"name\":\"Hank\",\"role\":\"DevOps Engineer\",\"cTm\":1656499972961,\"tags\":[\"Docker\",\"Kubernetes\"],\"site\":\"https://devops.life/hank\",\"bio\":\"DevOps professional focusing on containers.\"},{\"id\":9,\"name\":\"Ivy\",\"role\":\"UX Researcher\",\"cTm\":1646499972961,\"tags\":[\"Research\",\"Prototyping\"],\"site\":\"https://uxivy.io\",\"bio\":\"Researches user behavior for better UX design.\"},{\"id\":10,\"name\":\"Jack\",\"role\":\"Security Engineer\",\"cTm\":1636499972961,\"tags\":[\"Security\",\"Testing\"],\"site\":\"https://secure.co/jack-smith\",\"bio\":\"Ensures systems security and prevents vulnerabilities.\"}] }}",
+              "identifier": {
+                "key": "id",
+                "path": "id"
+              },
+              "rowActions": [],
+              "rowSelection": "SINGLE",
+              "source": "mapped"
+            },
+            "slots": {
+              "_health_cell": {
+                "blockId": "b_g0otp",
+                "wrappedInLayout": true
+              }
+            }
+          },
+          "dP": [
+            {
+              "p": "content.data"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "dataTable1",
+          "dpOn": [],
+          "id": "b_uw5Yu",
+          "parentId": "b_v8ER5",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_v8ER5": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_uw5Yu",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stack3",
+          "dpOn": [],
+          "id": "b_v8ER5",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_wEzi9": {
+          "additional": {
+            "customCSS": ""
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#D97757FF"
+                },
+                "borderRadius": {
+                  "custom": {
+                    "bl": "50%",
+                    "br": "50%",
+                    "tl": "50%",
+                    "tr": "50%"
+                  }
+                },
+                "height": {
+                  "custom": "36px"
+                },
+                "layout": "flex-shrink-0",
+                "width": {
+                  "custom": "36px"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_ReVgB",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stack14",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlDrawer",
+                "executionType": "delay",
+                "id": "act_Lhhcj",
+                "payload": {
+                  "drawerId": "b_Qhdja",
+                  "operation": "show"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_d3TBU"
+            }
+          ],
+          "id": "b_wEzi9",
+          "parentId": "b_cD5Dv",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_wFSkx": {
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "margin": {
+                  "all": "m-0"
+                },
+                "overflow": {
+                  "all": "overflow-visible"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "p-0",
+                    "l": "p-lg",
+                    "r": "p-lg",
+                    "t": "p-0"
+                  }
+                }
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_gq4cc",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body1",
+          "dpOn": [],
+          "id": "b_wFSkx",
+          "parentId": "b_EPUEQ",
+          "v": 0
+        },
+        "b_xbrPw": {
+          "additional": {
+            "customCSS": "[data-block-id='b_xbrPw'] {\n  background-color: #9C4221 !important;\n  border-color: #9C4221 !important;\n}\n\n[data-block-id='b_xbrPw']:hover {\n  background-color: #7e3519 !important;\n  border-color: #7e3519 !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "color": "brand",
+              "size": "md",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "solid"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "Add Account"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "button8",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlBlockMethod",
+                "id": "act_1UMxa",
+                "payload": {
+                  "blockId": "b_gq4cc",
+                  "methodName": "submitForm"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_aEx5G"
+            }
+          ],
+          "id": "b_xbrPw",
+          "parentId": "b_YXBFw",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "footer_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-xl"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "footer",
+          "dpOn": [],
+          "id": "footer_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "header_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "padding": {
+                  "all": "p-xl"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "header",
+          "dpOn": [],
+          "id": "header_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "root_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-workspace",
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "height": "h-full",
+                "padding": {
+                  "all": "p-xl"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_5GeV7",
+                "b_CkXss",
+                "b_v8ER5",
+                "b_EPUEQ",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body",
+          "dpOn": [],
+          "id": "root_id",
+          "visibility": {
+            "value": true
+          }
+        }
+      },
+      "componentType": "PAGE",
+      "dataSources": {},
+      "flags": {
+        "shouldUseBuiltDependencies": true
+      },
+      "interfaceId": "ai-sdr",
+      "interfaceType": "application",
+      "layout": {
+        "body": "root_id",
+        "footer": "footer_id",
+        "header": "header_id"
+      },
+      "metadata": {
+        "_blockCounter": {
+          "Button": 8,
+          "Form": 1,
+          "Icon": 3,
+          "Modal": 1,
+          "Module": 2,
+          "Stack": 20,
+          "StatCard": 4,
+          "Table": 1,
+          "Typography": 10
+        },
+        "_version": 2
+      },
+      "name": "Homepage Accounts",
+      "pageVariables": {},
+      "slug": "sdr-accounts"
+    },
+    "standard": false,
+    "version": 97
+  },
+  "entityType": "e_component",
+  "id": "e_6aca0f951188472afba3e5dd",
+  "key": "e_component:e_6aca0f951188472afba3e5dd",
+  "schemaVersion": 1,
+  "version": 97
+}

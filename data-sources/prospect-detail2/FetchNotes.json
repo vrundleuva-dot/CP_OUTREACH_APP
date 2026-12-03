@@ -1,0 +1,183 @@
+{
+  "entity": {
+    "createdTime": 1792148215502,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332130,
+      "deployedBy": 3,
+      "entityVersion": 222,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a58f5b7e37aa80dd4b9b485",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332135,
+    "modifiedTime": 1796129332135,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 827
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[2].filter.value"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        },
+        {
+          "p": "inputs.page.limit"
+        },
+        {
+          "p": "inputs.page.offset"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_4g5tC",
+          "p": [
+            "func_4g5tC['value']"
+          ]
+        },
+        {
+          "id": "var_5aChB",
+          "p": [
+            "var_5aChB['value']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['opportunityId']",
+            "pageInputs['opportunityName']"
+          ]
+        },
+        {
+          "id": "b_6N5TD",
+          "p": [
+            "b_6N5TD.currentData"
+          ]
+        },
+        {
+          "id": "var_lRsov",
+          "p": [
+            "var_lRsov['value']"
+          ]
+        },
+        {
+          "id": "b_OxkPe",
+          "p": [
+            "b_OxkPe['value']",
+            "b_OxkPe['content']['label']"
+          ]
+        },
+        {
+          "id": "b_IlRJ2",
+          "p": [
+            "b_IlRJ2['value']"
+          ]
+        },
+        {
+          "id": "b_g4Qug",
+          "p": [
+            "b_g4Qug['value']"
+          ]
+        },
+        {
+          "id": "b_ufHmD",
+          "p": [
+            "b_ufHmD['pagination']['pageSize']",
+            "b_ufHmD['pagination']['offset']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_notes",
+        "page": {
+          "limit": "{{ b_ufHmD['pagination']['pageSize'] }}",
+          "offset": "{{ b_ufHmD['pagination']['offset'] }}",
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_g4Qug['value'] }}",
+          "fields": [
+            "properties_content"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [],
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ (func_4g5tC['value'] || {})['isActing'] ? [(func_4g5tC['value'] || {})['ownerEmail'], (func_4g5tC['value'] || {})['ownerName']].filter(Boolean) : [var_5aChB['value']] }}"
+              },
+              "property": "properties_authorName"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['opportunityId'] }}"
+              },
+              "property": "properties_opportunityID"
+            },
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{\n[\n  ...((b_6N5TD.currentData || [])\n    .filter((_, index) => (var_lRsov['value'] || [])[index])\n    .map(item => item.properties.prospectName)),\n\n  ...(b_OxkPe['value'] ? [b_OxkPe['content']['label']] : []),\n\n  ...(b_IlRJ2['value'] ? [pageInputs['opportunityName']] : [])\n]\n}}"
+              },
+              "property": "properties_category"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "FetchNotes",
+      "options": {
+        "cacheConfig": {}
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 222
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a58f5b7e37aa80dd4b9b485",
+  "key": "e_data_source:e_6a58f5b7e37aa80dd4b9b485",
+  "schemaVersion": 1,
+  "version": 222
+}

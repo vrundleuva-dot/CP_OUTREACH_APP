@@ -1,0 +1,100 @@
+{
+  "entity": {
+    "createdTime": 1794518812678,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323210,
+      "deployedBy": 3,
+      "entityVersion": 34,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af624b4746b8e003d02af77",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323215,
+    "modifiedTime": 1796129323215,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3232
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectId"
+        },
+        {
+          "p": "inputs.parameters.body"
+        },
+        {
+          "p": "inputs.parameters.fillUnknownTokens"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId']"
+          ]
+        },
+        {
+          "id": "var_VBlHi",
+          "p": [
+            "var_VBlHi['value']"
+          ]
+        },
+        {
+          "id": "func_G21AM",
+          "p": [
+            "func_G21AM['value']",
+            "func_G21AM['value']['ownerEmail']"
+          ]
+        },
+        {
+          "id": "sessionStorage",
+          "p": [
+            "sessionStorage['sdrActingAs']['ownerEmail']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a4d577b2fc16c1d83dd47dd",
+        "parameters": {
+          "body": "{{ var_VBlHi['value'] }}",
+          "fillUnknownTokens": "{{ true }}",
+          "prospectId": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}",
+          "viewAs": "{{ (func_G21AM['value'] ? func_G21AM['value']['ownerEmail'] : sessionStorage['sdrActingAs']?.['ownerEmail']) || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "renderPickedTemplateForProspect",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 34
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af624b4746b8e003d02af77",
+  "key": "e_data_source:e_6af624b4746b8e003d02af77",
+  "schemaVersion": 1,
+  "version": 34
+}

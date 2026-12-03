@@ -1,0 +1,134 @@
+{
+  "entity": {
+    "createdTime": 1792148216711,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334484,
+      "deployedBy": 3,
+      "entityVersion": 184,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4de9e195c542323d02e736",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334489,
+    "modifiedTime": 1796129334489,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "executionType": "delay",
+              "id": "act_6CLrH",
+              "payload": {
+                "functionId": "func_zp4xi"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_WTiZD"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_YqZ5O",
+              "payload": {
+                "title": "{{ e_6a4de9e195c542323d02e736?.['data']?.['reasonCode'] === 'VIEW_ONLY' ? 'View only access from ' + ((func_TTC1t['value'] || {})['ownerName'] || '') : (e_6a4de9e195c542323d02e736?.['data']?.['reasonCode'] === 'NO_GRANT' ? 'Your access from ' + ((func_TTC1t['value'] || {})['ownerName'] || '') + ' has ended' : 'Preview is not available while acting for ' + ((func_TTC1t['value'] || {})['ownerName'] || '')) }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": ""
+                      },
+                      "property": "{{ e_6a4de9e195c542323d02e736?.['data']?.['reasonCode'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_FkcUx"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 331
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectId"
+        },
+        {
+          "p": "inputs.parameters.body"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_MdKtO",
+          "p": [
+            "var_MdKtO['value']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['body']"
+          ]
+        },
+        {
+          "id": "func_TTC1t",
+          "p": [
+            "func_TTC1t['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a4d577b2fc16c1d83dd47dd",
+        "parameters": {
+          "body": "{{ pageInputs['body'] }}",
+          "prospectId": "{{ var_MdKtO['value'] }}",
+          "viewAs": "{{ (func_TTC1t['value'] || {})['isEdit'] ? ((func_TTC1t['value'] || {})['ownerEmail'] || '') : '' }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cd1ce95c542323dfb976a",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "sdrTestTemplateWithProspects",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 184
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4de9e195c542323d02e736",
+  "key": "e_data_source:e_6a4de9e195c542323d02e736",
+  "schemaVersion": 1,
+  "version": 184
+}

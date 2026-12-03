@@ -1,0 +1,205 @@
+{
+  "entity": {
+    "createdTime": 1793135515575,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330925,
+      "deployedBy": 3,
+      "entityVersion": 166,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ad9e8e3a965b1154597621d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330930,
+    "modifiedTime": 1796129330930,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_CbGyN",
+              "payload": {
+                "description": "{{ e_6ad9e8e3a965b1154597621d['error']['message'] }}",
+                "title": "Could not save this note. Please try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_h72bR"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_U8Uyd",
+              "payload": {
+                "modalId": "b_6BWjL",
+                "operation": "hide"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_SQYMF"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Wh1zi",
+              "payload": {
+                "title": "Note saved",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_KTmX8"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_nkj1I",
+              "payload": {
+                "dataSourceId": "e_6ad9e8e3a965b1154597621a",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_jvXp9"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_6uAWo",
+              "payload": {
+                "dataSourceId": "e_6a572d7987cd3b7aa8cbd183",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_mqdv2"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_create_record",
+        "resourceVersion": 16451
+      },
+      "dP": [
+        {
+          "p": "inputs.record.taskId"
+        },
+        {
+          "p": "inputs.record.content"
+        },
+        {
+          "p": "inputs.record.timestamp"
+        },
+        {
+          "p": "inputs.record.authorName"
+        },
+        {
+          "p": "inputs.record.authorId"
+        },
+        {
+          "p": "inputs.record.email"
+        },
+        {
+          "p": "inputs.record.prospectName"
+        },
+        {
+          "p": "inputs.record.ProspectID"
+        },
+        {
+          "p": "inputs.record.accountname"
+        },
+        {
+          "p": "inputs.record.accountid"
+        },
+        {
+          "p": "inputs.record.opportunityName"
+        },
+        {
+          "p": "inputs.record.opportunityID"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectName']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['accountName']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['accountId']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['opportunityName']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['opportunityId']"
+          ]
+        },
+        {
+          "id": "b_TlyGO",
+          "p": [
+            "b_TlyGO['value']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['username']",
+            "userContext['id']",
+            "userContext['email']"
+          ]
+        }
+      ],
+      "inputs": {
+        "batching": false,
+        "inlineRefresh": false,
+        "object_type": "sdr_notes",
+        "record": {
+          "ProspectID": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}",
+          "accountid": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['accountId'] }}",
+          "accountname": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['accountName'] }}",
+          "authorId": "{{ userContext['id'] }}",
+          "authorName": "{{ userContext['username'] }}",
+          "category": "Task note",
+          "content": "{{ b_TlyGO['value'] }}",
+          "email": "{{ userContext['email'] }}",
+          "opportunityID": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['opportunityId'] }}",
+          "opportunityName": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['opportunityName'] }}",
+          "prospectName": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectName'] }}",
+          "taskId": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}",
+          "timestamp": "{{ Date.now() }}"
+        },
+        "skipIfBlank": false,
+        "useRawPayload": false,
+        "useUuid": false,
+        "writeThroughSessionVariables": false
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "noteCreator",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 166
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ad9e8e3a965b1154597621d",
+  "key": "e_data_source:e_6ad9e8e3a965b1154597621d",
+  "schemaVersion": 1,
+  "version": 166
+}

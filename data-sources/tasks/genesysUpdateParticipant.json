@@ -1,0 +1,139 @@
+{
+  "entity": {
+    "createdTime": 1794578849269,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323062,
+      "deployedBy": 3,
+      "entityVersion": 29,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af6f81ebba6107ebbe773e2",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323068,
+    "modifiedTime": 1796129323068,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_lz5hf",
+              "payload": {
+                "description": "{{ e_6af6f81ebba6107ebbe773e2['error']['message'] || 'The mute or hold change was not applied. Please try again.' }}",
+                "title": "Couldn't update the call",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_bLCId"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_v1X0M",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6af6f81ebba6107ebbe773e2['data']['muted'] ? '1' : '0' }}"
+                },
+                "variableId": "var_pSyC8"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_NZjmD"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_UT4f9",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6af6f81ebba6107ebbe773e2['data']['held'] ? '1' : '0' }}"
+                },
+                "variableId": "var_lqwUn"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_27mc6"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3233
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.conversationId"
+        },
+        {
+          "p": "inputs.parameters.participantId"
+        },
+        {
+          "p": "inputs.parameters.action"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_8pxPx",
+          "p": [
+            "var_8pxPx['value']"
+          ]
+        },
+        {
+          "id": "var_GjyUP",
+          "p": [
+            "var_GjyUP['value']"
+          ]
+        },
+        {
+          "id": "var_u0nga",
+          "p": [
+            "var_u0nga['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6f46619d05d538bdc5a41",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "{{ var_u0nga['value'] }}",
+          "conversationId": "{{ var_8pxPx['value'] }}",
+          "participantId": "{{ var_GjyUP['value'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "genesysUpdateParticipant",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 29
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af6f81ebba6107ebbe773e2",
+  "key": "e_data_source:e_6af6f81ebba6107ebbe773e2",
+  "schemaVersion": 1,
+  "version": 29
+}

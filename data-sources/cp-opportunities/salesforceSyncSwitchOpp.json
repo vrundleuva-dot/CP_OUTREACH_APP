@@ -1,0 +1,87 @@
+{
+  "entity": {
+    "createdTime": 1795799595034,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321691,
+      "deployedBy": 3,
+      "entityVersion": 9,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b06b369f778261c39ddd42b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321695,
+    "modifiedTime": 1796129321695,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_xv0hA",
+              "payload": {
+                "description": "Saves still work. Salesforce lines may read 'not connected' until the page reloads.",
+                "title": "Couldn't check the Salesforce connection",
+                "type": "warning"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_s8WSO"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16561
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sync_settings",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "default"
+              },
+              "property": "properties_settingKey"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d6",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "salesforceSyncSwitchOpp",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 9
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b06b369f778261c39ddd42b",
+  "key": "e_data_source:e_6b06b369f778261c39ddd42b",
+  "schemaVersion": 1,
+  "version": 9
+}

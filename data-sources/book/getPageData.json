@@ -1,0 +1,95 @@
+{
+  "entity": {
+    "createdTime": 1793259679546,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326918,
+      "deployedBy": 3,
+      "entityVersion": 135,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae25d7b18c68d63d6f49bb1",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326922,
+    "modifiedTime": 1796129326922,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_sAPoB",
+              "payload": {
+                "title": "Couldn't load this booking page. Please try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_5wQH7"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3189
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.slug"
+        },
+        {
+          "p": "inputs.parameters.forDate"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageParams",
+          "p": [
+            "pageParams['sdrSlug']"
+          ]
+        },
+        {
+          "id": "var_zcwOx",
+          "p": [
+            "var_zcwOx['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae258219564b77e5f25a726",
+        "parameters": {
+          "forDate": "{{ var_zcwOx['value'] || null }}",
+          "slug": "{{ pageParams['sdrSlug'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6ae258ed95bd7673ce58a366",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "getPageData",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 135
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae25d7b18c68d63d6f49bb1",
+  "key": "e_data_source:e_6ae25d7b18c68d63d6f49bb1",
+  "schemaVersion": 1,
+  "version": 135
+}

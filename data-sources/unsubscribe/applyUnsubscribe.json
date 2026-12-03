@@ -1,0 +1,71 @@
+{
+  "entity": {
+    "createdTime": 1793472141900,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326166,
+      "deployedBy": 3,
+      "entityVersion": 106,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae62565b4f0d14b27c47dde",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326172,
+    "modifiedTime": 1796129326172,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3197
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.trackingId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['t']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae623591e12162b2eb46955",
+        "executeOnSameVM": false,
+        "parameters": {
+          "trackingId": "{{ pageInputs['t'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6ae62537b4f0d14b27c47a08",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "applyUnsubscribe",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 106
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae62565b4f0d14b27c47dde",
+  "key": "e_data_source:e_6ae62565b4f0d14b27c47dde",
+  "schemaVersion": 1,
+  "version": 106
+}

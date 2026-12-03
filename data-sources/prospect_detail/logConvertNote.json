@@ -1,0 +1,122 @@
+{
+  "entity": {
+    "createdTime": 1796112650707,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129319914,
+      "deployedBy": 3,
+      "entityVersion": 2,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0e810a308c2f23b30c7ef0",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129319922,
+    "modifiedTime": 1796129319922,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_eTOTv",
+              "payload": {
+                "description": "{{ (e_6b0e810a308c2f23b30c7ef0['error']||{})['message'] || 'You can add a note manually.' }}",
+                "title": "Converted to Contact, but the activity note couldn't be saved",
+                "type": "warning"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Ev7Ap"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 352
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.content"
+        },
+        {
+          "p": "inputs.parameters.timestamp"
+        },
+        {
+          "p": "inputs.parameters.prospectId"
+        },
+        {
+          "p": "inputs.parameters.prospectName"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        },
+        {
+          "p": "inputs.parameters.authorName"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6b0e810a308c2f23b30c7eee",
+          "p": [
+            "e_6b0e810a308c2f23b30c7eee['data']['contactId']",
+            "e_6b0e810a308c2f23b30c7eee['data']['opportunityId']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['prospectId']",
+            "pageInputs['prospectName']"
+          ]
+        },
+        {
+          "id": "func_NeNQy",
+          "p": [
+            "func_NeNQy['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6edd73f29a2164a036908",
+        "parameters": {
+          "authorName": "{{ (func_NeNQy['value'] || {})['isActing'] ? ((func_NeNQy['value'] || {})['ownerName'] || '') : '' }}",
+          "category": "General note",
+          "content": "{{ 'Lead converted to Contact in Salesforce. Contact: ' + (e_6b0e810a308c2f23b30c7eee['data']?.['contactId'] || '') + (e_6b0e810a308c2f23b30c7eee['data']?.['opportunityId'] ? (' \u00b7 Opportunity: ' + e_6b0e810a308c2f23b30c7eee['data']['opportunityId']) : '') }}",
+          "parentType": "prospect",
+          "prospectId": "{{ pageInputs['prospectId'] }}",
+          "prospectName": "{{ pageInputs['prospectName'] }}",
+          "timestamp": "{{ Number(utils['dateTime']['values']['startOfTodayTimestamp']) }}",
+          "viewAs": "{{ (func_NeNQy['value'] || {})['isActing'] ? (func_NeNQy['value'] || {})['ownerEmail'] : '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "logConvertNote",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 2
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0e810a308c2f23b30c7ef0",
+  "key": "e_data_source:e_6b0e810a308c2f23b30c7ef0",
+  "schemaVersion": 1,
+  "version": 2
+}

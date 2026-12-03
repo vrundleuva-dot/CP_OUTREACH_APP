@@ -1,0 +1,59 @@
+{
+  "entity": {
+    "createdTime": 1794313613562,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325369,
+      "deployedBy": 3,
+      "entityVersion": 59,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af2d9cc8650c21ecc18c4dc",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325374,
+    "modifiedTime": 1796129325374,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16515
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequences",
+        "page": {
+          "limit": 200
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "sequenceOptionsForBulk",
+      "options": {
+        "cacheConfig": {}
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 59
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af2d9cc8650c21ecc18c4dc",
+  "key": "e_data_source:e_6af2d9cc8650c21ecc18c4dc",
+  "schemaVersion": 1,
+  "version": 59
+}

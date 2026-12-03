@@ -1,0 +1,127 @@
+{
+  "entity": {
+    "createdTime": 1795799594706,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321092,
+      "deployedBy": 3,
+      "entityVersion": 10,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b09240ddfeb7c2b380a36b4",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321097,
+    "modifiedTime": 1796129321097,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_WIPLC",
+              "payload": {
+                "functionId": "func_njGzF"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_KuX7U"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_iF2Yb",
+              "payload": {
+                "functionId": "func_xhcBH"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Qnkjr"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16561
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_Or0B9",
+          "p": [
+            "var_Or0B9['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "properties.taskStatus",
+          "properties.emailActivity",
+          "properties.emails",
+          "properties.lastSendError",
+          "properties.dueTime"
+        ],
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "sortBy": [
+          {
+            "field": "properties_dueTime",
+            "order": "DESC"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "Email"
+              },
+              "property": "properties_taskType"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ op: 'AND', values: [ { field: 'properties_taskType', op: 'EQUAL', values: ['Email'] } ].concat((var_Or0B9['value'] || []).length ? [ { field: 'properties_userEmail', op: 'IN', values: var_Or0B9['value'] } ] : []) .concat([{ op: 'OR', values: [{ op: 'AND', values: [{ field: 'properties_taskStatus', op: 'EQUAL', values: ['completed'] }, { field: 'properties_completedAt', op: 'GTE', values: [(function(){ var d = new Date(); d.setHours(0,0,0,0); return d.getTime() - 7*24*60*60*1000; })()] }] }, { op: 'AND', values: [{ field: 'properties_taskStatus', op: 'NOT_EQUAL', values: ['completed'] }, { field: 'mTm', op: 'GTE', values: [(function(){ var d = new Date(); d.setHours(0,0,0,0); return d.getTime() - 7*24*60*60*1000; })()] }] }] }])}) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b0883f5dfeb7c2b38fcc921",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "outboxStateCounts",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 10
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b09240ddfeb7c2b380a36b4",
+  "key": "e_data_source:e_6b09240ddfeb7c2b380a36b4",
+  "schemaVersion": 1,
+  "version": 10
+}

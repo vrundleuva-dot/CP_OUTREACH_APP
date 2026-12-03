@@ -1,0 +1,105 @@
+{
+  "entity": {
+    "createdTime": 1792148216352,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333935,
+      "deployedBy": 3,
+      "entityVersion": 208,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a50b59ad9254572004794aa",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333940,
+    "modifiedTime": 1796129333940,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 661
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['accountNumber']"
+          ]
+        },
+        {
+          "id": "e_6a56292a87cd3b7aa8c490c8",
+          "p": [
+            "e_6a56292a87cd3b7aa8c490c8['data']"
+          ]
+        },
+        {
+          "id": "func_zQuyd",
+          "p": [
+            "func_zQuyd['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 200,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ op: 'OR', values: [ { field: 'properties_accountId', op: 'EQUAL', values: [ pageInputs['accountNumber'] ] }, { field: 'properties_prospectId', op: 'IN', values: (e_6a56292a87cd3b7aa8c490c8['data'] || []) } ] }) }}"
+              }
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ (func_zQuyd['value'] || {})['isActing'] ? ({ op: 'AND', values: [ { field: 'properties_userEmail', op: 'EQUAL', values: [ (func_zQuyd['value'] || {})['ownerEmail'] ] } ] }) : undefined }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Tasks_Table",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 208
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a50b59ad9254572004794aa",
+  "key": "e_data_source:e_6a50b59ad9254572004794aa",
+  "schemaVersion": 1,
+  "version": 208
+}

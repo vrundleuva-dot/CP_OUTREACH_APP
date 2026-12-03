@@ -1,0 +1,292 @@
+{
+  "entity": {
+    "createdTime": 1792148216101,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333449,
+      "deployedBy": 3,
+      "entityVersion": 180,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a5609816454dc4d22e7adf0",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333455,
+    "modifiedTime": 1796129333455,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_Y7Ns0",
+              "payload": {
+                "title": "Can you please retry again",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_fYtxe"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "executionType": "delay",
+              "id": "act_PkJsh",
+              "payload": {
+                "method": "setPageVariable",
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "false"
+                },
+                "variableId": "var_KniMh"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ERROR"
+                      },
+                      "property": "{{ e_6a5609816454dc4d22e7adf0['data']?.['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_deNvE"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_vaChM",
+              "payload": {
+                "dataSourceId": "e_6a5519e86454dc4d22e3f4da",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ERROR"
+                      },
+                      "property": "{{ e_6a5609816454dc4d22e7adf0['data']?.['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_knVde"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_9sglm",
+              "payload": {
+                "autoHideDuration": 8000,
+                "title": "{{ e_6a5609816454dc4d22e7adf0['data']?.['message'] || e_6a5609816454dc4d22e7adf0['data']?.['res'] || 'Invalid sequence' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ERROR"
+                      },
+                      "property": "{{ e_6a5609816454dc4d22e7adf0['data']?.['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Y4Uck"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_YxvV9",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_xpNn8",
+                  "payload": {
+                    "dataSourceId": "e_6ada9467090596047086977e",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "sequence"
+                },
+                "variableId": "var_CTEqh"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "IREGEX",
+                        "value": "^ok$"
+                      },
+                      "property": "{{ e_6a5609816454dc4d22e7adf0['data']?.['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_L4KvK"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_FfyGE",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": ""
+                },
+                "variableId": "var_cRGr5"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "IREGEX",
+                        "value": "^ok$"
+                      },
+                      "property": "{{ e_6a5609816454dc4d22e7adf0['data']?.['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Rba6D"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_Rw5aU",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET"
+                },
+                "variableId": "var_M1UFJ"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "IREGEX",
+                        "value": "^ok$"
+                      },
+                      "property": "{{ e_6a5609816454dc4d22e7adf0['data']?.['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_fzfiL"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 407
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.seqId"
+        },
+        {
+          "p": "inputs.parameters.inputTasksJson"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        },
+        {
+          "id": "var_M1UFJ",
+          "p": [
+            "var_M1UFJ['value']"
+          ]
+        },
+        {
+          "id": "e_6a55dd9de37aa80dd4a95737",
+          "p": [
+            "e_6a55dd9de37aa80dd4a95737['data']['res']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a534af41b404c75d0e236b3",
+        "parameters": {
+          "inputTasksJson": "{{ var_M1UFJ['value'] || e_6a55dd9de37aa80dd4a95737['data']?.['res'] }}",
+          "seqId": "{{ pageInputs['seqId'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "save_sequence",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 180
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a5609816454dc4d22e7adf0",
+  "key": "e_data_source:e_6a5609816454dc4d22e7adf0",
+  "schemaVersion": 1,
+  "version": 180
+}

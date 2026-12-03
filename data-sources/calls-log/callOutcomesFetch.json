@@ -1,0 +1,90 @@
+{
+  "entity": {
+    "createdTime": 1795799594864,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321342,
+      "deployedBy": 3,
+      "entityVersion": 8,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b08a1c3466277122d50f9c4",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321348,
+    "modifiedTime": 1796129321348,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": []
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16561
+      },
+      "dpOn": [],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_activity_latest",
+        "page": {
+          "limit": 200,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [
+          {
+            "field": "cTm",
+            "order": "DESC"
+          }
+        ],
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "Call"
+              },
+              "property": "properties_taskType"
+            },
+            {
+              "filter": {
+                "operator": "EXISTS"
+              },
+              "property": "properties_callOutcomeCode"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b088555f778261c391789bb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "callOutcomesFetch",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 8
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b08a1c3466277122d50f9c4",
+  "key": "e_data_source:e_6b08a1c3466277122d50f9c4",
+  "schemaVersion": 1,
+  "version": 8
+}

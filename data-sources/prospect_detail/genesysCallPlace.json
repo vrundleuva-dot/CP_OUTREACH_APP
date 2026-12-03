@@ -1,0 +1,347 @@
+{
+  "entity": {
+    "createdTime": 1794578849296,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323136,
+      "deployedBy": 3,
+      "entityVersion": 30,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af6f7cd746b8e003d11cd56",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323143,
+    "modifiedTime": 1796129323143,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_7QGnx",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ false }}"
+                },
+                "variableId": "var_wEQ0C"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_3zPu5"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_xlpem",
+              "payload": {
+                "title": "Could not start the call",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_6Lqwc"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_4KpvG",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6af6f7cd746b8e003d11cd56['data']['conversationId'] }}"
+                },
+                "variableId": "var_ZdFxY"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6af6f7cd746b8e003d11cd56['data']['ok']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_b8r2G"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_B0zOe",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6af6f7cd746b8e003d11cd56['data']['userParticipantId'] }}"
+                },
+                "variableId": "var_mSQt0"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6af6f7cd746b8e003d11cd56['data']['ok']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_O9LMr"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_tAxAb",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6af6f7cd746b8e003d11cd56['data']['externalParticipantId'] }}"
+                },
+                "variableId": "var_mFmn2"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6af6f7cd746b8e003d11cd56['data']['ok']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_0B5GW"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_6g2GT",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (e_6af6f7cd746b8e003d11cd56['data']['conversation']['participants'] || []).find((p) => p['id'] === e_6af6f7cd746b8e003d11cd56['data']['externalParticipantId'])?.['connectedTime'] || '' }}"
+                },
+                "variableId": "var_uSsW4"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6af6f7cd746b8e003d11cd56['data']['ok']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_RLIhQ"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_fRR6q",
+              "payload": {
+                "title": "Call connected",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6af6f7cd746b8e003d11cd56['data']['ok']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_9Locr"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "delayDuration": 50,
+              "executionType": "debounce",
+              "id": "act_PDdEh",
+              "payload": {
+                "blockId": "b_uAMKX",
+                "methodName": "start"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6af6f7cd746b8e003d11cd56['data']['ok']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_7Mo3l"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_3vgBZ",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ false }}"
+                },
+                "variableId": "var_wEQ0C"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6af6f7cd746b8e003d11cd56['data']['ok']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_DYYF8"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_eK5oo",
+              "payload": {
+                "description": "{{ e_6af6f7cd746b8e003d11cd56['data']['error'] }}",
+                "title": "Could not start the call",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6af6f7cd746b8e003d11cd56['data']['ok']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_aqEvb"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3233
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.phoneNumber"
+        },
+        {
+          "p": "inputs.parameters.prospectId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a4e49aaf0fc262d964315e9",
+          "p": [
+            "e_6a4e49aaf0fc262d964315e9['data']['properties']['prospectPhone']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['prospectId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6f4611f80814e6f3d847f",
+        "executeOnSameVM": false,
+        "parameters": {
+          "phoneNumber": "{{ e_6a4e49aaf0fc262d964315e9['data']['properties']['prospectPhone'] }}",
+          "prospectId": "{{ pageInputs['prospectId'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "genesysCallPlace",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 30
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af6f7cd746b8e003d11cd56",
+  "key": "e_data_source:e_6af6f7cd746b8e003d11cd56",
+  "schemaVersion": 1,
+  "version": 30
+}

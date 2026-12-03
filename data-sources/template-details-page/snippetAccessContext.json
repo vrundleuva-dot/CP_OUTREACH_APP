@@ -1,0 +1,72 @@
+{
+  "entity": {
+    "createdTime": 1795799594397,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129320364,
+      "deployedBy": 3,
+      "entityVersion": 7,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0977cff778261c392d4a1d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129320368,
+    "modifiedTime": 1796129320368,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3278
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_Ok67S",
+          "p": [
+            "func_Ok67S['value']['viewAs']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b02dd3d8287ce3c2fa7e327",
+        "executeOnSameVM": false,
+        "inheritParentRuntimeConnections": false,
+        "parameters": {
+          "action": "context",
+          "viewAs": "{{ func_Ok67S['value']?.['viewAs'] || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5c0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "snippetAccessContext",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 7
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0977cff778261c392d4a1d",
+  "key": "e_data_source:e_6b0977cff778261c392d4a1d",
+  "schemaVersion": 1,
+  "version": 7
+}

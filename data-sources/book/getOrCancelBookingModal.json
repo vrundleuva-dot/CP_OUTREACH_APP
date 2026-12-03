@@ -1,0 +1,147 @@
+{
+  "entity": {
+    "createdTime": 1793307936366,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326735,
+      "deployedBy": 3,
+      "entityVersion": 131,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae384ef95bd7673ceabc3d7",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326741,
+    "modifiedTime": 1796129326741,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_RxyvB",
+              "payload": {
+                "title": "Could not load your confirmation.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_maOFD"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_zin3W",
+              "payload": {
+                "modalId": "b_LMtoF",
+                "operation": "show"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ajkw8"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_8dQ16",
+              "payload": {
+                "title": "Meeting cancelled",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "cancel"
+                      },
+                      "property": "{{ var_b6Yal['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_2PWzM"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3193
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.meetingId"
+        },
+        {
+          "p": "inputs.parameters.action"
+        },
+        {
+          "p": "inputs.parameters.reason"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_AbElw",
+          "p": [
+            "var_AbElw['value']"
+          ]
+        },
+        {
+          "id": "var_b6Yal",
+          "p": [
+            "var_b6Yal['value']"
+          ]
+        },
+        {
+          "id": "var_x3AWm",
+          "p": [
+            "var_x3AWm['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae257a7272f45409e334227",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "{{ var_b6Yal['value'] }}",
+          "meetingId": "{{ var_AbElw['value'] }}",
+          "reason": "{{ var_x3AWm['value'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6ae258ed95bd7673ce58a366",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "getOrCancelBookingModal",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 131
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae384ef95bd7673ceabc3d7",
+  "key": "e_data_source:e_6ae384ef95bd7673ceabc3d7",
+  "schemaVersion": 1,
+  "version": 131
+}

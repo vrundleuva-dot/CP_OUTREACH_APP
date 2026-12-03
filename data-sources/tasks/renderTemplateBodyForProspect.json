@@ -1,0 +1,119 @@
+{
+  "entity": {
+    "createdTime": 1794512744515,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323749,
+      "deployedBy": 3,
+      "entityVersion": 39,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af5edfdbba6107ebbd4d5ae",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323756,
+    "modifiedTime": 1796129323756,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_xfZyt",
+              "payload": {
+                "description": "Inserted the template body as written, without token values.",
+                "title": "Couldn't personalize the body",
+                "type": "error"
+              }
+            },
+            "disabled": true,
+            "eventType": "onFailure",
+            "id": "evt_gy2ZK"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3232
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectId"
+        },
+        {
+          "p": "inputs.parameters.body"
+        },
+        {
+          "p": "inputs.parameters.fillUnknownTokens"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['taskType']"
+          ]
+        },
+        {
+          "id": "var_rpMp3",
+          "p": [
+            "var_rpMp3['value']"
+          ]
+        },
+        {
+          "id": "func_G21AM",
+          "p": [
+            "func_G21AM['value']",
+            "func_G21AM['value']['ownerEmail']"
+          ]
+        },
+        {
+          "id": "sessionStorage",
+          "p": [
+            "sessionStorage['sdrActingAs']['ownerEmail']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a4d577b2fc16c1d83dd47dd",
+        "parameters": {
+          "body": "{{ var_rpMp3['value'] }}",
+          "fillUnknownTokens": "{{ String(e_6a509cb995c542323d18ac42['data']?.['object']?.['properties']?.['taskType'] || '').toLowerCase() === 'linkedin' }}",
+          "prospectId": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}",
+          "viewAs": "{{ (func_G21AM['value'] ? func_G21AM['value']['ownerEmail'] : sessionStorage['sdrActingAs']?.['ownerEmail']) || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "renderTemplateBodyForProspect",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 39
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af5edfdbba6107ebbd4d5ae",
+  "key": "e_data_source:e_6af5edfdbba6107ebbd4d5ae",
+  "schemaVersion": 1,
+  "version": 39
+}

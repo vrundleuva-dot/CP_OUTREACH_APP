@@ -1,0 +1,184 @@
+{
+  "entity": {
+    "createdTime": 1793135515790,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331078,
+      "deployedBy": 3,
+      "entityVersion": 169,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ad91ac5db112605d1247c7f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331083,
+    "modifiedTime": 1796129331083,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_JK8j1",
+              "payload": {
+                "description": "{{ e_6ad91ac5db112605d1247c7f['error']['message'] }}",
+                "title": "Could not save this note. Please try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Smw3T"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_jT95O",
+              "payload": {
+                "modalId": "b_6BWjL",
+                "operation": "hide"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_o0ZMD"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_XRJi6",
+              "payload": {
+                "dataSourceId": "e_6a509cb995c542323d18ac42",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_6DO5H"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_UHb2C",
+              "payload": {
+                "title": "Note saved",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Tg8HU"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_zToIw",
+              "payload": {
+                "dataSourceId": "e_6ad9e8e3a965b1154597621a",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_GUasu"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_bPYMm",
+              "payload": {
+                "dataSourceId": "e_6a572d7987cd3b7aa8cbd183",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_aLjY2"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_update_records",
+        "resourceVersion": 16453
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.updateFields[0].setValue"
+        },
+        {
+          "p": "inputs.updateFields[1].setValue"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6ad9e8e3a965b1154597621a",
+          "p": [
+            "e_6ad9e8e3a965b1154597621a['data']['id']"
+          ]
+        },
+        {
+          "id": "b_TlyGO",
+          "p": [
+            "b_TlyGO['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToUpdate": "SINGLE",
+        "object_type": "sdr_notes",
+        "skipIfBlank": false,
+        "skipSchemaValidation": true,
+        "skipVersionCapture": false,
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ e_6ad9e8e3a965b1154597621a['data']['id'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        },
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.content",
+            "setValue": "{{ b_TlyGO['value'] }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.timestamp",
+            "setValue": "{{ Date.now() }}"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "noteUpdater",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 169
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ad91ac5db112605d1247c7f",
+  "key": "e_data_source:e_6ad91ac5db112605d1247c7f",
+  "schemaVersion": 1,
+  "version": 169
+}

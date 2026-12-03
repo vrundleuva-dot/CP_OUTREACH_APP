@@ -1,0 +1,97 @@
+{
+  "entity": {
+    "createdTime": 1795799595043,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321706,
+      "deployedBy": 3,
+      "entityVersion": 9,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b06a38ddfeb7c2b38be1604",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321710,
+    "modifiedTime": 1796129321710,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_DJYdt",
+              "payload": {
+                "functionId": "func_4RRaN"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_nwhlR"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_bmcgV",
+              "payload": {
+                "functionId": "func_4RRaN"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_yQqKB"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_tRdEv",
+              "payload": {
+                "functionId": "func_alryl"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_uVpzT"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16561
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sync_settings",
+        "page": {
+          "limit": 50,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "salesforceSyncSettings2",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 9
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b06a38ddfeb7c2b38be1604",
+  "key": "e_data_source:e_6b06a38ddfeb7c2b38be1604",
+  "schemaVersion": 1,
+  "version": 9
+}

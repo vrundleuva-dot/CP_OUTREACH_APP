@@ -1,0 +1,92 @@
+{
+  "entity": {
+    "createdTime": 1793135514083,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328995,
+      "deployedBy": 3,
+      "entityVersion": 156,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adcba870881d2257a38a851",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329000,
+    "modifiedTime": 1796129329000,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_aggregate_records",
+        "resourceVersion": 2770
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_8eVQj",
+          "p": [
+            "func_8eVQj['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "sdr_sequence_wise_prospects",
+        "page": {
+          "limit": 2000,
+          "offset": 0
+        },
+        "projections": [
+          {
+            "aggregationFunction": "GROUP",
+            "alias": "prospectId",
+            "name": "properties_prospectId"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "IN_PROGRESS"
+              },
+              "property": "properties_status"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ (func_8eVQj['value'] || {})['isActing'] && (func_8eVQj['value'] || {})['ownerEmail'] ? { op: 'AND', values: [ { field: 'properties_ownerId', op: 'EQUAL', values: [(func_8eVQj['value'] || {})['ownerEmail']] } ] } : null }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "prospectStatInSequenceCount",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 156
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adcba870881d2257a38a851",
+  "key": "e_data_source:e_6adcba870881d2257a38a851",
+  "schemaVersion": 1,
+  "version": 156
+}

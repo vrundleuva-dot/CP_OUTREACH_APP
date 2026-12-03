@@ -1,0 +1,90 @@
+{
+  "entity": {
+    "createdTime": 1794410204872,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324573,
+      "deployedBy": 3,
+      "entityVersion": 50,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af472e6a9e4d66ca4c60044",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324578,
+    "modifiedTime": 1796129324578,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ b_Qs37s['data']['taskType'] }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3187
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.parameters.taskType"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_Qs37s",
+          "p": [
+            "b_Qs37s['data']['taskType']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a55fbe75ace31237e967e37",
+        "parameters": {
+          "taskType": "{{ b_Qs37s['data']['taskType'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchTemplateProspectDetailTasks",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 50
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af472e6a9e4d66ca4c60044",
+  "key": "e_data_source:e_6af472e6a9e4d66ca4c60044",
+  "schemaVersion": 1,
+  "version": 50
+}

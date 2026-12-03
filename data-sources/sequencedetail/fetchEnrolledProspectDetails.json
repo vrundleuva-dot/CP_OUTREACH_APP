@@ -1,0 +1,102 @@
+{
+  "entity": {
+    "createdTime": 1793135515227,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330364,
+      "deployedBy": 3,
+      "entityVersion": 157,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ada811d60be2b6a71a67724",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330373,
+    "modifiedTime": 1796129330373,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16454
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_4eWPg",
+          "p": [
+            "b_4eWPg['currentData']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.prospectName",
+          "properties.prospectDesignation",
+          "properties.accountName",
+          "properties.prospectOwnerName",
+          "properties.healthScore",
+          "properties.healthLabel",
+          "properties.prospectRelationStage",
+          "properties.activityLast7Days",
+          "properties.prospectDepartment",
+          "properties.openOpportunityCount",
+          "properties.prospectPhotoLogo",
+          "properties.prospectOwnerEmail"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 100,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ ((b_4eWPg['currentData'] || []).map((r) => r['properties'] && r['properties']['prospectId']).filter(Boolean).length ? (b_4eWPg['currentData'] || []).map((r) => r['properties'] && r['properties']['prospectId']).filter(Boolean) : ['__none__']) }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchEnrolledProspectDetails",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 157
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ada811d60be2b6a71a67724",
+  "key": "e_data_source:e_6ada811d60be2b6a71a67724",
+  "schemaVersion": 1,
+  "version": 157
+}

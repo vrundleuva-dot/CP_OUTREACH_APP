@@ -1,0 +1,59 @@
+{
+  "entity": {
+    "createdTime": 1793135513528,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328139,
+      "deployedBy": 3,
+      "entityVersion": 154,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfb12d33138b70ed6472cc",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328155,
+    "modifiedTime": 1796129328155,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodInterval": 300000,
+          "runQueryPeriodically": true
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16472
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "OBJ_sdr_mailbox_status",
+        "page": {
+          "limit": 200,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf6441dc07493166d132aa",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchMailboxStatuses",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 154
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfb12d33138b70ed6472cc",
+  "key": "e_data_source:e_6adfb12d33138b70ed6472cc",
+  "schemaVersion": 1,
+  "version": 154
+}

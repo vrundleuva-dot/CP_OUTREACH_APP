@@ -1,0 +1,267 @@
+{
+  "entity": {
+    "createdTime": 1794432604913,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324334,
+      "deployedBy": 3,
+      "entityVersion": 53,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af4b3f1a9e4d66ca4da0e19",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324341,
+    "modifiedTime": 1796129324341,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_0LuJ2",
+              "payload": {
+                "description": "{{ e_6af4b3f1a9e4d66ca4da0e19['error']['message'] || 'Please try again.' }}",
+                "title": "Couldn't add prospects to the sequence",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_nkoct"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Rp2we",
+              "payload": {
+                "description": "{{ (((e_6af4b3f1a9e4d66ca4da0e19['data']['results'] || []).length) - ((e_6af4b3f1a9e4d66ca4da0e19['data']['results'] || []).filter(r => r && r.skipped).length)) + ' enrolled' + ((((e_6af4b3f1a9e4d66ca4da0e19['data']['results'] || []).filter(r => r && r.skipped).length)) > 0 ? ', ' + (((e_6af4b3f1a9e4d66ca4da0e19['data']['results'] || []).filter(r => r && r.skipped).length)) + ' already in this sequence' : '') }}",
+                "title": "Sequence enrollment complete",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6af4b3f1a9e4d66ca4da0e19['data']['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_llqCH"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_SL1C3",
+              "payload": {
+                "description": "{{ (e_6af4b3f1a9e4d66ca4da0e19['data'] || {})['message'] || ((((e_6af4b3f1a9e4d66ca4da0e19['data']['results'] || []).length) - ((e_6af4b3f1a9e4d66ca4da0e19['data']['results'] || []).filter(r => r && r.skipped).length)) + ' enrolled' + ((((e_6af4b3f1a9e4d66ca4da0e19['data']['results'] || []).filter(r => r && r.skipped).length)) > 0 ? ', ' + (((e_6af4b3f1a9e4d66ca4da0e19['data']['results'] || []).filter(r => r && r.skipped).length)) + ' already in this sequence' : '') + ((e_6af4b3f1a9e4d66ca4da0e19['data']['failed'] || 0) > 0 ? ', ' + (e_6af4b3f1a9e4d66ca4da0e19['data']['failed']) + ' failed' : '')) }}",
+                "title": "Some prospects could not be added",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6af4b3f1a9e4d66ca4da0e19['data']['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_cJs3O"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_FIRNO",
+              "payload": {
+                "dataSourceId": "e_6ade0f185236864dd83ca99e",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Y4jBu"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_B8ir7",
+              "payload": {
+                "blockId": "b_GDuoZ",
+                "methodName": "clearRowSelection"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_aD9T7"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_ibiB4",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": ""
+                },
+                "variableId": "var_t5Wt7"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_W2aor"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_8JweN",
+              "payload": {
+                "modalId": "b_JmOJC",
+                "operation": "hide"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_zPDTi"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_SBSWU",
+              "onSuccessActions": [
+                {
+                  "actionType": "setInterfaceSessionStorage",
+                  "id": "act_svZuw",
+                  "payload": {
+                    "operation": "REMOVE",
+                    "path": "sdrActingAs"
+                  }
+                },
+                {
+                  "actionType": "executeScript",
+                  "id": "act_Vz4aR",
+                  "payload": {
+                    "script": "setTimeout(function () {\n  e_6ade0f185236864dd83ca99e.trigger();\n  e_6adcba870881d2257a38a851.trigger();\n  e_6adcba58925d282255f85817.trigger();\n  e_6af4b708a6554636e77bb265.trigger();\n}, 500);"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "Your access to {{ sessionStorage['sdrActingAs']?.['ownerName'] || 'your colleague' }}'s work has ended",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((func_8eVQj['value'] || {})['isActing'] && (['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6af4b3f1a9e4d66ca4da0e19['data'] || {})['code']) !== -1 || ['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6af4b3f1a9e4d66ca4da0e19['data'] || {})['reasonCode']) !== -1)) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_O3Kz9"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3229
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectIds"
+        },
+        {
+          "p": "inputs.parameters.sequenceId"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_If6c5",
+          "p": [
+            "var_If6c5['value']",
+            "var_If6c5['value'].length"
+          ]
+        },
+        {
+          "id": "b_GDuoZ",
+          "p": [
+            "b_GDuoZ['selectedRows']"
+          ]
+        },
+        {
+          "id": "var_t5Wt7",
+          "p": [
+            "var_t5Wt7['value']"
+          ]
+        },
+        {
+          "id": "func_8eVQj",
+          "p": [
+            "func_8eVQj['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af4a3155add295706026920",
+        "parameters": {
+          "action": "add_to_sequence",
+          "prospectIds": "{{ (var_If6c5['value'] && var_If6c5['value'].length) ? var_If6c5['value'] : (b_GDuoZ['selectedRows'] || []).map(function (r) { return r.id; }) }}",
+          "sequenceId": "{{ var_t5Wt7['value'] }}",
+          "viewAs": "{{ (func_8eVQj['value'] || {})['isActing'] ? ((func_8eVQj['value'] || {})['ownerEmail'] || '') : '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "bulkAddToSequenceCall",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 53
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af4b3f1a9e4d66ca4da0e19",
+  "key": "e_data_source:e_6af4b3f1a9e4d66ca4da0e19",
+  "schemaVersion": 1,
+  "version": 53
+}

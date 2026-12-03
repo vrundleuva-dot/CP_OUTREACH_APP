@@ -1,0 +1,75 @@
+{
+  "entity": {
+    "createdTime": 1793135512799,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327203,
+      "deployedBy": 3,
+      "entityVersion": 154,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae0b045b373722e3c127413",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327208,
+    "modifiedTime": 1796129327208,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16472
+      },
+      "dpOn": [],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.settingKey",
+          "properties.value"
+        ],
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sync_settings",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "org_call_settings"
+              },
+              "property": "properties_settingKey"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "orgCallSettingsOd",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 154
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae0b045b373722e3c127413",
+  "key": "e_data_source:e_6ae0b045b373722e3c127413",
+  "schemaVersion": 1,
+  "version": 154
+}

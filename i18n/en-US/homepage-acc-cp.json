@@ -1,0 +1,199 @@
+{
+  "entity": {
+    "createdTime": 1792148221709,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129339510,
+      "deployedBy": 3,
+      "entityVersion": 97,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6a43e4baaf3d5c1cca72af3d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129339516,
+    "modifiedTime": 1796129339516,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6a43e4baaf3d5c1cca72aefc",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_1yDgW['component']['content']['value']": {
+          "value": "HEALTH"
+        },
+        "b_20N9W['component']['content']['value']": {
+          "value": "<div style=\"display:flex;align-items:center;gap:8px;\"><span style=\"background:#EAF3DE;color:#3B6D11;font-size:12px;font-weight:500;padding:3px 10px;border-radius:11px;\">Healthy</span><span style=\"font-size:11.5px;font-weight:700;color:#1a1a1a;\">{{ b_FgPNs['context']['item']['properties']['accountHealthScore'] }}</span></div>"
+        },
+        "b_2rheH['component']['content']['value']": {
+          "value": "See more  {{({{ b_nEcZO['currentData']['length'] }}-3) }}"
+        },
+        "b_3TWQp['component']['content']['value']": {
+          "value": "Healthy & expanding"
+        },
+        "b_5Gl50['component']['content']['value']": {
+          "value": "{{ b_whl0D['context']['item']['projectName'] }} ${{ b_whl0D['context']['item']['projectValue'] }} "
+        },
+        "b_8wFSP['component']['content']['value']": {
+          "value": "\u203a"
+        },
+        "b_EsB2W['component']['content']['value']": {
+          "value": "INSIGHT"
+        },
+        "b_EwnoV['component']['content']['value']": {
+          "value": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 36 36\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n  <circle cx=\"18\" cy=\"18\" r=\"18\" fill=\"#FAECEC\"/>\n  <path d=\"M18 11L27 27H9L18 11Z\" stroke=\"#C0392B\" stroke-width=\"1.5\" stroke-linejoin=\"round\" fill=\"none\"/>\n  <path d=\"M18 17V21\" stroke=\"#C0392B\" stroke-width=\"1.5\" stroke-linecap=\"round\"/>\n  <circle cx=\"18\" cy=\"24\" r=\"0.75\" fill=\"#C0392B\"/>\n</svg>"
+        },
+        "b_GJcoW['component']['content']['value']": {
+          "value": "3 accounts \u00b7 AI-ranked by recent signal"
+        },
+        "b_HQraS['component']['content']['options']['0']['label']": {
+          "value": "Option 1"
+        },
+        "b_HQraS['component']['content']['options']['1']['label']": {
+          "value": "Option 2"
+        },
+        "b_HQraS['component']['content']['options']['2']['label']": {
+          "value": "Option 3"
+        },
+        "b_HQraS['component']['content']['placeholder']": {
+          "value": "Select an option"
+        },
+        "b_I6v6T['component']['content']['value']": {
+          "value": "Needs attention"
+        },
+        "b_JB27m['component']['content']['value']": {
+          "value": "Accounts"
+        },
+        "b_LBTOS['component']['content']['value']": {
+          "value": "Confirm"
+        },
+        "b_LfKuj['component']['content']['value']": {
+          "value": "INDUSTRY"
+        },
+        "b_PSrrg['component']['content']['value']": {
+          "value": "Needs attention"
+        },
+        "b_Qa298['component']['content']['label']": {
+          "value": "\u2191 +{{ b_whl0D['context']['item']['accountHealthSoreChange'] }}"
+        },
+        "b_RqapG['component']['content']['value']": {
+          "value": "\u2197 Open"
+        },
+        "b_TDEH4['component']['content']['value']": {
+          "value": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 36 36\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<circle cx=\"18\" cy=\"18\" r=\"18\" fill=\"#FAECEC\"/>\n<path d=\"M18 11L27 27H9L18 11Z\" stroke=\"#C0392B\" stroke-width=\"1.5\" stroke-linejoin=\"round\" fill=\"none\"/>\n<path d=\"M18 17V21\" stroke=\"#C0392B\" stroke-width=\"1.5\" stroke-linecap=\"round\"/>\n<circle cx=\"18\" cy=\"24\" r=\"0.75\" fill=\"#C0392B\"/>\n</svg>"
+        },
+        "b_Tf8fd['component']['content']['label']": {
+          "value": "\u2193 {{ b_nEcZO['context']['item']['accountHealthSoreChange'] }}"
+        },
+        "b_V6I9S['component']['content']['value']": {
+          "value": "OPEN OPPS"
+        },
+        "b_Vdubx['component']['content']['value']": {
+          "value": "3 accounts \u00b7 AI-ranked by recent signal"
+        },
+        "b_Z1OV9['component']['content']['value']": {
+          "value": "<button style=\"display:inline-flex; align-items:center; gap:6px; background:#1a1a1a; color:#fff; border:none; border-radius:9999px; padding:6px 13px; font-size:13px; font-weight:600; cursor:pointer;\">\n  <svg aria-hidden=\"true\" fill=\"none\" height=\"14\" stroke=\"currentColor\" stroke-width=\"1.5\" viewBox=\"0 0 24 24\" width=\"14\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"m12 15-3-3m3 3a22.4 22.4 0 0 0 4-2m-4 2v5s3.03-.55 4-2c1.08-1.62 0-5 0-5m-7-1a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11m-7-1H4s.55-3.03 2-4c1.62-1.08 5 0 5 0m-6.5 8.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n  </svg>\n  Expand\n</button>"
+        },
+        "b_ahpSn['component']['content']['value']": {
+          "value": "Drawer title"
+        },
+        "b_aunHl['component']['content']['placeholder']": {
+          "value": "Search accounts"
+        },
+        "b_ayxFz['component']['content']['value']": {
+          "value": " Add contact"
+        },
+        "b_eqIir['component']['content']['value']": {
+          "value": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 36 36\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<circle cx=\"18\" cy=\"18\" r=\"18\" fill=\"#E8F2E0\"/>\n<path d=\"M11 22L16 17L19 20L25 13\" stroke=\"#3B6D11\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M21 13H25V17\" stroke=\"#3B6D11\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>"
+        },
+        "b_fllN8['component']['content']['value']": {
+          "value": "<button style=\"display:inline-flex; align-items:center; gap:6px; background:#1a1a1a; color:#fff; border:none; border-radius:9999px; padding:6px 13px; font-size:13px; font-weight:600; cursor:pointer;\">\n  <svg aria-hidden=\"true\" fill=\"none\" height=\"14\" stroke=\"currentColor\" stroke-width=\"1.5\" viewBox=\"0 0 24 24\" width=\"14\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.44 2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.03z\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </svg>\n  Re-engage\n</button>"
+        },
+        "b_gc_avg['component']['content']['value']": {
+          "value": "+5.3 avg"
+        },
+        "b_gc_footer_chevron['component']['content']['value']": {
+          "value": "\u203a"
+        },
+        "b_gc_footer_txt['component']['content']['value']": {
+          "value": "See more"
+        },
+        "b_gc_icon_txt['component']['content']['value']": {
+          "value": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 36 36\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n  <circle cx=\"18\" cy=\"18\" r=\"18\" fill=\"#E8F2E0\"/>\n  <path d=\"M11 22L16 17L19 20L25 13\" stroke=\"#3B6D11\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path d=\"M21 13H25V17\" stroke=\"#3B6D11\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>"
+        },
+        "b_gc_opps_cell['component']['content']['value']": {
+          "value": "<div style=\"display:flex;align-items:center;gap:6px;font-size:12.5px;color:#6b7280;\"><span style=\"color:#C8840A;font-size:12.5px;\">\u2726</span><span>{{ b_FgPNs['context']['item']['properties']['aiInsight'] }}</span></div>"
+        },
+        "b_gc_subtitle['component']['content']['value']": {
+          "value": "Momentum building \u2014 expand the footprint"
+        },
+        "b_gc_title['component']['content']['value']": {
+          "value": "Healthy & expanding"
+        },
+        "b_lr6Gt['component']['content']['value']": {
+          "value": " Add contact"
+        },
+        "b_nyWki['component']['content']['value']": {
+          "value": "HQ"
+        },
+        "b_open_btn['component']['content']['value']": {
+          "value": "\u2197 Open"
+        },
+        "b_qOYdC['component']['content']['value']": {
+          "value": "{{ b_FgPNs['context']['item']['properties']['website'].replace(/^https?:\\/\\//, '') }}"
+        },
+        "b_qgnMa['component']['content']['value']": {
+          "value": "<div style=\"display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;padding:0 10px;background:#F7F5F2;border-radius:12px;color:#D96B45;font:500 13px Inter,sans-serif;\">{{ b_FgPNs['context']['item']['properties']['openOps'] }}</div>"
+        },
+        "b_s5R1C['component']['content']['value']": {
+          "value": " Engagement slipping \u2014 re-engage before deals slip"
+        },
+        "b_s7qVj['component']['content']['value']": {
+          "value": "ACCOUNT"
+        },
+        "b_stat_healthy_label['component']['content']['value']": {
+          "value": "HEALTHY"
+        },
+        "b_stat_healthy_sub['component']['content']['value']": {
+          "value": "{{{{ b_whl0D['currentData']['length'] }}*100/{{ b_FgPNs['currentData']['length'] }}}}%"
+        },
+        "b_stat_needs_label['component']['content']['value']": {
+          "value": "NEEDS ATTENTION"
+        },
+        "b_stat_needs_sub['component']['content']['value']": {
+          "value": "{{{{ b_nEcZO['currentData']['length'] }}*100/{{ b_FgPNs['currentData']['length'] }}}}%"
+        },
+        "b_stat_total_label['component']['content']['value']": {
+          "value": "TOTAL"
+        },
+        "b_stat_total_sub['component']['content']['value']": {
+          "value": "all"
+        },
+        "b_stat_watch_label['component']['content']['value']": {
+          "value": "WATCH"
+        },
+        "b_stat_watch_sub['component']['content']['value']": {
+          "value": "0%"
+        },
+        "b_uEeIo['component']['content']['value']": {
+          "value": "{{ b_nEcZO['context']['item']['projectName'] }} ${{ b_nEcZO['context']['item']['projectValue'] }} "
+        },
+        "b_vvBn2['component']['content']['value']": {
+          "value": "-5.6 avg"
+        },
+        "b_ycUXm['component']['content']['value']": {
+          "value": "Cancel"
+        }
+      }
+    },
+    "standard": false,
+    "version": 97
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6a43e4baaf3d5c1cca72af3d",
+  "key": "e_i18n_namespace:e_6a43e4baaf3d5c1cca72af3d",
+  "schemaVersion": 1,
+  "version": 97
+}

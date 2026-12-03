@@ -1,0 +1,98 @@
+{
+  "entity": {
+    "createdTime": 1793135514878,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129329937,
+      "deployedBy": 3,
+      "entityVersion": 154,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adb45ba0881d2257a7c6d88",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329945,
+    "modifiedTime": 1796129329945,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16454
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_4eWPg",
+          "p": [
+            "b_4eWPg['currentData']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.versionId",
+          "properties.stepKey",
+          "properties.stepNumber",
+          "properties.dayNumber",
+          "properties.taskType",
+          "properties.taskKind",
+          "properties.title",
+          "properties.condition"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequence_version_steps",
+        "page": {
+          "limit": 200,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ (function () { const ids = Array.from(new Set((b_4eWPg['currentData'] || []).map((r) => r['properties'] && r['properties']['sequenceVersionId']).filter(Boolean))); return ids.length ? ids : ['__none__']; })() }}"
+              },
+              "property": "properties_versionId"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchEnrolmentVersionSteps",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 154
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adb45ba0881d2257a7c6d88",
+  "key": "e_data_source:e_6adb45ba0881d2257a7c6d88",
+  "schemaVersion": 1,
+  "version": 154
+}

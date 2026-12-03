@@ -1,0 +1,180 @@
+{
+  "entity": {
+    "createdTime": 1792148215261,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331606,
+      "deployedBy": 3,
+      "entityVersion": 191,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a6b0ff9a15e2e3e18d221e2",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331612,
+    "modifiedTime": 1796129331612,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 1003
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['prospectId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_activity_latest",
+        "page": {
+          "limit": 20000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "CONTAINS",
+                "value": "{{ pageInputs['prospectId'] }}"
+              },
+              "property": "properties_prospectId"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "Completed"
+              },
+              "property": "properties_status"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "chart",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const today = new Date();\ntoday.setHours(0, 0, 0, 0);\nconst todayStr = today.toISOString().split(\"T\")[0];\n\n// Anchor the 7-day window to the most recent activity date actually present\n// in the data instead of literal \"today\" \u2014 seeded data in this environment\n// is weeks to months old, so a literal trailing-7-days-from-now window\n// almost never contains anything.\nlet maxActivityDateStr = null;\n(data.objects || []).forEach(item => {\n  const d = item.properties && item.properties.activityDate;\n  if (d && (!maxActivityDateStr || d > maxActivityDateStr)) {\n    maxActivityDateStr = d;\n  }\n});\n\n// Cap at real today so a future-dated record can't push the window forward.\n// With no activity at all, keep the real today-anchored window so a\n// genuinely empty account still shows the real empty state.\nconst windowEnd = maxActivityDateStr\n  ? new Date(Math.min(new Date(maxActivityDateStr + \"T00:00:00\").getTime(), today.getTime()))\n  : today;\n\nconst start = new Date(windowEnd);\nstart.setDate(start.getDate() - 6);\n\n// Pre-create all 7 days\nconst grouped = {};\n\nfor (let i = 0; i < 7; i++) {\n  const d = new Date(start);\n  d.setDate(start.getDate() + i);\n\n  const date = d.toISOString().split(\"T\")[0];\n\n  grouped[date] = {\n    date,\n    in: 1,\n    out: 0,\n    dummy1: 1,\n    dummy2: 2,\n    outbound_count: 0,\n    inbound_count: 0,\n    outbound_activity: [],\n    inbound_activity: []\n  };\n}\n\n// Fill data\n(data.objects || []).forEach(item => {\n  const p = item.properties || {};\n  const bucket = grouped[p.activityDate];\n\n  // Ignore dates outside last 7 days\n  if (!bucket) return;\n\n  const activity = {\n    taskId: p.taskId || \"\",\n    taskType: p.taskType || p.taskSubType || \"\",\n    title: p.taskName || \"Untitled Activity\",\n    time: p.startTime && p.startTime !== \"-\" ? p.startTime : \"-\",\n    type: (p.taskType || p.taskSubType || \"task\").toLowerCase()\n  };\n\n  if (activity.type === \"call\" || activity.type === \"meeting\") {\n    activity.attendees = Array.isArray(p.prospectId)\n      ? p.prospectId.length\n      : 1;\n\n    activity.duration =\n      p.startTime &&\n      p.endTime &&\n      p.startTime !== \"-\" &&\n      p.endTime !== \"-\"\n        ? `${p.startTime} - ${p.endTime}`\n        : \"-\";\n  } else {\n    activity.participants = Array.isArray(p.prospectId)\n      ? p.prospectId.length\n      : 1;\n\n    activity.detail =\n      p.description ||\n      p.taskFrom ||\n      p.status ||\n      \"\";\n  }\n\n  if (p.isInbound) {\n    bucket.inbound_activity.push(activity);\n    bucket.inbound_count++;\n  } else {\n    bucket.outbound_activity.push(activity);\n    bucket.outbound_count++;\n  }\n});\n\n// Always returns exactly 7 days\nreturn Object.values(grouped).sort((a, b) => a.date.localeCompare(b.date));",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "items": {
+          "properties": {
+            "date": {
+              "type": "string"
+            },
+            "dummy1": {
+              "type": "integer"
+            },
+            "dummy2": {
+              "type": "integer"
+            },
+            "in": {
+              "type": "integer"
+            },
+            "inbound_activity": {
+              "type": "array"
+            },
+            "inbound_count": {
+              "type": "integer"
+            },
+            "out": {
+              "type": "integer"
+            },
+            "outbound_activity": {
+              "items": {
+                "properties": {
+                  "attendees": {
+                    "type": "integer"
+                  },
+                  "detail": {
+                    "type": "string"
+                  },
+                  "duration": {
+                    "type": "string"
+                  },
+                  "participants": {
+                    "type": "integer"
+                  },
+                  "taskId": {
+                    "type": "string"
+                  },
+                  "taskType": {
+                    "type": "string"
+                  },
+                  "time": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "outbound_count": {
+              "type": "integer"
+            }
+          },
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 191
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a6b0ff9a15e2e3e18d221e2",
+  "key": "e_data_source:e_6a6b0ff9a15e2e3e18d221e2",
+  "schemaVersion": 1,
+  "version": 191
+}

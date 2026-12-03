@@ -1,0 +1,64 @@
+{
+  "entity": {
+    "createdTime": 1793461307203,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326362,
+      "deployedBy": 3,
+      "entityVersion": 111,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae5e2c5417713780e16e55e",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326371,
+    "modifiedTime": 1796129326371,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3170
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.browserTimeZone"
+        }
+      ],
+      "dpOn": [],
+      "inputs": {
+        "automationId": "6adcc59997a3bf334d63ff71",
+        "executeOnSameVM": false,
+        "parameters": {
+          "browserTimeZone": "{{ (function () { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { return ''; } })() }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_global_ai-sdr",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "ensureRepSettingsApp",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 111
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae5e2c5417713780e16e55e",
+  "key": "e_data_source:e_6ae5e2c5417713780e16e55e",
+  "schemaVersion": 1,
+  "version": 111
+}

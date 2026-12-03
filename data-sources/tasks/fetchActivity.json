@@ -1,0 +1,87 @@
+{
+  "entity": {
+    "createdTime": 1792148215710,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332604,
+      "deployedBy": 3,
+      "entityVersion": 175,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a57aa2f271a1b5f9e376054",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332609,
+    "modifiedTime": 1796129332609,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "executionType": "delay",
+              "id": "act_wZgOS",
+              "payload": {
+                "method": "setPageVariable"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_ecV8r"
+          }
+        ],
+        "successEvents": []
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 416
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectsId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a579fcbe040400970355603",
+        "parameters": {
+          "prospectsId": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchActivity",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 175
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a57aa2f271a1b5f9e376054",
+  "key": "e_data_source:e_6a57aa2f271a1b5f9e376054",
+  "schemaVersion": 1,
+  "version": 175
+}

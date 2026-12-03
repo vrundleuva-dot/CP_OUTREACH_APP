@@ -1,0 +1,154 @@
+{
+  "entity": {
+    "createdTime": 1796193220465,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796214000083,
+      "deployedBy": 3,
+      "entityVersion": 2,
+      "version": 132
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0fbbc4308c2f23b3140e5d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796214000089,
+    "modifiedTime": 1796214000089,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_MPgVt",
+              "payload": {
+                "title": "Couldn't create a new template. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_jKmdQ"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_BoTt8",
+              "payload": {
+                "blockId": "b_GpvxM",
+                "methodName": "setFieldsValue",
+                "methodPayload": {
+                  "fields": [
+                    {
+                      "fieldId": "field2",
+                      "value": "{{ e_6b0fbbc4308c2f23b3140e5d['data']['id'] }}"
+                    }
+                  ]
+                }
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_06nzE"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_264LX",
+              "payload": {
+                "dataSourceId": "e_6a560059e37aa80dd4aa286b",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_9WnSc"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_2WmDD",
+              "payload": {
+                "title": "Template created and attached",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Bqv4q"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_create_record"
+      },
+      "dP": [
+        {
+          "p": "inputs.record.type"
+        },
+        {
+          "p": "inputs.record.channel"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_Uj8wV",
+          "p": [
+            "b_Uj8wV.data.field5"
+          ]
+        },
+        {
+          "id": "b_sqpNo",
+          "p": [
+            "b_sqpNo.data.field5"
+          ]
+        },
+        {
+          "id": "b_EAFLO",
+          "p": [
+            "b_EAFLO['data']['field5']"
+          ]
+        }
+      ],
+      "inputs": {
+        "batching": false,
+        "inlineRefresh": false,
+        "object_type": "cp_templates",
+        "record": {
+          "body": "",
+          "channel": "{{ b_Uj8wV?.data?.field5 || b_sqpNo?.data?.field5 || b_EAFLO['data']['field5'] }}",
+          "isPinned": false,
+          "subject": "",
+          "templateHeading": "Untitled template",
+          "type": "{{ b_Uj8wV?.data?.field5 || b_sqpNo?.data?.field5 || b_EAFLO['data']['field5'] }}"
+        },
+        "skipIfBlank": false,
+        "useRawPayload": false,
+        "useUuid": false,
+        "writeThroughSessionVariables": false
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "stepCreateBlankTemplateAdd",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 2
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0fbbc4308c2f23b3140e5d",
+  "key": "e_data_source:e_6b0fbbc4308c2f23b3140e5d",
+  "schemaVersion": 1,
+  "version": 2
+}

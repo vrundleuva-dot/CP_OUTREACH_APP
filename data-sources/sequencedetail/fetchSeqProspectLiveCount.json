@@ -1,0 +1,101 @@
+{
+  "entity": {
+    "createdTime": 1794494506002,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324158,
+      "deployedBy": 3,
+      "entityVersion": 42,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af5c890178a66120f71cd33",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324163,
+    "modifiedTime": 1796129324163,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16520
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.sequenceId",
+          "properties.status"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequence_wise_prospects",
+        "page": {
+          "limit": 1000,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['seqId'] }}"
+              },
+              "property": "properties_sequenceId"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ op: 'AND', values: [ { field: 'properties_removedAt', op: 'MISSING', values: [] } ] }) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchSeqProspectLiveCount",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 42
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af5c890178a66120f71cd33",
+  "key": "e_data_source:e_6af5c890178a66120f71cd33",
+  "schemaVersion": 1,
+  "version": 42
+}

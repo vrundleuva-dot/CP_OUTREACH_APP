@@ -1,0 +1,185 @@
+{
+  "entity": {
+    "createdTime": 1792148215728,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332646,
+      "deployedBy": 3,
+      "entityVersion": 181,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a5793a587cd3b7aa8cce4aa",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332653,
+    "modifiedTime": 1796129332653,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_wfI24",
+              "payload": {
+                "description": "{{ e_6a5793a587cd3b7aa8cce4aa['error']['message'] }}",
+                "title": "Could not schedule the meeting",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Jo5Mu"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_jPXL6",
+              "payload": {
+                "dataSourceId": "e_6aff0928b55068176a59ba9b",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6a5793a587cd3b7aa8cce4aa['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_umOlg"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 416
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.sourceTaskId"
+        },
+        {
+          "p": "inputs.parameters.prospectId"
+        },
+        {
+          "p": "inputs.parameters.title"
+        },
+        {
+          "p": "inputs.parameters.agenda"
+        },
+        {
+          "p": "inputs.parameters.startEpochOfCall"
+        },
+        {
+          "p": "inputs.parameters.endEpochOfCall"
+        },
+        {
+          "p": "inputs.parameters.additionalAttendees"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId']"
+          ]
+        },
+        {
+          "id": "b_Nm5Vq",
+          "p": [
+            "b_Nm5Vq['value']"
+          ]
+        },
+        {
+          "id": "var_Hu3f3",
+          "p": [
+            "var_Hu3f3['value']"
+          ]
+        },
+        {
+          "id": "b_9n7Eh",
+          "p": [
+            "b_9n7Eh['value']"
+          ]
+        },
+        {
+          "id": "var_bnswJ",
+          "p": [
+            "var_bnswJ['value']"
+          ]
+        },
+        {
+          "id": "func_SvgUa",
+          "p": [
+            "func_SvgUa['value']['startDateTime']",
+            "func_SvgUa['value']['endDateTime']"
+          ]
+        },
+        {
+          "id": "b_G15ab",
+          "p": [
+            "b_G15ab['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6adcb0cbf3cd5f19ed4467bc",
+        "executeOnSameVM": false,
+        "parameters": {
+          "additionalAttendees": "{{ String(b_G15ab['value'] || '').trim() }}",
+          "agenda": "{{ b_9n7Eh['value'] || var_bnswJ['value'] || '' }}",
+          "endEpochOfCall": "{{ new Date(func_SvgUa['value']['endDateTime']).getTime() }}",
+          "prospectId": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}",
+          "sourceTaskId": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}",
+          "startEpochOfCall": "{{ new Date(func_SvgUa['value']['startDateTime']).getTime() }}",
+          "title": "{{ (b_Nm5Vq['value'] || var_Hu3f3['value'] || '').trim() || 'Meeting' }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "sdrScheduleMeeting",
+      "options": {
+        "cacheConfig": {
+          "enabled": false
+        }
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 181
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a5793a587cd3b7aa8cce4aa",
+  "key": "e_data_source:e_6a5793a587cd3b7aa8cce4aa",
+  "schemaVersion": 1,
+  "version": 181
+}

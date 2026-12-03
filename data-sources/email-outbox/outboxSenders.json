@@ -1,0 +1,108 @@
+{
+  "entity": {
+    "createdTime": 1795799594714,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321109,
+      "deployedBy": 3,
+      "entityVersion": 9,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b09240d466277122d5f4da2",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321114,
+    "modifiedTime": 1796129321114,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_EL9SP",
+              "payload": {
+                "functionId": "func_D2w4N"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_dtIgq"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16561
+      },
+      "dpOn": [],
+      "inputs": {
+        "fields": [
+          "properties.userEmail"
+        ],
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 2000,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "sortBy": [
+          {
+            "field": "properties_userEmail",
+            "order": "ASC"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "Email"
+              },
+              "property": "properties_taskType"
+            },
+            {
+              "filter": {
+                "operator": "EXISTS"
+              },
+              "property": "properties_userEmail"
+            },
+            {
+              "filter": {
+                "operator": "NOT_EQUAL",
+                "value": ""
+              },
+              "property": "properties_userEmail"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b0883f5dfeb7c2b38fcc921",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "outboxSenders",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 9
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b09240d466277122d5f4da2",
+  "key": "e_data_source:e_6b09240d466277122d5f4da2",
+  "schemaVersion": 1,
+  "version": 9
+}

@@ -1,0 +1,101 @@
+{
+  "entity": {
+    "createdTime": 1794313613568,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325387,
+      "deployedBy": 3,
+      "entityVersion": 59,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af2d934db79c463202a04d7",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325394,
+    "modifiedTime": 1796129325394,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_k1cP6",
+              "payload": {
+                "description": "Add them again from the sequence details.",
+                "title": "Sequence created, but its tags could not be saved",
+                "type": "warning"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_y3sAu"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_update_record_fields_by_id",
+        "resourceVersion": 16486
+      },
+      "dP": [
+        {
+          "p": "inputs.recordId"
+        },
+        {
+          "p": "inputs.updateFields[0].setValue"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a528f7eac1c9e6504aa06c5",
+          "p": [
+            "e_6a528f7eac1c9e6504aa06c5['data']['res']"
+          ]
+        },
+        {
+          "id": "func_0CWH2",
+          "p": [
+            "func_0CWH2['value']['blueprint']"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "sdr_sequences",
+        "recordId": "{{ e_6a528f7eac1c9e6504aa06c5['data']['res'] }}",
+        "skipPermissionCheck": false,
+        "skipSchemaValidation": false,
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.tags",
+            "setValue": "{{ func_0CWH2['value']['blueprint'] }}"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "setBlueprintSequenceTags",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 59
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af2d934db79c463202a04d7",
+  "key": "e_data_source:e_6af2d934db79c463202a04d7",
+  "schemaVersion": 1,
+  "version": 59
+}

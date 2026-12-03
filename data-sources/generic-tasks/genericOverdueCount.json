@@ -1,0 +1,92 @@
+{
+  "entity": {
+    "createdTime": 1795799594897,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321421,
+      "deployedBy": 3,
+      "entityVersion": 7,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b08898d466277122d4cb61b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321426,
+    "modifiedTime": 1796129321426,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_count_records"
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[3].filter.value"
+        }
+      ],
+      "dpOn": [],
+      "inputs": {
+        "object_type": "cp_tasks_new_build",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": [
+                  "Generic",
+                  "LinkedIn"
+                ]
+              },
+              "property": "properties_taskType"
+            },
+            {
+              "filter": {
+                "operator": "NOT_EQUAL",
+                "value": "completed"
+              },
+              "property": "properties_taskStatus"
+            },
+            {
+              "filter": {
+                "operator": "GT",
+                "value": "0"
+              },
+              "property": "properties_dueTime"
+            },
+            {
+              "filter": {
+                "operator": "LT",
+                "value": "{{ String((function(){ var s = new Date(); s.setHours(0,0,0,0); return s.getTime(); })()) }}"
+              },
+              "property": "properties_dueTime"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b088409466277122d4bd59f",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "genericOverdueCount",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 7
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b08898d466277122d4cb61b",
+  "key": "e_data_source:e_6b08898d466277122d4cb61b",
+  "schemaVersion": 1,
+  "version": 7
+}

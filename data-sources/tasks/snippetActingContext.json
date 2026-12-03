@@ -1,0 +1,72 @@
+{
+  "entity": {
+    "createdTime": 1795799594406,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129320381,
+      "deployedBy": 3,
+      "entityVersion": 5,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0972bfdfeb7c2b3812fc14",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129320386,
+    "modifiedTime": 1796129320386,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3278
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_G21AM",
+          "p": [
+            "func_G21AM['value']",
+            "func_G21AM['value']['isActing']",
+            "func_G21AM['value']['ownerEmail']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b02dd3d8287ce3c2fa7e327",
+        "parameters": {
+          "action": "context",
+          "viewAs": "{{ (func_G21AM['value'] && func_G21AM['value']['isActing']) ? (func_G21AM['value']['ownerEmail'] || '') : '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "snippetActingContext",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 5
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0972bfdfeb7c2b3812fc14",
+  "key": "e_data_source:e_6b0972bfdfeb7c2b3812fc14",
+  "schemaVersion": 1,
+  "version": 5
+}

@@ -1,0 +1,124 @@
+{
+  "entity": {
+    "createdTime": 1792148221692,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129339479,
+      "deployedBy": 3,
+      "entityVersion": 97,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6a43e4baaf3d5c1cca72af3f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129339483,
+    "modifiedTime": 1796129339483,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6a43e4baaf3d5c1cca72af0c",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_3hMBw['component']['content']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['replied'] }}%"
+        },
+        "b_7lqih['component']['content']['value']": {
+          "value": "Paused"
+        },
+        "b_CDtMV['component']['content']['value']": {
+          "value": "Bounced"
+        },
+        "b_CwySu['component']['content']['value']": {
+          "value": "Automated multi-touch outreach plays"
+        },
+        "b_QkJDA['component']['content']['value']": {
+          "value": "Pending"
+        },
+        "b_UDBle['component']['content']['value']": {
+          "value": "Sequences"
+        },
+        "b_a04yW['component']['content']['value']": {
+          "value": "Active"
+        },
+        "b_gYChk['component']['content']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['noOfSteps'] }} steps \u00b7 {{ b_tii7Q['context']['currentRow']['properties']['noOfDays'] }}d"
+        },
+        "b_joLEC['component']['content']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_r3JBG['component']['content']['value']": {
+          "value": "+ Create Sequence"
+        },
+        "b_tii7Q['component']['content']['columns']['0']['label']": {
+          "value": "name"
+        },
+        "b_tii7Q['component']['content']['columns']['1']['label']": {
+          "value": "status"
+        },
+        "b_tii7Q['component']['content']['columns']['10']['label']": {
+          "value": "Replied"
+        },
+        "b_tii7Q['component']['content']['columns']['11']['label']": {
+          "value": "meetings"
+        },
+        "b_tii7Q['component']['content']['columns']['11']['value']": {
+          "value": "2%"
+        },
+        "b_tii7Q['component']['content']['columns']['12']['label']": {
+          "value": "Last run"
+        },
+        "b_tii7Q['component']['content']['columns']['12']['value']": {
+          "value": "{{ Math.floor((Date.now() - b_tii7Q['context']['currentRow']['createdTime']) / 60000) < 60 ? Math.floor((Date.now() - b_tii7Q['context']['currentRow']['createdTime']) / 60000) + 'min ago' : Math.floor((Date.now() - b_tii7Q['context']['currentRow']['createdTime']) / 3600000) + 'hr ago' }}"
+        },
+        "b_tii7Q['component']['content']['columns']['13']['label']": {
+          "value": "owner"
+        },
+        "b_tii7Q['component']['content']['columns']['2']['label']": {
+          "value": "Score"
+        },
+        "b_tii7Q['component']['content']['columns']['3']['label']": {
+          "value": "active"
+        },
+        "b_tii7Q['component']['content']['columns']['4']['label']": {
+          "value": "paused"
+        },
+        "b_tii7Q['component']['content']['columns']['5']['label']": {
+          "value": "failed"
+        },
+        "b_tii7Q['component']['content']['columns']['6']['label']": {
+          "value": "bounced"
+        },
+        "b_tii7Q['component']['content']['columns']['7']['label']": {
+          "value": "pending"
+        },
+        "b_tii7Q['component']['content']['columns']['8']['addOns']['description']": {
+          "value": "bbb"
+        },
+        "b_tii7Q['component']['content']['columns']['8']['label']": {
+          "value": "total"
+        },
+        "b_tii7Q['component']['content']['columns']['9']['label']": {
+          "value": "Opened"
+        },
+        "b_tii7Q['component']['content']['columns']['9']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_vhMgV['component']['content']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_wr4qa['component']['content']['value']": {
+          "value": "Failed"
+        }
+      }
+    },
+    "standard": false,
+    "version": 97
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6a43e4baaf3d5c1cca72af3f",
+  "key": "e_i18n_namespace:e_6a43e4baaf3d5c1cca72af3f",
+  "schemaVersion": 1,
+  "version": 97
+}

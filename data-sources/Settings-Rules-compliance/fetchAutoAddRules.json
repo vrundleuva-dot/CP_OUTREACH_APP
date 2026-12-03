@@ -1,0 +1,104 @@
+{
+  "entity": {
+    "createdTime": 1793135513040,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327461,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfd14ffe800f2db8300f0a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327467,
+    "modifiedTime": 1796129327467,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_wdXWv",
+              "payload": {
+                "description": "{{ (e_6adfd14ffe800f2db8300f0a['error'] && (e_6adfd14ffe800f2db8300f0a['error']['message'] || String(e_6adfd14ffe800f2db8300f0a['error']))) || 'Please reload the page to try again.' }}",
+                "title": "Couldn't load the auto-add rules",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_WtUg3"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_XkF9V",
+              "payload": {
+                "blockId": "b_ayBBc",
+                "methodName": "resetOrder"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GT",
+                        "value": "0"
+                      },
+                      "property": "{{ (b_ayBBc['order'] || []).length }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_CmEfq"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16472
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_enrollment_rules",
+        "page": {
+          "limit": 200,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchAutoAddRules",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfd14ffe800f2db8300f0a",
+  "key": "e_data_source:e_6adfd14ffe800f2db8300f0a",
+  "schemaVersion": 1,
+  "version": 155
+}

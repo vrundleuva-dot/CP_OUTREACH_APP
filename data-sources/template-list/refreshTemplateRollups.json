@@ -1,0 +1,98 @@
+{
+  "entity": {
+    "createdTime": 1796193988900,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796214000064,
+      "deployedBy": 3,
+      "entityVersion": 2,
+      "version": 132
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0fbec4308c2f23b3141db9",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796214000070,
+    "modifiedTime": 1796214000070,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_21jif",
+              "payload": {
+                "title": "Template usage stats could not be refreshed right now \u2014 showing the last known values",
+                "type": "warning"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_55jFs"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_022EZ",
+              "payload": {
+                "dataSourceId": "e_6af2c8b58650c21ecc17cc2a",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_CedLP"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_OzGxR",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5fd",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_YDc22"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 353
+      },
+      "dpOn": [],
+      "inputs": {
+        "automationId": "6af5f2da8822890b993b1e36",
+        "executeOnSameVM": false,
+        "parameters": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5ca",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "refreshTemplateRollups",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 2
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0fbec4308c2f23b3141db9",
+  "key": "e_data_source:e_6b0fbec4308c2f23b3141db9",
+  "schemaVersion": 1,
+  "version": 2
+}

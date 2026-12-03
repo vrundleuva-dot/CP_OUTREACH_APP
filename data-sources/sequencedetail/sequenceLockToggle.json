@@ -1,0 +1,164 @@
+{
+  "entity": {
+    "createdTime": 1793135513899,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328779,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6addcd4c0881d2257a562920",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328785,
+    "modifiedTime": 1796129328785,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_RmSK3",
+              "payload": {
+                "title": "Couldn't change the lock, please retry",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_6x5X1"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_o6A0T",
+              "payload": {
+                "title": "{{ (e_6addcd4c0881d2257a562920['data'] || {})['message'] || 'Done' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "OK"
+                      },
+                      "property": "{{ (e_6addcd4c0881d2257a562920['data'] || {})['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_aRqtA"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_yrHtv",
+              "payload": {
+                "title": "{{ (e_6addcd4c0881d2257a562920['data'] || {})['message'] || 'Could not change the lock' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "OK"
+                      },
+                      "property": "{{ (e_6addcd4c0881d2257a562920['data'] || {})['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_4HNAI"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_Ls7yg",
+              "payload": {
+                "dataSourceId": "e_6addcd45925d282255282e61",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_9YRPn"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3170
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.sequenceId"
+        },
+        {
+          "p": "inputs.parameters.action"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        },
+        {
+          "id": "e_6addcd45925d282255282e61",
+          "p": [
+            "e_6addcd45925d282255282e61['data']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6addcb8c92718f6a64f4d0c3",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "{{ (e_6addcd45925d282255282e61['data'] || {})['locked'] ? 'unlock' : 'lock' }}",
+          "sequenceId": "{{ pageInputs['seqId'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "sequenceLockToggle",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6addcd4c0881d2257a562920",
+  "key": "e_data_source:e_6addcd4c0881d2257a562920",
+  "schemaVersion": 1,
+  "version": 155
+}

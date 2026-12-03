@@ -1,0 +1,93 @@
+{
+  "entity": {
+    "createdTime": 1794432604885,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324255,
+      "deployedBy": 3,
+      "entityVersion": 49,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af4b70ba9e4d66ca4da6e8c",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324260,
+    "modifiedTime": 1796129324260,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_aggregate_records",
+        "resourceVersion": 2829
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[1].filter.value"
+        }
+      ],
+      "dpOn": [],
+      "inputs": {
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 2000,
+          "offset": 0
+        },
+        "projections": [
+          {
+            "aggregationFunction": "GROUP",
+            "alias": "prospectId",
+            "name": "properties_prospectId"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "NOT_IN",
+                "value": [
+                  "completed",
+                  "skipped"
+                ]
+              },
+              "property": "properties_taskStatus"
+            },
+            {
+              "filter": {
+                "operator": "LT",
+                "value": "{{ Date.now() }}"
+              },
+              "property": "properties_dueTime"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "fetchOverdueTaskProspectIds",
+      "options": {
+        "cacheConfig": {}
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 49
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af4b70ba9e4d66ca4da6e8c",
+  "key": "e_data_source:e_6af4b70ba9e4d66ca4da6e8c",
+  "schemaVersion": 1,
+  "version": 49
+}

@@ -1,0 +1,112 @@
+{
+  "entity": {
+    "createdTime": 1795079233467,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322737,
+      "deployedBy": 3,
+      "entityVersion": 15,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6afcc06d11cbb41f95a6def6",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322742,
+    "modifiedTime": 1796129322742,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_TYL6A",
+              "payload": {
+                "description": "{{ e_6afcc06d11cbb41f95a6def6['error']['message'] || 'Please try again.' }}",
+                "title": "Couldn't check existing enrollments",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_IyTq9"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16524
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_If6c5",
+          "p": [
+            "var_If6c5['value']",
+            "var_If6c5['value'].length"
+          ]
+        },
+        {
+          "id": "b_GDuoZ",
+          "p": [
+            "b_GDuoZ['selectedRows']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequence_wise_prospects",
+        "page": {
+          "limit": 200,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ (var_If6c5['value'] && var_If6c5['value'].length) ? var_If6c5['value'] : (b_GDuoZ['selectedRows'] || []).map(function (r) { return r.id; }) }}"
+              },
+              "property": "properties_prospectId"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "IN_PROGRESS"
+              },
+              "property": "properties_status"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "bulkSeqExistingEnrollments",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 15
+  },
+  "entityType": "e_data_source",
+  "id": "e_6afcc06d11cbb41f95a6def6",
+  "key": "e_data_source:e_6afcc06d11cbb41f95a6def6",
+  "schemaVersion": 1,
+  "version": 15
+}

@@ -1,0 +1,105 @@
+{
+  "entity": {
+    "createdTime": 1794683226386,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322922,
+      "deployedBy": 3,
+      "entityVersion": 26,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af85ac191ea966fc34e2939",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322926,
+    "modifiedTime": 1796129322926,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_8bANx",
+              "payload": {
+                "description": "You can still filter by tags and the other fields.",
+                "title": "Couldn't load filter options",
+                "type": "warning"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_TNtWI"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_tAAgP",
+              "payload": {
+                "functionId": "func_GlCS1"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_3BBoj"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_iHwDd",
+              "payload": {
+                "functionId": "func_Glfkr"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_JqeSq"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16521
+      },
+      "dpOn": [],
+      "inputs": {
+        "fields": [
+          "properties.status",
+          "properties.owner",
+          "properties.sharing",
+          "properties.campaignType"
+        ],
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequences",
+        "page": {
+          "limit": 1000,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "sequenceFilterOptionsSource",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 26
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af85ac191ea966fc34e2939",
+  "key": "e_data_source:e_6af85ac191ea966fc34e2939",
+  "schemaVersion": 1,
+  "version": 26
+}

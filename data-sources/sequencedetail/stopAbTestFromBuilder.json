@@ -1,0 +1,324 @@
+{
+  "entity": {
+    "createdTime": 1793135512954,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327360,
+      "deployedBy": 3,
+      "entityVersion": 156,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae0619e33138b70edcf2b87",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327368,
+    "modifiedTime": 1796129327368,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_wgeAX",
+              "payload": {
+                "description": "{{ e_6ae0619e33138b70edcf2b87['error']?.['message'] || 'Something went wrong. Try again.' }}",
+                "title": "Couldn't stop the A/B test",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_C053v"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_cpDgc",
+              "payload": {
+                "description": "Prospects who reach this step from now on get only the winning template.",
+                "title": "{{ 'A/B test stopped \u2014 Template ' + (e_6ae0619e33138b70edcf2b87['data']?.['winnerVariantKey'] || (var_y2Rni['value'] || {})['variantKey'] || '') + ' is the winner' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ae0619e33138b70edcf2b87['data']?.['status'] || '').toLowerCase() === 'ok' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_LNfGG"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_0AoYR",
+              "payload": {
+                "modalId": "b_EZg42",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ae0619e33138b70edcf2b87['data']?.['status'] || '').toLowerCase() === 'ok' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_N9TZW"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_jpqQ9",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET"
+                },
+                "variableId": "var_y2Rni"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ae0619e33138b70edcf2b87['data']?.['status'] || '').toLowerCase() === 'ok' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ubjI3"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_lpMwb",
+              "payload": {
+                "dataSourceId": "e_6a55dd9de37aa80dd4a95737",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ae0619e33138b70edcf2b87['data']?.['status'] || '').toLowerCase() === 'ok' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_jrxh7"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_O3vYk",
+              "payload": {
+                "dataSourceId": "e_6adf5394dc07493166cf4b9d",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ae0619e33138b70edcf2b87['data']?.['status'] || '').toLowerCase() === 'ok' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_KXwKJ"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_9UWg8",
+              "payload": {
+                "dataSourceId": "e_6adb44c80881d2257a7c631f",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ae0619e33138b70edcf2b87['data']?.['status'] || '').toLowerCase() === 'ok' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_1pglQ"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_Y7A9n",
+              "payload": {
+                "dataSourceId": "e_6a5519e86454dc4d22e3f4da",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ae0619e33138b70edcf2b87['data']?.['status'] || '').toLowerCase() === 'ok' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_KwMGQ"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_vOJTv",
+              "payload": {
+                "description": "{{ e_6ae0619e33138b70edcf2b87['data']?.['message'] || 'Something went wrong. Try again.' }}",
+                "title": "Couldn't stop the A/B test",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "false"
+                      },
+                      "property": "{{ String(e_6ae0619e33138b70edcf2b87['data']?.['status'] || '').toLowerCase() === 'ok' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Jzn3P"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3184
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.sequenceId"
+        },
+        {
+          "p": "inputs.parameters.stepId"
+        },
+        {
+          "p": "inputs.parameters.winnerVariantKey"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        },
+        {
+          "id": "var_y2Rni",
+          "p": [
+            "var_y2Rni['value']['stepId']",
+            "var_y2Rni['value']['variantKey']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6addfc476112da3e23a4fcc2",
+        "executeOnSameVM": false,
+        "parameters": {
+          "sequenceId": "{{ pageInputs['seqId'] || '' }}",
+          "stepId": "{{ var_y2Rni['value']?.['stepId'] || '' }}",
+          "winnerVariantKey": "{{ var_y2Rni['value']?.['variantKey'] || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "stopAbTestFromBuilder",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 156
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae0619e33138b70edcf2b87",
+  "key": "e_data_source:e_6ae0619e33138b70edcf2b87",
+  "schemaVersion": 1,
+  "version": 156
+}

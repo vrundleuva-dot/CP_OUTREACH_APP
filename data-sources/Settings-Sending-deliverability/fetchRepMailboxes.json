@@ -1,0 +1,64 @@
+{
+  "entity": {
+    "createdTime": 1793135513498,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328086,
+      "deployedBy": 3,
+      "entityVersion": 154,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfb12dfe800f2db80dbfea",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328091,
+    "modifiedTime": 1796129328091,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16472
+      },
+      "dpOn": [],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.owner_id",
+          "properties.mailboxIds",
+          "properties.dailySendCap"
+        ],
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "OBJ_sdr_rep_setting",
+        "page": {
+          "limit": 200,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf6441dc07493166d132aa",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchRepMailboxes",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 154
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfb12dfe800f2db80dbfea",
+  "key": "e_data_source:e_6adfb12dfe800f2db80dbfea",
+  "schemaVersion": 1,
+  "version": 154
+}

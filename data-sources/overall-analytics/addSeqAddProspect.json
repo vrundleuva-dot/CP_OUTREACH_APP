@@ -1,0 +1,264 @@
+{
+  "entity": {
+    "createdTime": 1793135514694,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129329691,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adb6d050881d2257a8df8e1",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329696,
+    "modifiedTime": 1796129329696,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_KHDAe",
+              "payload": {
+                "autoHideDuration": 6000,
+                "description": "Please try again.",
+                "title": "Couldn't add to sequence",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_gN6Vr"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_DgQM1",
+              "payload": {
+                "autoHideDuration": 6000,
+                "description": "{{ String((e_6adb6d050881d2257a8df8e1['data'] || {})['res'] || '').indexOf('NO_PUBLISHED_VERSION') >= 0 ? 'This sequence has no published version. Publish it first, then try again.' : String((e_6adb6d050881d2257a8df8e1['data'] || {})['res'] || '') }}",
+                "title": "Couldn't add to sequence",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String((e_6adb6d050881d2257a8df8e1['data'] || {})['res'] || '').indexOf('ERROR') === 0 }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_A5HIQ"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_NBs1M",
+              "payload": {
+                "title": "{{ 'Added ' + ((var_r9bjb['value'] || {})['name'] || 'the prospect') + ' to ' + ((((e_6adb6ce95236864dd8cd4451['data'] || {})['objects'] || []).find((r) => r['id'] === b_eWrD0['value']) || { 'properties': {} })['properties']['title'] || 'the sequence') }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "false"
+                      },
+                      "property": "{{ String((e_6adb6d050881d2257a8df8e1['data'] || {})['res'] || '').indexOf('ERROR') === 0 }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_HLDZt"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_RbfVk",
+              "payload": {
+                "modalId": "b_mAbiV",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "false"
+                      },
+                      "property": "{{ String((e_6adb6d050881d2257a8df8e1['data'] || {})['res'] || '').indexOf('ERROR') === 0 }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ZedC3"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "debounce",
+              "id": "act_37czj",
+              "payload": {
+                "dataSourceId": "e_6adb6ce95236864dd8cd4449",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "false"
+                      },
+                      "property": "{{ String((e_6adb6d050881d2257a8df8e1['data'] || {})['res'] || '').indexOf('ERROR') === 0 }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_b5AZj"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_SkoPj",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ true }}"
+                },
+                "variableId": "var_Umpwh"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "false"
+                      },
+                      "property": "{{ String((e_6adb6d050881d2257a8df8e1['data'] || {})['res'] || '').indexOf('ERROR') === 0 }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_TmKYd"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3166
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.seqId"
+        },
+        {
+          "p": "inputs.parameters.seqName"
+        },
+        {
+          "p": "inputs.parameters.selectedRow"
+        },
+        {
+          "p": "inputs.parameters.prosId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_eWrD0",
+          "p": [
+            "b_eWrD0['value']"
+          ]
+        },
+        {
+          "id": "e_6adb6ce95236864dd8cd4451",
+          "p": [
+            "e_6adb6ce95236864dd8cd4451['data']"
+          ]
+        },
+        {
+          "id": "e_6adb6ce95236864dd8cd4443",
+          "p": [
+            "e_6adb6ce95236864dd8cd4443['data']"
+          ]
+        },
+        {
+          "id": "var_r9bjb",
+          "p": [
+            "var_r9bjb['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a54e2c478da0d1982ced003",
+        "executeOnSameVM": false,
+        "parameters": {
+          "operation": "add",
+          "prosId": "{{ (var_r9bjb['value'] || {})['prospectId'] || '' }}",
+          "selectedRow": "{{ (e_6adb6ce95236864dd8cd4443['data'] || {})['objects'] || [] }}",
+          "selected_id": "",
+          "seqId": "{{ b_eWrD0['value'] || '' }}",
+          "seqName": "{{ (((e_6adb6ce95236864dd8cd4451['data'] || {})['objects'] || []).find((r) => r['id'] === b_eWrD0['value']) || { 'properties': {} })['properties']['title'] || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adb6509925d2822554dc61c",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "addSeqAddProspect",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adb6d050881d2257a8df8e1",
+  "key": "e_data_source:e_6adb6d050881d2257a8df8e1",
+  "schemaVersion": 1,
+  "version": 155
+}

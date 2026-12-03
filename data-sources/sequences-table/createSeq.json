@@ -1,0 +1,243 @@
+{
+  "entity": {
+    "createdTime": 1792148216326,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333879,
+      "deployedBy": 3,
+      "entityVersion": 194,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a528f2c95c542323d28248b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333885,
+    "modifiedTime": 1796129333885,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_q0GMr",
+              "payload": {
+                "description": "{{ e_6a528f2c95c542323d28248b['error']?.['message'] || 'Please try again.' }}",
+                "title": "Couldn't create the sequence",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_evHPF"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_ceufH",
+              "payload": {
+                "title": "Sequence has been created",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_o2DDU"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_rGiPB",
+              "payload": {
+                "dataSourceId": "e_6ad93e12db112605d1277c12",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GT",
+                        "value": "0"
+                      },
+                      "property": "{{ (b_udke0['data']['exitConditions'] || [])['length'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_wuVxv"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "debounce",
+              "id": "act_hEhJ9",
+              "payload": {
+                "dataSourceId": "e_6ade01090881d2257a5aa82f",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_8DtbJ"
+          },
+          {
+            "action": {
+              "actionType": "navigateToPage",
+              "executionType": "delay",
+              "id": "act_d5sLW",
+              "payload": {
+                "history": "push",
+                "overridePageAnimation": false,
+                "pageId": "e_6a564c0fe37aa80dd4ab9c54",
+                "pageInputs": {
+                  "seqId": "{{ e_6a528f2c95c542323d28248b['data']['id'] }}"
+                },
+                "target": "_self"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_7r3AJ"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_pvL3n",
+              "payload": {
+                "dataSourceId": "e_6af47bc5b3157039e421b013",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "private"
+                      },
+                      "property": "{{ b_8Gc7M['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_q4A0Q"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_create_record",
+        "resourceVersion": 758
+      },
+      "dP": [
+        {
+          "p": "inputs.record.owner"
+        },
+        {
+          "p": "inputs.record.title"
+        },
+        {
+          "p": "inputs.record.campaignType"
+        },
+        {
+          "p": "inputs.record.campaignGoal"
+        },
+        {
+          "p": "inputs.record.tags"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_qfX3H",
+          "p": [
+            "var_qfX3H['value']"
+          ]
+        },
+        {
+          "id": "b_vIaMT",
+          "p": [
+            "b_vIaMT['value']"
+          ]
+        },
+        {
+          "id": "b_J6BrX",
+          "p": [
+            "b_J6BrX['value']"
+          ]
+        },
+        {
+          "id": "b_ehebI",
+          "p": [
+            "b_ehebI['value']"
+          ]
+        },
+        {
+          "id": "func_0CWH2",
+          "p": [
+            "func_0CWH2['value']['create']"
+          ]
+        }
+      ],
+      "inputs": {
+        "batching": false,
+        "inlineRefresh": false,
+        "object_type": "sdr_sequences",
+        "record": {
+          "Active": 0,
+          "Bounced": 0,
+          "Failed": 0,
+          "Meetings": 0,
+          "Opened": 0,
+          "Paused": 0,
+          "Pending": 0,
+          "Replied": 0,
+          "Score": 0,
+          "Total": 0,
+          "campaignGoal": "{{ b_ehebI['value'] }}",
+          "campaignType": "{{ b_J6BrX['value'] }}",
+          "isArchive": false,
+          "owner": "{{ var_qfX3H['value'] }}",
+          "sharing": "private",
+          "status": "Draft",
+          "tags": "{{ func_0CWH2['value']['create'] }}",
+          "title": "{{ b_vIaMT['value'] }}"
+        },
+        "skipIfBlank": false,
+        "useRawPayload": false,
+        "useUuid": true,
+        "writeThroughSessionVariables": false
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "createSeq",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 194
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a528f2c95c542323d28248b",
+  "key": "e_data_source:e_6a528f2c95c542323d28248b",
+  "schemaVersion": 1,
+  "version": 194
+}

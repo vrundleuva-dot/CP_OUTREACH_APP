@@ -1,0 +1,93 @@
+{
+  "entity": {
+    "createdTime": 1792148215200,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331460,
+      "deployedBy": 3,
+      "entityVersion": 167,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6aca1d6c937520128a4a3a4f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331465,
+    "modifiedTime": 1796129331465,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_Syqks",
+              "payload": {
+                "modalId": "b_EPUEQ",
+                "operation": "hide"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_cM22Z"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_CjMlH",
+              "payload": {
+                "title": "Account added successfully",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_xqvu2"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_create_record",
+        "resourceVersion": 16439
+      },
+      "dP": [
+        {
+          "p": "inputs.record"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_gq4cc",
+          "p": [
+            "b_gq4cc['formData']"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "OBJ_sdr_account",
+        "record": "{{ b_gq4cc['formData'] }}"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6aca0f951188472afba3e5dd",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "ds_createAccount",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 167
+  },
+  "entityType": "e_data_source",
+  "id": "e_6aca1d6c937520128a4a3a4f",
+  "key": "e_data_source:e_6aca1d6c937520128a4a3a4f",
+  "schemaVersion": 1,
+  "version": 167
+}

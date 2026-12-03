@@ -1,0 +1,696 @@
+{
+  "entity": {
+    "createdTime": 1792148216179,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333597,
+      "deployedBy": 3,
+      "entityVersion": 205,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a551db487cd3b7aa8bf7f62",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333604,
+    "modifiedTime": 1796129333604,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_Db0tl",
+              "payload": {
+                "title": "Can you please retry again",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_tUDJ0"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_Xbv0l",
+              "payload": {
+                "dataSourceId": "e_6a5519e86454dc4d22e3f4da",
+                "method": "trigger"
+              }
+            },
+            "disabled": true,
+            "eventType": "onSuccess",
+            "id": "evt_kg7Oz"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_lFDgh",
+              "payload": {
+                "dataSourceId": "e_6a55dd9de37aa80dd4a95737",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_NvyDC"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_sy1Xf",
+              "payload": {
+                "modalId": "b_pcaKt",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ERROR"
+                      },
+                      "property": "{{ e_6a551db487cd3b7aa8bf7f62['data']?.['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_83K2G"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_6xs4G",
+              "payload": {
+                "modalId": "b_wzNyk",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ERROR"
+                      },
+                      "property": "{{ e_6a551db487cd3b7aa8bf7f62['data']?.['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_XwLTA"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_wIukM",
+              "payload": {
+                "autoHideDuration": 8000,
+                "title": "{{ e_6a551db487cd3b7aa8bf7f62['data']?.['message'] || 'This step could not be saved' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ERROR"
+                      },
+                      "property": "{{ e_6a551db487cd3b7aa8bf7f62['data']?.['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_xUgFi"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_rmGvs",
+              "payload": {
+                "autoHideDuration": 15000,
+                "description": "{{ e_6a551db487cd3b7aa8bf7f62['data']?.['message'] || 'A conditional step has no conditions left. Add a condition or remove the step before saving.' }}",
+                "position": "bottom-right",
+                "title": "Step saved, but the sequence needs a fix",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "WARNING"
+                      },
+                      "property": "{{ e_6a551db487cd3b7aa8bf7f62['data']?.['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_065fE"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_xV7N1",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6a551db487cd3b7aa8bf7f62['data']?.['message'] || 'A conditional step has no conditions left. Add a condition or remove the step before saving.' }}"
+                },
+                "variableId": "var_cRGr5"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "WARNING"
+                      },
+                      "property": "{{ e_6a551db487cd3b7aa8bf7f62['data']?.['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_3BSVn"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_FqBuu",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": ""
+                },
+                "variableId": "var_cRGr5"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "IREGEX",
+                        "value": "^ok$"
+                      },
+                      "property": "{{ e_6a551db487cd3b7aa8bf7f62['data']?.['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_QKwxa"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 399
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.operation"
+        },
+        {
+          "p": "inputs.parameters.day"
+        },
+        {
+          "p": "inputs.parameters.blockId"
+        },
+        {
+          "p": "inputs.parameters.inputJson"
+        },
+        {
+          "p": "inputs.parameters.branch"
+        },
+        {
+          "p": "inputs.parameters.stepId"
+        },
+        {
+          "p": "inputs.parameters.seqId"
+        },
+        {
+          "p": "inputs.parameters.time"
+        },
+        {
+          "p": "inputs.parameters.type"
+        },
+        {
+          "p": "inputs.parameters.standard.stepTitle"
+        },
+        {
+          "p": "inputs.parameters.standard.actionType"
+        },
+        {
+          "p": "inputs.parameters.standard.priority"
+        },
+        {
+          "p": "inputs.parameters.standard.description"
+        },
+        {
+          "p": "inputs.parameters.standard.stanTempId"
+        },
+        {
+          "p": "inputs.parameters.standard.activityType"
+        },
+        {
+          "p": "inputs.parameters.standard.execution_mode"
+        },
+        {
+          "p": "inputs.parameters.standard.blockingNonBlocking"
+        },
+        {
+          "p": "inputs.parameters.standard.emailConfig"
+        },
+        {
+          "p": "inputs.parameters.standard.callConfig"
+        },
+        {
+          "p": "inputs.parameters.standard.meetingConfig"
+        },
+        {
+          "p": "inputs.parameters.standard.linkedInConfig"
+        },
+        {
+          "p": "inputs.parameters.standard.genericConfig"
+        },
+        {
+          "p": "inputs.parameters.standard.templateVersionId"
+        },
+        {
+          "p": "inputs.parameters.standard.abTestEnabled"
+        },
+        {
+          "p": "inputs.parameters.standard.variants"
+        },
+        {
+          "p": "inputs.parameters.standard.variantAWeight"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.ifTrue.actionTitle"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.ifTrue.actionType"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.ifTrue.actionTime"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.ifTrue.priority"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.ifTrue.description"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.ifTrue.ifTempId"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.ifTrue.activityType"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.ifTrue.execution_mode"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.ifTrue.blockingNonBlocking"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.ifTrue.emailConfig"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.ifTrue.callConfig"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.ifTrue.meetingConfig"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.ifTrue.linkedInConfig"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.ifTrue.genericConfig"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.ifTrue.templateVersionId"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.ifTrue.abTestEnabled"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.ifTrue.variants"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.ifTrue.variantAWeight"
+        },
+        {
+          "p": "inputs.parameters.triggerCondition.else"
+        },
+        {
+          "p": "inputs.parameters.jsonUpdated"
+        },
+        {
+          "p": "inputs.parameters.condEvent"
+        },
+        {
+          "p": "inputs.parameters.stepRef"
+        },
+        {
+          "p": "inputs.parameters.emailReplied"
+        },
+        {
+          "p": "inputs.parameters.emailNotReplied"
+        },
+        {
+          "p": "inputs.parameters.healthScoreMin"
+        },
+        {
+          "p": "inputs.parameters.healthScoreMax"
+        },
+        {
+          "p": "inputs.parameters.emailOpened"
+        },
+        {
+          "p": "inputs.parameters.emailNotOpened"
+        },
+        {
+          "p": "inputs.parameters.conditions"
+        },
+        {
+          "p": "inputs.parameters.condOperator"
+        },
+        {
+          "p": "inputs.parameters.addMode"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_CtMEb",
+          "p": [
+            "var_CtMEb['value']['operation']",
+            "var_CtMEb['value']['blockId']",
+            "var_CtMEb['value']['branch']",
+            "var_CtMEb['value']['stepId']",
+            "var_CtMEb['value']['mode']"
+          ]
+        },
+        {
+          "id": "b_eXtqz",
+          "p": [
+            "b_eXtqz['selectedOptionId']"
+          ]
+        },
+        {
+          "id": "b_Uj8wV",
+          "p": [
+            "b_Uj8wV['data']['field1']",
+            "b_Uj8wV['data']['field2']",
+            "b_Uj8wV['data']['field3']",
+            "b_Uj8wV['data']['field5']",
+            "b_Uj8wV['data']['field4']",
+            "b_Uj8wV['data']['field6']"
+          ]
+        },
+        {
+          "id": "b_simvY",
+          "p": [
+            "b_simvY['data']['field1']",
+            "b_simvY['data']['field2']"
+          ]
+        },
+        {
+          "id": "b_EAFLO",
+          "p": [
+            "b_EAFLO['data']['field1']",
+            "b_EAFLO['data']['field2']",
+            "b_EAFLO['data']['field3']",
+            "b_EAFLO['data']['field5']",
+            "b_EAFLO['data']['field4']",
+            "b_EAFLO['data']['field6']"
+          ]
+        },
+        {
+          "id": "e_6a55dd9de37aa80dd4a95737",
+          "p": [
+            "e_6a55dd9de37aa80dd4a95737['data']['res']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        },
+        {
+          "id": "b_GpvxM",
+          "p": [
+            "b_GpvxM['data']['field1']",
+            "b_GpvxM['data']['field2']"
+          ]
+        },
+        {
+          "id": "b_xVCD2",
+          "p": [
+            "b_xVCD2['data']['field1']",
+            "b_xVCD2['data']['field2']"
+          ]
+        },
+        {
+          "id": "func_IxBcl",
+          "p": [
+            "func_IxBcl['value']['blockingNonBlocking']",
+            "func_IxBcl['value']['emailConfig']",
+            "func_IxBcl['value']['callConfig']",
+            "func_IxBcl['value']['meetingConfig']",
+            "func_IxBcl['value']['linkedInConfig']",
+            "func_IxBcl['value']['genericConfig']",
+            "func_IxBcl['value']['templateVersionId']"
+          ]
+        },
+        {
+          "id": "func_TesrP",
+          "p": [
+            "func_TesrP['value']['payload']['standard']['abTestEnabled']",
+            "func_TesrP['value']['payload']['standard']['variants']",
+            "func_TesrP['value']['payload']['standard']['variantAWeight']",
+            "func_TesrP['value']['payload']['ifTrue']['abTestEnabled']",
+            "func_TesrP['value']['payload']['ifTrue']['variants']",
+            "func_TesrP['value']['payload']['ifTrue']['variantAWeight']",
+            "func_TesrP['value']['payload']['elseBranch']['abTestEnabled']",
+            "func_TesrP['value']['payload']['elseBranch']['variants']",
+            "func_TesrP['value']['payload']['elseBranch']['variantAWeight']"
+          ]
+        },
+        {
+          "id": "b_sqpNo",
+          "p": [
+            "b_sqpNo['data']['field3']",
+            "b_sqpNo['data']['field5']",
+            "b_sqpNo['data']['field4']",
+            "b_sqpNo['data']['field6']"
+          ]
+        },
+        {
+          "id": "b_5grYo",
+          "p": [
+            "b_5grYo['data']['field1']",
+            "b_5grYo['data']['field2']"
+          ]
+        },
+        {
+          "id": "func_u3LGM",
+          "p": [
+            "func_u3LGM['value']['blockingNonBlocking']",
+            "func_u3LGM['value']['emailConfig']",
+            "func_u3LGM['value']['callConfig']",
+            "func_u3LGM['value']['meetingConfig']",
+            "func_u3LGM['value']['linkedInConfig']",
+            "func_u3LGM['value']['genericConfig']",
+            "func_u3LGM['value']['templateVersionId']"
+          ]
+        },
+        {
+          "id": "b_9X3D5",
+          "p": [
+            "b_9X3D5['data']['field3']",
+            "b_9X3D5['data']['field5']",
+            "b_9X3D5['data']['field4']",
+            "b_9X3D5['data']['field6']"
+          ]
+        },
+        {
+          "id": "b_KkOEb",
+          "p": [
+            "b_KkOEb['data']['field1']",
+            "b_KkOEb['data']['field2']"
+          ]
+        },
+        {
+          "id": "func_AQzHm",
+          "p": [
+            "func_AQzHm['value']['blockingNonBlocking']",
+            "func_AQzHm['value']['emailConfig']",
+            "func_AQzHm['value']['callConfig']",
+            "func_AQzHm['value']['meetingConfig']",
+            "func_AQzHm['value']['linkedInConfig']",
+            "func_AQzHm['value']['genericConfig']",
+            "func_AQzHm['value']['templateVersionId']"
+          ]
+        },
+        {
+          "id": "var_n4WLA",
+          "p": [
+            "var_n4WLA['value']"
+          ]
+        },
+        {
+          "id": "func_BeYBO",
+          "p": [
+            "func_BeYBO['value']['first']['event']",
+            "func_BeYBO['value']['first']['stepRef']",
+            "func_BeYBO['value']['conditions']",
+            "func_BeYBO['value']['operator']"
+          ]
+        },
+        {
+          "id": "b_2RDwU",
+          "p": [
+            "b_2RDwU['data']['field1']",
+            "b_2RDwU['data']['field2']",
+            "b_2RDwU['data']['field4']",
+            "b_2RDwU['data']['field3']",
+            "b_2RDwU['data']['field5']",
+            "b_2RDwU['data']['field6']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a524138ad148a19ae22cc8b",
+        "parameters": {
+          "addMode": "{{ (var_CtMEb['value']?.['operation'] === 'add_step' && var_CtMEb['value']?.['mode'] === 'new_day') ? 'new_day' : '' }}",
+          "blockId": "{{ var_CtMEb['value']['blockId'] }}",
+          "branch": "{{ var_CtMEb['value']['branch'] }}",
+          "condEvent": "{{ func_BeYBO['value']?.['first']?.['event'] }}",
+          "condOperator": "{{ func_BeYBO['value']?.['operator'] || 'AND' }}",
+          "conditions": "{{ func_BeYBO['value']?.['conditions'] || [] }}",
+          "day": "{{ var_CtMEb['value']['operation'] == 'add_step' \n\n    ? (b_eXtqz['selectedOptionId'] == 'button1' \n\n        ? b_Uj8wV['data']['field1'] \n\n        : b_simvY['data']['field1']) \n\n    : b_EAFLO['data']['field1'] }}",
+          "emailNotOpened": "{{ b_2RDwU['data']['field6'] }}",
+          "emailNotReplied": "{{ b_2RDwU['data']['field2'] }}",
+          "emailOpened": "{{ b_2RDwU['data']['field5'] }}",
+          "emailReplied": "{{ b_2RDwU['data']['field1'] }}",
+          "healthScoreMax": "{{ b_2RDwU['data']['field3'] }}",
+          "healthScoreMin": "{{ b_2RDwU['data']['field4'] }}",
+          "inputJson": "{{ e_6a55dd9de37aa80dd4a95737['data']?.['res'] }}",
+          "jsonUpdated": "{{ var_n4WLA['value'] }}",
+          "operation": "{{ var_CtMEb['value']['operation'] }}",
+          "seqId": "{{ pageInputs['seqId'] }}",
+          "standard": {
+            "abTestEnabled": "{{ func_TesrP['value']?.['payload']?.['standard']?.['abTestEnabled'] }}",
+            "actionType": "{{ var_CtMEb['value']['operation'] == 'add_step' ? b_Uj8wV['data']['field5'] : b_EAFLO['data']['field5'] }}",
+            "activityType": "{{ String((var_CtMEb?.['value']?.['operation'] == 'add_step' ? b_Uj8wV?.['data']?.['field6'] : b_EAFLO?.['data']?.['field6']) || '').toLowerCase().startsWith('auto') ? 'automatic' : 'manual' }}",
+            "blockingNonBlocking": "{{ func_IxBcl['value']?.['blockingNonBlocking'] }}",
+            "callConfig": "{{ func_IxBcl['value']?.['callConfig'] }}",
+            "description": "{{ var_CtMEb['value']['operation'] == 'add_step' ? b_GpvxM['data']['field1'] : b_xVCD2['data']['field1'] }}",
+            "emailConfig": "{{ func_IxBcl['value']?.['emailConfig'] }}",
+            "execution_mode": "{{ String((var_CtMEb?.['value']?.['operation'] == 'add_step' ? b_Uj8wV?.['data']?.['field6'] : b_EAFLO?.['data']?.['field6']) || '').toLowerCase().startsWith('auto') ? 'automatic' : 'manual' }}",
+            "genericConfig": "{{ func_IxBcl['value']?.['genericConfig'] }}",
+            "linkedInConfig": "{{ func_IxBcl['value']?.['linkedInConfig'] }}",
+            "meetingConfig": "{{ func_IxBcl['value']?.['meetingConfig'] }}",
+            "priority": "{{ var_CtMEb['value']['operation'] == 'add_step' ? b_Uj8wV['data']['field4'] : b_EAFLO['data']['field4'] }}",
+            "stanTempId": "{{ var_CtMEb['value']['operation'] == 'add_step' ? b_GpvxM['data']['field2'] : b_xVCD2['data']['field2'] }}",
+            "stepTitle": "{{ var_CtMEb['value']['operation'] == 'add_step' ? b_Uj8wV['data']['field3'] : b_EAFLO['data']['field3'] }}",
+            "templateVersionId": "{{ func_IxBcl['value']?.['templateVersionId'] }}",
+            "variantAWeight": "{{ func_TesrP['value']?.['payload']?.['standard']?.['variantAWeight'] }}",
+            "variants": "{{ func_TesrP['value']?.['payload']?.['standard']?.['variants'] }}"
+          },
+          "stepId": "{{ var_CtMEb['value']['stepId'] }}",
+          "stepRef": "{{ func_BeYBO['value']?.['first']?.['stepRef'] }}",
+          "time": "{{ var_CtMEb['value']['operation'] == 'add_step' \n    ? (b_eXtqz['selectedOptionId'] == 'button1' \n        ? b_Uj8wV['data']['field2'] \n        : b_simvY['data']['field2']) \n    : b_EAFLO['data']['field2'] }}",
+          "triggerCondition": {
+            "else": "{{ (!String(b_9X3D5?.['data']?.['field3'] ?? '').trim() && !String(b_9X3D5?.['data']?.['field5'] ?? '').trim()) ? {} : { \"actionTitle\": b_9X3D5['data']['field3'], \"actionType\": b_9X3D5['data']['field5'], \"actionTime\": b_simvY['data']['field2'], \"priority\": b_9X3D5['data']['field4'], \"description\": b_KkOEb['data']['field1'], \"elseTempId\": b_KkOEb['data']['field2'], \"activityType\": String(b_9X3D5?.['data']?.['field6'] || '').toLowerCase().startsWith('auto') ? 'automatic' : 'manual', \"execution_mode\": String(b_9X3D5?.['data']?.['field6'] || '').toLowerCase().startsWith('auto') ? 'automatic' : 'manual', \"blockingNonBlocking\": func_AQzHm['value']?.['blockingNonBlocking'], \"emailConfig\": func_AQzHm['value']?.['emailConfig'], \"callConfig\": func_AQzHm['value']?.['callConfig'], \"meetingConfig\": func_AQzHm['value']?.['meetingConfig'], \"linkedInConfig\": func_AQzHm['value']?.['linkedInConfig'], \"genericConfig\": func_AQzHm['value']?.['genericConfig'], \"templateVersionId\": func_AQzHm['value']?.['templateVersionId'], \"abTestEnabled\": func_TesrP['value']?.['payload']?.['elseBranch']?.['abTestEnabled'], \"variants\": func_TesrP['value']?.['payload']?.['elseBranch']?.['variants'], \"variantAWeight\": func_TesrP['value']?.['payload']?.['elseBranch']?.['variantAWeight'] } }}",
+            "ifTrue": {
+              "abTestEnabled": "{{ func_TesrP['value']?.['payload']?.['ifTrue']?.['abTestEnabled'] }}",
+              "actionTime": "{{ b_simvY['data']['field2'] }}",
+              "actionTitle": "{{ b_sqpNo['data']['field3'] }}",
+              "actionType": "{{ b_sqpNo['data']['field5'] }}",
+              "activityType": "{{ String(b_sqpNo?.['data']?.['field6'] || '').toLowerCase().startsWith('auto') ? 'automatic' : 'manual' }}",
+              "blockingNonBlocking": "{{ func_u3LGM['value']?.['blockingNonBlocking'] }}",
+              "callConfig": "{{ func_u3LGM['value']?.['callConfig'] }}",
+              "description": "{{ b_5grYo['data']['field1'] }}",
+              "emailConfig": "{{ func_u3LGM['value']?.['emailConfig'] }}",
+              "execution_mode": "{{ String(b_sqpNo?.['data']?.['field6'] || '').toLowerCase().startsWith('auto') ? 'automatic' : 'manual' }}",
+              "genericConfig": "{{ func_u3LGM['value']?.['genericConfig'] }}",
+              "ifTempId": "{{ b_5grYo['data']['field2'] }}",
+              "linkedInConfig": "{{ func_u3LGM['value']?.['linkedInConfig'] }}",
+              "meetingConfig": "{{ func_u3LGM['value']?.['meetingConfig'] }}",
+              "priority": "{{ b_sqpNo['data']['field4'] }}",
+              "templateVersionId": "{{ func_u3LGM['value']?.['templateVersionId'] }}",
+              "variantAWeight": "{{ func_TesrP['value']?.['payload']?.['ifTrue']?.['variantAWeight'] }}",
+              "variants": "{{ func_TesrP['value']?.['payload']?.['ifTrue']?.['variants'] }}"
+            }
+          },
+          "type": "{{ b_eXtqz['selectedOptionId'] == 'button2' ? 'conditional' : 'standard' }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "sdrAddEditStepInSequence",
+      "options": {
+        "cacheConfig": {}
+      },
+      "parentId": "fd_MPvUr",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 205
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a551db487cd3b7aa8bf7f62",
+  "key": "e_data_source:e_6a551db487cd3b7aa8bf7f62",
+  "schemaVersion": 1,
+  "version": 205
+}

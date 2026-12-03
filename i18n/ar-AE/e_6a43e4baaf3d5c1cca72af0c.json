@@ -1,0 +1,134 @@
+{
+  "entity": {
+    "createdTime": 1792148219903,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335782,
+      "deployedBy": 3,
+      "entityVersion": 82,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6ace65fc8abd0f27851206f1",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335788,
+    "modifiedTime": 1796129335788,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {
+        "desktop": {
+          "translations": {}
+        },
+        "mobile": {
+          "translations": {}
+        },
+        "tablet": {
+          "translations": {}
+        }
+      },
+      "interfaceComponentId": "e_6a43e4baaf3d5c1cca72af0c",
+      "interfaceId": "ai-sdr",
+      "locale": "ar-AE",
+      "translations": {
+        "b_3hMBw['component']['content']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['replied'] }}%"
+        },
+        "b_7lqih['component']['content']['value']": {
+          "value": "\u062a\u0645 \u0625\u064a\u0642\u0627\u0641\u0647"
+        },
+        "b_CDtMV['component']['content']['value']": {
+          "value": "\u0627\u0631\u062a\u062f"
+        },
+        "b_CwySu['component']['content']['value']": {
+          "value": "\u0645\u0633\u0631\u062d\u064a\u0627\u062a \u0627\u0644\u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0622\u0644\u064a \u0645\u062a\u0639\u062f\u062f \u0627\u0644\u0644\u0645\u0633"
+        },
+        "b_QkJDA['component']['content']['value']": {
+          "value": "\u0642\u064a\u062f \u0627\u0644\u0627\u0646\u062a\u0638\u0627\u0631"
+        },
+        "b_UDBle['component']['content']['value']": {
+          "value": "\u0645\u062a\u0648\u0627\u0644\u064a\u0627\u062a"
+        },
+        "b_a04yW['component']['content']['value']": {
+          "value": "\u0646\u0634\u064a\u0637"
+        },
+        "b_gYChk['component']['content']['value']": {
+          "value": "\u062e\u0637\u0648\u0627\u062a {{ b_tii7Q['context']['currentRow']['properties']['noOfSteps'] }} \u00b7 {{ b_tii7Q['context']['currentRow']['properties']['noOfDays'] }} \u062f"
+        },
+        "b_joLEC['component']['content']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_r3JBG['component']['content']['value']": {
+          "value": "+ \u0625\u0646\u0634\u0627\u0621 \u062a\u0633\u0644\u0633\u0644"
+        },
+        "b_tii7Q['component']['content']['columns']['0']['label']": {
+          "value": "\u0627\u0633\u0645"
+        },
+        "b_tii7Q['component']['content']['columns']['1']['label']": {
+          "value": "\u0645\u0646\u0632\u0644\u0629"
+        },
+        "b_tii7Q['component']['content']['columns']['10']['label']": {
+          "value": "\u062a\u0645 \u0627\u0644\u0631\u062f"
+        },
+        "b_tii7Q['component']['content']['columns']['11']['label']": {
+          "value": "\u0627\u062c\u062a\u0645\u0627\u0639\u0627\u062a"
+        },
+        "b_tii7Q['component']['content']['columns']['11']['value']": {
+          "value": "2%"
+        },
+        "b_tii7Q['component']['content']['columns']['12']['label']": {
+          "value": "\u0627\u0644\u062c\u0648\u0644\u0629 \u0627\u0644\u0623\u062e\u064a\u0631\u0629"
+        },
+        "b_tii7Q['component']['content']['columns']['12']['value']": {
+          "value": "{{ Math.floor((Date.now() - b_tii7Q['context']['currentRow']['createdTime']) / 60000) < 60 ? Math.floor((Date.now() - b_tii7Q['context']['currentRow']['createdTime']) / 60000) + 'min ago' : Math.floor((Date.now() - b_tii7Q['context']['currentRow']['createdTime']) / 3600000) + 'hr ago' }}"
+        },
+        "b_tii7Q['component']['content']['columns']['13']['label']": {
+          "value": "\u0635\u0627\u062d\u0628"
+        },
+        "b_tii7Q['component']['content']['columns']['2']['label']": {
+          "value": "\u0627\u0644\u0646\u062a\u064a\u062c\u0629"
+        },
+        "b_tii7Q['component']['content']['columns']['3']['label']": {
+          "value": "\u0646\u0634\u064a\u0637"
+        },
+        "b_tii7Q['component']['content']['columns']['4']['label']": {
+          "value": "\u062a\u0648\u0642\u0641"
+        },
+        "b_tii7Q['component']['content']['columns']['5']['label']": {
+          "value": "\u0641\u0634\u0644"
+        },
+        "b_tii7Q['component']['content']['columns']['6']['label']": {
+          "value": "\u0627\u0631\u062a\u062f"
+        },
+        "b_tii7Q['component']['content']['columns']['7']['label']": {
+          "value": "\u0645\u0639\u0644\u0642"
+        },
+        "b_tii7Q['component']['content']['columns']['8']['addOns']['description']": {
+          "value": "BBB"
+        },
+        "b_tii7Q['component']['content']['columns']['8']['label']": {
+          "value": "\u0643\u0644\u064a"
+        },
+        "b_tii7Q['component']['content']['columns']['9']['label']": {
+          "value": "\u062a\u0645 \u0641\u062a\u062d\u0647"
+        },
+        "b_tii7Q['component']['content']['columns']['9']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_vhMgV['component']['content']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_wr4qa['component']['content']['value']": {
+          "value": "\u0641\u0634\u0644\u062a"
+        }
+      }
+    },
+    "standard": false,
+    "version": 82
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6ace65fc8abd0f27851206f1",
+  "key": "e_i18n_namespace:e_6ace65fc8abd0f27851206f1",
+  "schemaVersion": 1,
+  "version": 82
+}

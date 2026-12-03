@@ -1,0 +1,146 @@
+{
+  "entity": {
+    "createdTime": 1795171884452,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322390,
+      "deployedBy": 3,
+      "entityVersion": 12,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6aff0928b55068176a59ba9b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322395,
+    "modifiedTime": 1796129322395,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+              },
+              {
+                "filter": {
+                  "operator": "MAX_LENGTH",
+                  "value": "0"
+                },
+                "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+              }
+            ],
+            "operator": "OR"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16527
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.taskId",
+          "properties.status",
+          "properties.durationMin",
+          "properties.startEpochOfCall",
+          "properties.endEpochOfCall",
+          "properties.bookedByEmail",
+          "properties.bookedByName",
+          "properties.user_email"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_calendar",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [
+          {
+            "field": "cTm",
+            "order": "DESC"
+          }
+        ],
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+              },
+              "property": "properties_taskId"
+            },
+            {
+              "filter": {
+                "operator": "NOT_EQUAL",
+                "value": "Cancelled"
+              },
+              "property": "properties_status"
+            },
+            {
+              "filter": {
+                "operator": "NOT_EQUAL",
+                "value": "cancelled"
+              },
+              "property": "properties_status"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "taskMeetingLookupDs",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 12
+  },
+  "entityType": "e_data_source",
+  "id": "e_6aff0928b55068176a59ba9b",
+  "key": "e_data_source:e_6aff0928b55068176a59ba9b",
+  "schemaVersion": 1,
+  "version": 12
+}

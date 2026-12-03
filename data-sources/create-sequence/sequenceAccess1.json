@@ -1,0 +1,101 @@
+{
+  "entity": {
+    "createdTime": 1795376438521,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322204,
+      "deployedBy": 3,
+      "entityVersion": 10,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b01e8701f109f760867562d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322208,
+    "modifiedTime": 1796129322208,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_2PdIB",
+              "payload": {
+                "title": "Couldn't check your access to this sequence, so editing is locked",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "acting"
+                      },
+                      "property": "{{ (func_60xwS['value'] || {})['isActing'] ? 'acting' : 'me' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_mayVw"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3270
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.sequenceId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae61416659a54485d5e5a5f",
+        "executeOnSameVM": false,
+        "parameters": {
+          "sequenceId": "{{ pageInputs['seqId'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a564c0fe37aa80dd4ab9c54",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "sequenceAccess1",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 10
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b01e8701f109f760867562d",
+  "key": "e_data_source:e_6b01e8701f109f760867562d",
+  "schemaVersion": 1,
+  "version": 10
+}

@@ -1,0 +1,93 @@
+{
+  "entity": {
+    "createdTime": 1794313613596,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325463,
+      "deployedBy": 3,
+      "entityVersion": 62,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af2d6c38650c21ecc189e6e",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325468,
+    "modifiedTime": 1796129325468,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_u3Wb2",
+              "payload": {
+                "description": "You can still type your own tags.",
+                "title": "Couldn't load tag suggestions",
+                "type": "warning"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_J7aYm"
+          }
+        ],
+        "successEvents": []
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16515
+      },
+      "dpOn": [],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequences",
+        "page": {
+          "limit": 200,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EXISTS"
+              },
+              "property": "properties_tags"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchAllSequenceTags",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 62
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af2d6c38650c21ecc189e6e",
+  "key": "e_data_source:e_6af2d6c38650c21ecc189e6e",
+  "schemaVersion": 1,
+  "version": 62
+}

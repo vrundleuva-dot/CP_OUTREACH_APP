@@ -1,0 +1,197 @@
+{
+  "entity": {
+    "createdTime": 1793135513403,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327922,
+      "deployedBy": 3,
+      "entityVersion": 156,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfb9dab373722e3c982913",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327929,
+    "modifiedTime": 1796129327929,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_7YLPU",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ /duplicate|E11000|already exists|unique/i.test(String((e_6adfb9dab373722e3c982913['error'] && (e_6adfb9dab373722e3c982913['error']['message'] || e_6adfb9dab373722e3c982913['error'])) || '')) ? 'Already on the list' : ('Could not add: ' + String((e_6adfb9dab373722e3c982913['error'] && (e_6adfb9dab373722e3c982913['error']['message'] || e_6adfb9dab373722e3c982913['error'])) || 'please try again.')) }}"
+                },
+                "variableId": "var_P4ifS"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Birso"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_YVHHf",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (func_S2od6['value'] || {})['value'] + ' added to do-not-contact.' }}"
+                },
+                "variableId": "var_c4APA"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_IJObw"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_tVf3w",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": ""
+                },
+                "variableId": "var_P4ifS"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_7l8td"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_bibCK",
+              "payload": {
+                "blockId": "b_l1BeX",
+                "methodName": "resetTextInput",
+                "methodPayload": {
+                  "resetToDefault": false
+                }
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_YNSDt"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_HhM6V",
+              "payload": {
+                "blockId": "b_1bbC4",
+                "methodName": "resetTextInput",
+                "methodPayload": {
+                  "resetToDefault": false
+                }
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_PzreV"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_bOCsR",
+              "payload": {
+                "dataSourceId": "e_6adfb9dafe800f2db8105374",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Rla6O"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_urBLE",
+              "payload": {
+                "dataSourceId": "e_6ae0aebab373722e3c124df3",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_xUj9a"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_create_record",
+        "resourceVersion": 16470
+      },
+      "dP": [
+        {
+          "p": "inputs.record.entryValue"
+        },
+        {
+          "p": "inputs.record.entryType"
+        },
+        {
+          "p": "inputs.record.reason"
+        },
+        {
+          "p": "inputs.record.addedByEmail"
+        },
+        {
+          "p": "inputs.record.addedByName"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_S2od6",
+          "p": [
+            "func_S2od6['value']['value']",
+            "func_S2od6['value']['entryType']",
+            "func_S2od6['value']['reason']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['email']",
+            "userContext['name']"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "OBJ_sdr_do_not_contact",
+        "record": {
+          "addedByEmail": "{{ userContext['email'] || '' }}",
+          "addedByName": "{{ userContext['name'] || '' }}",
+          "entryType": "{{ func_S2od6['value']['entryType'] }}",
+          "entryValue": "{{ func_S2od6['value']['value'] }}",
+          "reason": "{{ func_S2od6['value']['reason'] }}"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "createDncEntry",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 156
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfb9dab373722e3c982913",
+  "key": "e_data_source:e_6adfb9dab373722e3c982913",
+  "schemaVersion": 1,
+  "version": 156
+}

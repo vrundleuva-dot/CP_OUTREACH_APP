@@ -1,0 +1,83 @@
+{
+  "entity": {
+    "createdTime": 1793135513592,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328264,
+      "deployedBy": 3,
+      "entityVersion": 158,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adf588d08f9657954442ad3",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328271,
+    "modifiedTime": 1796129328271,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": []
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3179
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.sequenceId"
+        },
+        {
+          "p": "options.cacheConfig.cacheKey"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6adf57bcf3cd5f19ed7c11d0",
+        "parameters": {
+          "sequenceId": "{{ pageInputs['seqId'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "sequenceRuleSummary",
+      "options": {
+        "cacheConfig": {
+          "cacheKey": "{{ pageInputs['seqId'] }}",
+          "enabled": true,
+          "timeToLive": "25",
+          "usagePolicy": "ALWAYS"
+        }
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 158
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adf588d08f9657954442ad3",
+  "key": "e_data_source:e_6adf588d08f9657954442ad3",
+  "schemaVersion": 1,
+  "version": 158
+}

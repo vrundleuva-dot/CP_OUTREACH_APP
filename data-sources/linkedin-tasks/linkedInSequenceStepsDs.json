@@ -1,0 +1,81 @@
+{
+  "entity": {
+    "createdTime": 1795799594845,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321304,
+      "deployedBy": 3,
+      "entityVersion": 10,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b08a279dfeb7c2b38010712",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321308,
+    "modifiedTime": 1796129321308,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16561
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_mXgst",
+          "p": [
+            "func_mXgst['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequence_wise_tasks",
+        "page": {
+          "limit": 300,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ func_mXgst['value'] }}"
+              },
+              "property": "properties_seqId"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b088473f778261c3917742f",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "linkedInSequenceStepsDs",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 10
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b08a279dfeb7c2b38010712",
+  "key": "e_data_source:e_6b08a279dfeb7c2b38010712",
+  "schemaVersion": 1,
+  "version": 10
+}

@@ -1,0 +1,506 @@
+{
+  "entity": {
+    "createdTime": 1792148215719,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332623,
+      "deployedBy": 3,
+      "entityVersion": 200,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a579f91e37aa80dd4b1e19f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332631,
+    "modifiedTime": 1796129332631,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 826
+      },
+      "dpOn": [],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "OBJ_cm_opportunity",
+        "page": {
+          "limit": 20000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "fetchRecordsSdrOpportunity",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const counts = {};\n\ndata.objects.forEach(obj => {\n  const accountName = obj?.properties?.account_name;\n  if (accountName) {\n    counts[accountName] = (counts[accountName] || 0) + 1;\n  }\n});\n\nreturn counts;",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "properties": {
+          "AMN Healthcare (SAMPLE)": {
+            "type": "integer"
+          },
+          "AMN Healthcare [SAMPLE]": {
+            "type": "integer"
+          },
+          "AUITO ELECTRIC LLC": {
+            "type": "integer"
+          },
+          "Aldi Inc_": {
+            "type": "integer"
+          },
+          "Aliversa Investments Corporation": {
+            "type": "integer"
+          },
+          "Alta Warehousing & Logistics": {
+            "type": "integer"
+          },
+          "Amazon [SAMPLE]": {
+            "type": "integer"
+          },
+          "Amazon_com": {
+            "type": "integer"
+          },
+          "Amigos": {
+            "type": "integer"
+          },
+          "Ann Arbor Charter Township": {
+            "type": "integer"
+          },
+          "Apple": {
+            "type": "integer"
+          },
+          "Applegreen South Carolina, Llc": {
+            "type": "integer"
+          },
+          "Bayer HealthCare LLC": {
+            "type": "integer"
+          },
+          "Bedrock Management Services LLC": {
+            "type": "integer"
+          },
+          "Blarney Castle Oil Co_": {
+            "type": "integer"
+          },
+          "Bones Toyota Inc": {
+            "type": "integer"
+          },
+          "CALIFORNIA, DEPARTMENT OF TRANSPORTATION": {
+            "type": "integer"
+          },
+          "California Department of General Services": {
+            "type": "integer"
+          },
+          "Carbon Day Automotive": {
+            "type": "integer"
+          },
+          "Charge Harbor LLC": {
+            "type": "integer"
+          },
+          "Charge point": {
+            "type": "integer"
+          },
+          "ChargePoint Headquarters": {
+            "type": "integer"
+          },
+          "Chargepoint Canada, Inc_": {
+            "type": "integer"
+          },
+          "City Of Racine": {
+            "type": "integer"
+          },
+          "City of Aspen": {
+            "type": "integer"
+          },
+          "City of Aurora": {
+            "type": "integer"
+          },
+          "City of Bunnell": {
+            "type": "integer"
+          },
+          "City of Burlington ON": {
+            "type": "integer"
+          },
+          "City of Carlsbad": {
+            "type": "integer"
+          },
+          "City of Flagler Beach": {
+            "type": "integer"
+          },
+          "City of Golden": {
+            "type": "integer"
+          },
+          "City of Grand Rapids": {
+            "type": "integer"
+          },
+          "City of Kalamazoo": {
+            "type": "integer"
+          },
+          "City of Lemoore": {
+            "type": "integer"
+          },
+          "City of Longmont": {
+            "type": "integer"
+          },
+          "City of Palm Coast": {
+            "type": "integer"
+          },
+          "City of Petaluma": {
+            "type": "integer"
+          },
+          "City of Phoenix": {
+            "type": "integer"
+          },
+          "City of Portland": {
+            "type": "integer"
+          },
+          "City of Saratoga": {
+            "type": "integer"
+          },
+          "City of Seattle": {
+            "type": "integer"
+          },
+          "Columbus Consolidated Government": {
+            "type": "integer"
+          },
+          "Commonwealth Charter Academy Charter School": {
+            "type": "integer"
+          },
+          "Corrquest Automation, Inc_": {
+            "type": "integer"
+          },
+          "Coyne Oil Corporation": {
+            "type": "integer"
+          },
+          "Create World Real Estate Inc_": {
+            "type": "integer"
+          },
+          "DCYF": {
+            "type": "integer"
+          },
+          "DHL Express [SAMPLE]": {
+            "type": "integer"
+          },
+          "DO NOT USE - City of Burlington ON": {
+            "type": "integer"
+          },
+          "Decima LLC": {
+            "type": "integer"
+          },
+          "Detroit Wayne County Port Authority": {
+            "type": "integer"
+          },
+          "Disney Worldwide Services, Inc_": {
+            "type": "integer"
+          },
+          "Dorrance Ford": {
+            "type": "integer"
+          },
+          "Dusty Transportion LLC": {
+            "type": "integer"
+          },
+          "EG Retail (America), LLC": {
+            "type": "integer"
+          },
+          "Eaton Corporation": {
+            "type": "integer"
+          },
+          "El Dorado County Transit Authority": {
+            "type": "integer"
+          },
+          "F5 Networks, Inc_": {
+            "type": "integer"
+          },
+          "FIRST HOLDING MANAGEMENT COMPANY LLC": {
+            "type": "integer"
+          },
+          "FRIENDSHIP PROPERTIES OF WV LLC": {
+            "type": "integer"
+          },
+          "FRITO-LAY NORTH AMERICA, INC_": {
+            "type": "integer"
+          },
+          "FedEx [SAMPLE]": {
+            "type": "integer"
+          },
+          "Ferguson Enterprises, LLC": {
+            "type": "integer"
+          },
+          "Fino Payments Bank [SAMPLE]": {
+            "type": "integer"
+          },
+          "Florida Department of Transportation": {
+            "type": "integer"
+          },
+          "Foothill-De Anza Community College District": {
+            "type": "integer"
+          },
+          "Fronius USA LLC": {
+            "type": "integer"
+          },
+          "GPM INVESTMENTS, LLC": {
+            "type": "integer"
+          },
+          "GPM Investments": {
+            "type": "integer"
+          },
+          "GPM Investments LLC": {
+            "type": "integer"
+          },
+          "GPM Investments, LLC": {
+            "type": "integer"
+          },
+          "Great Lakes Energy": {
+            "type": "integer"
+          },
+          "HENNEPIN COUNTY": {
+            "type": "integer"
+          },
+          "Illinois Masonic Medical Center": {
+            "type": "integer"
+          },
+          "Ionna LLC": {
+            "type": "integer"
+          },
+          "Irvine Company": {
+            "type": "integer"
+          },
+          "JEFFERSON MOTOR COMPANY, INC_": {
+            "type": "integer"
+          },
+          "Kent Free Library": {
+            "type": "integer"
+          },
+          "Landscape Forms, Inc_": {
+            "type": "integer"
+          },
+          "Lithia Motors, Inc_ [SAMPLE]": {
+            "type": "integer"
+          },
+          "MAG-T, LP": {
+            "type": "integer"
+          },
+          "MCCORMICK LAND II, LLC": {
+            "type": "integer"
+          },
+          "MDT GmbH": {
+            "type": "integer"
+          },
+          "Merced county Mosquito Abatement District": {
+            "type": "integer"
+          },
+          "Merle Boes, Inc_": {
+            "type": "integer"
+          },
+          "Miami-Dade County": {
+            "type": "integer"
+          },
+          "Morgan Corp": {
+            "type": "integer"
+          },
+          "Munters Corporation": {
+            "type": "integer"
+          },
+          "National Car Charging, LLC": {
+            "type": "integer"
+          },
+          "Netzwerk Management AKU GmbH": {
+            "type": "integer"
+          },
+          "Nordic/Pcl Joint Venture": {
+            "type": "integer"
+          },
+          "Northtown Auto LP": {
+            "type": "integer"
+          },
+          "ONVO": {
+            "type": "integer"
+          },
+          "Our Next Energy Inc_": {
+            "type": "integer"
+          },
+          "PROTEK PROPERTY SOLUTIONS, INC": {
+            "type": "integer"
+          },
+          "Pepe Motors Corp_": {
+            "type": "integer"
+          },
+          "Pinstripes Holdings, Inc_": {
+            "type": "integer"
+          },
+          "Point72 Asset Management, L_P_": {
+            "type": "integer"
+          },
+          "Procol Ltd": {
+            "type": "integer"
+          },
+          "QTS 1, LLC": {
+            "type": "integer"
+          },
+          "Quality Technology Services, L_L_C_": {
+            "type": "integer"
+          },
+          "R_ J_ Kelly Co_, Inc_": {
+            "type": "integer"
+          },
+          "R_ K_ Allen Oil Co_, Inc": {
+            "type": "integer"
+          },
+          "R_ K_ CHOPRA, M_D_": {
+            "type": "integer"
+          },
+          "Rexel USA, Inc_": {
+            "type": "integer"
+          },
+          "Roller Warehouse, Inc_": {
+            "type": "integer"
+          },
+          "SANTA ANA WATERSHED PROJECT AUTHORITY": {
+            "type": "integer"
+          },
+          "SEVEN STATES POWER CORP": {
+            "type": "integer"
+          },
+          "SUBARU OF KENNESAW LLC": {
+            "type": "integer"
+          },
+          "Sample data - Lakeshore Workplaces": {
+            "type": "integer"
+          },
+          "San Bernardino AIRPORT AUTHORITY INC": {
+            "type": "integer"
+          },
+          "Saunders Real Estate, L_L_C_": {
+            "type": "integer"
+          },
+          "Schnuck Markets, Inc_": {
+            "type": "integer"
+          },
+          "Sheetz, Inc_": {
+            "type": "integer"
+          },
+          "Stanford University": {
+            "type": "integer"
+          },
+          "TEMSYS (Ayvens France)": {
+            "type": "integer"
+          },
+          "The City of Webster Groves": {
+            "type": "integer"
+          },
+          "The Sobrato Organization": {
+            "type": "integer"
+          },
+          "Toms Thumb Fresh Market, L_L_C_": {
+            "type": "integer"
+          },
+          "Town of Glastonbury": {
+            "type": "integer"
+          },
+          "Town of Needham": {
+            "type": "integer"
+          },
+          "Transit L L C": {
+            "type": "integer"
+          },
+          "Trentino Trasporti S_p_A_": {
+            "type": "integer"
+          },
+          "UNITED ELECTRIC": {
+            "type": "integer"
+          },
+          "UPS [SAMPLE]": {
+            "type": "integer"
+          },
+          "Unifor": {
+            "type": "integer"
+          },
+          "United States Department of The Navy": {
+            "type": "integer"
+          },
+          "VERITY HEALTH SYSTEM OF CALIFORNIA, INC_": {
+            "type": "integer"
+          },
+          "Vantage Data Centers 4, LLC": {
+            "type": "integer"
+          },
+          "Walmart(SAMPLE)": {
+            "type": "integer"
+          },
+          "Washtenaw Community College": {
+            "type": "integer"
+          },
+          "Wasl [SAMPLE]": {
+            "type": "integer"
+          },
+          "Weber Coastal Bells Limited Partnership": {
+            "type": "integer"
+          },
+          "Western Michigan University": {
+            "type": "integer"
+          },
+          "Westside Solutions Inc_": {
+            "type": "integer"
+          },
+          "Williams College": {
+            "type": "integer"
+          },
+          "Windemuller Electric": {
+            "type": "integer"
+          },
+          "Windemuller Electric, Inc_": {
+            "type": "integer"
+          },
+          "Zurich Holding Company of America, Inc_": {
+            "type": "integer"
+          },
+          "vbb test 2": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 200
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a579f91e37aa80dd4b1e19f",
+  "key": "e_data_source:e_6a579f91e37aa80dd4b1e19f",
+  "schemaVersion": 1,
+  "version": 200
+}

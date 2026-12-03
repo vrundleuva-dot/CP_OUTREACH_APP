@@ -1,0 +1,2749 @@
+{
+  "entity": {
+    "createdTime": 1792148214649,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129318781,
+      "deployedBy": 3,
+      "entityVersion": 122,
+      "version": 122
+    },
+    "entityType": "e_component",
+    "id": "e_6a4cca1b2dae9d196020c5bf",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796148380379,
+    "modifiedTime": 1796148380379,
+    "ownerUserId": 3,
+    "properties": {
+      "blocks": {
+        "b_1UiS0": {
+          "additional": {
+            "customCSS": "[data-block-id='b_1UiS0'] {\n  justify-content: flex-start !important;\n}\n\n[data-block-id='b_1UiS0']:disabled {\n  opacity: 0.5 !important;\n  cursor: not-allowed !important;\n  pointer-events: auto !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "content.addOns.tooltip.appearance.visibility.conditions"
+            },
+            {
+              "p": "appearance.disabled"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "danger",
+              "disabled": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((func_cQbgI['value'] || {})['isView']) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "size": "sm",
+              "startDecorator": "Trash01",
+              "styles": {
+                "width": "w-full"
+              },
+              "variant": "ghost"
+            },
+            "componentType": "Button",
+            "content": {
+              "addOns": {
+                "tooltip": {
+                  "appearance": {
+                    "visibility": {
+                      "conditions": {
+                        "payload": {
+                          "filters": [
+                            {
+                              "filter": {
+                                "operator": "EQUAL",
+                                "value": "yes"
+                              },
+                              "property": "{{ ((func_cQbgI['value'] || {})['isView']) ? 'yes' : 'no' }}"
+                            }
+                          ],
+                          "operator": "AND"
+                        },
+                        "type": "filter"
+                      },
+                      "value": "conditions"
+                    }
+                  },
+                  "content": "View only access from {{ ((func_cQbgI['value'] || {})['userName']) || 'the owner' }}",
+                  "placementBehavior": "auto",
+                  "type": "text"
+                }
+              },
+              "type": "default",
+              "value": "Delete"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.addOns.tooltip.content"
+            },
+            {
+              "p": "content.addOns.tooltip.appearance.visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "appearance.disabled.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "snippetDeleteButton",
+          "dpOn": [
+            {
+              "id": "func_cQbgI",
+              "p": [
+                "func_cQbgI['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "emitPageEvent",
+                "id": "act_XeMWU",
+                "onSuccessActions": [
+                  {
+                    "actionType": "controlBlockMethod",
+                    "id": "act_I4Zih",
+                    "payload": {
+                      "blockId": "b_5uEpo",
+                      "methodName": "hideContextualDialog"
+                    }
+                  }
+                ],
+                "payload": {
+                  "eventPayload": {
+                    "isPersonalVersion": "{{ !!(var_28xKs['value'] || {})['isPersonalVersion'] }}",
+                    "originalSnippetId": "{{ (var_28xKs['value'] || {})['originalSnippetId'] || '' }}",
+                    "snippetId": "{{ (var_28xKs['value'] || {})['id'] }}"
+                  },
+                  "eventType": "snippetDelete"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_gPFOG"
+            }
+          ],
+          "id": "b_1UiS0",
+          "parentId": "b_PRfqN",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_3TCxL": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-md"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_AwjLH",
+                "b_DaH2W",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "snippetFooterRow",
+          "dpOn": [],
+          "id": "b_3TCxL",
+          "parentId": "b_iOrZA",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_5uEpo": {
+          "component": {
+            "appearance": {
+              "alignment": "end",
+              "offset": 4,
+              "side": "bottom",
+              "styles": {
+                "height": "h-auto",
+                "minHeight": {
+                  "custom": "0px"
+                },
+                "minWidth": {
+                  "custom": "180px"
+                },
+                "padding": {
+                  "all": "p-xs"
+                },
+                "width": "w-auto"
+              }
+            },
+            "componentType": "ContextualDialog",
+            "content": {
+              "pageId": "",
+              "variant": "card"
+            },
+            "slots": {
+              "body": {
+                "blockId": "b_PRfqN",
+                "wrappedInLayout": true
+              }
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "snippetActionsMenu",
+          "dpOn": [],
+          "id": "b_5uEpo",
+          "parentId": "root_id",
+          "v": 1
+        },
+        "b_9slcH": {
+          "additional": {
+            "customCSS": "[data-block-id='b_9slcH'] {\n  justify-content: flex-start !important;\n}\n\n[data-block-id='b_9slcH']:disabled {\n  opacity: 0.5 !important;\n  cursor: not-allowed !important;\n  pointer-events: auto !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "content.addOns.tooltip.appearance.visibility.conditions"
+            },
+            {
+              "p": "appearance.disabled"
+            },
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "disabled": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((func_cQbgI['value'] || {})['isView']) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "size": "sm",
+              "startDecorator": "RefreshCcw01",
+              "styles": {
+                "width": "w-full"
+              },
+              "variant": "ghost"
+            },
+            "componentType": "Button",
+            "content": {
+              "addOns": {
+                "tooltip": {
+                  "appearance": {
+                    "visibility": {
+                      "conditions": {
+                        "payload": {
+                          "filters": [
+                            {
+                              "filter": {
+                                "operator": "EQUAL",
+                                "value": "yes"
+                              },
+                              "property": "{{ ((func_cQbgI['value'] || {})['isView']) ? 'yes' : 'no' }}"
+                            }
+                          ],
+                          "operator": "AND"
+                        },
+                        "type": "filter"
+                      },
+                      "value": "conditions"
+                    }
+                  },
+                  "content": "View only access from {{ ((func_cQbgI['value'] || {})['userName']) || 'the owner' }}",
+                  "placementBehavior": "auto",
+                  "type": "text"
+                }
+              },
+              "type": "default",
+              "value": "Reset to shared"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.addOns.tooltip.content"
+            },
+            {
+              "p": "content.addOns.tooltip.appearance.visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "appearance.disabled.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "snippetResetButton",
+          "dpOn": [
+            {
+              "id": "func_cQbgI",
+              "p": [
+                "func_cQbgI['value']"
+              ]
+            },
+            {
+              "id": "var_28xKs",
+              "p": [
+                "var_28xKs['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "emitPageEvent",
+                "id": "act_9a1e6",
+                "onSuccessActions": [
+                  {
+                    "actionType": "controlBlockMethod",
+                    "id": "act_KIOSV",
+                    "payload": {
+                      "blockId": "b_5uEpo",
+                      "methodName": "hideContextualDialog"
+                    }
+                  }
+                ],
+                "payload": {
+                  "eventPayload": {
+                    "isPersonalVersion": "{{ !!(var_28xKs['value'] || {})['isPersonalVersion'] }}",
+                    "originalSnippetId": "{{ (var_28xKs['value'] || {})['originalSnippetId'] || '' }}",
+                    "snippetId": "{{ (var_28xKs['value'] || {})['id'] }}"
+                  },
+                  "eventType": "snippetReset"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_lypSw"
+            }
+          ],
+          "id": "b_9slcH",
+          "parentId": "b_PRfqN",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "yes"
+                    },
+                    "property": "{{ ((var_28xKs['value'] || {})['isPersonalVersion']) ? 'yes' : 'no' }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_Ao5Hq": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#6E6963FF"
+              },
+              "styles": {
+                "padding": {
+                  "all": "p-lg"
+                },
+                "width": "w-full"
+              },
+              "variant": "text-xsm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "No snippets in this category yet."
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[2].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[3].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6a4cca1b2dae9d196020c5ed"
+          ],
+          "displayName": "snippetListEmpty",
+          "dpOn": [
+            {
+              "id": "e_6a4cca1b2dae9d196020c5ed",
+              "p": [
+                "e_6a4cca1b2dae9d196020c5ed['error']",
+                "e_6a4cca1b2dae9d196020c5ed['data']"
+              ]
+            },
+            {
+              "id": "func_L2fv0",
+              "p": [
+                "func_L2fv0['isEvaluated']",
+                "func_L2fv0['value']"
+              ]
+            }
+          ],
+          "id": "b_Ao5Hq",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "MISSING"
+                    },
+                    "property": "{{ e_6a4cca1b2dae9d196020c5ed['error'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "EXISTS"
+                    },
+                    "property": "{{ e_6a4cca1b2dae9d196020c5ed['data'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "yes"
+                    },
+                    "property": "{{ func_L2fv0['isEvaluated'] ? 'yes' : 'no' }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "0"
+                    },
+                    "property": "{{ (func_L2fv0['value'] || []).length }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_AwjLH": {
+          "additional": {
+            "customCSS": "[data-block-id='b_AwjLH'] {\n  min-width: 0;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "layout": "flex-shrink"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_UtAKR",
+                "b_jpjkW",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "snippetOwnerRow",
+          "dpOn": [],
+          "id": "b_AwjLH",
+          "parentId": "b_3TCxL",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_D38nz": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#3F3B37FF"
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_aRZnX['context']['item']['usedText'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "snippetUsedCount",
+          "dpOn": [
+            {
+              "id": "b_aRZnX",
+              "p": [
+                "b_aRZnX['context']['item']['usedText']"
+              ]
+            }
+          ],
+          "id": "b_D38nz",
+          "parentId": "b_Sn4Tg",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_D5sSk": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#6E6963FF"
+              },
+              "variant": "text-xxs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Reply"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "snippetReplyLabel",
+          "dpOn": [],
+          "id": "b_D5sSk",
+          "parentId": "b_qpsB7",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_DaH2W": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-end",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-xs"
+                },
+                "layout": "flex-shrink-0"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_ZQkvm",
+                "b_xejnk",
+                "b_qwfPQ",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "snippetTagsRow",
+          "dpOn": [],
+          "id": "b_DaH2W",
+          "parentId": "b_3TCxL",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_IdIZN": {
+          "additional": {
+            "customCSS": "[data-block-id='b_IdIZN'] {\n  position: absolute;\n  bottom: 12px;\n  right: 12px;\n  width: 22px;\n  height: 22px;\n  border-radius: 6px;\n  background: #FAEEEA;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  opacity: 0;\n  pointer-events: none;\n  transition: opacity .12s ease;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "featured": {
+                "color": "white"
+              },
+              "size": "sm",
+              "transparent": {
+                "color": {
+                  "custom": "#9A4A2CFF"
+                }
+              },
+              "variant": "transparent"
+            },
+            "componentType": "Icon",
+            "content": {
+              "icon": "Plus"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "icon1",
+          "dpOn": [],
+          "id": "b_IdIZN",
+          "parentId": "b_iOrZA",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_Ms1aU": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_Sn4Tg",
+                "b_pyuOO",
+                "b_qpsB7",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "snippetNumbersRow",
+          "dpOn": [
+            {
+              "id": "b_aRZnX",
+              "p": [
+                "b_aRZnX['context']['item']['usageState']"
+              ]
+            }
+          ],
+          "id": "b_Ms1aU",
+          "parentId": "b_iOrZA",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "used"
+                    },
+                    "property": "{{ b_aRZnX['context']['item']['usageState'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_NVPm1": {
+          "additional": {
+            "customCSS": "[data-block-id='b_NVPm1'] {\n  position: relative;\n  background-color: #FFFFFF !important;\n}\n\n[data-block-id='b_NVPm1']:hover {\n  background-color: #FFFFFF !important;\n}\n\n[data-block-id='b_NVPm1']:hover [data-block-id='t_insertIcon'] {\n  opacity: 1;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "showDivider": true,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#FFFFFFFF"
+                },
+                "borderColor": "border-tertiary",
+                "borderRadius": {
+                  "all": "rounded-3xl"
+                },
+                "borderWidth": {
+                  "all": "border"
+                },
+                "boxShadow": "shadow-none",
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Card",
+            "content": {
+              "collapsible": {
+                "enabled": false,
+                "isInitiallyExpanded": true
+              }
+            },
+            "slots": {
+              "body": {
+                "blockId": "b_iOrZA",
+                "wrappedInLayout": true
+              }
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "card1",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "emitPageEvent",
+                "executionType": "delay",
+                "id": "act_SPJU8",
+                "payload": {
+                  "eventPayload": {
+                    "res": "{{ b_aRZnX['context']['item']['properties']['body'] }}",
+                    "snippetId": "{{ b_aRZnX['context']['item']['id'] }}"
+                  },
+                  "eventType": "p_evt_PYOSl"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_xU9XZ"
+            }
+          ],
+          "id": "b_NVPm1",
+          "parentId": "b_aRZnX",
+          "v": 0
+        },
+        "b_O5U8f": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#3F3B37FF"
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "addOns": {
+                "tooltip": {
+                  "appearance": {
+                    "visibility": {
+                      "value": true
+                    }
+                  },
+                  "content": "{{ b_aRZnX['context']['item']['openTip'] }}",
+                  "placementBehavior": "auto",
+                  "type": "text"
+                }
+              },
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_aRZnX['context']['item']['openText'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            },
+            {
+              "p": "content.addOns.tooltip.content"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "snippetOpenRate",
+          "dpOn": [
+            {
+              "id": "b_aRZnX",
+              "p": [
+                "b_aRZnX['context']['item']['openText']",
+                "b_aRZnX['context']['item']['openTip']"
+              ]
+            }
+          ],
+          "id": "b_O5U8f",
+          "parentId": "b_pyuOO",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_P1I3x": {
+          "component": {
+            "appearance": {
+              "size": "sm",
+              "styles": {
+                "width": "w-fit"
+              },
+              "type": "DEFAULT"
+            },
+            "componentType": "Loader",
+            "content": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "snippetListLoaderSpinner",
+          "dpOn": [],
+          "id": "b_P1I3x",
+          "parentId": "b_TzqEe",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_PRfqN": {
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-xxs"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_j3r4q",
+                "b_lR9bD",
+                "b_9slcH",
+                "b_bwFc9",
+                "b_1UiS0",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body11",
+          "dpOn": [],
+          "id": "b_PRfqN",
+          "parentId": "b_5uEpo",
+          "v": 0
+        },
+        "b_Sn4Tg": {
+          "additional": {
+            "customCSS": "[data-block-id='b_Sn4Tg'] {\n  flex: 1 1 0% !important;\n  min-width: 0;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-tertiary",
+                "borderRadius": {
+                  "all": "rounded-sm"
+                },
+                "gap": {
+                  "all": "gap-xxs"
+                },
+                "layout": "flex-grow",
+                "padding": {
+                  "custom": {
+                    "b": "pb-sm",
+                    "l": "ps-md",
+                    "r": "pe-md",
+                    "t": "pt-sm"
+                  }
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_D38nz",
+                "b_eKIGe",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "snippetUsedGroup",
+          "dpOn": [],
+          "id": "b_Sn4Tg",
+          "parentId": "b_Ms1aU",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_TzqEe": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "column",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-md"
+                },
+                "minHeight": {
+                  "custom": "64px"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_P1I3x",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6a4cca1b2dae9d196020c5ed"
+          ],
+          "displayName": "snippetListLoader",
+          "dpOn": [
+            {
+              "id": "e_6a4cca1b2dae9d196020c5ed",
+              "p": [
+                "e_6a4cca1b2dae9d196020c5ed['error']",
+                "e_6a4cca1b2dae9d196020c5ed['data']"
+              ]
+            }
+          ],
+          "id": "b_TzqEe",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "MISSING"
+                    },
+                    "property": "{{ e_6a4cca1b2dae9d196020c5ed['error'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "MISSING"
+                    },
+                    "property": "{{ e_6a4cca1b2dae9d196020c5ed['data'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_UtAKR": {
+          "component": {
+            "appearance": {
+              "avatar": {
+                "size": "xxs"
+              },
+              "styles": {}
+            },
+            "componentType": "Avatar",
+            "content": {
+              "addOns": {},
+              "fallbackText": "{{ b_aRZnX['context']['item']['properties']['ownerName'] || '' }}",
+              "initialsType": "double",
+              "type": "initials"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.fallbackText"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "snippetOwnerAvatar",
+          "dpOn": [
+            {
+              "id": "b_aRZnX",
+              "p": [
+                "b_aRZnX['context']['item']['properties']['ownerName']"
+              ]
+            }
+          ],
+          "id": "b_UtAKR",
+          "parentId": "b_AwjLH",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_ZQkvm": {
+          "cP": [
+            {
+              "p": "appearance.color.conditionalValueFilters[0].conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": {
+                "conditionalValueFilters": [
+                  {
+                    "conditions": {
+                      "payload": {
+                        "filters": [
+                          {
+                            "filter": {
+                              "operator": "EQUAL",
+                              "value": "Public"
+                            },
+                            "property": "{{ b_aRZnX['context']['item']['sharingLabel'] }}"
+                          }
+                        ],
+                        "operator": "AND"
+                      },
+                      "type": "filter"
+                    },
+                    "propertyValue": "brand"
+                  }
+                ],
+                "defaultValue": "gray"
+              },
+              "shape": "square",
+              "size": "xs",
+              "variant": "soft"
+            },
+            "componentType": "Tag",
+            "content": {
+              "label": "{{ b_aRZnX['context']['item']['sharingLabel'] }}",
+              "tooltip": "{{ b_aRZnX['context']['item']['sharingLabel'] === 'Public' ? 'Shared with the team library' : 'Only you can see this snippet' }}"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.label"
+            },
+            {
+              "p": "content.tooltip"
+            },
+            {
+              "p": "appearance.color.conditionalValueFilters[0].conditions.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "snippetSharingTag",
+          "dpOn": [
+            {
+              "id": "b_aRZnX",
+              "p": [
+                "b_aRZnX['context']['item']['sharingLabel']"
+              ]
+            }
+          ],
+          "id": "b_ZQkvm",
+          "parentId": "b_DaH2W",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_aRZnX": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "direction": "vertical",
+              "layout": "list",
+              "separator": {
+                "appearance": {
+                  "styles": {
+                    "backgroundColor": "bg-quaternary",
+                    "width": {
+                      "custom": "1px"
+                    }
+                  }
+                },
+                "enabled": false
+              },
+              "styles": {
+                "gap": {
+                  "all": "gap-lg"
+                },
+                "overflow": {
+                  "all": "overflow-auto"
+                }
+              }
+            },
+            "componentType": "Repeatable",
+            "content": {
+              "autoSelect": "none",
+              "blockId": "b_NVPm1",
+              "data": "{{ func_L2fv0['value'] }}",
+              "primaryKey": {
+                "key": "id",
+                "path": "id"
+              },
+              "scrollable": false
+            }
+          },
+          "dP": [
+            {
+              "p": "content.data"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6a4cca1b2dae9d196020c5ed"
+          ],
+          "displayName": "repeatable1",
+          "dpOn": [
+            {
+              "id": "func_L2fv0",
+              "p": [
+                "func_L2fv0['value']"
+              ]
+            },
+            {
+              "id": "e_6a4cca1b2dae9d196020c5ed",
+              "p": [
+                "e_6a4cca1b2dae9d196020c5ed['error']",
+                "e_6a4cca1b2dae9d196020c5ed['data']"
+              ]
+            }
+          ],
+          "id": "b_aRZnX",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "MISSING"
+                    },
+                    "property": "{{ e_6a4cca1b2dae9d196020c5ed['error'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "EXISTS"
+                    },
+                    "property": "{{ e_6a4cca1b2dae9d196020c5ed['data'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_bSB8b": {
+          "additional": {
+            "customCSS": "[data-block-id='b_bSB8b'] {\n  display: block;\n  border-top: 1px solid var(--border-secondary);\n  padding-top: 6px;\n  margin-top: 4px;\n}",
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#6E6963FF"
+              },
+              "fontStyle": "italic",
+              "styles": {
+                "width": "w-full"
+              },
+              "variant": "text-xxs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Not used in an email yet"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "snippetNotUsedLine",
+          "dpOn": [
+            {
+              "id": "b_aRZnX",
+              "p": [
+                "b_aRZnX['context']['item']['usageState']"
+              ]
+            }
+          ],
+          "id": "b_bSB8b",
+          "parentId": "b_iOrZA",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "NOT_EQUAL",
+                      "value": "used"
+                    },
+                    "property": "{{ b_aRZnX['context']['item']['usageState'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_bwFc9": {
+          "additional": {
+            "customCSS": "[data-block-id='b_bwFc9'] {\n  justify-content: flex-start !important;\n}\n\n[data-block-id='b_bwFc9']:disabled {\n  opacity: 0.5 !important;\n  cursor: not-allowed !important;\n  pointer-events: auto !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "content.addOns.tooltip.appearance.visibility.conditions"
+            },
+            {
+              "p": "appearance.disabled"
+            },
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "disabled": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((func_cQbgI['value'] || {})['isView']) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "size": "sm",
+              "startDecorator": "Globe01",
+              "styles": {
+                "width": "w-full"
+              },
+              "variant": "ghost"
+            },
+            "componentType": "Button",
+            "content": {
+              "addOns": {
+                "tooltip": {
+                  "appearance": {
+                    "visibility": {
+                      "conditions": {
+                        "payload": {
+                          "filters": [
+                            {
+                              "filter": {
+                                "operator": "EQUAL",
+                                "value": "yes"
+                              },
+                              "property": "{{ ((func_cQbgI['value'] || {})['isView']) ? 'yes' : 'no' }}"
+                            }
+                          ],
+                          "operator": "AND"
+                        },
+                        "type": "filter"
+                      },
+                      "value": "conditions"
+                    }
+                  },
+                  "content": "View only access from {{ ((func_cQbgI['value'] || {})['userName']) || 'the owner' }}",
+                  "placementBehavior": "auto",
+                  "type": "text"
+                }
+              },
+              "type": "default",
+              "value": "Make public"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.addOns.tooltip.content"
+            },
+            {
+              "p": "content.addOns.tooltip.appearance.visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "appearance.disabled.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "snippetMakePublicButton",
+          "dpOn": [
+            {
+              "id": "func_cQbgI",
+              "p": [
+                "func_cQbgI['value']"
+              ]
+            },
+            {
+              "id": "var_28xKs",
+              "p": [
+                "var_28xKs['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "emitPageEvent",
+                "id": "act_rOddv",
+                "onSuccessActions": [
+                  {
+                    "actionType": "controlBlockMethod",
+                    "id": "act_XClUz",
+                    "payload": {
+                      "blockId": "b_5uEpo",
+                      "methodName": "hideContextualDialog"
+                    }
+                  }
+                ],
+                "payload": {
+                  "eventPayload": {
+                    "isPersonalVersion": "{{ !!(var_28xKs['value'] || {})['isPersonalVersion'] }}",
+                    "originalSnippetId": "{{ (var_28xKs['value'] || {})['originalSnippetId'] || '' }}",
+                    "snippetId": "{{ (var_28xKs['value'] || {})['id'] }}"
+                  },
+                  "eventType": "snippetMakePublic"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_jTih1"
+            }
+          ],
+          "id": "b_bwFc9",
+          "parentId": "b_PRfqN",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "yes"
+                    },
+                    "property": "{{ ((var_28xKs['value'] || {})['isOwnPrivate']) ? 'yes' : 'no' }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_cZcKp": {
+          "component": {
+            "appearance": {
+              "dividerStyle": "solid",
+              "height": "h-[1px]",
+              "orientation": "horizontal",
+              "styles": {
+                "borderColor": "border-tertiary",
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "width": "w-[1px]"
+            },
+            "componentType": "Divider",
+            "content": {},
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "snippetFooterDivider",
+          "dpOn": [],
+          "id": "b_cZcKp",
+          "parentId": "b_iOrZA",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_eKIGe": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#6E6963FF"
+              },
+              "variant": "text-xxs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Used"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "snippetUsedLabel",
+          "dpOn": [],
+          "id": "b_eKIGe",
+          "parentId": "b_Sn4Tg",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_el0FH": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-md"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_ykVwN",
+                "b_g94JG",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stack2",
+          "dpOn": [],
+          "id": "b_el0FH",
+          "parentId": "b_iOrZA",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_g94JG": {
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "sm",
+              "styles": {
+                "layout": "flex-shrink-0"
+              },
+              "variant": "ghost"
+            },
+            "componentType": "IconButton",
+            "content": {
+              "addOns": {
+                "tooltip": {
+                  "appearance": {
+                    "visibility": {
+                      "value": true
+                    }
+                  },
+                  "content": "Snippet actions",
+                  "placementBehavior": "auto",
+                  "type": "text"
+                }
+              },
+              "icon": "DotsHorizontal"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "snippetMenuButton",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_hWAEP",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "{{ b_aRZnX['context']['item'] }}"
+                  },
+                  "variableId": "var_28xKs"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_4Dg51"
+            },
+            {
+              "action": {
+                "actionType": "controlBlockMethod",
+                "id": "act_4eVnB",
+                "payload": {
+                  "blockId": "b_5uEpo",
+                  "methodName": "showContextualDialog",
+                  "methodPayload": {}
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_E2NJ7"
+            }
+          ],
+          "id": "b_g94JG",
+          "parentId": "b_el0FH",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_gVtf6": {
+          "additional": {
+            "customCSS": "[data-block-id='b_gVtf6'] {\n  display: -webkit-box;\n  -webkit-line-clamp: 2;\n  -webkit-box-orient: vertical;\n  overflow: hidden;\n  word-break: break-word;\n}\n\n[data-block-id='b_gVtf6'] .snip-var {\n  color: #9A4A2C;\n  font-weight: 500;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#6E6963FF"
+              },
+              "styles": {
+                "width": "w-full"
+              },
+              "variant": "text-xsm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_HTML",
+              "value": "{{ b_aRZnX['context']['item']['previewHtml'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "text2",
+          "dpOn": [
+            {
+              "id": "b_aRZnX",
+              "p": [
+                "b_aRZnX['context']['item']['previewHtml']"
+              ]
+            }
+          ],
+          "id": "b_gVtf6",
+          "parentId": "b_iOrZA",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_iOrZA": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "borderColor": "border-transparent",
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-lg"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_el0FH",
+                "b_gVtf6",
+                "b_Ms1aU",
+                "b_bSB8b",
+                "b_cZcKp",
+                "b_3TCxL",
+                "b_IdIZN",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body1",
+          "dpOn": [],
+          "id": "b_iOrZA",
+          "parentId": "b_NVPm1",
+          "v": 0
+        },
+        "b_j3r4q": {
+          "additional": {
+            "customCSS": "[data-block-id='b_j3r4q'] {\n  justify-content: flex-start !important;\n}\n\n[data-block-id='b_j3r4q']:disabled {\n  opacity: 0.5 !important;\n  cursor: not-allowed !important;\n  pointer-events: auto !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "content.addOns.tooltip.appearance.visibility.conditions"
+            },
+            {
+              "p": "appearance.disabled"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "disabled": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((func_cQbgI['value'] || {})['isView']) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "size": "sm",
+              "startDecorator": "Edit01",
+              "styles": {
+                "width": "w-full"
+              },
+              "variant": "ghost"
+            },
+            "componentType": "Button",
+            "content": {
+              "addOns": {
+                "tooltip": {
+                  "appearance": {
+                    "visibility": {
+                      "conditions": {
+                        "payload": {
+                          "filters": [
+                            {
+                              "filter": {
+                                "operator": "EQUAL",
+                                "value": "yes"
+                              },
+                              "property": "{{ ((func_cQbgI['value'] || {})['isView']) ? 'yes' : 'no' }}"
+                            }
+                          ],
+                          "operator": "AND"
+                        },
+                        "type": "filter"
+                      },
+                      "value": "conditions"
+                    }
+                  },
+                  "content": "View only access from {{ ((func_cQbgI['value'] || {})['userName']) || 'the owner' }}",
+                  "placementBehavior": "auto",
+                  "type": "text"
+                }
+              },
+              "type": "default",
+              "value": "Edit"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.addOns.tooltip.content"
+            },
+            {
+              "p": "content.addOns.tooltip.appearance.visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "appearance.disabled.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "snippetEditButton",
+          "dpOn": [
+            {
+              "id": "func_cQbgI",
+              "p": [
+                "func_cQbgI['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "emitPageEvent",
+                "id": "act_ZM7ef",
+                "onSuccessActions": [
+                  {
+                    "actionType": "controlBlockMethod",
+                    "id": "act_yxDiA",
+                    "payload": {
+                      "blockId": "b_5uEpo",
+                      "methodName": "hideContextualDialog"
+                    }
+                  }
+                ],
+                "payload": {
+                  "eventPayload": {
+                    "isPersonalVersion": "{{ !!(var_28xKs['value'] || {})['isPersonalVersion'] }}",
+                    "originalSnippetId": "{{ (var_28xKs['value'] || {})['originalSnippetId'] || '' }}",
+                    "snippetId": "{{ (var_28xKs['value'] || {})['id'] }}"
+                  },
+                  "eventType": "snippetEdit"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_tgaJL"
+            }
+          ],
+          "id": "b_j3r4q",
+          "parentId": "b_PRfqN",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_jpjkW": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#3F3B37FF"
+              },
+              "variant": "text-xsm",
+              "weight": "medium"
+            },
+            "componentType": "Typography",
+            "content": {
+              "addOns": {
+                "truncation": {
+                  "enableTruncation": true,
+                  "maxNumberOfLines": 1,
+                  "truncateWith": "ellipsis"
+                }
+              },
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_aRZnX['context']['item']['ownerLabel'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "snippetCreatedBy",
+          "dpOn": [
+            {
+              "id": "b_aRZnX",
+              "p": [
+                "b_aRZnX['context']['item']['ownerLabel']"
+              ]
+            }
+          ],
+          "id": "b_jpjkW",
+          "parentId": "b_AwjLH",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_lR9bD": {
+          "additional": {
+            "customCSS": "[data-block-id='b_lR9bD'] {\n  justify-content: flex-start !important;\n}\n\n[data-block-id='b_lR9bD']:disabled {\n  opacity: 0.5 !important;\n  cursor: not-allowed !important;\n  pointer-events: auto !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "content.addOns.tooltip.appearance.visibility.conditions"
+            },
+            {
+              "p": "appearance.disabled"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "disabled": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((func_cQbgI['value'] || {})['isView']) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "size": "sm",
+              "startDecorator": "Copy01",
+              "styles": {
+                "width": "w-full"
+              },
+              "variant": "ghost"
+            },
+            "componentType": "Button",
+            "content": {
+              "addOns": {
+                "tooltip": {
+                  "appearance": {
+                    "visibility": {
+                      "conditions": {
+                        "payload": {
+                          "filters": [
+                            {
+                              "filter": {
+                                "operator": "EQUAL",
+                                "value": "yes"
+                              },
+                              "property": "{{ ((func_cQbgI['value'] || {})['isView']) ? 'yes' : 'no' }}"
+                            }
+                          ],
+                          "operator": "AND"
+                        },
+                        "type": "filter"
+                      },
+                      "value": "conditions"
+                    }
+                  },
+                  "content": "View only access from {{ ((func_cQbgI['value'] || {})['userName']) || 'the owner' }}",
+                  "placementBehavior": "auto",
+                  "type": "text"
+                }
+              },
+              "type": "default",
+              "value": "Duplicate"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.addOns.tooltip.content"
+            },
+            {
+              "p": "content.addOns.tooltip.appearance.visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "appearance.disabled.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "snippetDuplicateButton",
+          "dpOn": [
+            {
+              "id": "func_cQbgI",
+              "p": [
+                "func_cQbgI['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "emitPageEvent",
+                "id": "act_pW3vj",
+                "onSuccessActions": [
+                  {
+                    "actionType": "controlBlockMethod",
+                    "id": "act_bgLGk",
+                    "payload": {
+                      "blockId": "b_5uEpo",
+                      "methodName": "hideContextualDialog"
+                    }
+                  }
+                ],
+                "payload": {
+                  "eventPayload": {
+                    "isPersonalVersion": "{{ !!(var_28xKs['value'] || {})['isPersonalVersion'] }}",
+                    "originalSnippetId": "{{ (var_28xKs['value'] || {})['originalSnippetId'] || '' }}",
+                    "snippetId": "{{ (var_28xKs['value'] || {})['id'] }}"
+                  },
+                  "eventType": "snippetDuplicate"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_uIXtg"
+            }
+          ],
+          "id": "b_lR9bD",
+          "parentId": "b_PRfqN",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_pyuOO": {
+          "additional": {
+            "customCSS": "[data-block-id='b_pyuOO'] {\n  flex: 1 1 0% !important;\n  min-width: 0;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-tertiary",
+                "borderRadius": {
+                  "all": "rounded-sm"
+                },
+                "gap": {
+                  "all": "gap-xxs"
+                },
+                "layout": "flex-grow",
+                "padding": {
+                  "custom": {
+                    "b": "pb-sm",
+                    "l": "ps-md",
+                    "r": "pe-md",
+                    "t": "pt-sm"
+                  }
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_O5U8f",
+                "b_ytcSS",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "snippetOpenGroup",
+          "dpOn": [],
+          "id": "b_pyuOO",
+          "parentId": "b_Ms1aU",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_qpsB7": {
+          "additional": {
+            "customCSS": "[data-block-id='b_qpsB7'] {\n  flex: 1 1 0% !important;\n  min-width: 0;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-tertiary",
+                "borderRadius": {
+                  "all": "rounded-sm"
+                },
+                "gap": {
+                  "all": "gap-xxs"
+                },
+                "layout": "flex-grow",
+                "padding": {
+                  "custom": {
+                    "b": "pb-sm",
+                    "l": "ps-md",
+                    "r": "pe-md",
+                    "t": "pt-sm"
+                  }
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_x7FLB",
+                "b_D5sSk",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "snippetReplyGroup",
+          "dpOn": [],
+          "id": "b_qpsB7",
+          "parentId": "b_Ms1aU",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_qwfPQ": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "success",
+              "decorators": {
+                "statusDot": true
+              },
+              "shape": "square",
+              "size": "xs",
+              "variant": "soft"
+            },
+            "componentType": "Tag",
+            "content": {
+              "label": "In use",
+              "tooltip": "This snippet is already in the message body"
+            }
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[0].filter.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "snippetInUseTag",
+          "dpOn": [
+            {
+              "id": "pageInputs",
+              "p": [
+                "pageInputs['body']"
+              ]
+            },
+            {
+              "id": "b_aRZnX",
+              "p": [
+                "b_aRZnX['context']['item']['properties']['body']"
+              ]
+            }
+          ],
+          "id": "b_qwfPQ",
+          "parentId": "b_DaH2W",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "CONTAINS",
+                      "value": "{{ b_aRZnX['context']['item']['properties']['body'] }}"
+                    },
+                    "property": "{{ pageInputs['body'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_x7FLB": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#3F3B37FF"
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "addOns": {
+                "tooltip": {
+                  "appearance": {
+                    "visibility": {
+                      "value": true
+                    }
+                  },
+                  "content": "{{ b_aRZnX['context']['item']['replyTip'] }}",
+                  "placementBehavior": "auto",
+                  "type": "text"
+                }
+              },
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_aRZnX['context']['item']['replyText'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            },
+            {
+              "p": "content.addOns.tooltip.content"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "snippetReplyRate",
+          "dpOn": [
+            {
+              "id": "b_aRZnX",
+              "p": [
+                "b_aRZnX['context']['item']['replyText']",
+                "b_aRZnX['context']['item']['replyTip']"
+              ]
+            }
+          ],
+          "id": "b_x7FLB",
+          "parentId": "b_qpsB7",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_xejnk": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "gray",
+              "shape": "square",
+              "size": "xs",
+              "variant": "soft"
+            },
+            "componentType": "Tag",
+            "content": {
+              "label": "Edited",
+              "tooltip": "Your personal version. Others still see the shared snippet."
+            }
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "snippetEditedTag",
+          "dpOn": [
+            {
+              "id": "b_aRZnX",
+              "p": [
+                "b_aRZnX['context']['item']['isPersonalVersion']"
+              ]
+            }
+          ],
+          "id": "b_xejnk",
+          "parentId": "b_DaH2W",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "yes"
+                    },
+                    "property": "{{ (b_aRZnX['context']['item']['isPersonalVersion']) ? 'yes' : 'no' }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_ykVwN": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-primary",
+              "styles": {},
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_aRZnX['context']['item']['properties']['name'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "text1",
+          "dpOn": [
+            {
+              "id": "b_aRZnX",
+              "p": [
+                "b_aRZnX['context']['item']['properties']['name']"
+              ]
+            }
+          ],
+          "id": "b_ykVwN",
+          "parentId": "b_el0FH",
+          "v": 0
+        },
+        "b_ytcSS": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#6E6963FF"
+              },
+              "variant": "text-xxs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Open"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "snippetOpenLabel",
+          "dpOn": [],
+          "id": "b_ytcSS",
+          "parentId": "b_pyuOO",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "footer_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "footer",
+          "dpOn": [],
+          "id": "footer_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "header_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "header",
+          "dpOn": [],
+          "id": "header_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "root_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "height": "h-full",
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_TzqEe",
+                "b_aRZnX",
+                "b_Ao5Hq",
+                "b_5uEpo",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body",
+          "dpOn": [],
+          "id": "root_id",
+          "visibility": {
+            "value": true
+          }
+        }
+      },
+      "componentType": "MODULE",
+      "dataSources": {},
+      "documentTitle": "",
+      "eligibleOverrides": [],
+      "events": [
+        {
+          "eventType": "p_evt_PYOSl",
+          "label": "pick_snippet",
+          "payload": {
+            "additionalProperties": false,
+            "properties": {
+              "res": {
+                "title": "Res",
+                "type": "string"
+              },
+              "snippetId": {
+                "title": "snippetId",
+                "type": "string"
+              }
+            },
+            "required": [],
+            "type": "object"
+          }
+        },
+        {
+          "eventType": "snippetEdit",
+          "label": "snippetEdit",
+          "payload": {
+            "properties": {
+              "isPersonalVersion": {
+                "title": "isPersonalVersion",
+                "type": "boolean"
+              },
+              "originalSnippetId": {
+                "title": "originalSnippetId",
+                "type": "string"
+              },
+              "snippetId": {
+                "title": "snippetId",
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "eventType": "snippetDuplicate",
+          "label": "snippetDuplicate",
+          "payload": {
+            "properties": {
+              "isPersonalVersion": {
+                "title": "isPersonalVersion",
+                "type": "boolean"
+              },
+              "originalSnippetId": {
+                "title": "originalSnippetId",
+                "type": "string"
+              },
+              "snippetId": {
+                "title": "snippetId",
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "eventType": "snippetDelete",
+          "label": "snippetDelete",
+          "payload": {
+            "properties": {
+              "isPersonalVersion": {
+                "title": "isPersonalVersion",
+                "type": "boolean"
+              },
+              "originalSnippetId": {
+                "title": "originalSnippetId",
+                "type": "string"
+              },
+              "snippetId": {
+                "title": "snippetId",
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "eventType": "snippetReset",
+          "label": "snippetReset",
+          "payload": {
+            "properties": {
+              "isPersonalVersion": {
+                "title": "isPersonalVersion",
+                "type": "boolean"
+              },
+              "originalSnippetId": {
+                "title": "originalSnippetId",
+                "type": "string"
+              },
+              "snippetId": {
+                "title": "snippetId",
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "eventType": "snippetMakePublic",
+          "label": "snippetMakePublic",
+          "payload": {
+            "properties": {
+              "isPersonalVersion": {
+                "title": "isPersonalVersion",
+                "type": "boolean"
+              },
+              "originalSnippetId": {
+                "title": "originalSnippetId",
+                "type": "string"
+              },
+              "snippetId": {
+                "title": "snippetId",
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        }
+      ],
+      "flags": {
+        "shouldUseBuiltDependencies": true
+      },
+      "inputSchema": {
+        "dynamic": false,
+        "layout": {
+          "ua:valueSemanticsVersion": 2,
+          "ui:order": [
+            "snippetName",
+            "body",
+            "effectiveUserId",
+            "effectiveUserName",
+            "accessMode"
+          ]
+        },
+        "schema": {
+          "additionalProperties": false,
+          "properties": {
+            "accessMode": {
+              "title": "accessMode",
+              "type": "string"
+            },
+            "body": {
+              "title": "body",
+              "type": "string"
+            },
+            "effectiveUserId": {
+              "title": "effectiveUserId",
+              "type": "string"
+            },
+            "effectiveUserName": {
+              "title": "effectiveUserName",
+              "type": "string"
+            },
+            "snippetName": {
+              "default": "OPENINGS",
+              "title": "snippetName",
+              "type": "string",
+              "ua:builderValue": "OPENINGS"
+            }
+          },
+          "required": [],
+          "type": "object"
+        },
+        "type": "SCHEMA_AND_LAYOUT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfaceType": "application",
+      "layout": {
+        "body": "root_id",
+        "footer": "footer_id",
+        "header": "header_id"
+      },
+      "metadata": {
+        "_blockCounter": {
+          "Avatar": 1,
+          "Button": 5,
+          "Card": 1,
+          "ContextualDialog": 1,
+          "Divider": 1,
+          "Icon": 1,
+          "IconButton": 1,
+          "Loader": 1,
+          "Repeatable": 1,
+          "RichText": 1,
+          "Stack": 11,
+          "Tag": 3,
+          "Typography": 15
+        },
+        "_pageEventCounter": 1,
+        "_version": 2
+      },
+      "name": "template | snippet module",
+      "outputSchema": {
+        "dynamic": false,
+        "type": "SCHEMA_AND_LAYOUT"
+      },
+      "pageFunctions": {
+        "func_L2fv0": {
+          "createdTime": 1795772505674,
+          "dataSourceIds": [
+            "e_6a4cca1b2dae9d196020c5ed",
+            "e_6b09500d466277122d65f57f"
+          ],
+          "dpOn": [
+            {
+              "id": "func_cQbgI",
+              "p": [
+                "func_cQbgI['value']"
+              ]
+            },
+            {
+              "id": "e_6a4cca1b2dae9d196020c5ed",
+              "p": [
+                "e_6a4cca1b2dae9d196020c5ed"
+              ]
+            },
+            {
+              "id": "e_6b09500d466277122d65f57f",
+              "p": [
+                "e_6b09500d466277122d65f57f"
+              ]
+            }
+          ],
+          "functionBody": "const ctx = {{ func_cQbgI['value'] }} || {};\nconst me = String(ctx['userId'] || '');\nconst snipState = {{ e_6a4cca1b2dae9d196020c5ed }} || {};\nconst statState = {{ e_6b09500d466277122d65f57f }} || {};\nconst rows = ((snipState['data'] || {})['objects']) || [];\nconst statRows = ((statState['data'] || {})['objects']) || [];\n\nconst statsById = {};\nstatRows.forEach(function (row) {\n  const p = row['properties'] || {};\n  if (String(p['userId'] || '') === me && p['snippetId']) {\n    statsById[String(p['snippetId'])] = p;\n  }\n});\n\nconst isLibrary = function (p) {\n  return p['isLibrary'] !== false;\n};\n\nconst hiddenIds = function (p) {\n  let h = p['hiddenForUserIds'];\n  if (typeof h === 'string') {\n    try {\n      h = JSON.parse(h);\n    } catch (e) {\n      h = h.split(',');\n    }\n  }\n  if (!Array.isArray(h)) {\n    return [];\n  }\n  return h.map(function (x) {\n    return String(x).trim();\n  });\n};\n\nconst overridden = {};\nrows.forEach(function (row) {\n  const p = row['properties'] || {};\n  if (!isLibrary(p) && String(p['ownerId'] || '') === me && p['overridesSnippetId']) {\n    overridden[String(p['overridesSnippetId'])] = true;\n  }\n});\n\nconst num = function (v) {\n  if (v === null || v === undefined || v === '' || isNaN(Number(v))) {\n    return null;\n  }\n  return Number(v);\n};\n\nconst fmtRate = function (v) {\n  return String(Math.round(v * 10) / 10) + '%';\n};\n\nconst escapeHtml = function (s) {\n  return String(s)\n    .replace(/&/g, '&amp;')\n    .replace(/</g, '&lt;')\n    .replace(/>/g, '&gt;')\n    .replace(/\"/g, '&quot;')\n    .replace(/'/g, '&#39;');\n};\n\nconst previewHtml = function (body) {\n  const flat = String(body || '').replace(/\\s+/g, ' ').trim();\n  return escapeHtml(flat).replace(/\\{([A-Za-z0-9_.]+)\\}/g, '<span class=\"snip-var\">{$1}</span>');\n};\n\nreturn rows\n  .filter(function (row) {\n    const p = row['properties'] || {};\n    if (isLibrary(p)) {\n      return hiddenIds(p).indexOf(me) === -1 && !overridden[String(row['id'])];\n    }\n    return me !== '' && String(p['ownerId'] || '') === me;\n  })\n  .map(function (row) {\n    const p = row['properties'] || {};\n    const s = statsById[String(row['id'])] || {};\n    const isPersonalVersion = !isLibrary(p) && !!p['overridesSnippetId'];\n    const used = num(s['usedCount']);\n    const open = num(s['openRate']);\n    const reply = num(s['replyRate']);\n    const hasUsage = used !== null && Math.round(used) > 0;\n    return {\n      id: row['id'],\n      properties: p,\n      isPersonalVersion: isPersonalVersion,\n      originalSnippetId: isPersonalVersion ? String(p['overridesSnippetId']) : '',\n      isOwnPrivate: !isLibrary(p) && !isPersonalVersion && me !== '' && String(p['ownerId'] || '') === me,\n      sharingLabel: (isLibrary(p) || isPersonalVersion) ? 'Public' : 'Private',\n      usageState: hasUsage ? 'used' : 'unused',\n      usedText: used === null ? '\u2014' : String(Math.round(used)),\n      openText: open === null ? '\u2014' : fmtRate(open),\n      replyText: reply === null ? '\u2014' : fmtRate(reply),\n      openTip: open === null ? 'No open data yet' : '',\n      replyTip: reply === null ? 'No replies tracked yet' : '',\n      previewHtml: previewHtml(p['body']),\n      ownerLabel: p['ownerName'] || 'Unknown owner',\n      createdByLabel: 'Created by ' + (p['ownerName'] || '\u2014'),\n      numbersLabel: (used === null ? '\u2014' : Math.round(used)) + ' Used \u00b7 '\n        + (open === null ? '\u2014' : fmtRate(open)) + ' Open \u00b7 '\n        + (reply === null ? '\u2014' : fmtRate(reply)) + ' Reply',\n    };\n  });\n",
+          "id": "func_L2fv0",
+          "name": "snippetView",
+          "runBehaviour": "manual"
+        },
+        "func_cQbgI": {
+          "createdTime": 1795772413979,
+          "dataSourceIds": [],
+          "dpOn": [
+            {
+              "id": "pageInputs",
+              "p": [
+                "pageInputs['effectiveUserId']",
+                "pageInputs['effectiveUserName']",
+                "pageInputs['accessMode']"
+              ]
+            },
+            {
+              "id": "userContext",
+              "p": [
+                "userContext['id']"
+              ]
+            }
+          ],
+          "functionBody": "const inputUserId = String({{ pageInputs['effectiveUserId'] }} || '').trim();\nconst inputUserName = String({{ pageInputs['effectiveUserName'] }} || '').trim();\nconst rawMode = String({{ pageInputs['accessMode'] }} || '').trim().toLowerCase();\nconst me = String({{ userContext['id'] }} || '');\n// The host resolves the effective user and the access mode from the guarded\n// context action and passes them in; nothing here reads sdrActingAs.\nconst mode = rawMode === 'edit' || rawMode === 'view' ? rawMode : 'owner';\n// Only the owner's own session falls back to the signed-in user. While acting\n// (edit or view) with no resolved id, userId stays empty so the delegate's own\n// private snippets, personal versions and stats never show.\nconst userId = mode === 'owner' ? (inputUserId || me) : inputUserId;\n\nreturn {\n  isActing: mode !== 'owner',\n  isView: mode === 'view',\n  mode: mode,\n  userId: userId,\n  userName: inputUserName,\n};\n",
+          "id": "func_cQbgI",
+          "name": "snippetActingCtx",
+          "runBehaviour": "automatic"
+        }
+      },
+      "pageVariables": {
+        "var_28xKs": {
+          "createdTime": 1795772413918,
+          "id": "var_28xKs",
+          "name": "menuSnippet",
+          "type": "object"
+        }
+      },
+      "publicAccess": false,
+      "slug": ""
+    },
+    "standard": false,
+    "version": 123
+  },
+  "entityType": "e_component",
+  "id": "e_6a4cca1b2dae9d196020c5bf",
+  "key": "e_component:e_6a4cca1b2dae9d196020c5bf",
+  "schemaVersion": 1,
+  "version": 123
+}

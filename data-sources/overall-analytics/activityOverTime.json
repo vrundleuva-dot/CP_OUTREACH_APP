@@ -1,0 +1,395 @@
+{
+  "entity": {
+    "createdTime": 1793259679528,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326881,
+      "deployedBy": 3,
+      "entityVersion": 138,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae25f5895bd7673ce59247e",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326887,
+    "modifiedTime": 1796129326887,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "custom"
+                },
+                "property": "{{ var_zoezY['value'] }}"
+              },
+              {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "NOT_REGEX",
+                      "value": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    "property": "{{ var_7ux0R['value'] || '' }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "NOT_REGEX",
+                      "value": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    "property": "{{ var_qzXml['value'] || '' }}"
+                  }
+                ],
+                "operator": "OR"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodInterval": 60000,
+          "runQueryPeriodically": true
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_lPiMc",
+              "payload": {
+                "autoHideDuration": 6000,
+                "description": "{{ (e_6ae25f5895bd7673ce59247e['error'] || {})['message'] || 'Please try again.' }}",
+                "title": "Couldn't load activity over time",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_JIhzB"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_QAYlH",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ false }}"
+                },
+                "variableId": "var_uhvT7"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_g442Q"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_6hJuo",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (e_6ae25f5895bd7673ce59247e['data'] || {})['series'] || {} }}"
+                },
+                "variableId": "var_LOVry"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6ae25f5895bd7673ce59247e['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_z68sq"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_4IBGa",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (e_6ae25f5895bd7673ce59247e['data'] || {})['channelMetrics'] || [] }}"
+                },
+                "variableId": "var_7yCw2"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6ae25f5895bd7673ce59247e['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_EzikR"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_zafWa",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (e_6ae25f5895bd7673ce59247e['data'] || {})['channel'] || var_KsAVW['value'] }}"
+                },
+                "variableId": "var_KsAVW"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6ae25f5895bd7673ce59247e['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Sv8O7"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_K6vYT",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (e_6ae25f5895bd7673ce59247e['data'] || {})['metric'] || var_QUjUP['value'] }}"
+                },
+                "variableId": "var_QUjUP"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6ae25f5895bd7673ce59247e['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_RmObq"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_3Yswa",
+              "payload": {
+                "autoHideDuration": 6000,
+                "description": "{{ (e_6ae25f5895bd7673ce59247e['data'] || {})['message'] || 'Please try again.' }}",
+                "title": "Couldn't load activity over time",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ (e_6ae25f5895bd7673ce59247e['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_4hIfF"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_iD2Bw",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ false }}"
+                },
+                "variableId": "var_uhvT7"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_yMIIQ"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3189
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].filters[1].property"
+        },
+        {
+          "p": "inputs.parameters.rangeKey"
+        },
+        {
+          "p": "inputs.parameters.startDate"
+        },
+        {
+          "p": "inputs.parameters.endDate"
+        },
+        {
+          "p": "inputs.parameters.repEmail"
+        },
+        {
+          "p": "inputs.parameters.channel"
+        },
+        {
+          "p": "inputs.parameters.metric"
+        },
+        {
+          "p": "inputs.parameters.activityPeriod"
+        },
+        {
+          "p": "inputs.parameters.taskPeriod"
+        },
+        {
+          "p": "inputs.parameters.periods"
+        },
+        {
+          "p": "inputs.parameters.timeZone"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_zoezY",
+          "p": [
+            "var_zoezY['value']"
+          ]
+        },
+        {
+          "id": "var_7ux0R",
+          "p": [
+            "var_7ux0R['value']"
+          ]
+        },
+        {
+          "id": "var_qzXml",
+          "p": [
+            "var_qzXml['value']"
+          ]
+        },
+        {
+          "id": "var_fz4Cl",
+          "p": [
+            "var_fz4Cl['value']"
+          ]
+        },
+        {
+          "id": "var_upMJM",
+          "p": [
+            "var_upMJM['value']"
+          ]
+        },
+        {
+          "id": "var_KsAVW",
+          "p": [
+            "var_KsAVW['value']"
+          ]
+        },
+        {
+          "id": "var_QUjUP",
+          "p": [
+            "var_QUjUP['value']"
+          ]
+        },
+        {
+          "id": "var_YLmnA",
+          "p": [
+            "var_YLmnA['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6adb68baf4431f44e3e3bd11",
+        "executeOnSameVM": false,
+        "parameters": {
+          "activityPeriod": "{{ var_fz4Cl['value'] || 'd' }}",
+          "channel": "{{ var_KsAVW['value'] || 'calls' }}",
+          "endDate": "{{ (function () { if ((var_fz4Cl['value'] || 'd') === 'd') { return ''; } var d = new Date(); var p = function (x) { return (x < 10 ? '0' : '') + x; }; return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); })() }}",
+          "metric": "{{ var_QUjUP['value'] || '' }}",
+          "periods": "{{ ({ d: 7, w: 4, m: 6 })[var_fz4Cl['value'] || 'd'] || 7 }}",
+          "rangeKey": "{{ (var_fz4Cl['value'] || 'd') === 'd' ? 'last_7_days' : 'custom' }}",
+          "repEmail": "{{ var_upMJM['value'] || '' }}",
+          "startDate": "{{ (function () { var per = var_fz4Cl['value'] || 'd'; if (per === 'd') { return ''; } var d = new Date(); d = new Date(d.getFullYear(), d.getMonth(), d.getDate()); if (per === 'm') { d = new Date(d.getFullYear(), d.getMonth() - 5, 1); } else { var back = (d.getDay() + 6) % 7; d.setDate(d.getDate() - back - 21); } var p = function (x) { return (x < 10 ? '0' : '') + x; }; return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); })() }}",
+          "taskPeriod": "{{ var_YLmnA['value'] || 'd' }}",
+          "timeZone": "{{ (Intl.DateTimeFormat().resolvedOptions().timeZone) || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adb6509925d2822554dc61c",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "activityOverTime",
+      "options": {
+        "cacheConfig": {}
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 138
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae25f5895bd7673ce59247e",
+  "key": "e_data_source:e_6ae25f5895bd7673ce59247e",
+  "schemaVersion": 1,
+  "version": 138
+}

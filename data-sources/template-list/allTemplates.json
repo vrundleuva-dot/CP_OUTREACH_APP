@@ -1,0 +1,96 @@
+{
+  "entity": {
+    "createdTime": 1792148217133,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335190,
+      "deployedBy": 3,
+      "entityVersion": 180,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4cc5e6d97cb61ead55cc2c",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335194,
+    "modifiedTime": 1796129335194,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 2231
+      },
+      "dP": [
+        {
+          "p": "inputs.searchField.expression"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_CDJqg",
+          "p": [
+            "b_CDJqg['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_templates",
+        "page": {
+          "limit": 20,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_CDJqg['value'] }}",
+          "fields": [
+            "properties_channel",
+            "properties_owner_department",
+            "properties_subject",
+            "properties_templateHeading"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "false"
+              },
+              "property": "properties_isPinned"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cc5e6d97cb61ead55cbf9",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "allTemplates",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 180
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4cc5e6d97cb61ead55cc2c",
+  "key": "e_data_source:e_6a4cc5e6d97cb61ead55cc2c",
+  "schemaVersion": 1,
+  "version": 180
+}

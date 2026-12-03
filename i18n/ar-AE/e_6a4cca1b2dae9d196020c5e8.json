@@ -1,0 +1,704 @@
+{
+  "entity": {
+    "createdTime": 1792148220497,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129336905,
+      "deployedBy": 3,
+      "entityVersion": 82,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6ace65548abd0f278511fd8d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129336913,
+    "modifiedTime": 1796129336913,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {
+        "desktop": {
+          "translations": {}
+        },
+        "mobile": {
+          "translations": {}
+        },
+        "tablet": {
+          "translations": {}
+        }
+      },
+      "interfaceComponentId": "e_6a4cca1b2dae9d196020c5e8",
+      "interfaceId": "ai-sdr",
+      "locale": "ar-AE",
+      "translations": {
+        "b_07Ejj['component']['content']['value']": {
+          "value": "\u0627\u0644\u0645\u0633\u0627\u0631 \u0627\u0644\u062d\u0648\u0627\u0631\u064a\n\n{{ var_task_queue['value'][var_active_task_index['value']]['callData']['talkTrack'].map(function(b){return '\u2022 '+b;}).join('\\n') }}"
+        },
+        "b_1z8xI['component']['content']['value']": {
+          "value": "\u062a\u0641\u0635\u064a\u0644"
+        },
+        "b_22BFx['component']['content']['value']": {
+          "value": "3 \u064a\u0641\u062a\u062d \u0647\u0630\u0627 \u0627\u0644\u0623\u0633\u0628\u0648\u0639"
+        },
+        "b_24rSD['component']['content']['value']": {
+          "value": "\u00b7 {{ b_Tj5Ib['context']['item']['properties']['prospect_title'] }}/{{ b_Tj5Ib['context']['item']['properties']['prospect_company'] }}"
+        },
+        "b_2JUk9['component']['content']['value']": {
+          "value": "{{ b_Fr6lk['context']['item']['file_type'] }} * {{ b_Fr6lk['context']['item']['file_size_kb'] }} \u0643\u064a\u0644\u0648\u0628\u0627\u064a\u062a"
+        },
+        "b_5hHBi['component']['content']['value']": {
+          "value": "\u2726 {{ var_task_queue['value'][var_active_task_index['value']]['callData']['aiBrief'] }}"
+        },
+        "b_70i8s['component']['content']['addOns']['label']['value']": {
+          "value": "\u0627\u0644\u0645\u0648\u0636\u0648\u0639"
+        },
+        "b_70i8s['component']['content']['defaultValue']": {
+          "value": "{{ var_task_queue['value'][var_active_task_index['value']]['emailData']['subject'] }}"
+        },
+        "b_7TqgF['component']['content']['placeholder']": {
+          "value": "\u0627\u0644\u062a\u063a\u064a\u064a\u0631 \u0628\u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0627\u0644\u0645\u0637\u0627\u0644\u0628\u0629..."
+        },
+        "b_Aj7AR['component']['content']['fields']['0']['content']['label']": {
+          "value": "\u0627\u0644\u0634\u0631\u0643\u0629"
+        },
+        "b_Aj7AR['component']['content']['fields']['1']['content']['label']": {
+          "value": "\u062e\u0634\u0628\u0629 \u0627\u0644\u0645\u0633\u0631\u062d"
+        },
+        "b_Aj7AR['component']['content']['fields']['1']['content']['value']": {
+          "value": "\u0627\u0644\u062a\u0641\u0627\u0648\u0636"
+        },
+        "b_Aj7AR['component']['content']['fields']['2']['content']['label']": {
+          "value": "\u0627\u0644\u0631\u062f \u0627\u0644\u0623\u062e\u064a\u0631"
+        },
+        "b_Aj7AR['component']['content']['fields']['2']['content']['value']": {
+          "value": "\u0642\u0628\u0644 \u064a\u0648\u0645 \u0648\u0627\u062d\u062f - \u0623\u0643\u062f \u062f\u064a\u0641\u064a\u062f \u0623\u0646 \u0627\u0644\u062a\u0633\u0639\u064a\u0631 \u0645\u062a\u0641\u0642 \u0639\u0644\u064a\u0647 \u0645\u0646 \u062d\u064a\u062b \u0627\u0644\u0645\u0628\u062f\u0623"
+        },
+        "b_Aj7AR['component']['content']['fields']['3']['content']['fallbackValue']": {
+          "value": "\u0623\u062f\u062e\u0644 \u0627\u0644\u0646\u0635 \u0647\u0646\u0627"
+        },
+        "b_Aj7AR['component']['content']['fields']['3']['content']['label']": {
+          "value": "\u0627\u0641\u062a\u062d \u0623\u0648\u0628\u0633"
+        },
+        "b_Aj7AR['component']['content']['fields']['3']['content']['value']": {
+          "value": "\u0634\u0631\u0627\u0643\u0629 \u0627\u0644\u0634\u062d\u0646 \u0627\u0644\u0639\u0627\u0645\u0629 \u00b7 \u062a\u0637\u0628\u064a\u0642 \u0627\u0644\u0634\u062d\u0646 \u0630\u0648 \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u0628\u064a\u0636\u0627\u0621"
+        },
+        "b_Aj7AR['component']['content']['fields']['4']['content']['fallbackValue']": {
+          "value": "\u0623\u062f\u062e\u0644 \u0627\u0644\u0646\u0635 \u0647\u0646\u0627"
+        },
+        "b_Aj7AR['component']['content']['fields']['4']['content']['label']": {
+          "value": "\u0627\u0644\u0633\u064a\u0627\u0642"
+        },
+        "b_Aj7AR['component']['content']['fields']['4']['content']['value']": {
+          "value": "\n\u062f\u064a\u0641\u064a\u062f \u0641\u064a \u0645\u0646\u062a\u0635\u0641 \u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0642\u0627\u0646\u0648\u0646\u064a\u0629. \u0625\u0646\u0647 \u0627\u0644\u0645\u0624\u062b\u0631 \u0627\u0644\u0631\u0626\u064a\u0633\u064a \u0641\u064a \u0627\u062a\u062e\u0627\u0630 \u0627\u0644\u0642\u0631\u0627\u0631 - \u0633\u0631\u064a\u0639 \u0627\u0644\u0627\u0633\u062a\u062c\u0627\u0628\u0629\u060c \u0648\u062a\u0645 \u0627\u0644\u0627\u062a\u0635\u0627\u0644 \u0628\u0647 \u0645\u0631\u0629 \u0623\u062e\u0631\u0649 \u0641\u064a \u063a\u0636\u0648\u0646 \u0633\u0627\u0639\u0629 \u0641\u064a \u0627\u0644\u0645\u0631\u0629 \u0627\u0644\u0623\u062e\u064a\u0631\u0629. \u062a\u0645 \u0627\u0644\u062a\u0641\u0627\u0648\u0636 \u0639\u0644\u0649 \u0627\u0644\u0635\u0641\u0642\u0629 \u0644\u0645\u062f\u0629 3 \u0623\u0633\u0627\u0628\u064a\u0639."
+        },
+        "b_BD2Ta['component']['content']['value']": {
+          "value": "{{ b_Tj5Ib['context']['item']['properties']['task_type'].charAt(0).toUpperCase() + b_Tj5Ib['context']['item']['properties']['task_type'].slice(1) }} - \u0627\u0644\u0645\u0647\u0645\u0629 {{ b_Tj5Ib['context']['item']['properties']['task_id'].slice(-1) }}"
+        },
+        "b_C5iUZ['component']['content']['value']": {
+          "value": "\u0630\u0643\u0627\u0621 \u0627\u0644\u062d\u0633\u0627\u0628"
+        },
+        "b_ChokW['component']['content']['value']": {
+          "value": "3 \u064a\u0641\u062a\u062d \u0647\u0630\u0627 \u0627\u0644\u0623\u0633\u0628\u0648\u0639"
+        },
+        "b_CzSpA['component']['content']['placeholder']": {
+          "value": "\u0627\u0644\u062a\u063a\u064a\u064a\u0631 \u0628\u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0627\u0644\u0645\u0637\u0627\u0644\u0628\u0629..."
+        },
+        "b_D1s23['component']['content']['value']": {
+          "value": "\u0627\u0644\u0645\u0633\u0627\u0631 \u0627\u0644\u062d\u0648\u0627\u0631\u064a\n\n{{ var_task_queue['value'][var_active_task_index['value']]['callData']['talkTrack'].map(function(b){return '\u2022 '+b;}).join('\\n') }}"
+        },
+        "b_EHvbT['component']['content']['value']": {
+          "value": "\u0645\u0633\u0648\u062f\u0629 \u0631\u0633\u0627\u0644\u0629"
+        },
+        "b_FEC7Y['component']['content']['value']": {
+          "value": "\u0627\u0644\u0625\u0639\u062f\u0627\u062f \u0627\u0644\u0645\u0633\u0628\u0642 \u0644\u0644\u0645\u0643\u0627\u0644\u0645\u0629\n\n{{ var_task_queue['value'][var_active_task_index['value']]['meetingData']['prepChecklist'].map(function(b){return '\u2726 '+b;}).join('\\n') }}"
+        },
+        "b_G5GUA['component']['content']['value']": {
+          "value": "\u00b7 {{ b_Tj5Ib['context']['item']['properties']['prospect_title'] }}/{{ b_Tj5Ib['context']['item']['properties']['prospect_company'] }}"
+        },
+        "b_GFkVg['component']['content']['value']": {
+          "value": "\u0645\u062d\u0637\u0629 \u0627\u0644\u0645\u0647\u0627\u0645"
+        },
+        "b_H0E03['component']['content']['value']": {
+          "value": "\u062a\u0641\u0635\u064a\u0644"
+        },
+        "b_HsiRf['component']['content']['addOns']['label']['value']": {
+          "value": "\u0627\u0644\u0645\u0648\u0636\u0648\u0639"
+        },
+        "b_HsiRf['component']['content']['defaultValue']": {
+          "value": "{{ var_task_queue['value'][var_active_task_index['value']]['emailData']['subject'] }}"
+        },
+        "b_KHjgX['component']['content']['value']": {
+          "value": "\u0627\u062e\u062a\u0635\u0631"
+        },
+        "b_Lwfjr['component']['content']['value']": {
+          "value": "\u0625\u0639\u0627\u062f\u0629 \u0635\u064a\u0627\u063a\u0629"
+        },
+        "b_M2inq['component']['content']['value']": {
+          "value": "{{ b_pt_activity_repeater['context']['item']['medium'] + ' \u00b7 ' + b_pt_activity_repeater['context']['item']['date'] }}"
+        },
+        "b_MExox['component']['content']['value']": {
+          "value": "\u2726 {{ var_task_queue['value'][var_active_task_index['value']]['callData']['aiBrief'] }}"
+        },
+        "b_MiP8B['component']['content']['value']": {
+          "value": "\u0627\u062e\u062a\u0635\u0631"
+        },
+        "b_Mv2aU['component']['content']['value']": {
+          "value": "\u0627\u0644\u0631\u062f\u0648\u062f"
+        },
+        "b_Ne6ew['component']['content']['placeholder']": {
+          "value": "\u0623\u062f\u062e\u0644 \u0627\u0644\u0646\u0635 \u0647\u0646\u0627"
+        },
+        "b_O7LBW['component']['content']['value']": {
+          "value": "\u0646\u063a\u0645\u0629 \u0623\u0643\u062b\u0631 \u062f\u0641\u0626\u064b\u0627"
+        },
+        "b_Q5zWd['component']['content']['addOns']['label']['value']": {
+          "value": "\u0645\u0633\u0648\u062f\u0629 \u0631\u0633\u0627\u0644\u0629"
+        },
+        "b_Q5zWd['component']['content']['placeholder']": {
+          "value": "\u0623\u062f\u062e\u0644 \u0627\u0644\u0646\u0635 \u0647\u0646\u0627"
+        },
+        "b_QWhQV['component']['content']['fields']['0']['content']['fallbackValue']": {
+          "value": "\u0623\u062f\u062e\u0644 \u0627\u0644\u0646\u0635 \u0647\u0646\u0627"
+        },
+        "b_QWhQV['component']['content']['fields']['0']['content']['label']": {
+          "value": "\u0625\u0644\u0649"
+        },
+        "b_QWhQV['component']['content']['fields']['1']['content']['fallbackValue']": {
+          "value": "\u0623\u062f\u062e\u0644 \u0627\u0644\u0646\u0635 \u0647\u0646\u0627"
+        },
+        "b_QWhQV['component']['content']['fields']['1']['content']['label']": {
+          "value": "\u0627\u0644\u0645\u0648\u0636\u0648\u0639"
+        },
+        "b_QWhQV['component']['content']['fields']['1']['content']['value']": {
+          "value": "\u0641\u0643\u0631\u0629 \u0633\u0631\u064a\u0639\u0629 \u0644\u0640 Wasl"
+        },
+        "b_T2hC9['component']['content']['value']": {
+          "value": "{{ var_task_queue['value'][var_active_task_index['value']]['meetingData']['aiBrief'] }}"
+        },
+        "b_T9TgH['component']['content']['value']": {
+          "value": "\u00b7 {{ b_Tj5Ib['context']['item']['properties']['prospect_title'] }}/{{ b_Tj5Ib['context']['item']['properties']['prospect_company'] }}"
+        },
+        "b_TMney['component']['content']['value']": {
+          "value": "{{ b_MSkDu['context']['item']['file_type'] }} * {{ b_MSkDu['context']['item']['file_size_kb'] }} \u0643\u064a\u0644\u0648\u0628\u0627\u064a\u062a"
+        },
+        "b_TwHFw['component']['content']['addOns']['label']['value']": {
+          "value": "\u0645\u0633\u0648\u062f\u0629 \u0631\u0633\u0627\u0644\u0629"
+        },
+        "b_TwHFw['component']['content']['placeholder']": {
+          "value": "\u0623\u062f\u062e\u0644 \u0627\u0644\u0646\u0635 \u0647\u0646\u0627"
+        },
+        "b_UUjZF['component']['content']['value']": {
+          "value": "{{ var_task_queue['value'][var_active_task_index['value']]['whyNow'] }}"
+        },
+        "b_Ukr63['component']['content']['value']": {
+          "value": "\u0623\u0631\u0633\u0644 \u0631\u0633\u0627\u0644\u0629"
+        },
+        "b_W0Nzb['component']['content']['value']": {
+          "value": "{{ b_pt_activity_repeater['context']['item']['ptsAwarded'] }} \u0646\u0642\u0627\u0637"
+        },
+        "b_Xal8L['component']['content']['value']": {
+          "value": "{{ var_active_timeline_item['value'] === b_pt_activity_repeater['context']['item']['id'] ? '\u25b2' : '\u25bc' }}"
+        },
+        "b_ZBvIz['component']['content']['value']": {
+          "value": "\u0630\u0643\u0627\u0621 \u0627\u0644\u062d\u0633\u0627\u0628"
+        },
+        "b_ZkBiT['component']['content']['value']": {
+          "value": "\u0646\u063a\u0645\u0629 \u0623\u0643\u062b\u0631 \u062f\u0641\u0626\u064b\u0627"
+        },
+        "b_Zkx96['component']['content']['value']": {
+          "value": "\u0625\u0639\u0627\u062f\u0629 \u0635\u064a\u0627\u063a\u0629"
+        },
+        "b_aFwlr['component']['content']['value']": {
+          "value": "\u0645\u062d\u0637\u0629 \u0627\u0644\u0645\u0647\u0627\u0645"
+        },
+        "b_a_act_icon['component']['content']['value']": {
+          "value": "\u2713"
+        },
+        "b_a_act_meta['component']['content']['value']": {
+          "value": "{{ b_a_activity_repeater['context']['item']['status'] + ' \u00b7 ' + b_a_activity_repeater['context']['item']['time'] }}"
+        },
+        "b_a_act_title['component']['content']['value']": {
+          "value": "{{ b_a_activity_repeater['context']['item']['person'] + ' \u2014 ' + b_a_activity_repeater['context']['item']['activity'] }}"
+        },
+        "b_a_activity_label['component']['content']['value']": {
+          "value": "\u0627\u0644\u0646\u0634\u0627\u0637 \u0627\u0644\u0623\u062e\u064a\u0631"
+        },
+        "b_a_brief_label['component']['content']['value']": {
+          "value": "\u2726 \u0631\u0624\u064a\u0629 \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a"
+        },
+        "b_a_brief_text['component']['content']['value']": {
+          "value": "{{ var_workspace_intelligence['value'][var_task_queue['value'][var_active_task_index['value']]['prospect']['id']]['account']['brief'] }}"
+        },
+        "b_a_chip['component']['content']['value']": {
+          "value": "{{ var_workspace_intelligence['value'][var_task_queue['value'][var_active_task_index['value']]['prospect']['id']]['account']['initials'] }}"
+        },
+        "b_a_contact_delta['component']['content']['value']": {
+          "value": "{{ b_a_contacts_repeater['context']['item']['scoreChange'] > 0 ? \"\u2191\" + b_a_contacts_repeater['context']['item']['scoreChange'] : \"\u2193\" + b_a_contacts_repeater['context']['item']['scoreChange'] }}"
+        },
+        "b_a_contacts_label['component']['content']['value']": {
+          "value": "\u062c\u0647\u0627\u062a \u0627\u0644\u0627\u062a\u0635\u0627\u0644 \u0641\u064a \u0647\u0630\u0627 \u0627\u0644\u062d\u0633\u0627\u0628"
+        },
+        "b_a_grid1_fleet['component']['content']['value']": {
+          "value": "\u0627\u0644\u0623\u0633\u0637\u0648\u0644 \u0627\u0644\u0645\u0642\u062f\u0631\n** {{ e_6a4cca1b2dae9d196020c626['data']['properties']['fleet'] }} **"
+        },
+        "b_a_grid1_size['component']['content']['value']": {
+          "value": "\u062d\u062c\u0645 \u0627\u0644\u0634\u0631\u0643\u0629\n** {{ e_6a4cca1b2dae9d196020c626['data']['properties']['size'] }} \u0627\u0644\u0645\u0648\u0638\u0641\u0648\u0646**"
+        },
+        "b_a_grid2_hq['component']['content']['value']": {
+          "value": "\u0627\u0644\u0645\u0642\u0631 \u0627\u0644\u0631\u0626\u064a\u0633\u064a\n** {{ e_6a4cca1b2dae9d196020c626['data']['properties']['headquater'] }} **"
+        },
+        "b_a_grid2_web['component']['content']['value']": {
+          "value": "\u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\n** {{ e_6a4cca1b2dae9d196020c626['data']['properties']['website'] }} **"
+        },
+        "b_a_grid3_fund['component']['content']['value']": {
+          "value": "\u0625\u062c\u0645\u0627\u0644\u064a \u062e\u0637 \u0627\u0644\u0623\u0646\u0627\u0628\u064a\u0628\n**$ {{ e_6a4cca1b2dae9d196020c626['data']['properties']['pipeline'] }} **"
+        },
+        "b_a_grid3_stage['component']['content']['value']": {
+          "value": "\u0645\u0631\u062d\u0644\u0629 \u0627\u0644\u062a\u0645\u0648\u064a\u0644\n** {{ e_6a4cca1b2dae9d196020c626['data']['properties']['funding'] }} **"
+        },
+        "b_a_nametitle['component']['content']['value']": {
+          "value": "** {{ e_6a4cca1b2dae9d196020c626['data']['properties']['accountName'] }} **\n{{ e_6a4cca1b2dae9d196020c626['data']['properties']['industry'] }}"
+        },
+        "b_a_opp_row_chevron['component']['content']['value']": {
+          "value": "\u203a"
+        },
+        "b_a_opp_row_meta['component']['content']['value']": {
+          "value": "{{ b_a_opps_repeater['context']['item']['properties']['stageProgression'] }} - {{ b_a_opps_repeater['context']['item']['properties']['forecast'] + '% forecast' }}"
+        },
+        "b_a_opps_label['component']['content']['value']": {
+          "value": "\u0627\u0644\u0641\u0631\u0635 \u0627\u0644\u0645\u062a\u0627\u062d\u0629 \u0641\u064a \u0647\u0630\u0627 \u0627\u0644\u062d\u0633\u0627\u0628"
+        },
+        "b_acc_label['component']['content']['value']": {
+          "value": "\u062d\u0633\u0627\u0628"
+        },
+        "b_acc_subtitle['component']['content']['value']": {
+          "value": "{{ e_6a4cca1b2dae9d196020c626['data']['properties']['industry'] }} \u00b7 {{ e_6a4cca1b2dae9d196020c626['data']['properties']['size'] }} \u0627\u0644\u0645\u0648\u0638\u0641\u064a\u0646"
+        },
+        "b_ai_label_row['component']['content']['value']": {
+          "value": "\u2726 \u0631\u0624\u064a\u0629 \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a"
+        },
+        "b_cuIl3['component']['content']['fields']['0']['content']['fallbackValue']": {
+          "value": "\u0623\u062f\u062e\u0644 \u0627\u0644\u0646\u0635 \u0647\u0646\u0627"
+        },
+        "b_cuIl3['component']['content']['fields']['0']['content']['label']": {
+          "value": "\u0625\u0644\u0649"
+        },
+        "b_cuIl3['component']['content']['fields']['1']['content']['fallbackValue']": {
+          "value": "\u0623\u062f\u062e\u0644 \u0627\u0644\u0646\u0635 \u0647\u0646\u0627"
+        },
+        "b_cuIl3['component']['content']['fields']['1']['content']['label']": {
+          "value": "\u0627\u0644\u0645\u0648\u0636\u0648\u0639"
+        },
+        "b_cyGjI['component']['content']['value']": {
+          "value": "\u0645\u0633\u0648\u062f\u0629 \u0631\u0633\u0627\u0644\u0629"
+        },
+        "b_disp_c1_lbl['component']['content']['value']": {
+          "value": "**\u0645\u062a\u0635\u0644**\n\u0648\u0635\u0644\u062a \u0625\u0644\u0649 \u0627\u0644\u0627\u062d\u062a\u0645\u0627\u0644"
+        },
+        "b_disp_c2_lbl['component']['content']['value']": {
+          "value": "**\u0627\u0644\u0628\u0631\u064a\u062f \u0627\u0644\u0635\u0648\u062a\u064a \u0627\u0644\u0623\u064a\u0633\u0631**\n\u0644\u0627 \u062a\u0648\u062c\u062f \u0625\u062c\u0627\u0628\u0629\u060c \u0627\u0644\u0631\u0633\u0627\u0644\u0629 \u0627\u0644\u064a\u0633\u0631\u0649"
+        },
+        "b_disp_c3_lbl['component']['content']['value']": {
+          "value": "**\u0628\u062f\u0648\u0646 \u0625\u062c\u0627\u0628\u0629**\n\u062a\u0645 \u0627\u0644\u0627\u062a\u0635\u0627\u0644\u060c \u0644\u0627 \u064a\u0648\u062c\u062f \u0628\u0631\u064a\u062f \u0635\u0648\u062a\u064a"
+        },
+        "b_disp_c4_lbl['component']['content']['value']": {
+          "value": "**\u062a\u0645 \u062d\u062c\u0632 \u0627\u062c\u062a\u0645\u0627\u0639**\n\u0627\u0644\u062e\u0637\u0648\u0629 \u0627\u0644\u062a\u0627\u0644\u064a\u0629 \u0627\u0644\u0645\u062c\u062f\u0648\u0644\u0629"
+        },
+        "b_disp_c5_lbl['component']['content']['value']": {
+          "value": "**\u063a\u064a\u0631 \u0645\u0647\u062a\u0645**\n\u0631\u0641\u0636 \u0627\u0644\u0645\u062a\u0627\u0628\u0639\u0629"
+        },
+        "b_disp_c6_lbl['component']['content']['value']": {
+          "value": "**\u0631\u0642\u0645 \u062e\u0627\u0637\u0626**\n\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0627\u062a\u0635\u0627\u0644 \u0633\u064a\u0626\u0629"
+        },
+        "b_disp_cancel['component']['content']['value']": {
+          "value": "\u0625\u0644\u063a\u0627\u0621"
+        },
+        "b_disp_close['component']['content']['value']": {
+          "value": "\u2715"
+        },
+        "b_disp_notes['component']['content']['placeholder']": {
+          "value": "\u0623\u0636\u0641 \u0623\u064a \u0633\u064a\u0627\u0642 \u0645\u0646 \u0627\u0644\u0645\u0643\u0627\u0644\u0645\u0629..."
+        },
+        "b_disp_notes_label['component']['content']['value']": {
+          "value": "\u0645\u0644\u0627\u062d\u0638\u0627\u062a (\u0627\u062e\u062a\u064a\u0627\u0631\u064a\u0629)"
+        },
+        "b_disp_save['component']['content']['value']": {
+          "value": "\u2713 \u062d\u0641\u0638 \u0648\u0645\u062a\u0627\u0628\u0639\u0629"
+        },
+        "b_disp_titles['component']['content']['value']": {
+          "value": "**\u0633\u062c\u0644 \u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0645\u0643\u0627\u0644\u0645\u0627\u062a**\n{{ var_task_queue['value'][var_active_task_index['value']]['prospect']['name'] }} \u00b7 {{ var_task_queue['value'][var_active_task_index['value']]['prospect']['company'] }}"
+        },
+        "b_done_icon['component']['content']['value']": {
+          "value": "\u2713"
+        },
+        "b_done_sub['component']['content']['value']": {
+          "value": "\u0639\u0645\u0644 \u0631\u0627\u0626\u0639! \u0644\u0642\u062f \u0642\u0645\u062a \u0628\u0645\u0633\u062d \u0642\u0627\u0626\u0645\u0629 \u0627\u0644\u0627\u0646\u062a\u0638\u0627\u0631 \u0644\u0647\u0630\u0627 \u0627\u0644\u064a\u0648\u0645."
+        },
+        "b_done_title['component']['content']['value']": {
+          "value": "\u2726 \u062c\u0645\u064a\u0639 \u0627\u0644\u0645\u0647\u0627\u0645 \u0643\u0627\u0645\u0644\u0629"
+        },
+        "b_ec25L['component']['content']['value']": {
+          "value": "\u0627\u0644\u0625\u0639\u062f\u0627\u062f \u0627\u0644\u0645\u0633\u0628\u0642 \u0644\u0644\u0645\u0643\u0627\u0644\u0645\u0629\n\n{{ var_task_queue['value'][var_active_task_index['value']]['meetingData']['prepChecklist'].map(function(b){return '\u2726 '+b;}).join('\\n') }}"
+        },
+        "b_fi5rF['component']['content']['value']": {
+          "value": "{{ var_task_queue['value'][var_active_task_index['value']]['whyNow'] }}"
+        },
+        "b_gjg0z['component']['content']['value']": {
+          "value": "\u0646\u063a\u0645\u0629 \u0623\u0643\u062b\u0631 \u062f\u0641\u0626\u064b\u0627"
+        },
+        "b_header_avatar['component']['content']['value']": {
+          "value": "\u2630"
+        },
+        "b_header_subtitle['component']['content']['value']": {
+          "value": "\u062a\u0645 \u062a\u062d\u0645\u064a\u0644\u0647 \u0645\u0646 \u0627\u0644\u064a\u0648\u0645 \u00b7 \u0627\u0644\u0645\u0647\u0627\u0645 \u0630\u0627\u062a \u0627\u0644\u0623\u0648\u0644\u0648\u064a\u0629 \u0644\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a"
+        },
+        "b_header_title['component']['content']['value']": {
+          "value": "\u0642\u0627\u0626\u0645\u0629 \u0627\u0646\u062a\u0638\u0627\u0631 \u0645\u0633\u0627\u062d\u0629 \u0627\u0644\u0639\u0645\u0644 \u0627\u0644\u0646\u0634\u0637\u0629"
+        },
+        "b_io8Z6['component']['content']['value']": {
+          "value": "\u062a\u0645 \u0627\u0644\u0625\u0639\u062f\u0627\u062f \u0644\u0644\u0627\u062c\u062a\u0645\u0627\u0639"
+        },
+        "b_iwCyW['component']['content']['fields']['0']['content']['label']": {
+          "value": "\u0627\u0644\u0634\u0631\u0643\u0629"
+        },
+        "b_iwCyW['component']['content']['fields']['1']['content']['label']": {
+          "value": "\u062e\u0634\u0628\u0629 \u0627\u0644\u0645\u0633\u0631\u062d"
+        },
+        "b_iwCyW['component']['content']['fields']['2']['content']['label']": {
+          "value": "\u0627\u0644\u0631\u062f \u0627\u0644\u0623\u062e\u064a\u0631"
+        },
+        "b_iwCyW['component']['content']['fields']['2']['content']['value']": {
+          "value": "\u0642\u0628\u0644 {{ e_6a4cca1b2dae9d196020c62a['data']['properties']['last_reply_days_ago'] }} \u0623\u064a\u0627\u0645 "
+        },
+        "b_iwCyW['component']['content']['fields']['3']['content']['fallbackValue']": {
+          "value": "\u0623\u062f\u062e\u0644 \u0627\u0644\u0646\u0635 \u0647\u0646\u0627"
+        },
+        "b_iwCyW['component']['content']['fields']['3']['content']['label']": {
+          "value": "\u0627\u0641\u062a\u062d \u0623\u0648\u0628\u0633"
+        },
+        "b_iwCyW['component']['content']['fields']['4']['content']['fallbackValue']": {
+          "value": "\u0623\u062f\u062e\u0644 \u0627\u0644\u0646\u0635 \u0647\u0646\u0627"
+        },
+        "b_iwCyW['component']['content']['fields']['4']['content']['label']": {
+          "value": "\u0627\u0644\u0633\u064a\u0627\u0642"
+        },
+        "b_jVkg2['component']['content']['value']": {
+          "value": "\u0627\u062e\u062a\u0635\u0631"
+        },
+        "b_li0S1['component']['content']['value']": {
+          "value": "\u2726 \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a"
+        },
+        "b_lpoDW['component']['content']['value']": {
+          "value": "{{ var_task_queue['value'][var_active_task_index['value']]['meetingData']['aiBrief'] }}"
+        },
+        "b_mLSB3['component']['content']['value']": {
+          "value": "**\u064a\u0641\u062a\u062d** "
+        },
+        "b_opp_ai_label['component']['content']['value']": {
+          "value": "\u2726 \u0631\u0624\u064a\u0629 \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a"
+        },
+        "b_opp_deal_amount['component']['content']['value']": {
+          "value": "$ {{ e_6a4cca1b2dae9d196020c627['data']['properties']['amount'] }}"
+        },
+        "b_opp_deal_label['component']['content']['value']": {
+          "value": "\u0642\u064a\u0645\u0629 \u0627\u0644\u0635\u0641\u0642\u0629"
+        },
+        "b_opp_fc_label['component']['content']['value']": {
+          "value": "\u062a\u0648\u0642\u0639\u0627\u062a"
+        },
+        "b_opp_fc_pct['component']['content']['value']": {
+          "value": "{{ e_6a4cca1b2dae9d196020c627['data']['properties']['forecast'] }}%"
+        },
+        "b_opp_hc_dot['component']['content']['value']": {
+          "value": "\u00b7"
+        },
+        "b_opp_hc_value['component']['content']['value']": {
+          "value": "$ {{ e_6a4cca1b2dae9d196020c627['data']['properties']['amount'] }}"
+        },
+        "b_opp_ns_icon['component']['content']['value']": {
+          "value": "\ud83d\udce7"
+        },
+        "b_opp_ns_label['component']['content']['value']": {
+          "value": "\u0627\u0644\u062e\u0637\u0648\u0627\u062a \u0627\u0644\u062a\u0627\u0644\u064a\u0629"
+        },
+        "b_opp_oo_label['component']['content']['value']": {
+          "value": "\u0641\u0631\u0635 \u0623\u062e\u0631\u0649 \u0639\u0644\u0649 {{ e_6a4cca1b2dae9d196020c626['data']['properties']['accountName'].toUpperCase() }}"
+        },
+        "b_opp_oo_meta['component']['content']['value']": {
+          "value": " {{ b_opp_oo_repeater['context']['item']['properties']['stageProgression'] + ' \u00b7 ' + b_opp_oo_repeater['context']['item']['properties']['forecast'] + '% forecast' }}"
+        },
+        "b_opp_pr_label['component']['content']['value']": {
+          "value": "\u0622\u0641\u0627\u0642 \u0647\u0630\u0647 \u0627\u0644\u0641\u0631\u0635\u0629"
+        },
+        "b_opp_row_right['component']['content']['value']": {
+          "value": "$ {{ b_opps_repeater['context']['item']['properties']['amount'] }}"
+        },
+        "b_opp_sf_btn_lbl['component']['content']['value']": {
+          "value": "\u2197 \u0633\u0627\u0644\u064a\u0633\u0641\u0648\u0631\u0633"
+        },
+        "b_opp_sp_label['component']['content']['value']": {
+          "value": "\u062a\u0642\u062f\u0645 \u0627\u0644\u0645\u0631\u062d\u0644\u0629"
+        },
+        "b_opp_tl_label['component']['content']['value']": {
+          "value": "\u0627\u0644\u062c\u062f\u0648\u0644 \u0627\u0644\u0632\u0645\u0646\u064a \u0644\u0644\u0645\u0634\u0627\u0631\u0643\u0629"
+        },
+        "b_opps_header['component']['content']['value']": {
+          "value": "\u0627\u0644\u0641\u0631\u0635 "
+        },
+        "b_ot_act_icon['component']['content']['value']": {
+          "value": "{{ b_ot_activity_repeater['context']['item']['logged'] ? '\u2713' : '\u25cb' }}"
+        },
+        "b_pUhnw['component']['content']['value']": {
+          "value": "\u00b7 {{ e_6a4cca1b2dae9d196020c62a['data']['properties']['prospect_title'] }}/{{ e_6a4cca1b2dae9d196020c62a['data']['properties']['prospect_company'] }}"
+        },
+        "b_pending_badge['component']['content']['value']": {
+          "value": "{{ var_task_queue['value'].filter(function(t){return t['status']==='pending';}).length }} \u0641\u064a \u0627\u0646\u062a\u0638\u0627\u0631"
+        },
+        "b_phc_avatar_col['component']['content']['value']": {
+          "value": "MC"
+        },
+        "b_phc_score_delta['component']['content']['value']": {
+          "value": "\u2191 + {{ e_6a4cca1b2dae9d196020c629['data']['properties']['scoreChange'] }}"
+        },
+        "b_phc_score_label['component']['content']['value']": {
+          "value": "\u062f\u0631\u062c\u0629"
+        },
+        "b_phc_sparkline['component']['content']['value']": {
+          "value": "\u2015 \u2015 \u2015 \u2015 \u2022"
+        },
+        "b_phc_subtitle['component']['content']['value']": {
+          "value": "{{ e_6a4cca1b2dae9d196020c629['data']['properties']['designation'] }} \u00b7 {{ e_6a4cca1b2dae9d196020c629['data']['properties']['accountName'] }}"
+        },
+        "b_pt_act_icon['component']['content']['value']": {
+          "value": "{{ b_pt_activity_repeater['context']['item']['logged'] ? '\u2713' : '\u25cb' }}"
+        },
+        "b_pt_act_meta['component']['content']['value']": {
+          "value": "{{ b_pt_activity_repeater['context']['item']['status'] + ' \u00b7 ' + b_pt_activity_repeater['context']['item']['time'] }}"
+        },
+        "b_pt_tl_chevron['component']['content']['value']": {
+          "value": "{{ var_active_timeline_item['value'] === b_pt_activity_repeater['context']['item']['id'] ? '\u25b2' : '\u25bc' }}"
+        },
+        "b_seq_add_btn_lbl['component']['content']['value']": {
+          "value": "+ \u0625\u0636\u0627\u0641\u0629"
+        },
+        "b_seq_avail_add_lbl['component']['content']['value']": {
+          "value": "+"
+        },
+        "b_seq_avail_dot['component']['content']['value']": {
+          "value": "\u25cf"
+        },
+        "b_seq_dot['component']['content']['value']": {
+          "value": "\u25cf"
+        },
+        "b_seq_header_label['component']['content']['value']": {
+          "value": "{{ '\u27f3 SEQUENCES \u00b7 ' + var_enrolled_sequences['value'].length }}"
+        },
+        "b_seq_modal_close_btn['component']['content']['value']": {
+          "value": "\u0623\u063a\u0644\u0642"
+        },
+        "b_seq_modal_close_x_lbl['component']['content']['value']": {
+          "value": "\u00d7"
+        },
+        "b_seq_modal_subtitle['component']['content']['value']": {
+          "value": "\u0642\u0645 \u0628\u062a\u0633\u062c\u064a\u0644 \u0647\u0630\u0627 \u0627\u0644\u0639\u0645\u064a\u0644 \u0627\u0644\u0645\u062d\u062a\u0645\u0644 \u0641\u064a \u0623\u062d\u062f \u0627\u0644\u062a\u0633\u0644\u0633\u0644\u0627\u062a \u0627\u0644\u0646\u0634\u0637\u0629 \u0627\u0644\u062e\u0627\u0635\u0629 \u0628\u0643."
+        },
+        "b_seq_modal_title['component']['content']['value']": {
+          "value": "\u0625\u0636\u0627\u0641\u0629 \u0625\u0644\u0649 \u0627\u0644\u062a\u0633\u0644\u0633\u0644"
+        },
+        "b_seq_remove_btn_lbl['component']['content']['value']": {
+          "value": "\u00d7"
+        },
+        "b_seq_row_meta['component']['content']['value']": {
+          "value": "{{ b_seq_repeater['context']['item']['status'] + ' \u00b7 ' + b_seq_repeater['context']['item']['steps'] }}"
+        },
+        "b_suL3R['component']['content']['value']": {
+          "value": "\u0627\u062e\u062a\u0635\u0631"
+        },
+        "b_tab_account_lbl['component']['content']['value']": {
+          "value": "\u0627\u0644\u062d\u0633\u0627\u0628"
+        },
+        "b_tab_opportunity_lbl['component']['content']['value']": {
+          "value": "\u0641\u0631\u0635\u0629"
+        },
+        "b_tab_prospect_lbl['component']['content']['value']": {
+          "value": "\u0627\u062d\u062a\u0645\u0627\u0644"
+        },
+        "b_tl_header['component']['content']['value']": {
+          "value": "\u0627\u0644\u062c\u062f\u0648\u0644 \u0627\u0644\u0632\u0645\u0646\u064a \u0644\u0644\u0646\u0634\u0627\u0637"
+        },
+        "b_tr6_lbl['component']['content']['value']": {
+          "value": "{{ b_nbXwc['context']['item']['properties']['task_id'] }}: ** {{ b_nbXwc['context']['item']['properties']['prospect_name'] }} **\n{{ b_nbXwc['context']['item']['properties']['scheduled_time'] }} \u00b7 {{ b_nbXwc['context']['item']['properties']['prospect_company'] }}"
+        },
+        "b_trace_btn['component']['content']['value']": {
+          "value": "\u2630 \u0642\u0627\u0626\u0645\u0629 \u0627\u0646\u062a\u0638\u0627\u0631 \u0627\u0644\u062a\u062a\u0628\u0639"
+        },
+        "b_trace_head['component']['content']['value']": {
+          "value": "**\u062a\u062a\u0628\u0639 \u0642\u0627\u0626\u0645\u0629 \u0627\u0644\u0637\u0648\u0627\u0631**\n\u0642\u0627\u0626\u0645\u0629 \u0627\u0644\u0627\u0646\u062a\u0638\u0627\u0631 \u0627\u0644\u0635\u0627\u062f\u0631\u0629 \u0627\u0644\u0646\u0634\u0637\u0629 \u0627\u0644\u064a\u0648\u0645"
+        },
+        "b_trace_subhead['component']['content']['value']": {
+          "value": "6 \u0645\u0647\u0627\u0645 \u0644\u062a\u062a\u0628\u0639 \u0642\u0627\u0626\u0645\u0629 \u0627\u0644\u0627\u0646\u062a\u0638\u0627\u0631"
+        },
+        "b_tsb_accounts_icon['component']['content']['value']": {
+          "value": "\ud83c\udfe2"
+        },
+        "b_tsb_accounts_label['component']['content']['value']": {
+          "value": "\u0627\u0644\u062d\u0633\u0627\u0628\u0627\u062a"
+        },
+        "b_tsb_act_chevron['component']['content']['value']": {
+          "value": "\u25be"
+        },
+        "b_tsb_act_label['component']['content']['value']": {
+          "value": "\u0627\u0644\u0623\u0646\u0634\u0637\u0629"
+        },
+        "b_tsb_avatar['component']['content']['value']": {
+          "value": "\u0622\u0644"
+        },
+        "b_tsb_brand['component']['content']['value']": {
+          "value": "\u062d\u0642\u0648\u0642 \u0627\u0644\u0633\u062d\u0628 \u0627\u0644\u062e\u0627\u0635\u0629"
+        },
+        "b_tsb_cad_chevron['component']['content']['value']": {
+          "value": "\u25be"
+        },
+        "b_tsb_cad_label['component']['content']['value']": {
+          "value": "\u0625\u064a\u0642\u0627\u0639 \u0627\u0644\u0648\u0643\u064a\u0644"
+        },
+        "b_tsb_calls_icon['component']['content']['value']": {
+          "value": "\ud83d\udcde"
+        },
+        "b_tsb_calls_label['component']['content']['value']": {
+          "value": "\u0645\u0643\u0627\u0644\u0645\u0627\u062a"
+        },
+        "b_tsb_email_icon['component']['content']['value']": {
+          "value": "\u2709"
+        },
+        "b_tsb_email_label['component']['content']['value']": {
+          "value": "\u0627\u0644\u0628\u0631\u064a\u062f \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a"
+        },
+        "b_tsb_fc_chevron['component']['content']['value']": {
+          "value": "\u25be"
+        },
+        "b_tsb_fc_icon['component']['content']['value']": {
+          "value": "\ud83d\udcc8"
+        },
+        "b_tsb_fc_label['component']['content']['value']": {
+          "value": "\u0627\u0644\u062a\u0646\u0628\u0624"
+        },
+        "b_tsb_home_icon['component']['content']['value']": {
+          "value": "\u2302"
+        },
+        "b_tsb_home_label['component']['content']['value']": {
+          "value": "\u0627\u0644\u0635\u0641\u062d\u0629 \u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629"
+        },
+        "b_tsb_li_icon['component']['content']['value']": {
+          "value": "\u0641\u064a"
+        },
+        "b_tsb_li_label['component']['content']['value']": {
+          "value": "\u0644\u064a\u0646\u0643\u062f \u0625\u0646"
+        },
+        "b_tsb_opps_icon['component']['content']['value']": {
+          "value": "\u25c8"
+        },
+        "b_tsb_opps_label['component']['content']['value']": {
+          "value": "\u0641\u0631\u0635"
+        },
+        "b_tsb_pipe_icon['component']['content']['value']": {
+          "value": "\ud83d\udcca"
+        },
+        "b_tsb_pipe_label['component']['content']['value']": {
+          "value": "\u062a\u062d\u0644\u064a\u0644\u0627\u062a \u062e\u0637\u0648\u0637 \u0627\u0644\u0623\u0646\u0627\u0628\u064a\u0628 \u0648\u0627\u0644\u0625\u0639\u0627\u062f\u0629..."
+        },
+        "b_tsb_prospects_icon['component']['content']['value']": {
+          "value": "\ud83d\udc64"
+        },
+        "b_tsb_prospects_label['component']['content']['value']": {
+          "value": "\u0622\u0641\u0627\u0642"
+        },
+        "b_tsb_rollup_icon['component']['content']['value']": {
+          "value": "\u2197"
+        },
+        "b_tsb_rollup_label['component']['content']['value']": {
+          "value": "\u0645\u062c\u0645\u0648\u0639\u0629 \u0627\u0644\u062a\u0648\u0642\u0639\u0627\u062a"
+        },
+        "b_tsb_scen_icon['component']['content']['value']": {
+          "value": "\u229e"
+        },
+        "b_tsb_scen_label['component']['content']['value']": {
+          "value": "\u0645\u062e\u0637\u0637 \u0627\u0644\u0633\u064a\u0646\u0627\u0631\u064a\u0648"
+        },
+        "b_tsb_seq_icon['component']['content']['value']": {
+          "value": "\u27f3"
+        },
+        "b_tsb_seq_label['component']['content']['value']": {
+          "value": "\u0645\u062a\u0648\u0627\u0644\u064a\u0627\u062a"
+        },
+        "b_tsb_strip_btn['component']['content']['value']": {
+          "value": "\u203a"
+        },
+        "b_tsb_succ_icon['component']['content']['value']": {
+          "value": "\u2605"
+        },
+        "b_tsb_succ_label['component']['content']['value']": {
+          "value": "\u062e\u0637\u0629 \u0627\u0644\u0646\u062c\u0627\u062d"
+        },
+        "b_tsb_tasks_icon['component']['content']['value']": {
+          "value": "\u2713"
+        },
+        "b_tsb_tasks_label['component']['content']['value']": {
+          "value": "\u0627\u0644\u0645\u0647\u0627\u0645"
+        },
+        "b_tsb_tmpl_icon['component']['content']['value']": {
+          "value": "\u25a4"
+        },
+        "b_tsb_tmpl_label['component']['content']['value']": {
+          "value": "\u0642\u0648\u0627\u0644\u0628"
+        },
+        "b_tsb_toggle_icon['component']['content']['value']": {
+          "value": "\u21a4"
+        },
+        "b_tsb_user_name['component']['content']['value']": {
+          "value": "\u0623\u0644\u064a\u0643\u0633 \u0644\u064a"
+        },
+        "b_tsb_user_role['component']['content']['value']": {
+          "value": "\u062d\u0642\u0648\u0642 \u0627\u0644\u0633\u062d\u0628 \u00b7 \u0627\u0644\u0627\u0633\u0645"
+        },
+        "b_tsb_ws_chevron['component']['content']['value']": {
+          "value": "\u25be"
+        },
+        "b_tsb_ws_label['component']['content']['value']": {
+          "value": "\u0645\u0633\u0627\u062d\u0629 \u0627\u0644\u0639\u0645\u0644"
+        },
+        "b_uxhHQ['component']['content']['value']": {
+          "value": "<p translate=\"no\">{{\n e_6a4cca1b2dae9d196020c62a['data']['properties']['task_type']\n .toLowerCase()\n .replace(/\\b\\w/g, c => c.toUpperCase())\n}}</p>"
+        },
+        "b_vOOzu['component']['content']['value']": {
+          "value": "**\u064a\u0641\u062a\u062d** "
+        },
+        "b_vYpk4['component']['content']['placeholder']": {
+          "value": "\u0623\u062f\u062e\u0644 \u0627\u0644\u0646\u0635 \u0647\u0646\u0627"
+        },
+        "b_wi_header['component']['content']['value']": {
+          "value": "\u0630\u0643\u0627\u0621 \u0645\u0633\u0627\u062d\u0629 \u0627\u0644\u0639\u0645\u0644"
+        },
+        "b_xGeX7['component']['content']['value']": {
+          "value": "\u0646\u063a\u0645\u0629 \u0623\u0643\u062b\u0631 \u062f\u0641\u0626\u064b\u0627"
+        },
+        "b_xSSZz['component']['content']['value']": {
+          "value": "\u2726 \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a"
+        },
+        "b_yLoAg['component']['content']['value']": {
+          "value": "<span class=\"text-[11.5px] font-medium text-ink\">\u0631\u062f \u0648\u0627\u062d\u062f \u0641\u064a \u0622\u062e\u0631 10 \u0631\u0633\u0627\u0626\u0644 \u0628\u0631\u064a\u062f \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a</span>"
+        },
+        "b_yeXBi['component']['content']['value']": {
+          "value": "\u25b7 \u0633\u0643\u064a\u0628"
+        }
+      }
+    },
+    "standard": false,
+    "version": 82
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6ace65548abd0f278511fd8d",
+  "key": "e_i18n_namespace:e_6ace65548abd0f278511fd8d",
+  "schemaVersion": 1,
+  "version": 82
+}

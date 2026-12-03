@@ -1,0 +1,180 @@
+{
+  "entity": {
+    "createdTime": 1792148215323,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331756,
+      "deployedBy": 3,
+      "entityVersion": 178,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a6742d3271a1b5f9e85f081",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331761,
+    "modifiedTime": 1796129331761,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 827
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[2].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['accountNumber']"
+          ]
+        },
+        {
+          "id": "b_vjnwu",
+          "p": [
+            "b_vjnwu['state']",
+            "b_vjnwu['state']['dateTimeFilter']['epoch']['startTime']",
+            "b_vjnwu['state']['dateTimeFilter']['epoch']['endTime']",
+            "b_vjnwu['state']['search']"
+          ]
+        },
+        {
+          "id": "func_zQuyd",
+          "p": [
+            "func_zQuyd['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "properties.taskType"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_activity_latest",
+        "page": {
+          "limit": 20000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_vjnwu['state']['search'] }}",
+          "fields": [
+            "properties_taskName",
+            "properties_taskType",
+            "properties_description",
+            "properties_ownerName"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['accountNumber'] }}"
+              },
+              "property": "properties_accountId"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ ((b_vjnwu['state'] || {})['dateTimeFilter'] || {})['epoch'] && b_vjnwu['state']['dateTimeFilter']['epoch']['startTime'] ? ({ op: 'AND', values: [ { field: 'properties_activityDateEpoch', op: 'GTE', values: [b_vjnwu['state']['dateTimeFilter']['epoch']['startTime']] }, { field: 'properties_activityDateEpoch', op: 'LTE', values: [b_vjnwu['state']['dateTimeFilter']['epoch']['endTime']] } ] }) : undefined }}"
+              }
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ (func_zQuyd['value'] || {})['isActing'] ? ({ op: 'OR', values: [ { field: 'properties_ownerId', op: 'EQUAL', values: [ String((func_zQuyd['value'] || {})['ownerId'] || '-') ] }, { field: 'properties_ownerName', op: 'IN', values: [ (func_zQuyd['value'] || {})['ownerName'], (func_zQuyd['value'] || {})['ownerEmail'] ] } ] }) : undefined }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchRecordsSdrActivityLatest_copy",
+      "options": {
+        "cacheConfig": {},
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const all = data.objects.length;\nlet calls = 0;\nlet meetings = 0;\nlet emails = 0;\nlet linkedIn = 0;\nlet tasks = 0;\n\ndata.objects.forEach(item => {\n  const type = (item.properties?.taskType || \"\").toLowerCase();\n\n  if (type.includes(\"call\")) {\n    calls++;\n  } else if (type.includes(\"meeting\")) {\n    meetings++;\n  } else if (type.includes(\"email\")) {\n    emails++;\n  } else if (type.includes(\"linkedin\") || type.includes(\"linked in\")) {\n    linkedIn++;\n  } else if (type === \"task\") {\n    tasks++;\n  }\n});\n\nreturn {\n  all,\n  calls,\n  meetings,\n  emails,\n  linkedIn,\n  tasks\n};",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "properties": {
+          "all": {
+            "type": "integer"
+          },
+          "calls": {
+            "type": "integer"
+          },
+          "emails": {
+            "type": "integer"
+          },
+          "linkedIn": {
+            "type": "integer"
+          },
+          "meetings": {
+            "type": "integer"
+          },
+          "tasks": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 178
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a6742d3271a1b5f9e85f081",
+  "key": "e_data_source:e_6a6742d3271a1b5f9e85f081",
+  "schemaVersion": 1,
+  "version": 178
+}

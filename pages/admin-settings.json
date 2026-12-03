@@ -1,0 +1,3868 @@
+{
+  "entity": {
+    "createdTime": 1793135509283,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129303342,
+      "deployedBy": 3,
+      "entityVersion": 102,
+      "version": 122
+    },
+    "entityType": "e_component",
+    "id": "e_6adf643d08f9657954457a6f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129303358,
+    "modifiedTime": 1796129303358,
+    "ownerUserId": 3,
+    "properties": {
+      "blocks": {
+        "b_0BWlK": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-md"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_rGlx5",
+                "b_tuCmw",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "historyFilterActions",
+          "dpOn": [],
+          "id": "b_0BWlK",
+          "parentId": "b_2hOu5",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_0kl7V": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-tertiary",
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "\u2192"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "beforeAfterArrow",
+          "dpOn": [],
+          "id": "b_0kl7V",
+          "parentId": "b_Ktzcq",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_135Ni": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "aria-label",
+                "value": "History"
+              },
+              {
+                "key": "title",
+                "value": "History"
+              }
+            ]
+          },
+          "cP": [
+            {
+              "p": "appearance.loading"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "loading": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6ae5f1dbb4f0d14b27a47cce['isLoading'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "size": "md",
+              "variant": "outline"
+            },
+            "componentType": "IconButton",
+            "content": {
+              "addOns": {
+                "tooltip": {
+                  "appearance": {
+                    "visibility": {
+                      "value": true
+                    }
+                  },
+                  "content": "History",
+                  "placementBehavior": "auto",
+                  "type": "text"
+                }
+              },
+              "icon": "SvgClockRewind"
+            }
+          },
+          "dP": [
+            {
+              "p": "appearance.loading.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6ae5f1dbb4f0d14b27a47cce"
+          ],
+          "displayName": "historyIconButton",
+          "dpOn": [
+            {
+              "id": "e_6ae5f1dbb4f0d14b27a47cce",
+              "p": [
+                "e_6ae5f1dbb4f0d14b27a47cce['isLoading']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlDrawer",
+                "id": "act_NTXUH",
+                "payload": {
+                  "drawerId": "b_jvwqQ",
+                  "operation": "show"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_qqMns"
+            },
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "id": "act_R2MTV",
+                "payload": {
+                  "dataSourceId": "e_6ae5f1dbb4f0d14b27a47cce",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_4DtIw"
+            }
+          ],
+          "id": "b_135Ni",
+          "parentId": "b_VvZ0s",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_1D1Yu": {
+          "additional": {
+            "customCSS": "[data-block-id='b_1D1Yu'] .ua-table-container {\n  border: 1px solid #E5E1DA;\n  border-radius: 12px;\n  overflow: auto;\n}\n\n[data-block-id='b_1D1Yu'] th.ColumnActionWrapper .ColumnActionWrapper-Icon {\n  display: none;\n}\n\n[data-block-id='b_1D1Yu'] thead th {\n  text-transform: uppercase;\n  height: 37px;\n}\n\n[data-block-id='b_1D1Yu'] th .Mui-TableHeadCell-Content-Wrapper p,\n[data-block-id='b_1D1Yu'] th p.ua-typography {\n  font-size: 10px !important;\n  line-height: 14px !important;\n  font-weight: 600 !important;\n  color: rgb(50, 56, 62) !important;\n  text-transform: uppercase !important;\n  letter-spacing: 0.05em;\n}\n\n[data-block-id='b_1D1Yu'] tbody td[data-column-type]:not([data-column-type='CUSTOM']) {\n  font-size: 13px;\n  line-height: 16px;\n}\n\n[data-block-id='b_1D1Yu'] tbody td {\n  height: auto !important;\n  min-height: 52px;\n  vertical-align: middle;\n}",
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "content.isDataEmpty"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "cellAppearance": {
+                "styles": {
+                  "backgroundColor": "var(--palette-alpha-white-100)",
+                  "color": "text-primary"
+                }
+              },
+              "cellStyles": {
+                "tableCellPadding": {
+                  "custom": {
+                    "b": "10px",
+                    "l": "12px",
+                    "r": "12px",
+                    "t": "10px"
+                  }
+                }
+              },
+              "gridLineAxis": "x",
+              "gridLineColor": {
+                "custom": "#F2EEEDFF"
+              },
+              "headerAppearance": {
+                "styles": {
+                  "backgroundColor": "var(--palette-alpha-white-100)",
+                  "color": "text-gray-darkest"
+                }
+              },
+              "headerStyles": {
+                "tableCellPadding": {
+                  "custom": {
+                    "b": "6px",
+                    "l": "12px",
+                    "r": "12px",
+                    "t": "6px"
+                  }
+                }
+              },
+              "rowHeight": "comfortable",
+              "rowHoverColor": {
+                "custom": "#F3EBE8FF"
+              },
+              "styles": {
+                "borderRadius": {
+                  "all": "rounded-5xl"
+                },
+                "width": "w-full"
+              }
+            },
+            "componentType": "Table",
+            "content": {
+              "bulkActions": [],
+              "columns": [
+                {
+                  "columnAddOns": {
+                    "tooltip": {
+                      "type": "overflow"
+                    }
+                  },
+                  "columnComponentProps": {
+                    "appearance": {
+                      "color": "text-tertiary",
+                      "variant": "text-sm",
+                      "weight": "regular",
+                      "width": 110
+                    }
+                  },
+                  "fieldKey": {
+                    "key": "when",
+                    "path": "when"
+                  },
+                  "id": "_hWhen",
+                  "label": "When",
+                  "type": "TEXT"
+                },
+                {
+                  "columnAddOns": {
+                    "tooltip": {
+                      "type": "overflow"
+                    }
+                  },
+                  "columnComponentProps": {
+                    "appearance": {
+                      "variant": "text-sm",
+                      "weight": "medium",
+                      "width": 120
+                    }
+                  },
+                  "fieldKey": {
+                    "key": "who",
+                    "path": "who"
+                  },
+                  "id": "_hWhoo",
+                  "label": "Changed by",
+                  "type": "TEXT"
+                },
+                {
+                  "columnComponentProps": {
+                    "appearance": {
+                      "align": "left",
+                      "grow": true,
+                      "minWidth": 140,
+                      "width": 150
+                    }
+                  },
+                  "fieldKey": {
+                    "key": "what",
+                    "path": "what"
+                  },
+                  "id": "_hWhat",
+                  "label": "What",
+                  "type": "CUSTOM"
+                },
+                {
+                  "columnAddOns": {
+                    "tooltip": {
+                      "type": "overflow"
+                    }
+                  },
+                  "columnComponentProps": {
+                    "appearance": {
+                      "variant": "text-sm",
+                      "weight": "regular",
+                      "width": 140
+                    }
+                  },
+                  "fieldKey": {
+                    "key": "setting",
+                    "path": "setting"
+                  },
+                  "id": "_hSett",
+                  "label": "Setting",
+                  "type": "TEXT"
+                },
+                {
+                  "columnComponentProps": {
+                    "appearance": {
+                      "align": "left",
+                      "width": 200
+                    }
+                  },
+                  "fieldKey": {
+                    "key": "after",
+                    "path": "after"
+                  },
+                  "id": "_hChng",
+                  "label": "Before \u2192 after",
+                  "type": "CUSTOM"
+                }
+              ],
+              "data": "{{ func_qWWSG['value']['rows'] }}",
+              "identifier": {
+                "key": "id",
+                "path": "id"
+              },
+              "isDataEmpty": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "0"
+                      },
+                      "property": "{{ func_qWWSG['value']['count'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "rowActions": [],
+              "rowSelection": "SINGLE",
+              "source": "mapped"
+            },
+            "slots": {
+              "_hChng_cell": {
+                "blockId": "b_Ktzcq",
+                "wrappedInLayout": true
+              },
+              "_hWhat_cell": {
+                "blockId": "b_BOqAM",
+                "wrappedInLayout": true
+              },
+              "emptyState": {
+                "blockId": "b_i9w9R",
+                "wrappedInLayout": true
+              }
+            }
+          },
+          "dP": [
+            {
+              "p": "content.data"
+            },
+            {
+              "p": "content.isDataEmpty.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "historyTable",
+          "dpOn": [
+            {
+              "id": "func_qWWSG",
+              "p": [
+                "func_qWWSG['value']['rows']",
+                "func_qWWSG['value']['count']"
+              ]
+            }
+          ],
+          "id": "b_1D1Yu",
+          "parentId": "b_5eKxF",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_22oM9": {
+          "component": {
+            "appearance": {
+              "featured": {
+                "color": "white"
+              },
+              "size": "lg",
+              "transparent": {
+                "color": "text-brand-primary"
+              },
+              "variant": "transparent"
+            },
+            "componentType": "Icon",
+            "content": {
+              "icon": "SvgSearchMd"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "historyEmptyIcon",
+          "dpOn": [],
+          "id": "b_22oM9",
+          "parentId": "b_tTu1W",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_2hOu5": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-md"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": true
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_Zqx2V",
+                "b_0BWlK",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "historyFilters",
+          "dpOn": [],
+          "id": "b_2hOu5",
+          "parentId": "b_5eKxF",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_5eKxF": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-lg"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "pb-2xl",
+                    "l": "ps-2xl",
+                    "r": "pe-2xl",
+                    "t": "pt-md"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_dvOlf",
+                "b_2hOu5",
+                "b_1D1Yu",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "historyBodyContent",
+          "dpOn": [],
+          "id": "b_5eKxF",
+          "parentId": "b_p2SbF",
+          "v": 0
+        },
+        "b_6hGMS": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "padding": {
+                  "custom": {
+                    "b": "pb-lg",
+                    "l": "ps-2xl",
+                    "r": "pe-2xl",
+                    "t": "pt-lg"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_odsQc",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "historyFooter",
+          "dpOn": [],
+          "id": "b_6hGMS",
+          "parentId": "b_jvwqQ",
+          "v": 0
+        },
+        "b_6jzgA": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "objectFit": "object-contain",
+              "styles": {
+                "height": "h-auto",
+                "layout": "flex-shrink-0",
+                "width": {
+                  "custom": "120px"
+                }
+              }
+            },
+            "componentType": "Image",
+            "content": {
+              "data": {
+                "alt": "No matching changes illustration",
+                "src": "https://prod-uploads.unifyapps.com/user-uploads/10321/1784653342354/Screenshot_2026-07-21_at_10.27.34_PM.png",
+                "type": "URL"
+              }
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "historyEmptyIllustration",
+          "dpOn": [
+            {
+              "id": "func_qWWSG",
+              "p": [
+                "func_qWWSG['value']['state']"
+              ]
+            }
+          ],
+          "id": "b_6jzgA",
+          "parentId": "b_i9w9R",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "NOT_EQUAL",
+                      "value": "loading"
+                    },
+                    "property": "{{ func_qWWSG['value']['state'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_6wOjz": {
+          "cP": [
+            {
+              "p": "appearance.loading"
+            },
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "loading": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6ae5f1dbb4f0d14b27a47cce['isLoading'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "size": "sm",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "Clear filters"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "appearance.loading.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6ae5f1dbb4f0d14b27a47cce"
+          ],
+          "displayName": "historyClearFiltersButton",
+          "dpOn": [
+            {
+              "id": "e_6ae5f1dbb4f0d14b27a47cce",
+              "p": [
+                "e_6ae5f1dbb4f0d14b27a47cce['isLoading']"
+              ]
+            },
+            {
+              "id": "func_qWWSG",
+              "p": [
+                "func_qWWSG['value']['state']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_Ofsvj",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "All"
+                  },
+                  "variableId": "var_rdwpB"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_MRxor"
+            },
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_8MkQy",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "{{ [] }}"
+                  },
+                  "variableId": "var_Hghwv"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_5euoQ"
+            },
+            {
+              "action": {
+                "actionType": "controlBlockMethod",
+                "id": "act_THYP8",
+                "payload": {
+                  "blockId": "b_rGlx5",
+                  "methodName": "resetField",
+                  "methodPayload": {
+                    "fieldId": "personIds",
+                    "resetToDefault": false
+                  }
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_2ohn2"
+            },
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "id": "act_PveDT",
+                "payload": {
+                  "dataSourceId": "e_6ae5f1dbb4f0d14b27a47cce",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_b7ArY"
+            }
+          ],
+          "id": "b_6wOjz",
+          "parentId": "b_i9w9R",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "filteredEmpty"
+                    },
+                    "property": "{{ func_qWWSG['value']['state'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_Atsjj": {
+          "additional": {
+            "customCSS": "[data-block-id='b_Atsjj'] {\n  background-color: transparent !important;\n  border: none !important;\n  box-shadow: none !important;\n  border-radius: 0 !important;\n  padding: 0 0 10px 0 !important;\n  color: #5C5853 !important;\n  font-weight: 500 !important;\n  border-bottom: 2px solid transparent !important;\n  transition: color 150ms ease, border-color 150ms ease;\n}\n\n[data-block-id='b_Atsjj'] p, [data-block-id='b_Atsjj'] span {\n  color: inherit !important;\n  font-weight: inherit !important;\n}\n\n[data-block-id='b_Atsjj']:hover {\n  color: #1A1A1A !important;\n}\n\n[data-block-id='b_Atsjj'][data-on='true'] {\n  color: #1A1A1A !important;\n  font-weight: 600 !important;\n  border-bottom-color: #D97757 !important;\n}\n\n[data-block-id='b_Atsjj']:focus-visible {\n  outline: 2px solid #D97757;\n  outline-offset: 2px;\n}",
+            "htmlAttributes": [
+              {
+                "key": "data-on",
+                "value": "{{ var_K2gTk['value'] === 'sync' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "role",
+                "value": "tab"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "md",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "contentMode": "text",
+              "type": "default",
+              "value": "Sync log"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "additional.htmlAttributes[0].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "tabSyncLog",
+          "dpOn": [
+            {
+              "id": "var_K2gTk",
+              "p": [
+                "var_K2gTk['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_tw8iH",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "sync"
+                  },
+                  "variableId": "var_K2gTk"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_qBCmA"
+            }
+          ],
+          "id": "b_Atsjj",
+          "parentId": "b_zomKY",
+          "v": 0,
+          "visibility": {
+            "value": false
+          }
+        },
+        "b_BOqAM": {
+          "additional": {
+            "customCSS": "[data-block-id='b_BOqAM'] {\n  min-width: 0;\n  max-width: 100%;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-xxs"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_ht5VL",
+                "b_iMOvw",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "whatCell",
+          "dpOn": [],
+          "id": "b_BOqAM",
+          "parentId": "b_1D1Yu",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_HfNG5": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#1A1A1AFF"
+              },
+              "styles": {
+                "padding": {
+                  "custom": {
+                    "b": "pb-0",
+                    "l": "ps-0",
+                    "r": "pe-0",
+                    "t": "pt-0"
+                  }
+                }
+              },
+              "variant": "text-xl",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Settings"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "pageTitle",
+          "dpOn": [],
+          "id": "b_HfNG5",
+          "parentId": "b_eNMXM",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_HiT06": {
+          "additional": {
+            "customCSS": "[data-block-id='b_HiT06'] {\n  background-color: #FFFFFF !important;\n  border: 1px solid #E5E1DA !important;\n  color: #3D3B37 !important;\n  font-weight: 500 !important;\n  border-radius: 8px !important;\n  box-shadow: none !important;\n  transition: background-color 200ms cubic-bezier(0.25, 1, 0.5, 1), color 200ms ease, box-shadow 200ms ease, border-color 200ms ease;\n}\n\n[data-block-id='b_HiT06'] p, [data-block-id='b_HiT06'] span {\n  color: inherit !important;\n  font-weight: inherit !important;\n}\n\n[data-block-id='b_HiT06']:hover {\n  background-color: #F3EBE8 !important;\n}\n\n[data-block-id='b_HiT06'][data-on='true'],\n[data-block-id='b_HiT06'][data-on='true']:hover {\n  background-color: #D97757 !important;\n  border-color: #D97757 !important;\n  color: #FFFFFF !important;\n}\n\n[data-block-id='b_HiT06']:focus-visible {\n  outline: 2px solid #D97757;\n  outline-offset: 2px;\n}",
+            "htmlAttributes": [
+              {
+                "key": "data-on",
+                "value": "{{var_rdwpB['value'] === 'enrolment' ? 'true' : 'false'}}"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "appearance.loading"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "loading": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6ae5f1dbb4f0d14b27a47cce['isLoading'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "size": "sm",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "Enrolment & exit rules"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "appearance.loading.payload.filters[0].property"
+            },
+            {
+              "p": "additional.htmlAttributes[0].value"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6ae5f1dbb4f0d14b27a47cce"
+          ],
+          "displayName": "chipRules",
+          "dpOn": [
+            {
+              "id": "e_6ae5f1dbb4f0d14b27a47cce",
+              "p": [
+                "e_6ae5f1dbb4f0d14b27a47cce['isLoading']"
+              ]
+            },
+            {
+              "id": "var_rdwpB",
+              "p": [
+                "var_rdwpB['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_frISY",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "enrolment"
+                  },
+                  "variableId": "var_rdwpB"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_zD1Sq"
+            },
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "id": "act_bWwdw",
+                "payload": {
+                  "dataSourceId": "e_6ae5f1dbb4f0d14b27a47cce",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_SHZ48"
+            }
+          ],
+          "id": "b_HiT06",
+          "parentId": "b_Zqx2V",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_HxVat": {
+          "additional": {
+            "customCSS": "[data-block-id='b_HxVat'] {\n  white-space: normal;\n  overflow-wrap: anywhere;\n  max-width: 100%;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#8F1D14FF"
+              },
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#FDECEAFF"
+                },
+                "borderRadius": {
+                  "all": "rounded-xs"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "1px",
+                    "l": "6px",
+                    "r": "6px",
+                    "t": "1px"
+                  }
+                }
+              },
+              "textDecoration": "line-through",
+              "variant": "text-xs",
+              "weight": "medium"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_1D1Yu['context']['currentRow']['before'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "beforeValue",
+          "dpOn": [
+            {
+              "id": "b_1D1Yu",
+              "p": [
+                "b_1D1Yu['context']['currentRow']['before']"
+              ]
+            }
+          ],
+          "id": "b_HxVat",
+          "parentId": "b_Ktzcq",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_Ktzcq": {
+          "additional": {
+            "customCSS": "[data-block-id='b_Ktzcq'] {\n  flex-wrap: wrap !important;\n  row-gap: 2px;\n  min-width: 0;\n  max-width: 100%;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": true
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_HxVat",
+                "b_0kl7V",
+                "b_okRdf",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "beforeAfterCell",
+          "dpOn": [],
+          "id": "b_Ktzcq",
+          "parentId": "b_1D1Yu",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_LCA1q": {
+          "additional": {
+            "customCSS": "[data-block-id='b_LCA1q'] {\n  background-color: transparent !important;\n  border: none !important;\n  box-shadow: none !important;\n  border-radius: 0 !important;\n  padding: 0 0 10px 0 !important;\n  color: #5C5853 !important;\n  font-weight: 500 !important;\n  border-bottom: 2px solid transparent !important;\n  transition: color 150ms ease, border-color 150ms ease;\n}\n\n[data-block-id='b_LCA1q'] p, [data-block-id='b_LCA1q'] span {\n  color: inherit !important;\n  font-weight: inherit !important;\n}\n\n[data-block-id='b_LCA1q']:hover {\n  color: #1A1A1A !important;\n}\n\n[data-block-id='b_LCA1q'][data-on='true'] {\n  color: #1A1A1A !important;\n  font-weight: 600 !important;\n  border-bottom-color: #D97757 !important;\n}\n\n[data-block-id='b_LCA1q']:focus-visible {\n  outline: 2px solid #D97757;\n  outline-offset: 2px;\n}",
+            "htmlAttributes": [
+              {
+                "key": "data-on",
+                "value": "{{var_K2gTk['value'] === 'enrolment' ? 'true' : 'false'}}"
+              },
+              {
+                "key": "role",
+                "value": "tab"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "md",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "contentMode": "text",
+              "type": "default",
+              "value": "Enrolment & exit rules"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "additional.htmlAttributes[0].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "tabRules",
+          "dpOn": [
+            {
+              "id": "var_K2gTk",
+              "p": [
+                "var_K2gTk['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_YGrM4",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "enrolment"
+                  },
+                  "variableId": "var_K2gTk"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_WrRGL"
+            }
+          ],
+          "id": "b_LCA1q",
+          "parentId": "b_zomKY",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_LmSTE": {
+          "additional": {
+            "customCSS": "[data-block-id='b_LmSTE'][data-active='false'] {\n  display: none !important;\n}\n\n@media (prefers-reduced-motion: no-preference) {\n  [data-block-id='b_LmSTE'][data-active='true'] {\n    animation: settingsPanelIn 240ms cubic-bezier(0.25, 1, 0.5, 1);\n  }\n}\n\n@keyframes settingsPanelIn {\n  from {\n    opacity: 0;\n    transform: translateY(4px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}",
+            "htmlAttributes": [
+              {
+                "key": "data-active",
+                "value": "{{ var_K2gTk['value'] === 'sync' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "role",
+                "value": "tabpanel"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "styles": {
+                "width": "w-full"
+              }
+            },
+            "componentType": "Module",
+            "content": {
+              "inputs": {
+                "isAdmin": "{{ (e_6ae98d63ae865d00f414a3fe['data'] || {})['isAdmin'] === true }}"
+              },
+              "moduleId": "e_6b06b300f778261c39ddc56c",
+              "moduleInterfaceRecordId": "ai-sdr"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.inputs.isAdmin"
+            },
+            {
+              "p": "additional.htmlAttributes[0].value"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6ae98d63ae865d00f414a3fe"
+          ],
+          "displayName": "syncLogModule",
+          "dpOn": [
+            {
+              "id": "e_6ae98d63ae865d00f414a3fe",
+              "p": [
+                "e_6ae98d63ae865d00f414a3fe['data']"
+              ]
+            },
+            {
+              "id": "var_K2gTk",
+              "p": [
+                "var_K2gTk['value']"
+              ]
+            }
+          ],
+          "id": "b_LmSTE",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_OolCW": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#5C5853FF"
+              },
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Org-wide rules for every sequence, mailbox and user. Sequences can only work inside these limits."
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "pageSubtitle",
+          "dpOn": [],
+          "id": "b_OolCW",
+          "parentId": "b_eNMXM",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_Pgqg6": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-primary",
+              "variant": "text-sm",
+              "weight": "medium"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_1D1Yu['context']['currentRow']['what'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "whatLabel",
+          "dpOn": [
+            {
+              "id": "b_1D1Yu",
+              "p": [
+                "b_1D1Yu['context']['currentRow']['what']"
+              ]
+            }
+          ],
+          "id": "b_Pgqg6",
+          "parentId": "b_ht5VL",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_RrWTF": {
+          "additional": {
+            "customCSS": "[data-block-id='b_RrWTF'] {\n  background-color: #FFFFFF !important;\n  border: 1px solid #E5E1DA !important;\n  color: #3D3B37 !important;\n  font-weight: 500 !important;\n  border-radius: 8px !important;\n  box-shadow: none !important;\n  transition: background-color 200ms cubic-bezier(0.25, 1, 0.5, 1), color 200ms ease, box-shadow 200ms ease, border-color 200ms ease;\n}\n\n[data-block-id='b_RrWTF'] p, [data-block-id='b_RrWTF'] span {\n  color: inherit !important;\n  font-weight: inherit !important;\n}\n\n[data-block-id='b_RrWTF']:hover {\n  background-color: #F3EBE8 !important;\n}\n\n[data-block-id='b_RrWTF'][data-on='true'],\n[data-block-id='b_RrWTF'][data-on='true']:hover {\n  background-color: #D97757 !important;\n  border-color: #D97757 !important;\n  color: #FFFFFF !important;\n}\n\n[data-block-id='b_RrWTF']:focus-visible {\n  outline: 2px solid #D97757;\n  outline-offset: 2px;\n}",
+            "htmlAttributes": [
+              {
+                "key": "data-on",
+                "value": "{{ var_rdwpB['value'] === 'users' ? 'true' : 'false' }}"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "appearance.loading"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "loading": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6ae5f1dbb4f0d14b27a47cce['isLoading'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "size": "sm",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "Temporary access"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "appearance.loading.payload.filters[0].property"
+            },
+            {
+              "p": "additional.htmlAttributes[0].value"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6ae5f1dbb4f0d14b27a47cce"
+          ],
+          "displayName": "chipUsers",
+          "dpOn": [
+            {
+              "id": "e_6ae5f1dbb4f0d14b27a47cce",
+              "p": [
+                "e_6ae5f1dbb4f0d14b27a47cce['isLoading']"
+              ]
+            },
+            {
+              "id": "var_rdwpB",
+              "p": [
+                "var_rdwpB['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_mr2OK",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "users"
+                  },
+                  "variableId": "var_rdwpB"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_r4XXF"
+            },
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "id": "act_ZfokW",
+                "payload": {
+                  "dataSourceId": "e_6ae5f1dbb4f0d14b27a47cce",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_HbJge"
+            }
+          ],
+          "id": "b_RrWTF",
+          "parentId": "b_Zqx2V",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_TILer": {
+          "additional": {
+            "customCSS": "[data-block-id='b_TILer'] {\n  background-color: #FFFFFF !important;\n  border: 1px solid #E5E1DA !important;\n  color: #3D3B37 !important;\n  font-weight: 500 !important;\n  border-radius: 8px !important;\n  box-shadow: none !important;\n  transition: background-color 200ms cubic-bezier(0.25, 1, 0.5, 1), color 200ms ease, box-shadow 200ms ease, border-color 200ms ease;\n}\n\n[data-block-id='b_TILer'] p, [data-block-id='b_TILer'] span {\n  color: inherit !important;\n  font-weight: inherit !important;\n}\n\n[data-block-id='b_TILer']:hover {\n  background-color: #F3EBE8 !important;\n}\n\n[data-block-id='b_TILer'][data-on='true'],\n[data-block-id='b_TILer'][data-on='true']:hover {\n  background-color: #D97757 !important;\n  border-color: #D97757 !important;\n  color: #FFFFFF !important;\n}\n\n[data-block-id='b_TILer']:focus-visible {\n  outline: 2px solid #D97757;\n  outline-offset: 2px;\n}",
+            "htmlAttributes": [
+              {
+                "key": "data-on",
+                "value": "{{ var_rdwpB['value'] === 'sending' ? 'true' : 'false' }}"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "appearance.loading"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "loading": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6ae5f1dbb4f0d14b27a47cce['isLoading'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "size": "sm",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "Sending & deliverability"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "appearance.loading.payload.filters[0].property"
+            },
+            {
+              "p": "additional.htmlAttributes[0].value"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6ae5f1dbb4f0d14b27a47cce"
+          ],
+          "displayName": "chipSending",
+          "dpOn": [
+            {
+              "id": "e_6ae5f1dbb4f0d14b27a47cce",
+              "p": [
+                "e_6ae5f1dbb4f0d14b27a47cce['isLoading']"
+              ]
+            },
+            {
+              "id": "var_rdwpB",
+              "p": [
+                "var_rdwpB['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_fv8lN",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "sending"
+                  },
+                  "variableId": "var_rdwpB"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_fpEhU"
+            },
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "id": "act_dwDbJ",
+                "payload": {
+                  "dataSourceId": "e_6ae5f1dbb4f0d14b27a47cce",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_4MjSO"
+            }
+          ],
+          "id": "b_TILer",
+          "parentId": "b_Zqx2V",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_Uj7ln": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#1A1A1AFF"
+              },
+              "styles": {
+                "width": "w-full"
+              },
+              "variant": "text-lg",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "History"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "historyTitle",
+          "dpOn": [],
+          "id": "b_Uj7ln",
+          "parentId": "b_omNPo",
+          "v": 0
+        },
+        "b_VvZ0s": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_Z9MXl",
+                "b_135Ni",
+                "b_xyXE0",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "headerActions",
+          "dpOn": [],
+          "id": "b_VvZ0s",
+          "parentId": "b_k1Lht",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_Z9MXl": {
+          "additional": {
+            "customCSS": "[data-block-id='b_Z9MXl'] {\n  flex-shrink: 0;\n  align-self: center;\n}\n\n[data-block-id='b_Z9MXl']:not(:has([data-block-id='b_nBk6t'])) {\n  display: none !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "styles": {
+                "layout": "flex-shrink-0",
+                "width": "w-fit"
+              }
+            },
+            "componentType": "Module",
+            "content": {
+              "inputs": {},
+              "moduleId": "e_6b015c904181652abad61bcd",
+              "moduleInterfaceRecordId": "ai-sdr"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "actingAsStrip",
+          "dpOn": [],
+          "id": "b_Z9MXl",
+          "parentId": "b_VvZ0s",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_Zqx2V": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "role",
+                "value": "group"
+              },
+              {
+                "key": "aria-label",
+                "value": "Filter by tab"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-sm"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": true
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_rOFOW",
+                "b_TILer",
+                "b_HiT06",
+                "b_iMh1S",
+                "b_RrWTF",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "historyTabChips",
+          "dpOn": [],
+          "id": "b_Zqx2V",
+          "parentId": "b_2hOu5",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_bafxo": {
+          "additional": {
+            "customCSS": "[data-block-id='b_bafxo'][data-active='false'] {\n  display: none !important;\n}\n\n@media (prefers-reduced-motion: no-preference) {\n  [data-block-id='b_bafxo'][data-active='true'] {\n    animation: settingsPanelIn 240ms cubic-bezier(0.25, 1, 0.5, 1);\n  }\n}\n\n@keyframes settingsPanelIn {\n  from {\n    opacity: 0;\n    transform: translateY(4px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}",
+            "htmlAttributes": [
+              {
+                "key": "data-active",
+                "value": "{{ var_K2gTk['value'] === 'users' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "role",
+                "value": "tabpanel"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "styles": {
+                "width": "w-full"
+              }
+            },
+            "componentType": "Module",
+            "content": {
+              "inputs": {},
+              "moduleId": "e_6adf6441dc07493166d132b1",
+              "moduleInterfaceRecordId": "ai-sdr"
+            }
+          },
+          "dP": [
+            {
+              "p": "additional.htmlAttributes[0].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "usersModule",
+          "dpOn": [
+            {
+              "id": "var_K2gTk",
+              "p": [
+                "var_K2gTk['value']"
+              ]
+            }
+          ],
+          "events": [],
+          "id": "b_bafxo",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_bpQqS": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "pb-0",
+                    "l": "ps-xl",
+                    "r": "pe-xl",
+                    "t": "pt-xl"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_k1Lht",
+                "b_zomKY",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "headerInner",
+          "dpOn": [],
+          "id": "b_bpQqS",
+          "parentId": "header_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_d6qqE": {
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": "text-secondary",
+              "variant": "text-xsm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ func_qWWSG['value']['emptySubtitle'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "historyEmptySubtitle",
+          "dpOn": [
+            {
+              "id": "func_qWWSG",
+              "p": [
+                "func_qWWSG['value']['emptySubtitle']"
+              ]
+            }
+          ],
+          "id": "b_d6qqE",
+          "parentId": "b_i9w9R",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_dvOlf": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#A0A0A0FF"
+              },
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Every change made in admin settings. It can't be edited."
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "historySubtitle",
+          "dpOn": [],
+          "id": "b_dvOlf",
+          "parentId": "b_5eKxF",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_eNMXM": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {},
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_HfNG5",
+                "b_OolCW",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "titleStack",
+          "dpOn": [],
+          "id": "b_eNMXM",
+          "parentId": "b_k1Lht",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_gYBPa": {
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": "text-primary",
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ func_qWWSG['value']['emptyTitle'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "historyEmptyTitle",
+          "dpOn": [
+            {
+              "id": "func_qWWSG",
+              "p": [
+                "func_qWWSG['value']['emptyTitle']"
+              ]
+            }
+          ],
+          "id": "b_gYBPa",
+          "parentId": "b_i9w9R",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_hqDGx": {
+          "additional": {
+            "customCSS": "[data-block-id='b_hqDGx'] {\n  background-color: transparent !important;\n  border: none !important;\n  box-shadow: none !important;\n  border-radius: 0 !important;\n  padding: 0 0 10px 0 !important;\n  color: #5C5853 !important;\n  font-weight: 500 !important;\n  border-bottom: 2px solid transparent !important;\n  transition: color 150ms ease, border-color 150ms ease;\n}\n\n[data-block-id='b_hqDGx'] p, [data-block-id='b_hqDGx'] span {\n  color: inherit !important;\n  font-weight: inherit !important;\n}\n\n[data-block-id='b_hqDGx']:hover {\n  color: #1A1A1A !important;\n}\n\n[data-block-id='b_hqDGx'][data-on='true'] {\n  color: #1A1A1A !important;\n  font-weight: 600 !important;\n  border-bottom-color: #D97757 !important;\n}\n\n[data-block-id='b_hqDGx']:focus-visible {\n  outline: 2px solid #D97757;\n  outline-offset: 2px;\n}",
+            "htmlAttributes": [
+              {
+                "key": "data-on",
+                "value": "{{ var_K2gTk['value'] === 'sending' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "role",
+                "value": "tab"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "md",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "contentMode": "text",
+              "type": "default",
+              "value": "Sending & deliverability"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "additional.htmlAttributes[0].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "tabSending",
+          "dpOn": [
+            {
+              "id": "var_K2gTk",
+              "p": [
+                "var_K2gTk['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_ZNkcu",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "sending"
+                  },
+                  "variableId": "var_K2gTk"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_xiaO4"
+            }
+          ],
+          "id": "b_hqDGx",
+          "parentId": "b_zomKY",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_ht5VL": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": true
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_Pgqg6",
+                "b_lxnuX",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "whatLine",
+          "dpOn": [],
+          "id": "b_ht5VL",
+          "parentId": "b_BOqAM",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_i8ork": {
+          "additional": {
+            "customCSS": "[data-block-id='b_i8ork'] {\n  background-color: transparent !important;\n  border: none !important;\n  box-shadow: none !important;\n  border-radius: 0 !important;\n  padding: 0 0 10px 0 !important;\n  color: #5C5853 !important;\n  font-weight: 500 !important;\n  border-bottom: 2px solid transparent !important;\n  transition: color 150ms ease, border-color 150ms ease;\n}\n\n[data-block-id='b_i8ork'] p, [data-block-id='b_i8ork'] span {\n  color: inherit !important;\n  font-weight: inherit !important;\n}\n\n[data-block-id='b_i8ork']:hover {\n  color: #1A1A1A !important;\n}\n\n[data-block-id='b_i8ork'][data-on='true'] {\n  color: #1A1A1A !important;\n  font-weight: 600 !important;\n  border-bottom-color: #D97757 !important;\n}\n\n[data-block-id='b_i8ork']:focus-visible {\n  outline: 2px solid #D97757;\n  outline-offset: 2px;\n}",
+            "htmlAttributes": [
+              {
+                "key": "data-on",
+                "value": "{{var_K2gTk['value'] === 'compliance' ? 'true' : 'false'}}"
+              },
+              {
+                "key": "role",
+                "value": "tab"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "md",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "contentMode": "text",
+              "type": "default",
+              "value": "Compliance & calls"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "additional.htmlAttributes[0].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "tabCompliance",
+          "dpOn": [
+            {
+              "id": "var_K2gTk",
+              "p": [
+                "var_K2gTk['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_TDXka",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "compliance"
+                  },
+                  "variableId": "var_K2gTk"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_1thnM"
+            }
+          ],
+          "id": "b_i8ork",
+          "parentId": "b_zomKY",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_i9w9R": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "column",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-lg"
+                },
+                "padding": {
+                  "all": "p-xl"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_n6A38",
+                "b_6jzgA",
+                "b_tTu1W",
+                "b_gYBPa",
+                "b_d6qqE",
+                "b_6wOjz",
+                "b_yzBCV",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "historyEmptyState",
+          "dpOn": [],
+          "id": "b_i9w9R",
+          "parentId": "b_1D1Yu",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_iMOvw": {
+          "additional": {
+            "customCSS": "[data-block-id='b_iMOvw'] {\n  overflow-wrap: anywhere;\n}",
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-tertiary",
+              "styles": {
+                "maxWidth": {
+                  "custom": "100%"
+                }
+              },
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "addOns": {
+                "truncation": {
+                  "enableTruncation": true,
+                  "maxNumberOfLines": 1,
+                  "showTooltipOnTextOverflow": true,
+                  "tooltipPlacement": "top",
+                  "truncateWith": "ellipsis"
+                }
+              },
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_1D1Yu['context']['currentRow']['subject'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "whatSubject",
+          "dpOn": [
+            {
+              "id": "b_1D1Yu",
+              "p": [
+                "b_1D1Yu['context']['currentRow']['subject']"
+              ]
+            }
+          ],
+          "id": "b_iMOvw",
+          "parentId": "b_BOqAM",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EXISTS"
+                    },
+                    "property": "{{ b_1D1Yu['context']['currentRow']['subject'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "NOT_EQUAL",
+                      "value": ""
+                    },
+                    "property": "{{ b_1D1Yu['context']['currentRow']['subject'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_iMh1S": {
+          "additional": {
+            "customCSS": "[data-block-id='b_iMh1S'] {\n  background-color: #FFFFFF !important;\n  border: 1px solid #E5E1DA !important;\n  color: #3D3B37 !important;\n  font-weight: 500 !important;\n  border-radius: 8px !important;\n  box-shadow: none !important;\n  transition: background-color 200ms cubic-bezier(0.25, 1, 0.5, 1), color 200ms ease, box-shadow 200ms ease, border-color 200ms ease;\n}\n\n[data-block-id='b_iMh1S'] p, [data-block-id='b_iMh1S'] span {\n  color: inherit !important;\n  font-weight: inherit !important;\n}\n\n[data-block-id='b_iMh1S']:hover {\n  background-color: #F3EBE8 !important;\n}\n\n[data-block-id='b_iMh1S'][data-on='true'],\n[data-block-id='b_iMh1S'][data-on='true']:hover {\n  background-color: #D97757 !important;\n  border-color: #D97757 !important;\n  color: #FFFFFF !important;\n}\n\n[data-block-id='b_iMh1S']:focus-visible {\n  outline: 2px solid #D97757;\n  outline-offset: 2px;\n}",
+            "htmlAttributes": [
+              {
+                "key": "data-on",
+                "value": "{{var_rdwpB['value'] === 'compliance' ? 'true' : 'false'}}"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "appearance.loading"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "loading": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6ae5f1dbb4f0d14b27a47cce['isLoading'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "size": "sm",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "contentMode": "text",
+              "type": "default",
+              "value": "Compliance & calls"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "appearance.loading.payload.filters[0].property"
+            },
+            {
+              "p": "additional.htmlAttributes[0].value"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6ae5f1dbb4f0d14b27a47cce"
+          ],
+          "displayName": "chipCompliance",
+          "dpOn": [
+            {
+              "id": "e_6ae5f1dbb4f0d14b27a47cce",
+              "p": [
+                "e_6ae5f1dbb4f0d14b27a47cce['isLoading']"
+              ]
+            },
+            {
+              "id": "var_rdwpB",
+              "p": [
+                "var_rdwpB['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_fY25e",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "compliance"
+                  },
+                  "variableId": "var_rdwpB"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_u51Zw"
+            },
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "id": "act_AAOn0",
+                "payload": {
+                  "dataSourceId": "e_6ae5f1dbb4f0d14b27a47cce",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_50hke"
+            }
+          ],
+          "id": "b_iMh1S",
+          "parentId": "b_Zqx2V",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_ibtgy": {
+          "additional": {
+            "customCSS": "[data-block-id='b_ibtgy'] {\n  background-color: transparent !important;\n  border: none !important;\n  box-shadow: none !important;\n  border-radius: 0 !important;\n  padding: 0 0 10px 0 !important;\n  color: #5C5853 !important;\n  font-weight: 500 !important;\n  border-bottom: 2px solid transparent !important;\n  transition: color 150ms ease, border-color 150ms ease;\n}\n\n[data-block-id='b_ibtgy'] p, [data-block-id='b_ibtgy'] span {\n  color: inherit !important;\n  font-weight: inherit !important;\n}\n\n[data-block-id='b_ibtgy']:hover {\n  color: #1A1A1A !important;\n}\n\n[data-block-id='b_ibtgy'][data-on='true'] {\n  color: #1A1A1A !important;\n  font-weight: 600 !important;\n  border-bottom-color: #D97757 !important;\n}\n\n[data-block-id='b_ibtgy']:focus-visible {\n  outline: 2px solid #D97757;\n  outline-offset: 2px;\n}",
+            "htmlAttributes": [
+              {
+                "key": "data-on",
+                "value": "{{ var_K2gTk['value'] === 'users' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "role",
+                "value": "tab"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "md",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "contentMode": "text",
+              "type": "default",
+              "value": "Temporary access"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "additional.htmlAttributes[0].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "tabUsers",
+          "dpOn": [
+            {
+              "id": "var_K2gTk",
+              "p": [
+                "var_K2gTk['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_LveTk",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "users"
+                  },
+                  "variableId": "var_K2gTk"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_XgpYq"
+            }
+          ],
+          "id": "b_ibtgy",
+          "parentId": "b_zomKY",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_jvwqQ": {
+          "additional": {
+            "customCSS": "[data-block-id='b_jvwqQ'] button[aria-label='collapse-drawer'] {\n  display: none !important;\n}\n\n[data-block-id='b_jvwqQ'] .MuiDrawer-content {\n  max-width: 60vw;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "backdrop": {
+                "backdropStyles": {
+                  "backgroundColor": "var(--palette-background-backdrop)",
+                  "blurRadius": 0
+                },
+                "showBackdrop": true
+              },
+              "defaultHeight": "h-full",
+              "defaultWidth": {
+                "custom": "800px"
+              },
+              "position": "right",
+              "styles": {},
+              "type": "fixed"
+            },
+            "componentType": "Drawer",
+            "content": {
+              "allowResize": false,
+              "containerId": "root_id",
+              "hideOnClickOutside": true,
+              "variant": "card"
+            },
+            "slots": {
+              "body": {
+                "blockId": "b_p2SbF",
+                "wrappedInLayout": true
+              },
+              "footer": {
+                "blockId": "b_6hGMS",
+                "wrappedInLayout": true
+              },
+              "header": {
+                "blockId": "b_omNPo",
+                "wrappedInLayout": true
+              }
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "historyDrawer",
+          "dpOn": [],
+          "id": "b_jvwqQ",
+          "parentId": "root_id",
+          "v": 0
+        },
+        "b_k1Lht": {
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_eNMXM",
+                "b_VvZ0s",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "titleRow",
+          "dpOn": [],
+          "id": "b_k1Lht",
+          "parentId": "b_bpQqS",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_k8jVB": {
+          "additional": {
+            "customCSS": "[data-block-id='b_k8jVB'] {\n  background-color: transparent !important;\n  border: none !important;\n  box-shadow: none !important;\n  border-radius: 0 !important;\n  padding: 0 0 10px 0 !important;\n  color: #5C5853 !important;\n  font-weight: 500 !important;\n  border-bottom: 2px solid transparent !important;\n  transition: color 150ms ease, border-color 150ms ease;\n}\n\n[data-block-id='b_k8jVB'] p, [data-block-id='b_k8jVB'] span {\n  color: inherit !important;\n  font-weight: inherit !important;\n}\n\n[data-block-id='b_k8jVB']:hover {\n  color: #1A1A1A !important;\n}\n\n[data-block-id='b_k8jVB'][data-on='true'] {\n  color: #1A1A1A !important;\n  font-weight: 600 !important;\n  border-bottom-color: #D97757 !important;\n}\n\n[data-block-id='b_k8jVB']:focus-visible {\n  outline: 2px solid #D97757;\n  outline-offset: 2px;\n}",
+            "htmlAttributes": [
+              {
+                "key": "data-on",
+                "value": "{{ var_K2gTk['value'] === 'health' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "role",
+                "value": "tab"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "md",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "contentMode": "text",
+              "type": "default",
+              "value": "Health score"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "additional.htmlAttributes[0].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "tabHealth",
+          "dpOn": [
+            {
+              "id": "var_K2gTk",
+              "p": [
+                "var_K2gTk['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_23sx2",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "health"
+                  },
+                  "variableId": "var_K2gTk"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_HZ9YC"
+            }
+          ],
+          "id": "b_k8jVB",
+          "parentId": "b_zomKY",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_lxnuX": {
+          "additional": {
+            "customCSS": "[data-block-id='b_lxnuX'] {\n  white-space: nowrap;\n}",
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#475467FF"
+              },
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#F2F4F7FF"
+                },
+                "borderRadius": {
+                  "all": "rounded-xs"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "1px",
+                    "l": "6px",
+                    "r": "6px",
+                    "t": "1px"
+                  }
+                }
+              },
+              "variant": "text-xxs",
+              "weight": "medium"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_1D1Yu['context']['currentRow']['tabLabel'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "whatTabTag",
+          "dpOn": [
+            {
+              "id": "b_1D1Yu",
+              "p": [
+                "b_1D1Yu['context']['currentRow']['tabLabel']"
+              ]
+            }
+          ],
+          "id": "b_lxnuX",
+          "parentId": "b_ht5VL",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EXISTS"
+                    },
+                    "property": "{{ b_1D1Yu['context']['currentRow']['tabLabel'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "NOT_EQUAL",
+                      "value": ""
+                    },
+                    "property": "{{ b_1D1Yu['context']['currentRow']['tabLabel'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_mKTxO": {
+          "additional": {
+            "customCSS": "[data-block-id='b_mKTxO'][data-active='false'] {\n  display: none !important;\n}\n\n@media (prefers-reduced-motion: no-preference) {\n  [data-block-id='b_mKTxO'][data-active='true'] {\n    animation: settingsPanelIn 240ms cubic-bezier(0.25, 1, 0.5, 1);\n  }\n}\n\n@keyframes settingsPanelIn {\n  from {\n    opacity: 0;\n    transform: translateY(4px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}",
+            "htmlAttributes": [
+              {
+                "key": "data-active",
+                "value": "{{ var_K2gTk['value'] === 'health' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "role",
+                "value": "tabpanel"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "styles": {
+                "width": "w-full"
+              }
+            },
+            "componentType": "Module",
+            "content": {
+              "inputs": {
+                "isAdmin": "{{ (e_6ae98d63ae865d00f414a3fe['data'] || {})['isAdmin'] === true }}"
+              },
+              "moduleId": "e_6ae722a6b4f0d14b27d8364e",
+              "moduleInterfaceRecordId": "ai-sdr"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.inputs.isAdmin"
+            },
+            {
+              "p": "additional.htmlAttributes[0].value"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6ae98d63ae865d00f414a3fe"
+          ],
+          "displayName": "healthModule",
+          "dpOn": [
+            {
+              "id": "e_6ae98d63ae865d00f414a3fe",
+              "p": [
+                "e_6ae98d63ae865d00f414a3fe['data']"
+              ]
+            },
+            {
+              "id": "var_K2gTk",
+              "p": [
+                "var_K2gTk['value']"
+              ]
+            }
+          ],
+          "id": "b_mKTxO",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_n6A38": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "size": "sm",
+              "styles": {
+                "width": "w-fit"
+              },
+              "type": "DEFAULT"
+            },
+            "componentType": "Loader",
+            "content": {}
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "historyLoader",
+          "dpOn": [
+            {
+              "id": "func_qWWSG",
+              "p": [
+                "func_qWWSG['value']['state']"
+              ]
+            }
+          ],
+          "id": "b_n6A38",
+          "parentId": "b_i9w9R",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "loading"
+                    },
+                    "property": "{{ func_qWWSG['value']['state'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_o5nr9": {
+          "additional": {
+            "customCSS": "[data-block-id='b_o5nr9'][data-active='false'] {\n  display: none !important;\n}\n\n@media (prefers-reduced-motion: no-preference) {\n  [data-block-id='b_o5nr9'][data-active='true'] {\n    animation: settingsPanelIn 240ms cubic-bezier(0.25, 1, 0.5, 1);\n  }\n}\n\n@keyframes settingsPanelIn {\n  from {\n    opacity: 0;\n    transform: translateY(4px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}",
+            "htmlAttributes": [
+              {
+                "key": "data-active",
+                "value": "{{(var_K2gTk['value'] === 'enrolment' || var_K2gTk['value'] === 'compliance') ? 'true' : 'false'}}"
+              },
+              {
+                "key": "role",
+                "value": "tabpanel"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "styles": {
+                "width": "w-full"
+              }
+            },
+            "componentType": "Module",
+            "content": {
+              "inputs": {
+                "group": "{{var_K2gTk['value'] === 'compliance' ? 'compliance' : 'enrolment'}}",
+                "isAdmin": "{{ (e_6ae98d63ae865d00f414a3fe['data'] || {})['isAdmin'] === true }}"
+              },
+              "moduleId": "e_6adf644108f9657954457b82",
+              "moduleInterfaceRecordId": "ai-sdr"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.inputs.group"
+            },
+            {
+              "p": "content.inputs.isAdmin"
+            },
+            {
+              "p": "additional.htmlAttributes[0].value"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6ae98d63ae865d00f414a3fe"
+          ],
+          "displayName": "rulesModule",
+          "dpOn": [
+            {
+              "id": "var_K2gTk",
+              "p": [
+                "var_K2gTk['value']"
+              ]
+            },
+            {
+              "id": "e_6ae98d63ae865d00f414a3fe",
+              "p": [
+                "e_6ae98d63ae865d00f414a3fe['data']"
+              ]
+            }
+          ],
+          "id": "b_o5nr9",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_odsQc": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#A0A0A0FF"
+              },
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ func_qWWSG['value']['countLabel'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "historyCount",
+          "dpOn": [
+            {
+              "id": "func_qWWSG",
+              "p": [
+                "func_qWWSG['value']['countLabel']"
+              ]
+            }
+          ],
+          "id": "b_odsQc",
+          "parentId": "b_6hGMS",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_okRdf": {
+          "additional": {
+            "customCSS": "[data-block-id='b_okRdf'] {\n  white-space: normal;\n  overflow-wrap: anywhere;\n  max-width: 100%;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#1F5B31FF"
+              },
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#E8F3EAFF"
+                },
+                "borderRadius": {
+                  "all": "rounded-xs"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "1px",
+                    "l": "6px",
+                    "r": "6px",
+                    "t": "1px"
+                  }
+                }
+              },
+              "variant": "text-xs",
+              "weight": "medium"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_1D1Yu['context']['currentRow']['after'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "afterValue",
+          "dpOn": [
+            {
+              "id": "b_1D1Yu",
+              "p": [
+                "b_1D1Yu['context']['currentRow']['after']"
+              ]
+            }
+          ],
+          "id": "b_okRdf",
+          "parentId": "b_Ktzcq",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_omNPo": {
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "pb-lg",
+                    "l": "ps-xs",
+                    "r": "pe-lg",
+                    "t": "pt-lg"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_Uj7ln",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "historyHeader",
+          "dpOn": [],
+          "id": "b_omNPo",
+          "parentId": "b_jvwqQ",
+          "v": 0
+        },
+        "b_p2SbF": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "height": "h-full",
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_5eKxF",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "historyBody",
+          "dpOn": [],
+          "id": "b_p2SbF",
+          "parentId": "b_jvwqQ",
+          "v": 0
+        },
+        "b_qLne2": {
+          "additional": {
+            "customCSS": "[data-block-id='b_qLne2'][data-active='false'] {\n  display: none !important;\n}\n\n@media (prefers-reduced-motion: no-preference) {\n  [data-block-id='b_qLne2'][data-active='true'] {\n    animation: settingsPanelIn 240ms cubic-bezier(0.25, 1, 0.5, 1);\n  }\n}\n\n@keyframes settingsPanelIn {\n  from {\n    opacity: 0;\n    transform: translateY(4px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}",
+            "htmlAttributes": [
+              {
+                "key": "data-active",
+                "value": "{{ var_K2gTk['value'] === 'sending' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "role",
+                "value": "tabpanel"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "styles": {
+                "width": "w-full"
+              }
+            },
+            "componentType": "Module",
+            "content": {
+              "inputs": {
+                "isAdmin": "{{ (e_6ae98d63ae865d00f414a3fe['data'] || {})['isAdmin'] === true }}"
+              },
+              "moduleId": "e_6adf6441dc07493166d132aa",
+              "moduleInterfaceRecordId": "ai-sdr"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.inputs.isAdmin"
+            },
+            {
+              "p": "additional.htmlAttributes[0].value"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6ae98d63ae865d00f414a3fe"
+          ],
+          "displayName": "sendingModule",
+          "dpOn": [
+            {
+              "id": "e_6ae98d63ae865d00f414a3fe",
+              "p": [
+                "e_6ae98d63ae865d00f414a3fe['data']"
+              ]
+            },
+            {
+              "id": "var_K2gTk",
+              "p": [
+                "var_K2gTk['value']"
+              ]
+            }
+          ],
+          "id": "b_qLne2",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_rGlx5": {
+          "additional": {
+            "customCSS": "[data-block-id='b_rGlx5'] .MuiAutocomplete-root {\n  height: 32px !important;\n  max-height: 32px !important;\n  min-height: 32px !important;\n  border-radius: 8px !important;\n  font-size: 13px !important;\n  overflow: hidden !important;\n}\n\n[data-block-id='b_rGlx5'] .MuiAutocomplete-root input {\n  font-size: 13px !important;\n}\n\n[data-block-id='b_rGlx5'] .MuiFormControl-root {\n  gap: 0px !important;\n}\n\n[data-block-id='b_rGlx5'] [class*=\"h-[38px]\"] {\n  height: 32px !important;\n  min-height: 32px !important;\n  max-height: 32px !important;\n}\n\n[data-block-id='b_rGlx5'] .MuiAutocomplete-wrapper {\n  flex-wrap: nowrap !important;\n  overflow: hidden !important;\n}\n\n[data-block-id='b_rGlx5'] .MuiAutocomplete-root.absolute {\n  height: auto !important;\n  max-height: 140px !important;\n  min-height: 32px !important;\n  align-items: flex-start !important;\n  overflow: hidden !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "layout": "column",
+              "styles": {
+                "width": {
+                  "custom": "170px"
+                }
+              }
+            },
+            "componentType": "Form",
+            "content": {
+              "fieldsType": "manual",
+              "resetFormWhenHidden": false,
+              "schema": {
+                "layout": {
+                  "personIds": {
+                    "items": {},
+                    "ua:dataSourceMapping": "(func_qWWSG['value']['personOptions'] || []).filter(function (o) { return o && o['value'] !== 'All'; })",
+                    "ua:disableClearable": false,
+                    "ua:fieldType": "MULTI_SELECT_DROPDOWN",
+                    "ua:hideTagsInDropdown": true,
+                    "ua:width": "170px",
+                    "ui:label": "Person",
+                    "ui:options": {
+                      "multiple": true,
+                      "ua:enableSelectAll": true,
+                      "ua:multiple": true,
+                      "ua:response-accessor": {
+                        "id": "value",
+                        "name": "label"
+                      },
+                      "ua:styles": {
+                        "listbox": {}
+                      }
+                    },
+                    "ui:placeholder": "Everyone",
+                    "ui:widget": "LookupByDatasourceWidget"
+                  },
+                  "ui:order": [
+                    "personIds"
+                  ]
+                },
+                "schema": {
+                  "additionalProperties": false,
+                  "layout": {
+                    "personIds": {
+                      "ui:label": ""
+                    }
+                  },
+                  "properties": {
+                    "personIds": {
+                      "enableSelectAll": true,
+                      "foreignKey": {
+                        "reference": {
+                          "dataSource": "{{ (func_qWWSG['value']['personOptions'] || []).filter(function (o) { return o && o['value'] !== 'All'; }) }}",
+                          "lookupOptions": {
+                            "mappedLabel": {
+                              "key": "label",
+                              "originalKey": "label",
+                              "originalPath": "label",
+                              "path": "label"
+                            },
+                            "mappedValue": {
+                              "key": "value",
+                              "originalKey": "value",
+                              "originalPath": "value",
+                              "path": "value"
+                            }
+                          }
+                        }
+                      },
+                      "format": "multi-select",
+                      "items": {
+                        "type": "string"
+                      },
+                      "title": "",
+                      "type": "array"
+                    }
+                  },
+                  "required": [],
+                  "type": "object"
+                }
+              },
+              "source": "custom"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.schema.schema.properties.personIds.foreignKey.reference.dataSource"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "historyPersonFilter",
+          "dpOn": [
+            {
+              "id": "func_qWWSG",
+              "p": [
+                "func_qWWSG['value']['personOptions']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_9oS5e",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "{{ b_rGlx5['data']['personIds'] }}"
+                  },
+                  "variableId": "var_Hghwv"
+                }
+              },
+              "eventType": "onChange",
+              "id": "evt_pO4ix"
+            },
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "id": "act_cfljk",
+                "payload": {
+                  "dataSourceId": "e_6ae5f1dbb4f0d14b27a47cce",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onChange",
+              "id": "evt_HNut8"
+            }
+          ],
+          "id": "b_rGlx5",
+          "parentId": "b_0BWlK",
+          "v": 0
+        },
+        "b_rOFOW": {
+          "additional": {
+            "customCSS": "[data-block-id='b_rOFOW'] {\n  background-color: #FFFFFF !important;\n  border: 1px solid #E5E1DA !important;\n  color: #3D3B37 !important;\n  font-weight: 500 !important;\n  border-radius: 8px !important;\n  box-shadow: none !important;\n  transition: background-color 200ms cubic-bezier(0.25, 1, 0.5, 1), color 200ms ease, box-shadow 200ms ease, border-color 200ms ease;\n}\n\n[data-block-id='b_rOFOW'] p, [data-block-id='b_rOFOW'] span {\n  color: inherit !important;\n  font-weight: inherit !important;\n}\n\n[data-block-id='b_rOFOW']:hover {\n  background-color: #F3EBE8 !important;\n}\n\n[data-block-id='b_rOFOW'][data-on='true'],\n[data-block-id='b_rOFOW'][data-on='true']:hover {\n  background-color: #D97757 !important;\n  border-color: #D97757 !important;\n  color: #FFFFFF !important;\n}\n\n[data-block-id='b_rOFOW']:focus-visible {\n  outline: 2px solid #D97757;\n  outline-offset: 2px;\n}",
+            "htmlAttributes": [
+              {
+                "key": "data-on",
+                "value": "{{ var_rdwpB['value'] === 'All' ? 'true' : 'false' }}"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "appearance.loading"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "loading": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6ae5f1dbb4f0d14b27a47cce['isLoading'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "size": "sm",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "All"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "appearance.loading.payload.filters[0].property"
+            },
+            {
+              "p": "additional.htmlAttributes[0].value"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6ae5f1dbb4f0d14b27a47cce"
+          ],
+          "displayName": "chipAll",
+          "dpOn": [
+            {
+              "id": "e_6ae5f1dbb4f0d14b27a47cce",
+              "p": [
+                "e_6ae5f1dbb4f0d14b27a47cce['isLoading']"
+              ]
+            },
+            {
+              "id": "var_rdwpB",
+              "p": [
+                "var_rdwpB['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_C5xLX",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "All"
+                  },
+                  "variableId": "var_rdwpB"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_aQ2RH"
+            },
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "id": "act_RljN2",
+                "payload": {
+                  "dataSourceId": "e_6ae5f1dbb4f0d14b27a47cce",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_zvPzL"
+            }
+          ],
+          "id": "b_rOFOW",
+          "parentId": "b_Zqx2V",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_tTu1W": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#FAF6EFFF"
+                },
+                "borderColor": {
+                  "all": {
+                    "custom": "var(--border-secondary)"
+                  }
+                },
+                "borderRadius": {
+                  "all": "rounded-full"
+                },
+                "borderStyle": {
+                  "all": "border-solid"
+                },
+                "borderWidth": {
+                  "all": "1px"
+                },
+                "gap": {
+                  "all": "gap-md"
+                },
+                "height": {
+                  "custom": "48px"
+                },
+                "layout": "flex-shrink-0",
+                "minHeight": {
+                  "custom": "48px"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": {
+                  "custom": "48px"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_22oM9",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "historyEmptyIconWrap",
+          "dpOn": [],
+          "id": "b_tTu1W",
+          "parentId": "b_i9w9R",
+          "v": 0,
+          "visibility": {
+            "value": false
+          }
+        },
+        "b_tuCmw": {
+          "cP": [
+            {
+              "p": "appearance.loading"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "loading": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6ae5f1db7a5baa53a9a8f252['isLoading'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "size": "sm",
+              "startDecorator": "SvgDownload01",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "Export CSV"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "appearance.loading.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6ae5f1db7a5baa53a9a8f252"
+          ],
+          "displayName": "exportCsvButton",
+          "dpOn": [
+            {
+              "id": "e_6ae5f1db7a5baa53a9a8f252",
+              "p": [
+                "e_6ae5f1db7a5baa53a9a8f252['isLoading']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "id": "act_JyLl3",
+                "payload": {
+                  "dataSourceId": "e_6ae5f1db7a5baa53a9a8f252",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_liGut"
+            }
+          ],
+          "id": "b_tuCmw",
+          "parentId": "b_0BWlK",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_xyXE0": {
+          "component": {
+            "appearance": {
+              "styles": {
+                "height": {
+                  "custom": "36px"
+                }
+              }
+            },
+            "componentType": "Module",
+            "content": {
+              "moduleId": "e_6a5a6c4d6454dc4d22ff7bfa",
+              "moduleInterfaceRecordId": "ai-sdr"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "feedbackModule",
+          "dpOn": [],
+          "id": "b_xyXE0",
+          "parentId": "b_VvZ0s",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_yzBCV": {
+          "cP": [
+            {
+              "p": "appearance.loading"
+            },
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "loading": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6ae5f1dbb4f0d14b27a47cce['isLoading'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "size": "sm",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "Try again"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "appearance.loading.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6ae5f1dbb4f0d14b27a47cce"
+          ],
+          "displayName": "historyRetryButton",
+          "dpOn": [
+            {
+              "id": "e_6ae5f1dbb4f0d14b27a47cce",
+              "p": [
+                "e_6ae5f1dbb4f0d14b27a47cce['isLoading']"
+              ]
+            },
+            {
+              "id": "func_qWWSG",
+              "p": [
+                "func_qWWSG['value']['state']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "id": "act_Im00p",
+                "payload": {
+                  "dataSourceId": "e_6ae5f1dbb4f0d14b27a47cce",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_NlD2O"
+            }
+          ],
+          "id": "b_yzBCV",
+          "parentId": "b_i9w9R",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "error"
+                    },
+                    "property": "{{ func_qWWSG['value']['state'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_zomKY": {
+          "additional": {
+            "customCSS": "[data-block-id='b_zomKY'] {\n  border-bottom: 1px solid #F0EDE8;\n}",
+            "htmlAttributes": [
+              {
+                "key": "role",
+                "value": "tablist"
+              },
+              {
+                "key": "aria-label",
+                "value": "Admin settings"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "24px"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": true
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_hqDGx",
+                "b_LCA1q",
+                "b_i8ork",
+                "b_ibtgy",
+                "b_k8jVB",
+                "b_Atsjj",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "settingsTabs",
+          "dpOn": [],
+          "id": "b_zomKY",
+          "parentId": "b_bpQqS",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "footer_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-xl"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "footer",
+          "dpOn": [],
+          "id": "footer_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "header_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#FDFCFBFF"
+                },
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-0"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_bpQqS",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "header",
+          "dpOn": [],
+          "id": "header_id",
+          "visibility": {
+            "value": true
+          }
+        },
+        "root_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#FDFCFBFF"
+                },
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-3xl"
+                },
+                "height": "h-full",
+                "overflow": {
+                  "all": "overflow-auto"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "pb-3xl",
+                    "l": "ps-xl",
+                    "r": "pe-xl",
+                    "t": "pt-3xl"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_qLne2",
+                "b_o5nr9",
+                "b_bafxo",
+                "b_mKTxO",
+                "b_LmSTE",
+                "b_jvwqQ",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body",
+          "dpOn": [],
+          "id": "root_id",
+          "visibility": {
+            "value": true
+          }
+        }
+      },
+      "componentType": "PAGE",
+      "dataSources": {},
+      "flags": {
+        "shouldUseBuiltDependencies": true
+      },
+      "interfaceId": "ai-sdr",
+      "interfaceType": "application",
+      "layout": {
+        "body": "root_id",
+        "footer": "footer_id",
+        "header": "header_id"
+      },
+      "metadata": {
+        "_blockCounter": {
+          "Button": 20,
+          "Drawer": 1,
+          "Form": 1,
+          "Icon": 2,
+          "IconButton": 1,
+          "Image": 1,
+          "Loader": 1,
+          "Module": 7,
+          "SingleSelect": 1,
+          "Stack": 22,
+          "Table": 1,
+          "Typography": 16
+        },
+        "_version": 2
+      },
+      "name": "Admin Settings",
+      "pageFunctions": {
+        "func_qWWSG": {
+          "createdTime": 1793025561961,
+          "dataSourceIds": [],
+          "dpOn": [
+            {
+              "id": "e_6ae5f1dbb4f0d14b27a47cce",
+              "p": [
+                "e_6ae5f1dbb4f0d14b27a47cce['data']",
+                "e_6ae5f1dbb4f0d14b27a47cce['error']",
+                "e_6ae5f1dbb4f0d14b27a47cce['isLoading']",
+                "e_6ae5f1dbb4f0d14b27a47cce['isFetching']"
+              ]
+            },
+            {
+              "id": "var_rdwpB",
+              "p": [
+                "var_rdwpB['value']"
+              ]
+            },
+            {
+              "id": "var_Hghwv",
+              "p": [
+                "var_Hghwv['value']"
+              ]
+            }
+          ],
+          "functionBody": "function safe(read) {\n  try {\n    return read();\n  } catch (e) {\n    return undefined;\n  }\n}\n\nconst res = safe(function () { return {{ e_6ae5f1dbb4f0d14b27a47cce['data'] }}; }) || null;\nconst failedCall = safe(function () { return {{ e_6ae5f1dbb4f0d14b27a47cce['error'] }}; });\nconst loading = !!safe(function () { return {{ e_6ae5f1dbb4f0d14b27a47cce['isLoading'] }}; }) || !!safe(function () { return {{ e_6ae5f1dbb4f0d14b27a47cce['isFetching'] }}; });\nconst tab = {{ var_rdwpB['value'] }} || 'All';\nconst personArr = Array.isArray({{ var_Hghwv['value'] }}) ? {{ var_Hghwv['value'] }} : [];\nconst isFiltered = tab !== 'All' || personArr.length > 0;\nconst showTabLabel = tab === 'All';\n\nconst sectionLabels = {\n  sending: 'Sending & deliverability',\n  enrolment: 'Enrolment & exit rules',\n  compliance: 'Compliance & calls',\n  users: 'Temporary access'\n};\n\nfunction dayText(label) {\n  const parts = String(label || '').split(' \u00b7 ');\n  const head = parts[0] || '';\n  if (head === 'TODAY') {\n    return 'Today';\n  }\n  if (head === 'YESTERDAY') {\n    return 'Yesterday';\n  }\n  const datePart = parts.length > 1 ? parts[1] : head;\n  const bits = datePart.split(', ');\n  const monthDay = bits.length > 1 ? bits[1] : bits[0];\n  return monthDay ? monthDay.charAt(0) + monthDay.slice(1).toLowerCase() : '';\n}\n\nfunction tabNameFor(entry) {\n  const c = String(entry.category || entry.section || '').trim().toLowerCase();\n  if (sectionLabels[c]) {\n    return sectionLabels[c];\n  }\n  if (entry.sectionLabel) {\n    return String(entry.sectionLabel);\n  }\n  const action = String(entry.action || '').toLowerCase();\n  const target = String(entry.entityId || '').toLowerCase() + ' ' + String(entry.entityName || '').toLowerCase();\n  const keys = Object.keys(sectionLabels);\n  for (let i = 0; i < keys.length; i++) {\n    if (String(entry.entityName || '').toLowerCase() === sectionLabels[keys[i]].toLowerCase()) {\n      return sectionLabels[keys[i]];\n    }\n  }\n  if (action.indexOf('dnc_') === 0 || /call|compliance|do.not.contact|dnc|consent|opt.?out/.test(target)) {\n    return sectionLabels.compliance;\n  }\n  if (/access|grant/.test(action) || /access|grant/.test(target)) {\n    return sectionLabels.users;\n  }\n  if (action.indexOf('rule_') === 0 || /rule|exit|enrol|auto.?add/.test(target)) {\n    return sectionLabels.enrolment;\n  }\n  if (/sending|send|mailbox|holiday|deliverab|warm/.test(target)) {\n    return sectionLabels.sending;\n  }\n  return '';\n}\n\nfunction valueText(v, isLong) {\n  if (isLong) {\n    return 'Long text edited';\n  }\n  if (v === undefined || v === null || v === '') {\n    return '\u2014';\n  }\n  return String(v);\n}\n\nconst isError = !!failedCall || (!!res && res.status === 'error');\nconst groups = res && Array.isArray(res.groups) ? res.groups : [];\nconst rows = [];\ngroups.forEach(function (group) {\n  const day = dayText(group.dayLabel);\n  (Array.isArray(group.entries) ? group.entries : []).forEach(function (entry, entryIndex) {\n    const when = [day, entry.timeLabel].filter(Boolean).join(', ');\n    const tabName = tabNameFor(entry);\n    const section = tabName || entry.entityName || '';\n    const what = entry.actionLabel || entry.actionText || 'Changed settings';\n    const subject = entry.entityName || '';\n    const tabLabel = showTabLabel ? tabName : '';\n    const changes = Array.isArray(entry.changeRows) ? entry.changeRows : [];\n    const baseId = String(entry.id || (group.dayKey + '_' + entryIndex));\n    if (changes.length === 0) {\n      rows.push({\n        id: baseId,\n        when: when,\n        who: entry.actorName || '\u2014',\n        section: section,\n        what: what,\n        subject: subject,\n        tabLabel: tabLabel,\n        setting: [entry.actionText, entry.entityName, entry.actionSuffix].filter(Boolean).join(' ').trim() || '\u2014',\n        before: '\u2014',\n        after: '\u2014'\n      });\n      return;\n    }\n    changes.forEach(function (change, changeIndex) {\n      rows.push({\n        id: baseId + '_' + changeIndex,\n        when: when,\n        who: entry.actorName || '\u2014',\n        section: section,\n        what: what,\n        subject: subject,\n        tabLabel: tabLabel,\n        setting: change.field || entry.actionText || '\u2014',\n        before: valueText(change.before, change.isLongText),\n        after: valueText(change.after, change.isLongText)\n      });\n    });\n  });\n});\n\nconst users = res && Array.isArray(res.users) ? res.users : [];\nconst personOptions = [{ value: 'All', label: 'Everyone' }].concat(\n  users\n    .filter(function (u) { return u && u.id; })\n    .map(function (u) { return { value: String(u.id), label: u.name || u.email || String(u.id) }; })\n);\n\nlet state = 'ready';\nif (isError) {\n  state = 'error';\n} else if (loading || !res) {\n  state = 'loading';\n} else if (rows.length === 0) {\n  state = isFiltered ? 'filteredEmpty' : 'empty';\n}\n\nconst titles = {\n  loading: 'Loading history\u2026',\n  error: \"Couldn't load history. Try again.\",\n  empty: 'No changes yet.',\n  filteredEmpty: 'No changes match these filters.',\n  ready: ''\n};\nconst subtitles = {\n  loading: '',\n  error: (res && res.message) ? String(res.message) : '',\n  empty: 'Changes made in Admin Settings show here.',\n  filteredEmpty: 'Try another section or person, or clear the filters.',\n  ready: ''\n};\n\nlet countLabel = '';\nif (state === 'loading') {\n  countLabel = 'Loading\u2026';\n} else if (state !== 'error') {\n  countLabel = (res && res.countLabel) || (rows.length + (rows.length === 1 ? ' change' : ' changes'));\n}\n\nreturn {\n  rows: rows,\n  count: rows.length,\n  total: res ? Number(res.total || 0) : 0,\n  hasMore: !!(res && res.hasMore),\n  state: state,\n  isFiltered: isFiltered,\n  emptyTitle: titles[state],\n  emptySubtitle: subtitles[state],\n  countLabel: countLabel,\n  personOptions: personOptions\n};",
+          "id": "func_qWWSG",
+          "name": "historyView",
+          "runBehaviour": "automatic"
+        }
+      },
+      "pageVariables": {
+        "var_Hghwv": {
+          "createdTime": 1793025540363,
+          "id": "var_Hghwv",
+          "initialValue": "{{ [] }}",
+          "name": "historyPerson",
+          "type": "array"
+        },
+        "var_K2gTk": {
+          "createdTime": 1793025540311,
+          "id": "var_K2gTk",
+          "initialValue": "sending",
+          "name": "activeTab",
+          "type": "string"
+        },
+        "var_rdwpB": {
+          "createdTime": 1793025540347,
+          "id": "var_rdwpB",
+          "initialValue": "All",
+          "name": "historyTab",
+          "type": "string"
+        }
+      },
+      "slug": "admin-settings"
+    },
+    "standard": false,
+    "version": 102
+  },
+  "entityType": "e_component",
+  "id": "e_6adf643d08f9657954457a6f",
+  "key": "e_component:e_6adf643d08f9657954457a6f",
+  "schemaVersion": 1,
+  "version": 102
+}

@@ -1,0 +1,111 @@
+{
+  "entity": {
+    "createdTime": 1793135513717,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328453,
+      "deployedBy": 3,
+      "entityVersion": 154,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ade058c0881d2257a5af4f8",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328465,
+    "modifiedTime": 1796129328465,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3171
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.entityId"
+        },
+        {
+          "p": "inputs.parameters.entityName"
+        },
+        {
+          "p": "inputs.parameters.actorId"
+        },
+        {
+          "p": "inputs.parameters.actorName"
+        },
+        {
+          "p": "inputs.parameters.versionFrom"
+        },
+        {
+          "p": "inputs.parameters.versionTo"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_UHPmI",
+          "p": [
+            "func_UHPmI['value']['entityId']",
+            "func_UHPmI['value']['entityName']",
+            "func_UHPmI['value']['versionFrom']",
+            "func_UHPmI['value']['versionTo']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        },
+        {
+          "id": "func_5Tf2w",
+          "p": [
+            "func_5Tf2w['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6addfdad6112da3e23a51041",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "template_version_created",
+          "actionText": "Published a new version of",
+          "actorId": "{{ String(userContext?.['id'] ?? '') }}",
+          "actorName": "{{ func_5Tf2w['value'] || '' }}",
+          "category": "config",
+          "entityId": "{{ String(func_UHPmI['value']?.['entityId'] ?? '') }}",
+          "entityName": "{{ func_UHPmI['value']?.['entityName'] || '' }}",
+          "entityType": "template",
+          "source": "app",
+          "versionFrom": "{{ func_UHPmI['value']?.['versionFrom'] }}",
+          "versionTo": "{{ func_UHPmI['value']?.['versionTo'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5c0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "tdLogTemplateVersion",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 154
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ade058c0881d2257a5af4f8",
+  "key": "e_data_source:e_6ade058c0881d2257a5af4f8",
+  "schemaVersion": 1,
+  "version": 154
+}

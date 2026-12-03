@@ -1,0 +1,1326 @@
+{
+  "entity": {
+    "createdTime": 1793472137326,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129300874,
+      "deployedBy": 3,
+      "entityVersion": 58,
+      "version": 122
+    },
+    "entityType": "e_component",
+    "id": "e_6ae62537b4f0d14b27c47a08",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129300883,
+    "modifiedTime": 1796129300883,
+    "ownerUserId": 3,
+    "properties": {
+      "blocks": {
+        "b_3YJsM": {
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": "text-primary",
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "8px"
+                  }
+                }
+              },
+              "variant": "text-xl",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Unsubscribed successfully"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "stateUnsubscribedSequenceHeading",
+          "dpOn": [],
+          "id": "b_3YJsM",
+          "parentId": "b_p39wU",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_3fRLb": {
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": "text-primary",
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "8px"
+                  }
+                }
+              },
+              "variant": "text-xl",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Unsubscribed successfully"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "stateUnsubscribedOrgHeading",
+          "dpOn": [],
+          "id": "b_3fRLb",
+          "parentId": "b_RT0iQ",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_3pKZn": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-tertiary",
+                "borderRadius": {
+                  "all": "rounded-full"
+                },
+                "gap": {
+                  "all": "gap-0"
+                },
+                "height": {
+                  "custom": "56px"
+                },
+                "margin": {
+                  "custom": {
+                    "b": "20px"
+                  }
+                },
+                "minWidth": {
+                  "custom": "56px"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": {
+                  "custom": "56px"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_Podbz",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stateAlreadyUnsubscribedIconWrap",
+          "dpOn": [],
+          "id": "b_3pKZn",
+          "parentId": "b_REuaJ",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_58l36": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-0"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_8WRTn",
+                "b_mtic2",
+                "b_SAhGk",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].filters[1].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].filters[1].filter.value"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6ae62565b4f0d14b27c47dde"
+          ],
+          "displayName": "stateInvalidLink",
+          "dpOn": [
+            {
+              "id": "e_6ae62565b4f0d14b27c47dde",
+              "p": [
+                "e_6ae62565b4f0d14b27c47dde['error']",
+                "e_6ae62565b4f0d14b27c47dde['data']",
+                "e_6ae62565b4f0d14b27c47dde['data']['status']"
+              ]
+            }
+          ],
+          "id": "b_58l36",
+          "parentId": "b_s2WDy",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EXISTS"
+                    },
+                    "property": "{{ e_6ae62565b4f0d14b27c47dde['error'] }}"
+                  },
+                  {
+                    "filters": [
+                      {
+                        "filter": {
+                          "operator": "EXISTS"
+                        },
+                        "property": "{{ e_6ae62565b4f0d14b27c47dde['data'] }}"
+                      },
+                      {
+                        "filter": {
+                          "operator": "NOT_IN",
+                          "value": "{{ ['unsubscribed','already_unsubscribed'] }}"
+                        },
+                        "property": "{{ e_6ae62565b4f0d14b27c47dde['data']['status'] }}"
+                      }
+                    ],
+                    "operator": "AND"
+                  }
+                ],
+                "operator": "OR"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_5WczU": {
+          "component": {
+            "appearance": {
+              "featured": {
+                "color": "white"
+              },
+              "size": "lg",
+              "transparent": {
+                "color": "text-success-primary"
+              },
+              "variant": "transparent"
+            },
+            "componentType": "Icon",
+            "content": {
+              "icon": "SvgCheck"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stateUnsubscribedOrgIcon",
+          "dpOn": [],
+          "id": "b_5WczU",
+          "parentId": "b_VVgba",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_6rVJ8": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-utility-success-50",
+                "borderRadius": {
+                  "all": "rounded-full"
+                },
+                "gap": {
+                  "all": "gap-0"
+                },
+                "height": {
+                  "custom": "56px"
+                },
+                "margin": {
+                  "custom": {
+                    "b": "20px"
+                  }
+                },
+                "minWidth": {
+                  "custom": "56px"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": {
+                  "custom": "56px"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_Z3o88",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stateUnsubscribedSequenceIconWrap",
+          "dpOn": [],
+          "id": "b_6rVJ8",
+          "parentId": "b_p39wU",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_8WRTn": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-tertiary",
+                "borderRadius": {
+                  "all": "rounded-full"
+                },
+                "gap": {
+                  "all": "gap-0"
+                },
+                "height": {
+                  "custom": "56px"
+                },
+                "margin": {
+                  "custom": {
+                    "b": "20px"
+                  }
+                },
+                "minWidth": {
+                  "custom": "56px"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": {
+                  "custom": "56px"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_GpJKi",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stateInvalidLinkIconWrap",
+          "dpOn": [],
+          "id": "b_8WRTn",
+          "parentId": "b_58l36",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_GpJKi": {
+          "component": {
+            "appearance": {
+              "featured": {
+                "color": "white"
+              },
+              "size": "lg",
+              "transparent": {
+                "color": "text-secondary"
+              },
+              "variant": "transparent"
+            },
+            "componentType": "Icon",
+            "content": {
+              "icon": "InfoCircle"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stateInvalidLinkIcon",
+          "dpOn": [],
+          "id": "b_GpJKi",
+          "parentId": "b_8WRTn",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_MpXoO": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-lg"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "16px",
+                    "t": "16px"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_u6z1M",
+                "b_rvNxQ",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6ae62565b4f0d14b27c47dde"
+          ],
+          "displayName": "stateLoading",
+          "dpOn": [
+            {
+              "id": "e_6ae62565b4f0d14b27c47dde",
+              "p": [
+                "e_6ae62565b4f0d14b27c47dde['error']",
+                "e_6ae62565b4f0d14b27c47dde['data']"
+              ]
+            }
+          ],
+          "id": "b_MpXoO",
+          "parentId": "b_s2WDy",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "MISSING"
+                    },
+                    "property": "{{ e_6ae62565b4f0d14b27c47dde['error'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "MISSING"
+                    },
+                    "property": "{{ e_6ae62565b4f0d14b27c47dde['data'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_Podbz": {
+          "component": {
+            "appearance": {
+              "featured": {
+                "color": "white"
+              },
+              "size": "lg",
+              "transparent": {
+                "color": "text-secondary"
+              },
+              "variant": "transparent"
+            },
+            "componentType": "Icon",
+            "content": {
+              "icon": "InfoCircle"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stateAlreadyUnsubscribedIcon",
+          "dpOn": [],
+          "id": "b_Podbz",
+          "parentId": "b_3pKZn",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_REuaJ": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-0"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_3pKZn",
+                "b_tPkdh",
+                "b_nsU3Z",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6ae62565b4f0d14b27c47dde"
+          ],
+          "displayName": "stateAlreadyUnsubscribed",
+          "dpOn": [
+            {
+              "id": "e_6ae62565b4f0d14b27c47dde",
+              "p": [
+                "e_6ae62565b4f0d14b27c47dde['error']",
+                "e_6ae62565b4f0d14b27c47dde['data']['status']"
+              ]
+            }
+          ],
+          "id": "b_REuaJ",
+          "parentId": "b_s2WDy",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "MISSING"
+                    },
+                    "property": "{{ e_6ae62565b4f0d14b27c47dde['error'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "already_unsubscribed"
+                    },
+                    "property": "{{ e_6ae62565b4f0d14b27c47dde['data']['status'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_RT0iQ": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-0"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_VVgba",
+                "b_3fRLb",
+                "b_ZlRum",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[2].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6ae62565b4f0d14b27c47dde"
+          ],
+          "displayName": "stateUnsubscribedOrg",
+          "dpOn": [
+            {
+              "id": "e_6ae62565b4f0d14b27c47dde",
+              "p": [
+                "e_6ae62565b4f0d14b27c47dde['error']",
+                "e_6ae62565b4f0d14b27c47dde['data']['status']",
+                "e_6ae62565b4f0d14b27c47dde['data']['scope']"
+              ]
+            }
+          ],
+          "id": "b_RT0iQ",
+          "parentId": "b_s2WDy",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "MISSING"
+                    },
+                    "property": "{{ e_6ae62565b4f0d14b27c47dde['error'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "unsubscribed"
+                    },
+                    "property": "{{ e_6ae62565b4f0d14b27c47dde['data']['status'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "NOT_EQUAL",
+                      "value": "sequence"
+                    },
+                    "property": "{{ e_6ae62565b4f0d14b27c47dde['data']['scope'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_SAhGk": {
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": "text-secondary",
+              "variant": "text-md",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "This unsubscribe link is invalid or has expired. If you keep receiving emails you don't want, reply to any of them and ask to be removed."
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "stateInvalidLinkText",
+          "dpOn": [],
+          "id": "b_SAhGk",
+          "parentId": "b_58l36",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_VVgba": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-utility-success-50",
+                "borderRadius": {
+                  "all": "rounded-full"
+                },
+                "gap": {
+                  "all": "gap-0"
+                },
+                "height": {
+                  "custom": "56px"
+                },
+                "margin": {
+                  "custom": {
+                    "b": "20px"
+                  }
+                },
+                "minWidth": {
+                  "custom": "56px"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": {
+                  "custom": "56px"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_5WczU",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stateUnsubscribedOrgIconWrap",
+          "dpOn": [],
+          "id": "b_VVgba",
+          "parentId": "b_RT0iQ",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_Z3o88": {
+          "component": {
+            "appearance": {
+              "featured": {
+                "color": "white"
+              },
+              "size": "lg",
+              "transparent": {
+                "color": "text-success-primary"
+              },
+              "variant": "transparent"
+            },
+            "componentType": "Icon",
+            "content": {
+              "icon": "SvgCheck"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stateUnsubscribedSequenceIcon",
+          "dpOn": [],
+          "id": "b_Z3o88",
+          "parentId": "b_6rVJ8",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_ZlRum": {
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": "text-secondary",
+              "variant": "text-md",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "You've been removed from our mailing list and won't receive any more emails from us. You can close this page."
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "stateUnsubscribedOrgText",
+          "dpOn": [],
+          "id": "b_ZlRum",
+          "parentId": "b_RT0iQ",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_mtic2": {
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": "text-primary",
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "8px"
+                  }
+                }
+              },
+              "variant": "text-xl",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "We couldn't process this link"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "stateInvalidLinkHeading",
+          "dpOn": [],
+          "id": "b_mtic2",
+          "parentId": "b_58l36",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_nsU3Z": {
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": "text-secondary",
+              "variant": "text-md",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "You were removed from this list earlier, so there's nothing more to do. You can close this page."
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "stateAlreadyUnsubscribedText",
+          "dpOn": [],
+          "id": "b_nsU3Z",
+          "parentId": "b_REuaJ",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_p39wU": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-0"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_6rVJ8",
+                "b_3YJsM",
+                "b_zgLXX",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[2].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6ae62565b4f0d14b27c47dde"
+          ],
+          "displayName": "stateUnsubscribedSequence",
+          "dpOn": [
+            {
+              "id": "e_6ae62565b4f0d14b27c47dde",
+              "p": [
+                "e_6ae62565b4f0d14b27c47dde['error']",
+                "e_6ae62565b4f0d14b27c47dde['data']['status']",
+                "e_6ae62565b4f0d14b27c47dde['data']['scope']"
+              ]
+            }
+          ],
+          "id": "b_p39wU",
+          "parentId": "b_s2WDy",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "MISSING"
+                    },
+                    "property": "{{ e_6ae62565b4f0d14b27c47dde['error'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "unsubscribed"
+                    },
+                    "property": "{{ e_6ae62565b4f0d14b27c47dde['data']['status'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "sequence"
+                    },
+                    "property": "{{ e_6ae62565b4f0d14b27c47dde['data']['scope'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_rvNxQ": {
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": "text-secondary",
+              "variant": "text-md",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Processing your request\u2026"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "loadingText",
+          "dpOn": [],
+          "id": "b_rvNxQ",
+          "parentId": "b_MpXoO",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_s2WDy": {
+          "additional": {
+            "customCSS": "[data-block-id='b_s2WDy'] {\n  animation: uaUnsubFadeIn 0.24s ease both;\n}\n\n@keyframes uaUnsubFadeIn {\n  from {\n    opacity: 0;\n    transform: translateY(6px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}\n\n@media (prefers-reduced-motion: reduce) {\n  [data-block-id='b_s2WDy'] {\n    animation: none;\n  }\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-primary",
+                "borderColor": {
+                  "all": {
+                    "custom": "var(--border-secondary)"
+                  }
+                },
+                "borderRadius": {
+                  "all": "12px"
+                },
+                "borderStyle": {
+                  "all": "border-solid"
+                },
+                "borderWidth": {
+                  "all": "1px"
+                },
+                "boxShadow": "shadow-sm",
+                "gap": {
+                  "all": "gap-0"
+                },
+                "maxWidth": {
+                  "custom": "480px"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "40px",
+                    "l": "32px",
+                    "r": "32px",
+                    "t": "40px"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_MpXoO",
+                "b_RT0iQ",
+                "b_p39wU",
+                "b_REuaJ",
+                "b_58l36",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "unsubscribeCard",
+          "dpOn": [],
+          "id": "b_s2WDy",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_tPkdh": {
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": "text-primary",
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "8px"
+                  }
+                }
+              },
+              "variant": "text-xl",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "You're already unsubscribed"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "stateAlreadyUnsubscribedHeading",
+          "dpOn": [],
+          "id": "b_tPkdh",
+          "parentId": "b_REuaJ",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_u6z1M": {
+          "component": {
+            "appearance": {
+              "size": "md",
+              "styles": {
+                "width": "w-fit"
+              },
+              "type": "DEFAULT"
+            },
+            "componentType": "Loader",
+            "content": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "loadingSpinner",
+          "dpOn": [],
+          "id": "b_u6z1M",
+          "parentId": "b_MpXoO",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_zgLXX": {
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": "text-secondary",
+              "variant": "text-md",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "You've been removed from this email series and won't receive any more emails from it. You can close this page."
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "stateUnsubscribedSequenceText",
+          "dpOn": [],
+          "id": "b_zgLXX",
+          "parentId": "b_p39wU",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "footer_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-xl"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "footer",
+          "dpOn": [],
+          "id": "footer_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "header_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "padding": {
+                  "all": "p-xl"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "header",
+          "dpOn": [],
+          "id": "header_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "root_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "column",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-secondary",
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "height": "h-full",
+                "padding": {
+                  "custom": {
+                    "b": "48px",
+                    "l": "16px",
+                    "r": "16px",
+                    "t": "48px"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_s2WDy",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body",
+          "dpOn": [],
+          "id": "root_id",
+          "visibility": {
+            "value": true
+          }
+        }
+      },
+      "componentType": "PAGE",
+      "dataSources": {},
+      "dependencies": {
+        "documentTitle": {
+          "dpOn": []
+        }
+      },
+      "documentTitle": "Email preferences",
+      "flags": {
+        "shouldUseBuiltDependencies": true
+      },
+      "inputSchema": {
+        "dynamic": false,
+        "layout": {
+          "ua:valueSemanticsVersion": 2
+        },
+        "schema": {
+          "properties": {
+            "t": {
+              "title": "Tracking id",
+              "type": "string"
+            }
+          },
+          "required": []
+        },
+        "type": "SCHEMA_AND_LAYOUT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfaceType": "application",
+      "layout": {
+        "body": "root_id",
+        "footer": "footer_id",
+        "header": "header_id"
+      },
+      "metadata": {
+        "_blockCounter": {
+          "Icon": 4,
+          "Loader": 1,
+          "Stack": 10,
+          "Typography": 9
+        },
+        "_version": 2
+      },
+      "name": "Unsubscribe",
+      "pageVariables": {},
+      "publicAccess": true,
+      "slug": "unsubscribe"
+    },
+    "standard": false,
+    "version": 58
+  },
+  "entityType": "e_component",
+  "id": "e_6ae62537b4f0d14b27c47a08",
+  "key": "e_component:e_6ae62537b4f0d14b27c47a08",
+  "schemaVersion": 1,
+  "version": 58
+}

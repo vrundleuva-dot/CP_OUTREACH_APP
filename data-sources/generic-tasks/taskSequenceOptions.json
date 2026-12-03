@@ -1,0 +1,133 @@
+{
+  "entity": {
+    "createdTime": 1795807573254,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129320219,
+      "deployedBy": 3,
+      "entityVersion": 4,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b09c7a3dfeb7c2b382f4a6c",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129320224,
+    "modifiedTime": 1796129320224,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_j66Uv",
+              "payload": {
+                "description": "Close the filter and open it again to retry.",
+                "title": "Could not load the sequence list.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_rEZxh"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_PPCfW",
+              "payload": {
+                "functionId": "func_ICTqk"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Gla8e"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16561
+      },
+      "dpOn": [],
+      "inputs": {
+        "fields": [
+          "properties.sequenceName"
+        ],
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 500,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "sortBy": [
+          {
+            "field": "properties_sequenceName",
+            "order": "ASC"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": [
+                  "Generic",
+                  "LinkedIn"
+                ]
+              },
+              "property": "properties_taskType"
+            },
+            {
+              "filter": {
+                "operator": "GT",
+                "value": "0"
+              },
+              "property": "properties_dueTime"
+            },
+            {
+              "filter": {
+                "operator": "EXISTS"
+              },
+              "property": "properties_sequenceName"
+            },
+            {
+              "filter": {
+                "operator": "NOT_EQUAL",
+                "value": ""
+              },
+              "property": "properties_sequenceName"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b088409466277122d4bd59f",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "taskSequenceOptions",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 4
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b09c7a3dfeb7c2b382f4a6c",
+  "key": "e_data_source:e_6b09c7a3dfeb7c2b382f4a6c",
+  "schemaVersion": 1,
+  "version": 4
+}

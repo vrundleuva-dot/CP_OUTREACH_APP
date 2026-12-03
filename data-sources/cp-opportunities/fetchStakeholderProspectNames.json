@@ -1,0 +1,114 @@
+{
+  "entity": {
+    "createdTime": 1794432604970,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324497,
+      "deployedBy": 3,
+      "entityVersion": 50,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af4a238a6554636e772bcbe",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324503,
+    "modifiedTime": 1796129324503,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_rU2ST",
+              "payload": {
+                "title": "Could not load stakeholder names",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_17cKr"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_QOYV3",
+              "payload": {
+                "functionId": "func_pz2Y9"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_NPJfZ"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16517
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_2TcOY",
+          "p": [
+            "func_2TcOY['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "properties.prospectName"
+        ],
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 100,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ func_2TcOY['value'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d6",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchStakeholderProspectNames",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 50
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af4a238a6554636e772bcbe",
+  "key": "e_data_source:e_6af4a238a6554636e772bcbe",
+  "schemaVersion": 1,
+  "version": 50
+}

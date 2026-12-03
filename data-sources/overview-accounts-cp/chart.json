@@ -1,0 +1,154 @@
+{
+  "entity": {
+    "createdTime": 1792148215293,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796295042979,
+      "deployedBy": 3,
+      "entityVersion": 205,
+      "version": 134
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a69bef6c0cadb553b40e45b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796295042985,
+    "modifiedTime": 1796295042985,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 1003
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['accountNumber']"
+          ]
+        },
+        {
+          "id": "func_zQuyd",
+          "p": [
+            "func_zQuyd['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_activity_latest",
+        "page": {
+          "limit": 20000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['accountNumber'] }}"
+              },
+              "property": "properties_accountId"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ (func_zQuyd['value'] || {})['isActing'] ? ({ op: 'OR', values: [ { field: 'properties_ownerId', op: 'EQUAL', values: [ String((func_zQuyd['value'] || {})['ownerId'] || '-') ] }, { field: 'properties_ownerName', op: 'IN', values: [ (func_zQuyd['value'] || {})['ownerName'], (func_zQuyd['value'] || {})['ownerEmail'] ] } ] }) : undefined }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "chart",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const today = new Date();\ntoday.setHours(0, 0, 0, 0);\n\n// Find the most recent activity date actually present in the fetched data\nlet maxActivityDate = null;\n(data.objects || []).forEach(item => {\n  const p = item.properties || {};\n  if (!p.activityDate) return;\n  const d = new Date(p.activityDate);\n  if (isNaN(d.getTime())) return;\n  d.setHours(0, 0, 0, 0);\n  if (!maxActivityDate || d.getTime() > maxActivityDate.getTime()) {\n    maxActivityDate = d;\n  }\n});\n\n// Anchor the 7-day window to the most recent activity date instead of real\n// \"today\", so the chart shows the account's most recent week of activity.\n// Cap at real today so a future-dated record can't push the window past\n// now. With no activity at all, keep the window ending at real today (a\n// genuinely empty account should still show the real empty state).\nconst windowEnd =\n  maxActivityDate && maxActivityDate.getTime() < today.getTime()\n    ? maxActivityDate\n    : today;\n\nconst start = new Date(windowEnd);\nstart.setDate(start.getDate() - 6);\n\n// Pre-create all 7 days\nconst grouped = {};\n\nfor (let i = 0; i < 7; i++) {\n  const d = new Date(start);\n  d.setDate(start.getDate() + i);\n\n  const date = d.toISOString().split(\"T\")[0];\n\n  grouped[date] = {\n    date,\n    in: 1,\n    out: 0,\n    dummy1: 1,\n    dummy2: 2,\n    outbound_count: 0,\n    inbound_count: 0,\n    outbound_activity: [],\n    inbound_activity: []\n  };\n}\n\n// Fill data\n(data.objects || []).forEach(item => {\n  const p = item.properties || {};\n  const bucket = grouped[p.activityDate];\n\n  // Ignore dates outside last 7 days\n  if (!bucket) return;\n\n  const activity = {\n    taskId: p.taskId || item.id || \"\",\n    title: p.taskName || \"Untitled Activity\",\n    time: p.startTime && p.startTime !== \"-\" ? p.startTime : \"-\",\n    type: (p.taskType || p.taskSubType || \"task\").toLowerCase()\n  };\n\n  if (activity.type === \"call\" || activity.type === \"meeting\") {\n    activity.attendees = Array.isArray(p.prospectId)\n      ? p.prospectId.length\n      : 1;\n\n    activity.duration =\n      p.startTime &&\n      p.endTime &&\n      p.startTime !== \"-\" &&\n      p.endTime !== \"-\"\n        ? `${p.startTime} - ${p.endTime}`\n        : \"-\";\n  } else {\n    activity.participants = Array.isArray(p.prospectId)\n      ? p.prospectId.length\n      : 1;\n\n    activity.detail =\n      p.description ||\n      p.taskFrom ||\n      p.status ||\n      \"\";\n  }\n\n  if (p.isInbound) {\n    bucket.inbound_activity.push(activity);\n    bucket.inbound_count++;\n  } else {\n    bucket.outbound_activity.push(activity);\n    bucket.outbound_count++;\n  }\n});\n\n// Always returns exactly 7 days\nreturn Object.values(grouped).sort((a, b) => a.date.localeCompare(b.date));",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "items": {
+          "properties": {
+            "date": {
+              "type": "string"
+            },
+            "dummy1": {
+              "type": "integer"
+            },
+            "dummy2": {
+              "type": "integer"
+            },
+            "in": {
+              "type": "integer"
+            },
+            "inbound_activity": {
+              "type": "array"
+            },
+            "inbound_count": {
+              "type": "integer"
+            },
+            "out": {
+              "type": "integer"
+            },
+            "outbound_activity": {
+              "type": "array"
+            },
+            "outbound_count": {
+              "type": "integer"
+            }
+          },
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 205
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a69bef6c0cadb553b40e45b",
+  "key": "e_data_source:e_6a69bef6c0cadb553b40e45b",
+  "schemaVersion": 1,
+  "version": 205
+}

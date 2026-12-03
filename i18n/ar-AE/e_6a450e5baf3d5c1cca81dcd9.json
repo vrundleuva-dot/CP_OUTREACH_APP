@@ -1,0 +1,143 @@
+{
+  "entity": {
+    "createdTime": 1792148220386,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129336714,
+      "deployedBy": 3,
+      "entityVersion": 83,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6ace658870b66f5702f84eb9",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129336720,
+    "modifiedTime": 1796129336720,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {
+        "desktop": {
+          "translations": {}
+        },
+        "mobile": {
+          "translations": {}
+        },
+        "tablet": {
+          "translations": {}
+        }
+      },
+      "interfaceComponentId": "e_6a450e5baf3d5c1cca81dcd9",
+      "interfaceId": "ai-sdr",
+      "locale": "ar-AE",
+      "translations": {
+        "b_0bVSZ['component']['content']['value']": {
+          "value": "{{ b_LcRYP['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_7Yl1E['component']['content']['value']": {
+          "value": "\u062e\u0637\u0648\u0627\u062a {{ b_LcRYP['context']['currentRow']['properties']['noOfSteps'] }} \u00b7 {{ b_LcRYP['context']['currentRow']['properties']['noOfDays'] }} \u062f"
+        },
+        "b_9v340['component']['content']['value']": {
+          "value": "\u0642\u064a\u062f \u0627\u0644\u0627\u0646\u062a\u0638\u0627\u0631"
+        },
+        "b_CY1Ij['component']['content']['value']": {
+          "value": "\u062a\u0645 \u0625\u064a\u0642\u0627\u0641\u0647"
+        },
+        "b_HFfWc['component']['content']['value']": {
+          "value": "\u0627\u0631\u062a\u062f"
+        },
+        "b_LcRYP['component']['content']['addOns']['topToolbar']['primaryActions']['0']['label']": {
+          "value": "\u0639\u0627\u0645\u0644 \u0627\u0644\u062a\u0635\u0641\u064a\u0629"
+        },
+        "b_LcRYP['component']['content']['addOns']['topToolbar']['primaryActions']['1']['label']": {
+          "value": "\u0628\u062d\u062b \u0628\u0643\u0644\u0645\u0629 \u0645\u0641\u062a\u0627\u062d\u064a\u0629"
+        },
+        "b_LcRYP['component']['content']['addOns']['topToolbar']['primaryActions']['2']['label']": {
+          "value": "\u0641\u0631\u0632"
+        },
+        "b_LcRYP['component']['content']['columns']['0']['label']": {
+          "value": "\u0627\u0633\u0645 \u0627\u0644\u0639\u0645\u064a\u0644 \u0627\u0644\u0645\u062d\u062a\u0645\u0644"
+        },
+        "b_LcRYP['component']['content']['columns']['1']['label']": {
+          "value": "\u0645\u0646\u0632\u0644\u0629"
+        },
+        "b_LcRYP['component']['content']['columns']['10']['label']": {
+          "value": "\u062a\u0645 \u0627\u0644\u0631\u062f"
+        },
+        "b_LcRYP['component']['content']['columns']['11']['label']": {
+          "value": "\u0627\u062c\u062a\u0645\u0627\u0639\u0627\u062a"
+        },
+        "b_LcRYP['component']['content']['columns']['11']['value']": {
+          "value": "2%"
+        },
+        "b_LcRYP['component']['content']['columns']['12']['label']": {
+          "value": "\u0627\u0644\u062c\u0648\u0644\u0629 \u0627\u0644\u0623\u062e\u064a\u0631\u0629"
+        },
+        "b_LcRYP['component']['content']['columns']['12']['value']": {
+          "value": "{{ Math.floor((Date.now() - b_LcRYP['context']['currentRow']['createdTime']) / 60000) < 60 ? Math.floor((Date.now() - b_LcRYP['context']['currentRow']['createdTime']) / 60000) + 'min ago' : Math.floor((Date.now() - b_LcRYP['context']['currentRow']['createdTime']) / 3600000) + 'hr ago' }}"
+        },
+        "b_LcRYP['component']['content']['columns']['13']['label']": {
+          "value": "\u0635\u0627\u062d\u0628"
+        },
+        "b_LcRYP['component']['content']['columns']['2']['label']": {
+          "value": "\u0627\u0644\u0646\u062a\u064a\u062c\u0629"
+        },
+        "b_LcRYP['component']['content']['columns']['3']['label']": {
+          "value": "\u0646\u0634\u064a\u0637"
+        },
+        "b_LcRYP['component']['content']['columns']['4']['label']": {
+          "value": "\u062a\u0648\u0642\u0641"
+        },
+        "b_LcRYP['component']['content']['columns']['5']['label']": {
+          "value": "\u0641\u0634\u0644"
+        },
+        "b_LcRYP['component']['content']['columns']['6']['label']": {
+          "value": "\u0627\u0631\u062a\u062f"
+        },
+        "b_LcRYP['component']['content']['columns']['7']['label']": {
+          "value": "\u0645\u0639\u0644\u0642"
+        },
+        "b_LcRYP['component']['content']['columns']['8']['addOns']['description']": {
+          "value": "BBB"
+        },
+        "b_LcRYP['component']['content']['columns']['8']['label']": {
+          "value": "\u0643\u0644\u064a"
+        },
+        "b_LcRYP['component']['content']['columns']['9']['label']": {
+          "value": "\u062a\u0645 \u0641\u062a\u062d\u0647"
+        },
+        "b_LcRYP['component']['content']['columns']['9']['value']": {
+          "value": "{{ b_LcRYP['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_NSkLl['component']['content']['value']": {
+          "value": "\u0641\u0634\u0644\u062a"
+        },
+        "b_Rqt78['component']['content']['value']": {
+          "value": "{{ b_LcRYP['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_hpSG9['component']['content']['value']": {
+          "value": "{{ b_LcRYP['context']['currentRow']['properties']['replied'] }}%"
+        },
+        "b_ifjUk['component']['content']['value']": {
+          "value": "{{ Math.round((b_LcRYP['context']['currentRow']['properties']['replied'] * (b_LcRYP['context']['currentRow']['properties']['activeCount'] + b_LcRYP['context']['currentRow']['properties']['pausedCount'] + b_LcRYP['context']['currentRow']['properties']['failedCount'] + b_LcRYP['context']['currentRow']['properties']['bouncedCount'] + b_LcRYP['context']['currentRow']['properties']['pendingCount'])) / 100) }}"
+        },
+        "b_l4ATZ['component']['content']['value']": {
+          "value": "{{ Math.round((b_LcRYP['context']['currentRow']['properties']['opened'] * (b_LcRYP['context']['currentRow']['properties']['activeCount'] + b_LcRYP['context']['currentRow']['properties']['pausedCount'] + b_LcRYP['context']['currentRow']['properties']['failedCount'] + b_LcRYP['context']['currentRow']['properties']['bouncedCount'] + b_LcRYP['context']['currentRow']['properties']['pendingCount'])) / 100) }}"
+        },
+        "b_qrLU9['component']['content']['value']": {
+          "value": "\u0646\u0634\u064a\u0637"
+        },
+        "b_z2Inn['component']['content']['value']": {
+          "value": "{{ Math.round((b_LcRYP['context']['currentRow']['properties']['opened'] * (b_LcRYP['context']['currentRow']['properties']['activeCount'] + b_LcRYP['context']['currentRow']['properties']['pausedCount'] + b_LcRYP['context']['currentRow']['properties']['failedCount'] + b_LcRYP['context']['currentRow']['properties']['bouncedCount'] + b_LcRYP['context']['currentRow']['properties']['pendingCount'])) / 100) }}"
+        }
+      }
+    },
+    "standard": false,
+    "version": 83
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6ace658870b66f5702f84eb9",
+  "key": "e_i18n_namespace:e_6ace658870b66f5702f84eb9",
+  "schemaVersion": 1,
+  "version": 83
+}

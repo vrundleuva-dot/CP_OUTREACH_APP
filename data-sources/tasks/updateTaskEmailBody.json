@@ -1,0 +1,218 @@
+{
+  "entity": {
+    "createdTime": 1793135515236,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330387,
+      "deployedBy": 3,
+      "entityVersion": 160,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ada811b60be2b6a71a676a1",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330394,
+    "modifiedTime": 1796129330394,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_jAYT0",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "error"
+                },
+                "variableId": "var_K8g4o"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_zB2fH"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_TUPif",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "saved"
+                },
+                "variableId": "var_K8g4o"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ada811b60be2b6a71a676a1['data']?.['ok'] === true || e_6ada811b60be2b6a71a676a1['data']?.['code'] === 'INVALID_INPUT') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_AxC8A"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_gllaG",
+              "payload": {
+                "title": "{{ e_6ada811b60be2b6a71a676a1['data']?.['message'] || 'You do not have access to change this task.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ada811b60be2b6a71a676a1['data']?.['ok'] !== true && e_6ada811b60be2b6a71a676a1['data']?.['code'] !== 'INVALID_INPUT') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Pzn9c"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_InrOz",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "error"
+                },
+                "variableId": "var_K8g4o"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ada811b60be2b6a71a676a1['data']?.['ok'] !== true && e_6ada811b60be2b6a71a676a1['data']?.['code'] !== 'INVALID_INPUT') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_MfxaX"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_0z3V1",
+              "payload": {
+                "blockId": "b_uFHEg",
+                "methodName": "resetValue",
+                "methodPayload": {
+                  "resetToDefault": true
+                }
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ada811b60be2b6a71a676a1['data']?.['ok'] !== true && e_6ada811b60be2b6a71a676a1['data']?.['code'] !== 'INVALID_INPUT') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_fcH8T"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 413
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskId"
+        },
+        {
+          "p": "inputs.parameters.patch"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        },
+        {
+          "id": "var_yFFhP",
+          "p": [
+            "var_yFFhP['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6eaf3f3af8b4e47544e99",
+        "parameters": {
+          "patch": "{{ { emails: { emailContent: (var_yFFhP['value']) } } }}",
+          "taskId": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "updateTaskEmailBody",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 160
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ada811b60be2b6a71a676a1",
+  "key": "e_data_source:e_6ada811b60be2b6a71a676a1",
+  "schemaVersion": 1,
+  "version": 160
+}

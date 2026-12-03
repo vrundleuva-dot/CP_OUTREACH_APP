@@ -1,0 +1,131 @@
+{
+  "entity": {
+    "createdTime": 1794518812686,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323229,
+      "deployedBy": 3,
+      "entityVersion": 34,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af624b4746b8e003d02af76",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323235,
+    "modifiedTime": 1796129323235,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_VXtOI",
+              "payload": {
+                "title": "Could not save this change. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_92IBY"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_OvH99",
+              "payload": {
+                "title": "{{ e_6af624b4746b8e003d02af76['data']?.['message'] || 'You do not have access to change this task.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6af624b4746b8e003d02af76['data']?.['ok'] !== true) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_PZ6ex"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 413
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskId"
+        },
+        {
+          "p": "inputs.parameters.patch"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        },
+        {
+          "id": "var_3stNs",
+          "p": [
+            "var_3stNs['value']"
+          ]
+        },
+        {
+          "id": "var_32Nv9",
+          "p": [
+            "var_32Nv9['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6eaf3f3af8b4e47544e99",
+        "parameters": {
+          "patch": "{{ { linkedIn: { draftMessage: (var_3stNs['value']) }, templateId: (var_32Nv9['value']) } }}",
+          "taskId": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "updateTaskLinkedInDraftFromTemplate",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 34
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af624b4746b8e003d02af76",
+  "key": "e_data_source:e_6af624b4746b8e003d02af76",
+  "schemaVersion": 1,
+  "version": 34
+}

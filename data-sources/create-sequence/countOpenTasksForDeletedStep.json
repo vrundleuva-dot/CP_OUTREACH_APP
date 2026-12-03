@@ -1,0 +1,131 @@
+{
+  "entity": {
+    "createdTime": 1795079233349,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322485,
+      "deployedBy": 3,
+      "entityVersion": 14,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6afda164e1f9d609a0c08859",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322491,
+    "modifiedTime": 1796129322491,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_R62MZ",
+              "payload": {
+                "description": "If you delete it, any open tasks for it are still cancelled when you save the sequence.",
+                "title": "Couldn't check this step for open tasks",
+                "type": "warning"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_XU1a9"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16525
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        },
+        {
+          "id": "var_tCTOx",
+          "p": [
+            "var_tCTOx['value']['edit']['stepId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 1,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['seqId'] }}"
+              },
+              "property": "properties_sequenceId"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ var_tCTOx['value']?.['edit']?.['stepId'] || '' }}"
+              },
+              "property": "properties_taskDetailId"
+            },
+            {
+              "filter": {
+                "operator": "IN",
+                "value": [
+                  "pending",
+                  "in_progress",
+                  "paused"
+                ]
+              },
+              "property": "properties_taskStatus"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a564c0fe37aa80dd4ab9c54",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "countOpenTasksForDeletedStep",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 14
+  },
+  "entityType": "e_data_source",
+  "id": "e_6afda164e1f9d609a0c08859",
+  "key": "e_data_source:e_6afda164e1f9d609a0c08859",
+  "schemaVersion": 1,
+  "version": 14
+}

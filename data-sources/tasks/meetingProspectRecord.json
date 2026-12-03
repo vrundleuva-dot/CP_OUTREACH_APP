@@ -1,0 +1,115 @@
+{
+  "entity": {
+    "createdTime": 1793461307168,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326281,
+      "deployedBy": 3,
+      "entityVersion": 110,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae5f627b4f0d14b27a4ef58",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326287,
+    "modifiedTime": 1796129326287,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}"
+              },
+              {
+                "filter": {
+                  "operator": "MAX_LENGTH",
+                  "value": "0"
+                },
+                "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}"
+              }
+            ],
+            "operator": "OR"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16485
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.prospectEmail",
+          "properties.prospectName",
+          "properties.accountNumber"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "numberOfRecordsToFetch": "SINGLE",
+        "object_type": "charge_point_cm_prospects",
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "meetingProspectRecord",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 110
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae5f627b4f0d14b27a4ef58",
+  "key": "e_data_source:e_6ae5f627b4f0d14b27a4ef58",
+  "schemaVersion": 1,
+  "version": 110
+}

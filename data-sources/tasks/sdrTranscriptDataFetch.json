@@ -1,0 +1,80 @@
+{
+  "entity": {
+    "createdTime": 1792148215616,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332389,
+      "deployedBy": 3,
+      "entityVersion": 177,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a58ac1387cd3b7aa8d1d0e5",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332394,
+    "modifiedTime": 1796129332394,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 417
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.transcriptId"
+        },
+        {
+          "p": "inputs.parameters.searchFilter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_RIoO5",
+          "p": [
+            "var_RIoO5['value']"
+          ]
+        },
+        {
+          "id": "var_t2ATY",
+          "p": [
+            "var_t2ATY['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a58aa2778da0d19825864f2",
+        "parameters": {
+          "searchFilter": "{{ var_t2ATY['value'] }}",
+          "transcriptId": "{{ var_RIoO5['value'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "sdrTranscriptDataFetch",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 177
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a58ac1387cd3b7aa8d1d0e5",
+  "key": "e_data_source:e_6a58ac1387cd3b7aa8d1d0e5",
+  "schemaVersion": 1,
+  "version": 177
+}

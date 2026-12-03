@@ -1,0 +1,284 @@
+{
+  "entity": {
+    "createdTime": 1792148215440,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331998,
+      "deployedBy": 3,
+      "entityVersion": 179,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a59e2626454dc4d22fa77d8",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332004,
+    "modifiedTime": 1796129332004,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_aFKxE",
+              "payload": {
+                "dataSourceId": "e_6a59e2686454dc4d22fa780b",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_4Wiu6"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "delayDuration": 200,
+              "executionType": "delay",
+              "id": "act_sfweT",
+              "payload": {
+                "dataSourceId": "e_6a59e2686454dc4d22fa780b",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_3zIbo"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "executionType": "delay",
+              "id": "act_Q4NWs",
+              "payload": {
+                "blockId": "b_sTb3P",
+                "methodName": "resetTextArea"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((e_6a59e2626454dc4d22fa77d8['data'] || {})['ok'] === true || (e_6a59e2626454dc4d22fa77d8['data'] || {})['ok'] === 'true') ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_5AC2B"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_2T1Ks",
+              "payload": {
+                "description": "{{ (func_I3ON3['value'] || {})['on'] ? 'Saved; syncing to Salesforce' : 'Saved in the app (Salesforce not connected)' }}",
+                "position": "top-right",
+                "title": "Your note has been added successfully.",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((e_6a59e2626454dc4d22fa77d8['data'] || {})['ok'] === true || (e_6a59e2626454dc4d22fa77d8['data'] || {})['ok'] === 'true') ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "disabled": false,
+            "eventType": "onSuccess",
+            "id": "evt_1h6HB"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_QD8q1",
+              "payload": {
+                "description": "{{ (e_6a59e2626454dc4d22fa77d8['data'] || {})['message'] || 'You do not have edit access for this record.' }}",
+                "title": "Could not add the note",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ ((e_6a59e2626454dc4d22fa77d8['data'] || {})['ok'] === true || (e_6a59e2626454dc4d22fa77d8['data'] || {})['ok'] === 'true') ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_UZ9fu"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_y4MCP",
+              "onSuccessActions": [
+                {
+                  "actionType": "setInterfaceSessionStorage",
+                  "id": "act_uYqv1",
+                  "payload": {
+                    "operation": "REMOVE",
+                    "path": "sdrActingAs"
+                  }
+                },
+                {
+                  "actionType": "executeScript",
+                  "id": "act_vV0bn",
+                  "payload": {
+                    "script": "setTimeout(function () {\n  e_6a4f99d595c542323d0fb40d.trigger();\n  e_6ada90c106a1ec756ea6fb9b.trigger();\n  e_6a59e2686454dc4d22fa780b.trigger();\n  e_6a58c87c271a1b5f9e3e33dc.trigger();\n}, 500);"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "Your access to {{ (sessionStorage['sdrActingAs'] || {})['ownerName'] || 'your colleague' }}'s work has ended",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ended"
+                      },
+                      "property": "{{ (!!(sessionStorage['sdrActingAs'] || {})['ownerEmail'] && /NO_GRANT|VIEW_ONLY|AREA_NOT_GRANTED|ACCESS_DENIED/.test([((e_6a59e2626454dc4d22fa77d8['data']) || {})['code'], ((e_6a59e2626454dc4d22fa77d8['data']) || {})['reasonCode'], JSON.stringify(((e_6a59e2626454dc4d22fa77d8['data']) || {})['reasonCodes'] || ''), JSON.stringify(((e_6a59e2626454dc4d22fa77d8['data']) || {})['results'] || '')].join(' '))) ? 'ended' : 'ok' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_qCxhG"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3229
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.content"
+        },
+        {
+          "p": "inputs.parameters.category"
+        },
+        {
+          "p": "inputs.parameters.timestamp"
+        },
+        {
+          "p": "inputs.parameters.prospectId"
+        },
+        {
+          "p": "inputs.parameters.prospectName"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        },
+        {
+          "p": "inputs.parameters.authorName"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_sTb3P",
+          "p": [
+            "b_sTb3P['value']"
+          ]
+        },
+        {
+          "id": "var_HLjHz",
+          "p": [
+            "var_HLjHz['value']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['prospectId']",
+            "pageInputs['prospectName']"
+          ]
+        },
+        {
+          "id": "func_NeNQy",
+          "p": [
+            "func_NeNQy['value']"
+          ]
+        },
+        {
+          "id": "var_YhMFH",
+          "p": [
+            "var_YhMFH['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6edd73f29a2164a036908",
+        "parameters": {
+          "authorName": "{{ (func_NeNQy['value'] || {})['isActing'] ? ((func_NeNQy['value'] || {})['ownerName'] || var_YhMFH['value']) : var_YhMFH['value'] }}",
+          "category": "{{ var_HLjHz['value'] }}",
+          "content": "{{ b_sTb3P['value'] }}",
+          "parentType": "prospect",
+          "prospectId": "{{ pageInputs['prospectId'] }}",
+          "prospectName": "{{ pageInputs['prospectName'] }}",
+          "timestamp": "{{ Number(utils['dateTime']['values']['startOfTodayTimestamp']) }}",
+          "viewAs": "{{ (func_NeNQy['value'] || {})['isActing'] ? (func_NeNQy['value'] || {})['ownerEmail'] : '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "createNotes_copy_copy",
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 179
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a59e2626454dc4d22fa77d8",
+  "key": "e_data_source:e_6a59e2626454dc4d22fa77d8",
+  "schemaVersion": 1,
+  "version": 179
+}

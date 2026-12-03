@@ -1,0 +1,160 @@
+{
+  "entity": {
+    "createdTime": 1793135513485,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328067,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfb12dfe800f2db80dbfeb",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328073,
+    "modifiedTime": 1796129328073,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_i6JZb",
+              "payload": {
+                "description": "{{ (e_6adfb12dfe800f2db80dbfeb['error'] && (e_6adfb12dfe800f2db80dbfeb['error']['message'] || String(e_6adfb12dfe800f2db80dbfeb['error']))) || 'Please try again.' }}",
+                "title": "Saved, but running sequences were not updated yet",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_zqplL"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_zOXiV",
+              "payload": {
+                "title": "Saved. Applies to running sequences within about a minute.",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6adfb12dfe800f2db80dbfeb['data']?.['status'] || '' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "settings"
+                      },
+                      "property": "{{ var_zDHhq['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_0DT8f"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ebkZi",
+              "payload": {
+                "description": "{{ e_6adfb12dfe800f2db80dbfeb['data']?.['message'] || 'They pick the change up on their next run.' }}",
+                "title": "Saved, but running sequences were not updated yet",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6adfb12dfe800f2db80dbfeb['data']?.['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_XSKhw"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3184
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.reason"
+        },
+        {
+          "p": "inputs.parameters.mailboxId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_zDHhq",
+          "p": [
+            "var_zDHhq['value']"
+          ]
+        },
+        {
+          "id": "var_YUl39",
+          "p": [
+            "var_YUl39['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6adfa7a67a139502c862061d",
+        "parameters": {
+          "mailboxId": "{{ var_YUl39['value'] }}",
+          "reason": "{{ var_zDHhq['value'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf6441dc07493166d132aa",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "applyOrgSettingsNow",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfb12dfe800f2db80dbfeb",
+  "key": "e_data_source:e_6adfb12dfe800f2db80dbfeb",
+  "schemaVersion": 1,
+  "version": 155
+}

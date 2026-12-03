@@ -1,0 +1,87 @@
+{
+  "entity": {
+    "createdTime": 1792148216831,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334632,
+      "deployedBy": 3,
+      "entityVersion": 180,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4cca1b2dae9d196020c625",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334637,
+    "modifiedTime": 1796129334637,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodInterval": 60000,
+          "runQueryPeriodically": true
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 2230
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "SINGLE",
+        "object_type": "charge_point_cm_account",
+        "page": {
+          "limit": 20,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ (String((((e_6a509cb995c542323d18ac42['data'] || {})['object'] || {})['properties'] || {})['accountId'] || '') && !String((((e_6a509cb995c542323d18ac42['data'] || {})['object'] || {})['properties'] || {})['accountId'] || '').startsWith('e_')) ? ({ op: 'AND', values: [{ field: 'properties_accountNumber', op: 'EQUAL', values: [String((((e_6a509cb995c542323d18ac42['data'] || {})['object'] || {})['properties'] || {})['accountId'] || '')] }] }) : ({ op: 'OR', values: [{ field: 'id', op: 'EQUAL', values: [String((((e_6a509cb995c542323d18ac42['data'] || {})['object'] || {})['properties'] || {})['accountId'] || '') || '__none__'] }, { field: 'properties_accountName', op: 'EQUAL', values: [(((e_6a509cb995c542323d18ac42['data'] || {})['object'] || {})['properties'] || {})['accountName'] || '__none__'] }] }) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Cp_Account",
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 180
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4cca1b2dae9d196020c625",
+  "key": "e_data_source:e_6a4cca1b2dae9d196020c625",
+  "schemaVersion": 1,
+  "version": 180
+}

@@ -1,0 +1,105 @@
+{
+  "entity": {
+    "createdTime": 1796035024110,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129320069,
+      "deployedBy": 3,
+      "entityVersion": 3,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0d51d0308c2f23b304274a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129320074,
+    "modifiedTime": 1796129320074,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_RiNpg",
+              "payload": {
+                "functionId": "func_TOSBy"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_dw4zk"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_4Hr91",
+              "payload": {
+                "functionId": "func_PF7ot"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_U6aRd"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_CsdJv",
+              "payload": {
+                "functionId": "func_qS4tm"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_unZHh"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_DyM90",
+              "payload": {
+                "functionId": "func_KUbhV"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_AQinw"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 672
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "OBJ_cm_opportunity",
+        "page": {
+          "limit": 50,
+          "paginateBy": "OFFSET"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e3",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Pipeline_sourced_opportunities",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 3
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0d51d0308c2f23b304274a",
+  "key": "e_data_source:e_6b0d51d0308c2f23b304274a",
+  "schemaVersion": 1,
+  "version": 3
+}

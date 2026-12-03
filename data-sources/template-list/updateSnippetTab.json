@@ -1,0 +1,175 @@
+{
+  "entity": {
+    "createdTime": 1794512744479,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323332,
+      "deployedBy": 3,
+      "entityVersion": 37,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af5efaebba6107ebbd4fbaf",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323337,
+    "modifiedTime": 1796129323337,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_DZR9D",
+              "payload": {
+                "title": "Could not update the snippet",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_QA5DV"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_ahZzk",
+              "payload": {
+                "modalId": "b_sM5Vr",
+                "operation": "hide"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_nstkp"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_ACrGl",
+              "payload": {
+                "dataSourceId": "e_6af5ef9a178a66120f738410",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_YBAJi"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_7OfD8",
+              "payload": {
+                "autoHideDuration": 2500,
+                "title": "Snippet updated",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_0WYHr"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_update_records",
+        "resourceVersion": 16520
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.updateFields[0].setValue"
+        },
+        {
+          "p": "inputs.updateFields[1].setValue"
+        },
+        {
+          "p": "inputs.updateFields[2].setValue"
+        },
+        {
+          "p": "inputs.updateFields[3].setValue"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_8TOOr",
+          "p": [
+            "var_8TOOr['value']"
+          ]
+        },
+        {
+          "id": "b_ChlQT",
+          "p": [
+            "b_ChlQT['data']['name']",
+            "b_ChlQT['data']['category']",
+            "b_ChlQT['data']['body']",
+            "b_ChlQT['data']['sharing']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToUpdate": "SINGLE",
+        "object_type": "cp_snippets_for_templates",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ var_8TOOr['value'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        },
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.name",
+            "setValue": "{{ b_ChlQT['data']['name'] }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.category",
+            "setValue": "{{ b_ChlQT['data']['category'] }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.body",
+            "setValue": "{{ b_ChlQT['data']['body'] }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.sharing",
+            "setValue": "{{ b_ChlQT['data']['sharing'] }}"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5ca",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "updateSnippetTab",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 37
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af5efaebba6107ebbd4fbaf",
+  "key": "e_data_source:e_6af5efaebba6107ebbd4fbaf",
+  "schemaVersion": 1,
+  "version": 37
+}

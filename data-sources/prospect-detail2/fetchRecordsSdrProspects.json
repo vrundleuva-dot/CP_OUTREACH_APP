@@ -1,0 +1,116 @@
+{
+  "entity": {
+    "createdTime": 1792148216509,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334163,
+      "deployedBy": 3,
+      "entityVersion": 192,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4e7a37f0fc262d9643bf9f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334168,
+    "modifiedTime": 1796129334168,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 657
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        },
+        {
+          "p": "inputs.sortBy"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a4e4b7af0fc262d964318e9",
+          "p": [
+            "e_6a4e4b7af0fc262d964318e9['data']"
+          ]
+        },
+        {
+          "id": "b_9NCWq",
+          "p": [
+            "b_9NCWq['filters']",
+            "b_9NCWq['filters']['sort']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 2000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ (b_9NCWq['filters'] || {})['search'] || '' }}",
+          "fields": [
+            "properties_prospectName",
+            "properties_prospectEmail",
+            "properties_prospectDesignation",
+            "properties_accountName"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": "{{ [ ...(((b_9NCWq['filters'] || {})['sort'] || []).length ? b_9NCWq['filters']['sort'] : [{ field: 'properties_lastContactedAt', order: 'DESC' }]), { field: 'id', order: 'DESC' } ] }}",
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ (() => { const scope = { op: 'OR', values: [ { field: 'properties_effectsOpportunity', op: 'IN', values: [((e_6a4e4b7af0fc262d964318e9['data'] || {})['properties'] || {})['source_opportunity_id'] || '__none__'] }, { field: 'properties_salesforceContactId', op: 'IN', values: (((e_6a4e4b7af0fc262d964318e9['data'] || {})['properties'] || {})['prospect_ids'] || []).length ? ((e_6a4e4b7af0fc262d964318e9['data'] || {})['properties'] || {})['prospect_ids'] : ['__none__'] }, { field: 'id', op: 'IN', values: (((e_6a4e4b7af0fc262d964318e9['data'] || {})['properties'] || {})['prospect_ids'] || []).length ? ((e_6a4e4b7af0fc262d964318e9['data'] || {})['properties'] || {})['prospect_ids'] : ['__none__'] } ] }; const tf = (b_9NCWq['filters'] || {})['filter']; const norm = (n) => (n && n.field) ? Object.assign({}, n, { values: (Array.isArray(n.values) && n.values.length === 1 && Array.isArray(n.values[0])) ? n.values[0] : n.values }) : ((n && Array.isArray(n.values)) ? Object.assign({}, n, { values: n.values.map(norm) }) : n); return (tf && Array.isArray(tf.values) && tf.values.length) ? { op: 'AND', values: [scope, norm(tf)] } : scope; })() }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d4",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "fetchRecordsSdrProspects",
+      "options": {
+        "cacheConfig": {}
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 192
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4e7a37f0fc262d9643bf9f",
+  "key": "e_data_source:e_6a4e7a37f0fc262d9643bf9f",
+  "schemaVersion": 1,
+  "version": 192
+}

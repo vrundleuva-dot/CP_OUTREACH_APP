@@ -1,0 +1,87 @@
+{
+  "entity": {
+    "createdTime": 1795079233435,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322662,
+      "deployedBy": 3,
+      "entityVersion": 13,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6afcde84c0465237528cd9c3",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322667,
+    "modifiedTime": 1796129322667,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "true"
+                },
+                "property": "{{ !var_k3hTQ['value'] }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3236
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.parameters.seqId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_k3hTQ",
+          "p": [
+            "var_k3hTQ['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a55d98ae040400970ee32c9",
+        "parameters": {
+          "seqId": "{{ var_k3hTQ['value'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "linkSeqStepsPreview",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 13
+  },
+  "entityType": "e_data_source",
+  "id": "e_6afcde84c0465237528cd9c3",
+  "key": "e_data_source:e_6afcde84c0465237528cd9c3",
+  "schemaVersion": 1,
+  "version": 13
+}

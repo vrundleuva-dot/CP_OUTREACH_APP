@@ -1,0 +1,276 @@
+{
+  "entity": {
+    "createdTime": 1796040908283,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129320051,
+      "deployedBy": 3,
+      "entityVersion": 3,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0d68cc308c2f23b304c2c5",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129320056,
+    "modifiedTime": 1796129320056,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_gX1Sh",
+              "payload": {
+                "description": "{{ e_6b0d68cc308c2f23b304c2c5['error']['message'] }}",
+                "title": "Could not create the opportunity",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_6C1KG"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_RPO4G",
+              "payload": {
+                "modalId": "b_QOgeC",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6b0d68cc308c2f23b304c2c5['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_OQ4Gy"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_eQ32F",
+              "payload": {
+                "blockId": "b_gwS5u",
+                "methodName": "refetchData"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6b0d68cc308c2f23b304c2c5['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_H7qQB"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_1pyQ2",
+              "payload": {
+                "title": "Opportunity created",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6b0d68cc308c2f23b304c2c5['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_SbC75"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_A2vwY",
+              "payload": {
+                "title": "{{ e_6b0d68cc308c2f23b304c2c5['data']['message'] || 'Check the opportunity details and try again' }}",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6b0d68cc308c2f23b304c2c5['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_UYaXO"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation"
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.opportunityName"
+        },
+        {
+          "p": "inputs.parameters.accountRecordId"
+        },
+        {
+          "p": "inputs.parameters.closeDate"
+        },
+        {
+          "p": "inputs.parameters.stage"
+        },
+        {
+          "p": "inputs.parameters.ownerName"
+        },
+        {
+          "p": "inputs.parameters.amount"
+        },
+        {
+          "p": "inputs.parameters.ownerEmail"
+        },
+        {
+          "p": "inputs.parameters.prospectIds"
+        },
+        {
+          "p": "inputs.parameters.prospectRoles"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_RZlPk",
+          "p": [
+            "b_RZlPk['value']"
+          ]
+        },
+        {
+          "id": "e_6a4cca1b2dae9d196020c60b",
+          "p": [
+            "e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['id']"
+          ]
+        },
+        {
+          "id": "b_KkncR",
+          "p": [
+            "b_KkncR['data']['closeDate']"
+          ]
+        },
+        {
+          "id": "b_Jf5JD",
+          "p": [
+            "b_Jf5JD['value']"
+          ]
+        },
+        {
+          "id": "b_bFeOB",
+          "p": [
+            "b_bFeOB['value']"
+          ]
+        },
+        {
+          "id": "b_chLP9",
+          "p": [
+            "b_chLP9['value']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['email']"
+          ]
+        },
+        {
+          "id": "b_PskPP",
+          "p": [
+            "b_PskPP",
+            "b_PskPP['output']['selectedProspects']"
+          ]
+        },
+        {
+          "id": "var_3UI53",
+          "p": [
+            "var_3UI53['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ace0c836d44391ce13db165",
+        "parameters": {
+          "accountRecordId": "{{ e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['id'] }}",
+          "amount": "{{ (b_chLP9['value'] && !isNaN(Number(String(b_chLP9['value']).replace(/,/g, '')))) ? Number(String(b_chLP9['value']).replace(/,/g, '')) : null }}",
+          "closeDate": "{{ b_KkncR['data']['closeDate'] ? Date.parse(String(b_KkncR['data']['closeDate']).slice(0, 10) + 'T00:00:00Z') : undefined }}",
+          "opportunityName": "{{ b_RZlPk['value'] }}",
+          "ownerEmail": "{{ userContext['email'] }}",
+          "ownerName": "{{ b_bFeOB['value'] }}",
+          "prospectIds": "{{ (b_PskPP)['output']['selectedIds'] || [] }}",
+          "prospectRoles": "{{ (b_PskPP['output']['selectedProspects'] || []).map(function(p){ var match = (var_3UI53['value'] || []).find(function(r){ return r['prospectId'] === p['id']; }); return { prospectId: p['id'], role: (match ? match['role'] : 'other') }; }) }}",
+          "stage": "{{ b_Jf5JD['value'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "createOpportunityFromAccountOverview",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 3
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0d68cc308c2f23b304c2c5",
+  "key": "e_data_source:e_6b0d68cc308c2f23b304c2c5",
+  "schemaVersion": 1,
+  "version": 3
+}

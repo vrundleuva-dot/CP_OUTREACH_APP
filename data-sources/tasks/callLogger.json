@@ -1,0 +1,120 @@
+{
+  "entity": {
+    "createdTime": 1792148215494,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332112,
+      "deployedBy": 3,
+      "entityVersion": 183,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a59095ee37aa80dd4bbcc8b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332117,
+    "modifiedTime": 1796129332117,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "executionType": "delay",
+              "id": "act_TAWyQ",
+              "payload": {
+                "method": "setPageVariable"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_NEAiv"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_vFXS1",
+              "payload": {
+                "title": "{{ e_6a59095ee37aa80dd4bbcc8b['data']?.['message'] || 'You do not have access to change this task.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6a59095ee37aa80dd4bbcc8b['data']?.['ok'] !== true) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_1x9XJ"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 413
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskId"
+        },
+        {
+          "p": "inputs.parameters.patch"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6eaf3f3af8b4e47544e99",
+        "parameters": {
+          "action": "call_done",
+          "patch": "{{ { calls: { callDone: \"true\" } } }}",
+          "taskId": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "callLogger",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 183
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a59095ee37aa80dd4bbcc8b",
+  "key": "e_data_source:e_6a59095ee37aa80dd4bbcc8b",
+  "schemaVersion": 1,
+  "version": 183
+}

@@ -1,0 +1,75 @@
+{
+  "entity": {
+    "createdTime": 1793135513548,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328204,
+      "deployedBy": 3,
+      "entityVersion": 158,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adf9ca7fe800f2db80685b6",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328210,
+    "modifiedTime": 1796129328210,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_aggregate_records",
+        "resourceVersion": 2784
+      },
+      "dpOn": [],
+      "inputs": {
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 1000,
+          "offset": 0
+        },
+        "projections": [
+          {
+            "aggregationFunction": "GROUP",
+            "alias": "country",
+            "name": "properties_country"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EXISTS",
+                "value": true
+              },
+              "property": "properties_country"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf6441dc07493166d132aa",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "prospectDistinctCountries",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 158
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adf9ca7fe800f2db80685b6",
+  "key": "e_data_source:e_6adf9ca7fe800f2db80685b6",
+  "schemaVersion": 1,
+  "version": 158
+}

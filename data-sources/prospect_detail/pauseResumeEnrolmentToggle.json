@@ -1,0 +1,209 @@
+{
+  "entity": {
+    "createdTime": 1795171884430,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796214002826,
+      "deployedBy": 3,
+      "entityVersion": 14,
+      "version": 132
+    },
+    "entityType": "e_data_source",
+    "id": "e_6afff71d9d78210625ceb994",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796214002832,
+    "modifiedTime": 1796214002832,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_upBz9",
+              "payload": {
+                "title": "Couldn't update the prospect, please retry",
+                "type": "warning"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_8ix8O"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_mXHHU",
+              "payload": {
+                "title": "{{ e_6afff71d9d78210625ceb994['data']['res'] }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "REGEX",
+                        "value": "^ERROR"
+                      },
+                      "property": "{{ e_6afff71d9d78210625ceb994['data']['res'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_iAuM2"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_3EAly",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_4L7SW",
+                  "payload": {
+                    "blockId": "b_VRgK2",
+                    "methodName": "refetchData"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "Prospect paused",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "PAUSED"
+                      },
+                      "property": "{{ e_6afff71d9d78210625ceb994['data']['res'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_7Mkzo"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_9tPFk",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_in9lt",
+                  "payload": {
+                    "blockId": "b_VRgK2",
+                    "methodName": "refetchData"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "Prospect resumed",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "RESUMED"
+                      },
+                      "property": "{{ e_6afff71d9d78210625ceb994['data']['res'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_k97Bn"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3240
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.operation"
+        },
+        {
+          "p": "inputs.parameters.seqId"
+        },
+        {
+          "p": "inputs.parameters.enrolmentId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_hQm63",
+          "p": [
+            "var_hQm63['value']"
+          ]
+        },
+        {
+          "id": "var_ArM38",
+          "p": [
+            "var_ArM38['value']"
+          ]
+        },
+        {
+          "id": "var_puOce",
+          "p": [
+            "var_puOce['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6adb08f3b358c85bcc1878f2",
+        "executeOnSameVM": false,
+        "parameters": {
+          "enrolmentId": "{{ var_puOce['value'] }}",
+          "operation": "{{ var_hQm63['value'] ? 'resume' : 'pause' }}",
+          "seqId": "{{ var_ArM38['value'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "pauseResumeEnrolmentToggle",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 14
+  },
+  "entityType": "e_data_source",
+  "id": "e_6afff71d9d78210625ceb994",
+  "key": "e_data_source:e_6afff71d9d78210625ceb994",
+  "schemaVersion": 1,
+  "version": 14
+}

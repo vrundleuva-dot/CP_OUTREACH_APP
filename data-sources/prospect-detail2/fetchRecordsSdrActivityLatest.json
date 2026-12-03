@@ -1,0 +1,210 @@
+{
+  "entity": {
+    "createdTime": 1792148215415,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331940,
+      "deployedBy": 3,
+      "entityVersion": 185,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a59e876e37aa80dd4c0be7b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331946,
+    "modifiedTime": 1796129331946,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ e_6a4e4b7af0fc262d964318e9['data']['properties']['account_id'] }}"
+              },
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": ""
+                },
+                "property": "{{ e_6a4e4b7af0fc262d964318e9['data']['properties']['account_id'] }}"
+              }
+            ],
+            "operator": "OR"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 827
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[2].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[3].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[4].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        },
+        {
+          "p": "inputs.page.limit"
+        },
+        {
+          "p": "inputs.page.offset"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a4e4b7af0fc262d964318e9",
+          "p": [
+            "e_6a4e4b7af0fc262d964318e9['data']['properties']['account_id']",
+            "e_6a4e4b7af0fc262d964318e9['data']"
+          ]
+        },
+        {
+          "id": "var_vnH3l",
+          "p": [
+            "var_vnH3l['value']"
+          ]
+        },
+        {
+          "id": "b_aDBQL",
+          "p": [
+            "b_aDBQL['value']"
+          ]
+        },
+        {
+          "id": "func_4g5tC",
+          "p": [
+            "func_4g5tC['value']"
+          ]
+        },
+        {
+          "id": "b_gSnmn",
+          "p": [
+            "b_gSnmn['state']['search']"
+          ]
+        },
+        {
+          "id": "b_wNqob",
+          "p": [
+            "b_wNqob['pagination']['pageSize']",
+            "b_wNqob['pagination']['offset']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_activity_latest",
+        "page": {
+          "limit": "{{ b_wNqob['pagination']['pageSize'] }}",
+          "offset": "{{ b_wNqob['pagination']['offset'] }}",
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_gSnmn['state']['search'] }}",
+          "fields": [
+            "properties_taskName",
+            "properties_taskType",
+            "properties_description",
+            "properties_ownerName"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [
+          {
+            "field": "properties_activityDateEpoch",
+            "order": "DESC"
+          },
+          {
+            "field": "id",
+            "order": "DESC"
+          }
+        ],
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ e_6a4e4b7af0fc262d964318e9['data']['properties']['account_id'] }}"
+              },
+              "property": "properties_accountId"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "Completed"
+              },
+              "property": "properties_status"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ (var_vnH3l['value'] && var_vnH3l['value'] !== 'All') ? ({ op: 'OR', values: [ { field: 'properties_channel', op: 'EQUAL', values: [String(var_vnH3l['value']).toLowerCase()] }, { field: 'properties_taskType', op: 'EQUAL', values: [var_vnH3l['value']] }, { field: 'properties_taskSubType', op: 'EQUAL', values: [var_vnH3l['value']] } ] }) : ({ op: 'AND', values: [ { field: 'properties_accountId', op: 'EQUAL', values: [((e_6a4e4b7af0fc262d964318e9['data'] || {})['properties'] || {})['account_id']] } ] }) }}"
+              }
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ L7: 7, L30: 30, L90: 90 })[b_aDBQL['value']] ? ({ op: 'AND', values: [ { field: 'properties_activityDateEpoch', op: 'GTE', values: [(Math.floor(Date.now() / 86400000) - ({ L7: 7, L30: 30, L90: 90 })[b_aDBQL['value']]) * 86400000] } ] }) : ({ op: 'AND', values: [ { field: 'properties_accountId', op: 'EQUAL', values: [((e_6a4e4b7af0fc262d964318e9['data'] || {})['properties'] || {})['account_id']] } ] }) }}"
+              }
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ ((func_4g5tC['value'] || {})['isActing']) ? ({ op: 'OR', values: [ { field: 'properties_ownerId', op: 'IN', values: [(func_4g5tC['value'] || {})['ownerEmail'], (func_4g5tC['value'] || {})['ownerEmailLower']] }, { field: 'properties_onBehalfOfEmail', op: 'IN', values: [(func_4g5tC['value'] || {})['ownerEmail'], (func_4g5tC['value'] || {})['ownerEmailLower']] } ] }) : ({ op: 'AND', values: [ { field: 'properties_accountId', op: 'EQUAL', values: [((e_6a4e4b7af0fc262d964318e9['data'] || {})['properties'] || {})['account_id']] } ] }) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d4",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "fetchRecordsSdrActivityLatest",
+      "options": {
+        "cacheConfig": {}
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 185
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a59e876e37aa80dd4c0be7b",
+  "key": "e_data_source:e_6a59e876e37aa80dd4c0be7b",
+  "schemaVersion": 1,
+  "version": 185
+}

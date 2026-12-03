@@ -1,0 +1,338 @@
+{
+  "entity": {
+    "createdTime": 1792148216644,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334385,
+      "deployedBy": 3,
+      "entityVersion": 193,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4e3c24ac1c9e6504839184",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334393,
+    "modifiedTime": 1796129334393,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_F9ojN",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5ec",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_KaCph"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_HHpeN",
+              "payload": {
+                "dataSourceId": "e_6a4e42b0ac1c9e65048399f9",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_WCFtQ"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_AOIiV",
+              "payload": {
+                "title": "Template Deployed Successfully. ",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_b66XQ"
+          },
+          {
+            "action": {
+              "actionType": "navigateToPage",
+              "executionType": "delay",
+              "id": "act_QkvnZ",
+              "payload": {
+                "history": "push",
+                "overridePageAnimation": false,
+                "pageId": "e_6a4cca1b2dae9d196020c5c0",
+                "pageInputs": {
+                  "templateId": "{{ e_6a4e3c24ac1c9e6504839184['data']['newlyCreatedTempId'] }}"
+                },
+                "target": "_self"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6a4e3c24ac1c9e6504839184['data']['isNewTemplate'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_NWErz"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "delayDuration": 200,
+              "executionType": "debounce",
+              "id": "act_Wbsbs",
+              "payload": {
+                "dataSourceId": "e_6ade058c925d2822552cf8d8",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ func_UHPmI?.['value']?.['logEdit'] === true ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_bBPtf"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "delayDuration": 700,
+              "executionType": "debounce",
+              "id": "act_AroQU",
+              "payload": {
+                "dataSourceId": "e_6ade058c0881d2257a5af4f8",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ func_UHPmI?.['value']?.['logVersion'] === true ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_CwmQi"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "delayDuration": 200,
+              "executionType": "debounce",
+              "id": "act_Rfkgn",
+              "payload": {
+                "dataSourceId": "e_6adeee37bae51e4d7aad0d9f",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ String(e_6a4e3c24ac1c9e6504839184?.['data']?.['isNewTemplate'] ?? '') === 'true' ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_sozNV"
+          },
+          {
+            "action": {
+              "actionType": "navigateToPage",
+              "delayDuration": 1400,
+              "executionType": "delay",
+              "id": "act_laADb",
+              "payload": {
+                "history": "push",
+                "overridePageAnimation": false,
+                "pageId": "e_6a4cca1b2dae9d196020c5ca",
+                "pageInputs": {},
+                "target": "_self"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_6lYuI"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 334
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.templateId"
+        },
+        {
+          "p": "inputs.parameters.isNewTemplate"
+        },
+        {
+          "p": "inputs.parameters.name"
+        },
+        {
+          "p": "inputs.parameters.type"
+        },
+        {
+          "p": "inputs.parameters.ownerTeam"
+        },
+        {
+          "p": "inputs.parameters.subjectLine"
+        },
+        {
+          "p": "inputs.parameters.messageBody"
+        },
+        {
+          "p": "inputs.parameters.publishNotes"
+        },
+        {
+          "p": "inputs.parameters.ownerName"
+        },
+        {
+          "p": "inputs.parameters.ownerEmail"
+        },
+        {
+          "p": "inputs.parameters.snippetIds"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['templateId']",
+            "pageInputs['isNewTemplate']"
+          ]
+        },
+        {
+          "id": "b_MgCGn",
+          "p": [
+            "b_MgCGn['data']['field1']",
+            "b_MgCGn['data']['field2']",
+            "b_MgCGn['data']['field3']"
+          ]
+        },
+        {
+          "id": "b_O5Nli",
+          "p": [
+            "b_O5Nli['value']"
+          ]
+        },
+        {
+          "id": "b_FvA5r",
+          "p": [
+            "b_FvA5r['value']"
+          ]
+        },
+        {
+          "id": "b_tSmnH",
+          "p": [
+            "b_tSmnH['data']['field2']"
+          ]
+        },
+        {
+          "id": "func_5Tf2w",
+          "p": [
+            "func_5Tf2w['value']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['contactDetails']['email']",
+            "userContext['username']"
+          ]
+        },
+        {
+          "id": "func_jZqwa",
+          "p": [
+            "func_jZqwa['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a4e0fea2fc16c1d83f5d273",
+        "executeOnSameVM": false,
+        "parameters": {
+          "isNewTemplate": "{{ pageInputs['isNewTemplate'] }}",
+          "messageBody": "{{ b_FvA5r['value'] }}",
+          "name": "{{ b_MgCGn['data']['field1'] }}",
+          "ownerEmail": "{{ userContext?.['contactDetails']?.['email'] || userContext?.['username'] || '' }}",
+          "ownerName": "{{ func_5Tf2w['value'] }}",
+          "ownerTeam": "{{ b_MgCGn['data']['field3'] }}",
+          "publishNotes": "{{ b_tSmnH['data']['field2'] }}",
+          "snippetIds": "{{ func_jZqwa['value'] || [] }}",
+          "subjectLine": "{{ b_O5Nli['value'] }}",
+          "templateId": "{{ pageInputs['templateId'] }}",
+          "type": "{{ b_MgCGn['data']['field2'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5c0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "publish_template",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 193
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4e3c24ac1c9e6504839184",
+  "key": "e_data_source:e_6a4e3c24ac1c9e6504839184",
+  "schemaVersion": 1,
+  "version": 193
+}

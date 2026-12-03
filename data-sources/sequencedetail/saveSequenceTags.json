@@ -1,0 +1,238 @@
+{
+  "entity": {
+    "createdTime": 1794313613590,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325445,
+      "deployedBy": 3,
+      "entityVersion": 59,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af2d6c3db79c4632029e8c9",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325450,
+    "modifiedTime": 1796129325450,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_j1Xye",
+              "payload": {
+                "description": "{{ e_6af2d6c3db79c4632029e8c9['error']?.['message'] || 'Please try again.' }}",
+                "title": "Couldn't update tags",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Choc3"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_orPq4",
+              "payload": {
+                "title": "Tags updated",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6af2d6c3db79c4632029e8c9['data']['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_rvZpl"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_6zNPl",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5f9",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6af2d6c3db79c4632029e8c9['data']['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_DMKe3"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_rbVmf",
+              "payload": {
+                "blockId": "b_Ukbl4",
+                "methodName": "resetTextInput",
+                "methodPayload": {
+                  "resetToDefault": false
+                }
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6af2d6c3db79c4632029e8c9['data']['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_6EfBH"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_At4iy",
+              "payload": {
+                "modalId": "b_EqHGS",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6af2d6c3db79c4632029e8c9['data']['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_cPLqQ"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_R9QJH",
+              "payload": {
+                "title": "{{ e_6af2d6c3db79c4632029e8c9['data']['message'] || \"Couldn't update tags\" }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6af2d6c3db79c4632029e8c9['data']['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_DFulJ"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3233
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.sequenceId"
+        },
+        {
+          "p": "inputs.parameters.tags"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        },
+        {
+          "id": "var_tjp0E",
+          "p": [
+            "var_tjp0E['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6ea2e3f29a2164adbf2f6",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "setTags",
+          "sequenceId": "{{ pageInputs['seqId'] }}",
+          "tags": "{{ var_tjp0E['value'] || [] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "saveSequenceTags",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 59
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af2d6c3db79c4632029e8c9",
+  "key": "e_data_source:e_6af2d6c3db79c4632029e8c9",
+  "schemaVersion": 1,
+  "version": 59
+}

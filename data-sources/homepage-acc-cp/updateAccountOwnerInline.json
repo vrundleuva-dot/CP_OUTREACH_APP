@@ -1,0 +1,221 @@
+{
+  "entity": {
+    "createdTime": 1794512744542,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323823,
+      "deployedBy": 3,
+      "entityVersion": 38,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af5ed92746b8e003dff36eb",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323829,
+    "modifiedTime": 1796129323829,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "skip"
+                },
+                "property": "{{ (function(){ var cs=b_7Ix9l['changesetList']||[]; var last=cs[cs.length-1]||{}; var id=last['id']||((b_7Ix9l['selectedRow']||{})['id']); var v; var f=(last['updateFields']||[]).find(function(x){return x && (x.fieldName==='properties.ownerEmail'||x.fieldName==='ownerEmail');}); if(f) v=f['value']; if(v===undefined){ var m=((b_7Ix9l['changesetMap']||{})[id])||{}; v=(m['properties']||{})['ownerEmail']; if(v===undefined) v=m['properties.ownerEmail']; if(v===undefined) v=m['ownerEmail']; } return (v===undefined||v===null||v==='') ? 'skip' : 'run'; })() }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_JRfrA",
+              "payload": {
+                "title": "Couldn't update owner",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_KSnd1"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Vvq5r",
+              "payload": {
+                "description": "{{ ((((e_6b06a340466277122d073bc3['data'] || {})['properties'] || {})['salesforceEnabled']) !== true) ? 'Saved in the app (Salesforce not connected)' : ((((e_6af5ed92746b8e003dff36eb['data'] || {})['sfStatus']) || '') === 'pending' ? 'Saved; syncing to Salesforce' : ((((e_6af5ed92746b8e003dff36eb['data'] || {})['sfStatus']) || '') === 'disabled' ? 'Saved in the app (Salesforce not connected)' : '')) }}",
+                "title": "Owner updated",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6af5ed92746b8e003dff36eb['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_j7KW9"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_3UvWo",
+              "payload": {
+                "dataSourceId": "e_6a4e5851ac1c9e6504841516",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_hT36j"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_duoro",
+              "payload": {
+                "description": "{{ (e_6af5ed92746b8e003dff36eb['data'] || {})['message'] || '' }}",
+                "title": "Couldn't update owner",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6af5ed92746b8e003dff36eb['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_M0nLw"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_7867i",
+              "payload": {
+                "description": "{{ (e_6af5ed92746b8e003dff36eb['data'] || {})['sfMessage'] || '' }}",
+                "title": "Saved in the app, but Salesforce refused the change",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "refused"
+                      },
+                      "property": "{{ (e_6af5ed92746b8e003dff36eb['data'] || {})['sfStatus'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_dl9hR"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3270
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.parameters.accountRecordId"
+        },
+        {
+          "p": "inputs.parameters.fields"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_7Ix9l",
+          "p": [
+            "b_7Ix9l['changesetList']",
+            "b_7Ix9l['selectedRow']",
+            "b_7Ix9l['changesetMap']",
+            "b_7Ix9l['currentData']"
+          ]
+        },
+        {
+          "id": "func_mUE3B",
+          "p": [
+            "func_mUE3B['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b01f6b7fb34914f419aaa37",
+        "executeOnSameVM": false,
+        "parameters": {
+          "accountRecordId": "{{ (function(){ var cs=b_7Ix9l['changesetList']||[]; var last=cs[cs.length-1]; return (last && last['id']) || ((b_7Ix9l['selectedRow']||{})['id']) || ''; })() }}",
+          "action": "update_fields",
+          "fields": "{{ { \"ownerEmail\": (function(){ var cs=b_7Ix9l['changesetList']||[]; var last=cs[cs.length-1]||{}; var id=last['id']||((b_7Ix9l['selectedRow']||{})['id']); var v; var f=(last['updateFields']||[]).find(function(x){return x && (x.fieldName==='properties.ownerEmail'||x.fieldName==='ownerEmail');}); if(f) v=f['value']; if(v===undefined){ var m=((b_7Ix9l['changesetMap']||{})[id])||{}; v=(m['properties']||{})['ownerEmail']; if(v===undefined) v=m['properties.ownerEmail']; if(v===undefined) v=m['ownerEmail']; } if(v===undefined){ var rows=b_7Ix9l['currentData']||[]; var r=rows.find(function(x){return x && x['id']===id;}) || ((((b_7Ix9l['selectedRow']||{})['id'])===id) ? b_7Ix9l['selectedRow'] : null); var cur=r ? ((r['properties']||{})['ownerEmail']) : undefined; v=cur; } return v; })() } }}",
+          "viewAs": "{{ (func_mUE3B['value'] || {})['ownerEmail'] || '' }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "updateAccountOwnerInline",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 38
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af5ed92746b8e003dff36eb",
+  "key": "e_data_source:e_6af5ed92746b8e003dff36eb",
+  "schemaVersion": 1,
+  "version": 38
+}

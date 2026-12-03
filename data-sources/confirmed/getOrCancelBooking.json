@@ -1,0 +1,141 @@
+{
+  "entity": {
+    "createdTime": 1793259679596,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327072,
+      "deployedBy": 3,
+      "entityVersion": 135,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae25aa718c68d63d6ea0a0b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327079,
+    "modifiedTime": 1796129327079,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_MQIKx",
+              "payload": {
+                "title": "Something went wrong loading this booking.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_G2fN4"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "navigateToPage",
+              "delayDuration": 2500,
+              "id": "act_AbqGF",
+              "payload": {
+                "pageId": "e_6ae258ed95bd7673ce58a366",
+                "pageParams": [
+                  {
+                    "key": "sdrSlug",
+                    "value": "{{ pageParams['sdrSlug'] }}"
+                  }
+                ]
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "false"
+                      },
+                      "property": "{{ e_6ae25aa718c68d63d6ea0a0b['data']['found'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_dhRTz"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3189
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.meetingId"
+        },
+        {
+          "p": "inputs.parameters.action"
+        },
+        {
+          "p": "inputs.parameters.reason"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageParams",
+          "p": [
+            "pageParams['meetingId']"
+          ]
+        },
+        {
+          "id": "var_mRAKU",
+          "p": [
+            "var_mRAKU['value']"
+          ]
+        },
+        {
+          "id": "var_UGvmr",
+          "p": [
+            "var_UGvmr['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae257a7272f45409e334227",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "{{ var_mRAKU['value'] }}",
+          "meetingId": "{{ pageParams['meetingId'] }}",
+          "reason": "{{ var_UGvmr['value'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6ae2585c29ad2148060ce08b",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "getOrCancelBooking",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 135
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae25aa718c68d63d6ea0a0b",
+  "key": "e_data_source:e_6ae25aa718c68d63d6ea0a0b",
+  "schemaVersion": 1,
+  "version": 135
+}

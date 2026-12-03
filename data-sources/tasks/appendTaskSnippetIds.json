@@ -1,0 +1,108 @@
+{
+  "entity": {
+    "createdTime": 1795799594414,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129320402,
+      "deployedBy": 3,
+      "entityVersion": 6,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0972bef778261c392d10aa",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129320407,
+    "modifiedTime": 1796129320407,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_MVNRz",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ {} }}"
+                },
+                "variableId": "var_wo771"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_EFtW0"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_Xbf5F",
+              "payload": {
+                "dataSourceId": "e_6a509cb995c542323d18ac42",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_m4udl"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3278
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskId"
+        },
+        {
+          "p": "inputs.parameters.patch"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_wo771",
+          "p": [
+            "var_wo771['value']['taskId']",
+            "var_wo771['value']",
+            "var_wo771['value']['ids']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6eaf3f3af8b4e47544e99",
+        "parameters": {
+          "patch": "{{ { snippetIds: (var_wo771['value'] && Array.isArray(var_wo771['value']['ids'])) ? var_wo771['value']['ids'] : [] } }}",
+          "taskId": "{{ var_wo771['value']?.['taskId'] || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "appendTaskSnippetIds",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 6
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0972bef778261c392d10aa",
+  "key": "e_data_source:e_6b0972bef778261c392d10aa",
+  "schemaVersion": 1,
+  "version": 6
+}

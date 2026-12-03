@@ -1,0 +1,286 @@
+{
+  "entity": {
+    "createdTime": 1793796750232,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325845,
+      "deployedBy": 3,
+      "entityVersion": 69,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6aeb246b336f1b3fe21cb602",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325851,
+    "modifiedTime": 1796129325851,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_66FoO",
+              "payload": {
+                "description": "{{ (e_6aeb246b336f1b3fe21cb602['error'] || {})['message'] || 'Please try again.' }}",
+                "title": "Couldn't skip this task",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_jD4o9"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_p9jna",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ var_UAnkh['value'] || var_B3SwE['value'] }}"
+                },
+                "variableId": "var_B3SwE"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((e_6aeb246b336f1b3fe21cb602['data'] || {})['succeeded'] || 0) > 0 ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_CizGi"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_LkidD",
+              "payload": {
+                "modalId": "b_J07NT",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((e_6aeb246b336f1b3fe21cb602['data'] || {})['succeeded'] || 0) > 0 ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_UQlWb"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_fqNIr",
+              "payload": {
+                "description": "{{ (((((((e_6b06a0b8dfeb7c2b38bdb01e['data'] || {})['objects'] || [])[0] || {})['properties'] || {})['salesforceEnabled']) === true) ? (({ 'pending': 'Saved; syncing to Salesforce', 'disabled': 'Saved in the app (Salesforce not connected)', 'refused': String((e_6aeb246b336f1b3fe21cb602['data'] || {})['sfMessage'] || '') })[String((e_6aeb246b336f1b3fe21cb602['data'] || {})['sfStatus'] || '')] || '') : 'Saved in the app (Salesforce not connected)') }}",
+                "title": "Task skipped",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((e_6aeb246b336f1b3fe21cb602['data'] || {})['succeeded'] || 0) > 0 ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_oGcLX"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_MPLQa",
+              "payload": {
+                "description": "{{ (e_6aeb246b336f1b3fe21cb602['data'] || {})['message'] || (((e_6aeb246b336f1b3fe21cb602['data'] || {})['results'] || [])[0] || {})['error'] || 'Please try again.' }}",
+                "title": "Couldn't skip this task",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ ((e_6aeb246b336f1b3fe21cb602['data'] || {})['succeeded'] || 0) > 0 ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_poOkP"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_CLCbX",
+              "onSuccessActions": [
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_eY167",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6a509cb995c542323d18ac42['data']['index'] }}"
+                    },
+                    "variableId": "var_ZwMLC"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_Arm06",
+                  "payload": {
+                    "dataSourceId": "e_6a509cb995c542323d18ac42",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_xsFob",
+                  "payload": {
+                    "dataSourceId": "e_6a55263a87cd3b7aa8bf9094",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_HArpY",
+                  "payload": {
+                    "dataSourceId": "e_6ad91c83f74f296705c5910a",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "true"
+                },
+                "variableId": "var_w9WHL"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((e_6aeb246b336f1b3fe21cb602['data'] || {})['succeeded'] || 0) > 0 ? 'yes' : 'no' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(!var_UAnkh['value']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ZfEtM"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3170
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskIds"
+        },
+        {
+          "p": "inputs.parameters.reason"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        },
+        {
+          "id": "b_f5Y5V",
+          "p": [
+            "b_f5Y5V['data']['reason']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6add038d97a3bf334da1e60b",
+        "parameters": {
+          "action": "skip",
+          "reason": "{{ b_f5Y5V['data']['reason'] }}",
+          "taskIds": "{{ [e_6a509cb995c542323d18ac42['data']['object']['id']] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "skipTaskBulkCallable",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 69
+  },
+  "entityType": "e_data_source",
+  "id": "e_6aeb246b336f1b3fe21cb602",
+  "key": "e_data_source:e_6aeb246b336f1b3fe21cb602",
+  "schemaVersion": 1,
+  "version": 69
+}

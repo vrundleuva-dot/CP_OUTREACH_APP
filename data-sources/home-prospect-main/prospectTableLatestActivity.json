@@ -1,0 +1,175 @@
+{
+  "entity": {
+    "createdTime": 1794355240170,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325038,
+      "deployedBy": 3,
+      "entityVersion": 56,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af3215b49de75340f39b4a0",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325043,
+    "modifiedTime": 1796129325043,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "0"
+                },
+                "property": "{{ ((e_6ade0f185236864dd83ca99e['data'] || {})['objects'] || []).length }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_eXg78",
+              "payload": {
+                "functionId": "func_alryl"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_azCXT"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_RTshw",
+              "payload": {
+                "functionId": "func_alryl"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_0gLIh"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16516
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6ade0f185236864dd83ca99e",
+          "p": [
+            "e_6ade0f185236864dd83ca99e['data']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.prospectId",
+          "properties.channel",
+          "properties.activityKind",
+          "properties.callOutcome",
+          "properties.status",
+          "properties.isReply",
+          "properties.isInbound",
+          "properties.taskType",
+          "properties.activityDateEpoch"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_activity_latest",
+        "page": {
+          "limit": 1000,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [
+          {
+            "field": "properties_activityDateEpoch",
+            "order": "DESC"
+          }
+        ],
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ ((e_6ade0f185236864dd83ca99e['data'] || {})['objects'] || []).map((o) => o['id']) }}"
+              },
+              "property": "properties_prospectId"
+            },
+            {
+              "filter": {
+                "operator": "NOT_EQUAL",
+                "value": "Not Started"
+              },
+              "property": "properties_status"
+            },
+            {
+              "filter": {
+                "operator": "NOT_IN",
+                "value": [
+                  "stage_change",
+                  "sequence_added",
+                  "sequence_paused",
+                  "sequence_resumed",
+                  "sequence_finished",
+                  "task_skipped",
+                  "task_paused",
+                  "ai_signal",
+                  "note"
+                ]
+              },
+              "property": "properties_activityKind"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "prospectTableLatestActivity",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 56
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af3215b49de75340f39b4a0",
+  "key": "e_data_source:e_6af3215b49de75340f39b4a0",
+  "schemaVersion": 1,
+  "version": 56
+}

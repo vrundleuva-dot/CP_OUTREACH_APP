@@ -1,0 +1,90 @@
+{
+  "entity": {
+    "createdTime": 1794683226397,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322939,
+      "deployedBy": 3,
+      "entityVersion": 24,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af82f30bba6107ebbfbb1e1",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322944,
+    "modifiedTime": 1796129322944,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 331
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectId"
+        },
+        {
+          "p": "inputs.parameters.body"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_MdKtO",
+          "p": [
+            "var_MdKtO['value']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['subject']"
+          ]
+        },
+        {
+          "id": "func_TTC1t",
+          "p": [
+            "func_TTC1t['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a4d577b2fc16c1d83dd47dd",
+        "parameters": {
+          "body": "{{ pageInputs['subject'] }}",
+          "prospectId": "{{ var_MdKtO['value'] }}",
+          "viewAs": "{{ (func_TTC1t['value'] || {})['isEdit'] ? ((func_TTC1t['value'] || {})['ownerEmail'] || '') : '' }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cd1ce95c542323dfb976a",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "sdrTestTemplateSubjectWithProspects",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 24
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af82f30bba6107ebbfbb1e1",
+  "key": "e_data_source:e_6af82f30bba6107ebbfbb1e1",
+  "schemaVersion": 1,
+  "version": 24
+}

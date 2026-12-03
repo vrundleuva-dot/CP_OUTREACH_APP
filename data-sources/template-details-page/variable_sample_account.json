@@ -1,0 +1,80 @@
+{
+  "entity": {
+    "createdTime": 1792148215085,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331181,
+      "deployedBy": 3,
+      "entityVersion": 161,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ad10502875ed2429a95a5c5",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331186,
+    "modifiedTime": 1796129331186,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16444
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_uoB35",
+          "p": [
+            "func_uoB35.value.selected.salesforceObject",
+            "func_uoB35.value.selected.sourceField"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_account",
+        "page": {
+          "limit": 1,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ op: 'AND', values: [ { field: 'properties_' + (func_uoB35?.value?.selected?.salesforceObject === 'Account' ? func_uoB35.value.selected.sourceField : 'accountName'), op: 'EXISTS', values: [] }, { field: 'properties_' + (func_uoB35?.value?.selected?.salesforceObject === 'Account' ? func_uoB35.value.selected.sourceField : 'accountName'), op: 'NOT_EQUAL', values: [''] } ] }) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5c0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "variable_sample_account",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 161
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ad10502875ed2429a95a5c5",
+  "key": "e_data_source:e_6ad10502875ed2429a95a5c5",
+  "schemaVersion": 1,
+  "version": 161
+}

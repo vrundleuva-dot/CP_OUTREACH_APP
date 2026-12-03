@@ -1,0 +1,151 @@
+{
+  "entity": {
+    "createdTime": 1794578849263,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323042,
+      "deployedBy": 3,
+      "entityVersion": 32,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af6fe87178a66120f8690ed",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323048,
+    "modifiedTime": 1796129323048,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_gATqT",
+              "payload": {
+                "description": "{{ e_6af6fe87178a66120f8690ed['error']['message'] || 'The mute or hold change was not applied. Please try again.' }}",
+                "title": "Couldn't update the call",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_5TmZY"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_EPfan",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6af6fe87178a66120f8690ed['data']['muted'] ? '1' : '0' }}"
+                },
+                "variableId": "var_kGYBt"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_D6h1T"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_Xy9Y5",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6af6fe87178a66120f8690ed['data']['held'] ? '1' : '0' }}"
+                },
+                "variableId": "var_j1rSJ"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_RScEX"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_E51oi",
+              "payload": {
+                "dataSourceId": "e_6a4e49aaf0fc262d964315e9",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_DMBOe"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3233
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.conversationId"
+        },
+        {
+          "p": "inputs.parameters.participantId"
+        },
+        {
+          "p": "inputs.parameters.action"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_ZdFxY",
+          "p": [
+            "var_ZdFxY['value']"
+          ]
+        },
+        {
+          "id": "var_mFmn2",
+          "p": [
+            "var_mFmn2['value']"
+          ]
+        },
+        {
+          "id": "var_DkCaF",
+          "p": [
+            "var_DkCaF['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6f46619d05d538bdc5a41",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "{{ var_DkCaF['value'] }}",
+          "conversationId": "{{ var_ZdFxY['value'] }}",
+          "participantId": "{{ var_mFmn2['value'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "genesysUpdateParticipantPD",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 32
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af6fe87178a66120f8690ed",
+  "key": "e_data_source:e_6af6fe87178a66120f8690ed",
+  "schemaVersion": 1,
+  "version": 32
+}

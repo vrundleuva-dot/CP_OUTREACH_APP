@@ -1,0 +1,247 @@
+{
+  "entity": {
+    "createdTime": 1795376438531,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322224,
+      "deployedBy": 3,
+      "entityVersion": 10,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b01a402227d6877f3124933",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322230,
+    "modifiedTime": 1796129322230,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_6kuX8",
+              "payload": {
+                "description": "{{ e_6b01a402227d6877f3124933['error'] ? e_6b01a402227d6877f3124933['error']['message'] : '' }}",
+                "title": "Could not save this note. Please try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_zp4Wy"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_6tqWK",
+              "payload": {
+                "modalId": "b_6BWjL",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ String((e_6b01a402227d6877f3124933['data'] && e_6b01a402227d6877f3124933['data']['status']) || '') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_0yw46"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_QMdjr",
+              "payload": {
+                "title": "Note saved",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ String((e_6b01a402227d6877f3124933['data'] && e_6b01a402227d6877f3124933['data']['status']) || '') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_EBTX5"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_zGAMC",
+              "payload": {
+                "dataSourceId": "e_6ad9e8e3a965b1154597621a",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ String((e_6b01a402227d6877f3124933['data'] && e_6b01a402227d6877f3124933['data']['status']) || '') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_7Gatb"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_0m0MA",
+              "payload": {
+                "dataSourceId": "e_6a572d7987cd3b7aa8cbd183",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ String((e_6b01a402227d6877f3124933['data'] && e_6b01a402227d6877f3124933['data']['status']) || '') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_O7DM1"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_cnFvB",
+              "payload": {
+                "description": "{{ ({ VIEW_ONLY: 'You have view only access to these tasks.', NO_GRANT: 'Your access to these tasks has ended.', AREA_NOT_GRANTED: 'Your access does not cover tasks.', RECORD_NOT_FOUND: 'This task no longer exists.', RECORD_UNOWNED: 'This task has no owner.', NO_SESSION: 'Your session has ended. Sign in again and retry.', BAD_INPUT: 'Write a note first.' })[String((e_6b01a402227d6877f3124933['data'] && e_6b01a402227d6877f3124933['data']['reasonCode']) || '')] || 'Nothing was saved. Please try again.' }}",
+                "title": "Could not save this note",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ String((e_6b01a402227d6877f3124933['data'] && e_6b01a402227d6877f3124933['data']['status']) || '') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_v2zS0"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3269
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskId"
+        },
+        {
+          "p": "inputs.parameters.noteId"
+        },
+        {
+          "p": "inputs.parameters.content"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        },
+        {
+          "id": "e_6ad9e8e3a965b1154597621a",
+          "p": [
+            "e_6ad9e8e3a965b1154597621a['data']",
+            "e_6ad9e8e3a965b1154597621a['data']['id']"
+          ]
+        },
+        {
+          "id": "b_TlyGO",
+          "p": [
+            "b_TlyGO['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b019e4c8d70e654858b896a",
+        "executeOnSameVM": false,
+        "inheritParentRuntimeConnections": false,
+        "parameters": {
+          "content": "{{ b_TlyGO['value'] }}",
+          "noteId": "{{ (e_6ad9e8e3a965b1154597621a['data'] && e_6ad9e8e3a965b1154597621a['data']['id']) || '' }}",
+          "taskId": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "saveTaskNoteGuarded",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 10
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b01a402227d6877f3124933",
+  "key": "e_data_source:e_6b01a402227d6877f3124933",
+  "schemaVersion": 1,
+  "version": 10
+}

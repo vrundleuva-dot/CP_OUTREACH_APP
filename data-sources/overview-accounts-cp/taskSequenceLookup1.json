@@ -1,0 +1,85 @@
+{
+  "entity": {
+    "createdTime": 1793135513635,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328345,
+      "deployedBy": 3,
+      "entityVersion": 154,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adf00ef6e8cff53fad12679",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328350,
+    "modifiedTime": 1796129328350,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16453
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a50b59ad9254572004794aa",
+          "p": [
+            "e_6a50b59ad9254572004794aa['data']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.title"
+        ],
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequences",
+        "page": {
+          "limit": 200,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ [...new Set(((e_6a50b59ad9254572004794aa['data'] || {})['objects'] || []).map(r => ((r && r['properties']) || {})['sequenceId']).filter(Boolean))].concat(['__none__']) }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "taskSequenceLookup1",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 154
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adf00ef6e8cff53fad12679",
+  "key": "e_data_source:e_6adf00ef6e8cff53fad12679",
+  "schemaVersion": 1,
+  "version": 154
+}

@@ -1,0 +1,80 @@
+{
+  "entity": {
+    "createdTime": 1795799595106,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321826,
+      "deployedBy": 3,
+      "entityVersion": 5,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b06a04ff778261c39db1c54",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321831,
+    "modifiedTime": 1796129321831,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16561
+      },
+      "dpOn": [],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.settingKey",
+          "properties.salesforceEnabled"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sync_settings",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "default"
+              },
+              "property": "properties_settingKey"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "salesforceSyncSettingsOd",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 5
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b06a04ff778261c39db1c54",
+  "key": "e_data_source:e_6b06a04ff778261c39db1c54",
+  "schemaVersion": 1,
+  "version": 5
+}

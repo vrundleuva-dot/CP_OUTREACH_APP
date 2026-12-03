@@ -1,0 +1,262 @@
+{
+  "entity": {
+    "createdTime": 1793135512917,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327323,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae0899bfe800f2db88e160b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327329,
+    "modifiedTime": 1796129327329,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Ze0Sy",
+              "payload": {
+                "description": "{{ e_6ae0899bfe800f2db88e160b['error']?.['message'] || 'Something went wrong. Try again.' }}",
+                "title": "Couldn't apply the A/B winners. Nothing was saved.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Eg6Bz"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_NvLJD",
+              "onSuccessActions": [
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_W0XF0",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ [] }}"
+                    },
+                    "variableId": "var_QpHga"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_WFjWQ",
+                  "payload": {
+                    "dataSourceId": "e_6a5609816454dc4d22e7adf0",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6ae0899bfe800f2db88e160b['data']?.['tasksJson'] }}"
+                },
+                "variableId": "var_M1UFJ"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ae0899bfe800f2db88e160b['data']?.['status'] || '').toLowerCase() === 'ok' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Lausp"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_fAikr",
+              "payload": {
+                "description": "{{ e_6ae0899bfe800f2db88e160b['data']?.['message'] || 'Something went wrong. Try again.' }}",
+                "title": "Couldn't apply the A/B winners. Nothing was saved.",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "false"
+                      },
+                      "property": "{{ String(e_6ae0899bfe800f2db88e160b['data']?.['status'] || '').toLowerCase() === 'ok' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_eGSoC"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_Vz5FB",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (Array.isArray(var_QpHga['value']) ? var_QpHga['value'] : []).filter(function (p) { return !((e_6ae0899bfe800f2db88e160b['data']?.['applied'] || []).some(function (a) { return a && a['stepId'] === p['stepId']; })); }) }}"
+                },
+                "variableId": "var_QpHga"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "false"
+                      },
+                      "property": "{{ String(e_6ae0899bfe800f2db88e160b['data']?.['status'] || '').toLowerCase() === 'ok' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_yP1lP"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_n2G9g",
+              "payload": {
+                "dataSourceId": "e_6a55dd9de37aa80dd4a95737",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "false"
+                      },
+                      "property": "{{ String(e_6ae0899bfe800f2db88e160b['data']?.['status'] || '').toLowerCase() === 'ok' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_mXqvn"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_rsBk8",
+              "payload": {
+                "dataSourceId": "e_6adf5394dc07493166cf4b9d",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "false"
+                      },
+                      "property": "{{ String(e_6ae0899bfe800f2db88e160b['data']?.['status'] || '').toLowerCase() === 'ok' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_4ZoSV"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3185
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.sequenceId"
+        },
+        {
+          "p": "inputs.parameters.picks"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        },
+        {
+          "id": "var_QpHga",
+          "p": [
+            "var_QpHga['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae0893d51bd784a8dfde4d8",
+        "executeOnSameVM": false,
+        "parameters": {
+          "picks": "{{ (Array.isArray(var_QpHga['value']) ? var_QpHga['value'] : []).map(function (p) { return { \"stepId\": p['stepId'], \"winnerVariantKey\": p['winnerVariantKey'] }; }) }}",
+          "sequenceId": "{{ pageInputs['seqId'] || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "applyPendingAbWinners",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae0899bfe800f2db88e160b",
+  "key": "e_data_source:e_6ae0899bfe800f2db88e160b",
+  "schemaVersion": 1,
+  "version": 155
+}

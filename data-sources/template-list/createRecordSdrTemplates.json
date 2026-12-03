@@ -1,0 +1,93 @@
+{
+  "entity": {
+    "createdTime": 1792148215068,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331138,
+      "deployedBy": 3,
+      "entityVersion": 162,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ad1289f99f8a5651705071c",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331146,
+    "modifiedTime": 1796129331146,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_AfHtY",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ { \"action\": \"template_created\", \"actionText\": \"Created\", \"entityId\": e_6ad1289f99f8a5651705071c['data']['id'], \"entityName\": (e_6ad1289f99f8a5651705071c['data']['properties']?.['templateHeading'] || 'Untitled template') } }}"
+                },
+                "variableId": "var_TK4SP"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_lA7Bk"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "debounce",
+              "id": "act_1Z50o",
+              "payload": {
+                "dataSourceId": "e_6ade00b70881d2257a5aa5a9",
+                "method": "trigger"
+              }
+            },
+            "disabled": true,
+            "eventType": "onSuccess",
+            "id": "evt_GfV7Q"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_create_record"
+      },
+      "dpOn": [],
+      "inputs": {
+        "batching": false,
+        "inlineRefresh": false,
+        "object_type": "cp_templates",
+        "record": {
+          "isPinned": false
+        },
+        "skipIfBlank": false,
+        "useRawPayload": false,
+        "useUuid": false,
+        "writeThroughSessionVariables": false
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5ca",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "createRecordSdrTemplates",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 162
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ad1289f99f8a5651705071c",
+  "key": "e_data_source:e_6ad1289f99f8a5651705071c",
+  "schemaVersion": 1,
+  "version": 162
+}

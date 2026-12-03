@@ -1,0 +1,186 @@
+{
+  "entity": {
+    "createdTime": 1792148215329,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331775,
+      "deployedBy": 3,
+      "entityVersion": 176,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a61e08187cd3b7aa807c45e",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331781,
+    "modifiedTime": 1796129331781,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 826
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['accountNumber']"
+          ]
+        },
+        {
+          "id": "b_XKWMX",
+          "p": [
+            "b_XKWMX['state']['search']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "OBJ_cm_opportunity",
+        "page": {
+          "limit": 20000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_XKWMX['state']['search'] }}",
+          "fields": [
+            "properties_opportunity_name"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['accountNumber'] }}"
+              },
+              "property": "properties_account_id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "fetchRecordsSdrOpportunity1",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "// SDR | Opportunities rows; opportunityName kept as an alias for the notes picker\nreturn { ...data, objects: (data.objects || []).map(o => ({ ...o, properties: { ...(o.properties || {}), opportunityName: o?.properties?.opportunity_name } })) };",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "properties": {
+          "AMN Healthcare [SAMPLE]": {
+            "type": "integer"
+          },
+          "Alta Warehousing & Logistics": {
+            "type": "integer"
+          },
+          "Amazon [SAMPLE]": {
+            "type": "integer"
+          },
+          "ChargePoint Headquarters": {
+            "type": "integer"
+          },
+          "City Of Racine": {
+            "type": "integer"
+          },
+          "DHL Express [SAMPLE]": {
+            "type": "integer"
+          },
+          "Dusty Transportion LLC": {
+            "type": "integer"
+          },
+          "FedEx [SAMPLE]": {
+            "type": "integer"
+          },
+          "Fino Payments Bank [SAMPLE]": {
+            "type": "integer"
+          },
+          "Lithia Motors, Inc_ [SAMPLE]": {
+            "type": "integer"
+          },
+          "Munters Corporation": {
+            "type": "integer"
+          },
+          "PROTEK PROPERTY SOLUTIONS, INC": {
+            "type": "integer"
+          },
+          "Procol Ltd": {
+            "type": "integer"
+          },
+          "SEVEN STATES POWER CORP": {
+            "type": "integer"
+          },
+          "Saunders Real Estate, L_L_C_": {
+            "type": "integer"
+          },
+          "Toms Thumb Fresh Market, L_L_C_": {
+            "type": "integer"
+          },
+          "Trentino Trasporti S_p_A_": {
+            "type": "integer"
+          },
+          "UPS [SAMPLE]": {
+            "type": "integer"
+          },
+          "Walmart(SAMPLE)": {
+            "type": "integer"
+          },
+          "Wasl [SAMPLE]": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 176
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a61e08187cd3b7aa807c45e",
+  "key": "e_data_source:e_6a61e08187cd3b7aa807c45e",
+  "schemaVersion": 1,
+  "version": 176
+}

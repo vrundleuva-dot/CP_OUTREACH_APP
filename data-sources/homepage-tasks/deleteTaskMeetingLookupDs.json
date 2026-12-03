@@ -1,0 +1,185 @@
+{
+  "entity": {
+    "createdTime": 1793368016193,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326602,
+      "deployedBy": 3,
+      "entityVersion": 123,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae48ede7a5baa53a94bbe92",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326610,
+    "modifiedTime": 1796129326610,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_VhtRJ",
+              "payload": {
+                "description": "Please try again.",
+                "position": "bottom-center",
+                "title": "Couldn't check for a linked meeting",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_ltIxt"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_QnkBm",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ false }}"
+                },
+                "variableId": "var_tBCvh"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_9a0oB"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_l41LB",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "Couldn't check for a linked meeting. Try again."
+                },
+                "variableId": "var_sNcWo"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_0zciE"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_A1PNI",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ true }}"
+                },
+                "variableId": "var_KXibv"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_UY80h"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_9wHrl",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ false }}"
+                },
+                "variableId": "var_KXibv"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_SunnV"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16481
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_zyEmj",
+          "p": [
+            "var_zyEmj['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "properties.taskId",
+          "properties.status"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_calendar",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ var_zyEmj['value'] }}"
+              },
+              "property": "properties_taskId"
+            },
+            {
+              "filter": {
+                "operator": "NOT_EQUAL",
+                "value": "Cancelled"
+              },
+              "property": "properties_status"
+            },
+            {
+              "filter": {
+                "operator": "NOT_EQUAL",
+                "value": "cancelled"
+              },
+              "property": "properties_status"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "deleteTaskMeetingLookupDs",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 123
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae48ede7a5baa53a94bbe92",
+  "key": "e_data_source:e_6ae48ede7a5baa53a94bbe92",
+  "schemaVersion": 1,
+  "version": 123
+}

@@ -1,0 +1,212 @@
+{
+  "entity": {
+    "createdTime": 1792148216558,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334258,
+      "deployedBy": 3,
+      "entityVersion": 264,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4e535ed925457200328562",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334263,
+    "modifiedTime": 1796129334263,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 657
+      },
+      "dpOn": [],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 20000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Prospects",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const counts = {};\ndata.objects.forEach(obj => {\n  const accountNumber = obj?.properties?.accountNumber;\n  if (accountNumber) {\n    counts[accountNumber] = (counts[accountNumber] || 0) + 1;\n  }\n});\nreturn counts;",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "properties": {
+          "0011W000022WWvUQAW": {
+            "type": "integer"
+          },
+          "0011W00002PDDIQQA5": {
+            "type": "integer"
+          },
+          "0018Z00002W5Y2pQAF": {
+            "type": "integer"
+          },
+          "0018Z000035NGp1QAG": {
+            "type": "integer"
+          },
+          "001NEBULATEST0001": {
+            "type": "integer"
+          },
+          "001QL00002Z8RkRYAV": {
+            "type": "integer"
+          },
+          "001QL00002bHp30YAC": {
+            "type": "integer"
+          },
+          "001QL00002bI7j3YAC": {
+            "type": "integer"
+          },
+          "001QL00002bI8NgYAK": {
+            "type": "integer"
+          },
+          "001QL00002bICsRYAW": {
+            "type": "integer"
+          },
+          "001QL00002bIHH3YAO": {
+            "type": "integer"
+          },
+          "001QL00002bIvG1YAK": {
+            "type": "integer"
+          },
+          "001QL00002bIzIeYAK": {
+            "type": "integer"
+          },
+          "001QL00002bJ0RHYA0": {
+            "type": "integer"
+          },
+          "001QL00002bJZ2FYAW": {
+            "type": "integer"
+          },
+          "001QL00002bJpktYAC": {
+            "type": "integer"
+          },
+          "001QL00002bJyIRYA0": {
+            "type": "integer"
+          },
+          "001QL00002bK8wNYAS": {
+            "type": "integer"
+          },
+          "001QL00002bKBB3YAO": {
+            "type": "integer"
+          },
+          "001QL00002bKLm3YAG": {
+            "type": "integer"
+          },
+          "001QL00002bL5i2YAC": {
+            "type": "integer"
+          },
+          "001QL00002bLLhxYAG": {
+            "type": "integer"
+          },
+          "001QL00002bLeIfYAK": {
+            "type": "integer"
+          },
+          "001QL00002bLgihYAC": {
+            "type": "integer"
+          },
+          "001QL00002bM7UXYA0": {
+            "type": "integer"
+          },
+          "001QL00002bUY18YAG": {
+            "type": "integer"
+          },
+          "001QO0000078fgHYAQ": {
+            "type": "integer"
+          },
+          "001QO0000078syUYAQ": {
+            "type": "integer"
+          },
+          "001QO0000079SM2YAM": {
+            "type": "integer"
+          },
+          "001QO000007LsB7YAK": {
+            "type": "integer"
+          },
+          "001QO000007Po43YAC": {
+            "type": "integer"
+          },
+          "001QO000007QdWMYA0": {
+            "type": "integer"
+          },
+          "001QO000007SvqZYAS": {
+            "type": "integer"
+          },
+          "001QO000008yqjuYAA": {
+            "type": "integer"
+          },
+          "300458": {
+            "type": "integer"
+          },
+          "300621": {
+            "type": "integer"
+          },
+          "300788": {
+            "type": "integer"
+          },
+          "300794": {
+            "type": "integer"
+          },
+          "acc_amzn_999": {
+            "type": "integer"
+          },
+          "acc_dhl_001": {
+            "type": "integer"
+          },
+          "acc_fedex_001": {
+            "type": "integer"
+          },
+          "acc_walmart_001": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 264
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4e535ed925457200328562",
+  "key": "e_data_source:e_6a4e535ed925457200328562",
+  "schemaVersion": 1,
+  "version": 264
+}

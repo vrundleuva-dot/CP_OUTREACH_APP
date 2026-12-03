@@ -1,0 +1,1049 @@
+{
+  "entity": {
+    "createdTime": 1792148213618,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129304376,
+      "deployedBy": 3,
+      "entityVersion": 417,
+      "version": 122
+    },
+    "entityType": "e_component",
+    "id": "e_6a5a6c4d6454dc4d22ff7bfa",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129304383,
+    "modifiedTime": 1796129304383,
+    "ownerUserId": 3,
+    "properties": {
+      "blocks": {
+        "b_3kBsh": {
+          "additional": {
+            "customCSS": "[data-block-id='b_3kBsh'] {\n  transition: background-color 150ms ease;\n}\n\n[data-block-id='b_3kBsh'] .MuiButton-startDecorator {\n  color: var(--text-tertiary, #5C5853);\n}\n\n[data-block-id='b_3kBsh']:focus-visible {\n  outline: 2px solid #D97757;\n  outline-offset: 2px;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "md",
+              "startDecorator": "SvgMessageChatSquare",
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-0",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-0"
+                  }
+                },
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "contentMode": "text",
+              "type": "default",
+              "value": "Feedback"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "button3",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlModal",
+                "executionType": "delay",
+                "id": "act_bhnYB",
+                "payload": {
+                  "blockId": "b_lrxVy",
+                  "methodName": "showModal",
+                  "modalId": "b_PWGtK",
+                  "operation": "show"
+                }
+              },
+              "eventType": "onClick",
+              "id": "Evt_5FP3Q"
+            }
+          ],
+          "id": "b_3kBsh",
+          "parentId": "b_j52K5",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_BUqHW": {
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "sm",
+              "variant": "ghost"
+            },
+            "componentType": "IconButton",
+            "content": {
+              "addOns": {
+                "tooltip": {
+                  "content": "Close",
+                  "type": "text"
+                }
+              },
+              "icon": "XCloseSm"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "iconButton1",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlModal",
+                "executionType": "delay",
+                "id": "act_cRQ7J",
+                "payload": {
+                  "modalId": "b_PWGtK",
+                  "operation": "hide"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_PN77i"
+            }
+          ],
+          "id": "b_BUqHW",
+          "parentId": "b_KIVRb",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_KIVRb": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_BUqHW",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stack101",
+          "dpOn": [],
+          "id": "b_KIVRb",
+          "parentId": "b_oExyl",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_OVefo": {
+          "additional": {
+            "customCSS": "[data-block-id='b_OVefo'] {\n  font-size: 15px !important;\n  line-height: 22px !important;\n  font-weight: 600;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-primary",
+              "variant": "text-md",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Share your feedback"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "text3",
+          "dpOn": [],
+          "id": "b_OVefo",
+          "parentId": "b_oExyl",
+          "v": 0
+        },
+        "b_PWGtK": {
+          "component": {
+            "appearance": {
+              "height": "h-auto",
+              "styles": {
+                "borderRadius": {
+                  "all": "rounded-5xl"
+                }
+              },
+              "width": {
+                "custom": "540px"
+              }
+            },
+            "componentType": "Modal",
+            "content": {
+              "hideOnClickOutside": true,
+              "hideOnEscape": true,
+              "pageId": "",
+              "variant": "card"
+            },
+            "slots": {
+              "body": {
+                "blockId": "b_VP3oB",
+                "wrappedInLayout": true
+              },
+              "footer": {
+                "blockId": "b_i9HXS",
+                "wrappedInLayout": true
+              },
+              "header": {
+                "blockId": "b_oExyl",
+                "wrappedInLayout": true
+              }
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "modal3",
+          "dpOn": [],
+          "id": "b_PWGtK",
+          "parentId": "root_id",
+          "v": 0
+        },
+        "b_QK6NK": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-end",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "margin": {
+                  "t": "mt-0"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "formFooter",
+          "dpOn": [],
+          "id": "b_QK6NK",
+          "parentId": "b_gaoxb",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_T80d6": {
+          "additional": {
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "md",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "contentMode": "text",
+              "type": "default",
+              "value": "Cancel"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "button9",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlModal",
+                "executionType": "delay",
+                "id": "act_hIjdC",
+                "payload": {
+                  "modalId": "b_PWGtK",
+                  "operation": "hide"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_495hZ"
+            }
+          ],
+          "id": "b_T80d6",
+          "parentId": "b_i9HXS",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_TTfUM": {
+          "additional": {},
+          "cP": [
+            {
+              "p": "appearance.loading"
+            },
+            {
+              "p": "appearance.disabled"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "brand",
+              "disabled": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "MISSING"
+                      },
+                      "property": "{{ b_gaoxb['data']['field2'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "loading": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6a5a7acc271a1b5f9e48e554['isLoading'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "size": "md",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "solid"
+            },
+            "componentType": "Button",
+            "content": {
+              "contentMode": "text",
+              "type": "default",
+              "value": "Submit"
+            }
+          },
+          "dP": [
+            {
+              "p": "appearance.loading.payload.filters[0].property"
+            },
+            {
+              "p": "appearance.disabled.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6a5a7acc271a1b5f9e48e554"
+          ],
+          "displayName": "button10",
+          "dpOn": [
+            {
+              "id": "e_6a5a7acc271a1b5f9e48e554",
+              "p": [
+                "e_6a5a7acc271a1b5f9e48e554['isLoading']"
+              ]
+            },
+            {
+              "id": "b_gaoxb",
+              "p": [
+                "b_gaoxb['data']['field2']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "executionType": "delay",
+                "id": "act_m6vSf",
+                "onSuccessActions": [
+                  {
+                    "actionType": "showNotification",
+                    "executionType": "delay",
+                    "id": "act_dYk29",
+                    "payload": {
+                      "description": "We are working on it.",
+                      "title": "Thanks for your feedback",
+                      "type": "success"
+                    }
+                  },
+                  {
+                    "actionType": "controlModal",
+                    "executionType": "delay",
+                    "id": "act_FvpHE",
+                    "payload": {
+                      "modalId": "b_PWGtK",
+                      "operation": "hide"
+                    }
+                  }
+                ],
+                "payload": {
+                  "dataSourceId": "e_6a5a7acc271a1b5f9e48e554",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_4qAVW"
+            }
+          ],
+          "id": "b_TTfUM",
+          "parentId": "b_i9HXS",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_VP3oB": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "padding": {
+                  "all": "p-3xl"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_gaoxb",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body11",
+          "dpOn": [],
+          "id": "b_VP3oB",
+          "parentId": "b_PWGtK",
+          "v": 0
+        },
+        "b_gaoxb": {
+          "additional": {
+            "customCSS": "[data-block-id='b_gaoxb'] .MuiInput-root,\n[data-block-id='b_gaoxb'] .MuiAutocomplete-root {\n  min-height: 36px;\n  border-radius: 8px !important;\n  border-color: #E8E4DE !important;\n}\n\n[data-block-id='b_gaoxb'] .MuiTextarea-root {\n  border-radius: 8px !important;\n  border-color: #E8E4DE !important;\n}\n\n[data-block-id='b_gaoxb'] .MuiInput-root:focus-within,\n[data-block-id='b_gaoxb'] .MuiAutocomplete-root:focus-within,\n[data-block-id='b_gaoxb'] .MuiTextarea-root:focus-within {\n  border-color: #D97757 !important;\n  box-shadow: 0 0 0 3px rgba(217,119,87,0.12) !important;\n}\n\n[data-block-id='b_gaoxb'] input::placeholder,\n[data-block-id='b_gaoxb'] textarea::placeholder {\n  color: #8A857E !important;\n  opacity: 1 !important;\n}\n\n[data-block-id='b_gaoxb'] .border-dashed {\n  border-color: #E8E4DE !important;\n  border-radius: 8px !important;\n  background-color: #FDFCFB !important;\n  transition: border-color 200ms ease-out;\n}\n\n[data-block-id='b_gaoxb'] .border-dashed:hover {\n  border-color: #D97757 !important;\n}\n\n[data-block-id='b_gaoxb'] .title-field-template {\n  color: #5C5853 !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "fieldDescription": {
+                "variant": "inline"
+              },
+              "fieldTitle": {
+                "color": "text-secondary",
+                "variant": "text-xs",
+                "weight": "medium"
+              },
+              "layout": "column",
+              "styles": {
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": {
+                  "custom": "100%"
+                }
+              }
+            },
+            "componentType": "Form",
+            "content": {
+              "fieldsType": "manual",
+              "resetFormWhenHidden": true,
+              "schema": {
+                "layout": {
+                  "field1": {
+                    "ua:fieldType": "FILE_UPLOADER",
+                    "ua:width": "100%",
+                    "ui:field": "FileUploaderField",
+                    "ui:label": "Show Us what You mean"
+                  },
+                  "field2": {
+                    "ua:fieldType": "TEXTAREA",
+                    "ua:options": {},
+                    "ua:width": "100%",
+                    "ui:label": "Drop Your Feedback Here",
+                    "ui:placeholder": "Type your message here..",
+                    "ui:widget": "TextareaWidget"
+                  },
+                  "field3": {
+                    "ua:disableClearable": false,
+                    "ua:fieldType": "SINGLE_SELECT_DROPDOWN",
+                    "ua:hideTagsInDropdown": true,
+                    "ua:width": "100%",
+                    "ui:label": "Module Name",
+                    "ui:options": {
+                      "ua:searchBy": "LABEL",
+                      "ua:searchType": "ICONTAINS",
+                      "ua:styles": {
+                        "listbox": {}
+                      }
+                    },
+                    "ui:placeholder": "Choose a field"
+                  },
+                  "ui:order": [
+                    "field3",
+                    "field1",
+                    "field2"
+                  ]
+                },
+                "schema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "field1": {
+                      "allowDownload": true,
+                      "allowPublicAccess": false,
+                      "default": "F_lHaJ3",
+                      "fileVisibility": "RESTRICTED",
+                      "format": "file-uploader",
+                      "items": {
+                        "additionalProperties": true,
+                        "properties": {
+                          "fileType": {
+                            "title": "File Extension",
+                            "type": "string"
+                          },
+                          "id": {
+                            "title": "ID",
+                            "type": "string"
+                          },
+                          "isUploaded": {
+                            "title": "Is Uploaded",
+                            "type": "boolean"
+                          },
+                          "mimeType": {
+                            "title": "Mime Type",
+                            "type": "string"
+                          },
+                          "name": {
+                            "title": "Name",
+                            "type": "string"
+                          },
+                          "progress": {
+                            "title": "Progress",
+                            "type": "number"
+                          },
+                          "size": {
+                            "title": "Size",
+                            "type": "number"
+                          },
+                          "source": {
+                            "title": "Source",
+                            "type": "string"
+                          },
+                          "sourceType": {
+                            "enum": [
+                              "CLOUD_STORAGE",
+                              "URL"
+                            ],
+                            "title": "Source Type",
+                            "type": "string"
+                          },
+                          "url": {
+                            "title": "URL",
+                            "type": "string"
+                          }
+                        },
+                        "required": [],
+                        "type": "object"
+                      },
+                      "multipleFiles": true,
+                      "supportedFileTypes": [],
+                      "title": "Show Us what You mean",
+                      "type": "array"
+                    },
+                    "field2": {
+                      "format": "textarea",
+                      "title": "Drop Your Feedback Here",
+                      "type": "string"
+                    },
+                    "field3": {
+                      "format": "single-select",
+                      "oneOf": [
+                        {
+                          "const": "Option_6",
+                          "content": {
+                            "showBadge": false
+                          },
+                          "showBadge": false,
+                          "title": "Prospects",
+                          "visibility": {
+                            "value": true
+                          }
+                        },
+                        {
+                          "const": "Option_2",
+                          "content": {
+                            "showBadge": false
+                          },
+                          "showBadge": false,
+                          "title": "Sequences",
+                          "visibility": {
+                            "value": true
+                          }
+                        },
+                        {
+                          "const": "Option_3",
+                          "content": {
+                            "showBadge": false
+                          },
+                          "showBadge": false,
+                          "title": "Tasks",
+                          "visibility": {
+                            "value": true
+                          }
+                        },
+                        {
+                          "const": "Option_4",
+                          "content": {
+                            "showBadge": false
+                          },
+                          "showBadge": false,
+                          "title": "Opportunities",
+                          "visibility": {
+                            "value": true
+                          }
+                        },
+                        {
+                          "const": "Option_5",
+                          "content": {
+                            "showBadge": false
+                          },
+                          "showBadge": false,
+                          "title": "Accounts",
+                          "visibility": {
+                            "value": true
+                          }
+                        },
+                        {
+                          "const": "Option_7",
+                          "content": {
+                            "showBadge": false
+                          },
+                          "showBadge": false,
+                          "title": "Analytics",
+                          "visibility": {
+                            "value": true
+                          }
+                        },
+                        {
+                          "const": "Option_8",
+                          "content": {
+                            "showBadge": false
+                          },
+                          "showBadge": false,
+                          "title": "Forecasting",
+                          "visibility": {
+                            "value": true
+                          }
+                        }
+                      ],
+                      "searchBy": "LABEL",
+                      "searchType": "ICONTAINS",
+                      "title": "Module Name",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "field2"
+                  ],
+                  "type": "object"
+                }
+              },
+              "source": "custom"
+            },
+            "slots": {
+              "footer": {
+                "blockId": "b_QK6NK",
+                "wrappedInLayout": true
+              }
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "form3",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlModal",
+                "executionType": "delay",
+                "id": "act_EK9PX",
+                "payload": {
+                  "modalId": "b_PWGtK",
+                  "operation": "hide"
+                }
+              },
+              "eventType": "onSubmit",
+              "id": "evt_9W71k"
+            }
+          ],
+          "id": "b_gaoxb",
+          "parentId": "b_VP3oB",
+          "v": 0
+        },
+        "b_i9HXS": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-end",
+              "reverseOrder": false,
+              "styles": {
+                "borderColor": {
+                  "all": {
+                    "custom": "#F0EDE8FF"
+                  }
+                },
+                "borderWidth": {
+                  "t": "border-t"
+                },
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "pb-xl",
+                    "l": "ps-3xl",
+                    "r": "pe-3xl",
+                    "t": "pt-xl"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_T80d6",
+                "b_TTfUM",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "footer1",
+          "dpOn": [],
+          "id": "b_i9HXS",
+          "parentId": "b_PWGtK",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_j52K5": {
+          "additional": {
+            "customCSS": "[data-block-id='b_j52K5'] {\n  /* Add your custom styles here */\n  background-color: #FDFCFB;\n}",
+            "htmlAttributes": [
+              {
+                "key": "title",
+                "value": "Send feedback"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "borderColor": "border-transparent",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "pb-0",
+                    "l": "ps-0",
+                    "r": "pe-0",
+                    "t": "pt-0"
+                  }
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_3kBsh",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stack1",
+          "dpOn": [],
+          "id": "b_j52K5",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_oExyl": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "reverseOrder": false,
+              "styles": {
+                "borderColor": {
+                  "all": {
+                    "custom": "#F0EDE8FF"
+                  }
+                },
+                "borderRadius": {
+                  "custom": {
+                    "bl": "rounded-bs-none",
+                    "br": "rounded-be-none",
+                    "tl": "rounded-ts-5xl",
+                    "tr": "rounded-te-5xl"
+                  }
+                },
+                "borderWidth": {
+                  "b": "border-b"
+                },
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "pb-xl",
+                    "l": "ps-3xl",
+                    "r": "pe-3xl",
+                    "t": "pt-xl"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_OVefo",
+                "b_KIVRb",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "header11",
+          "dpOn": [],
+          "id": "b_oExyl",
+          "parentId": "b_PWGtK",
+          "v": 0
+        },
+        "footer_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "footer",
+          "dpOn": [],
+          "id": "footer_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "header_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "header",
+          "dpOn": [],
+          "id": "header_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "root_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-workspace",
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "height": "h-full",
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_PWGtK",
+                "b_j52K5",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body",
+          "dpOn": [],
+          "id": "root_id",
+          "visibility": {
+            "value": true
+          }
+        }
+      },
+      "componentType": "MODULE",
+      "dataSources": {},
+      "documentTitle": "",
+      "eligibleOverrides": [],
+      "flags": {
+        "shouldUseBuiltDependencies": true
+      },
+      "inputSchema": {
+        "dynamic": false,
+        "type": "SCHEMA_AND_LAYOUT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfaceType": "application",
+      "layout": {
+        "body": "root_id",
+        "footer": "footer_id",
+        "header": "header_id"
+      },
+      "metadata": {
+        "_blockCounter": {
+          "Button": 10,
+          "Form": 3,
+          "Icon": 4,
+          "IconButton": 1,
+          "Modal": 3,
+          "Stack": 16,
+          "Typography": 4
+        },
+        "_version": 2
+      },
+      "name": "Feedback Module",
+      "outputSchema": {
+        "dynamic": false,
+        "type": "SCHEMA_AND_LAYOUT"
+      },
+      "pageVariables": {},
+      "publicAccess": false,
+      "slug": "e_6a5a6c4d6454dc4d22ff7bfa"
+    },
+    "standard": false,
+    "version": 417
+  },
+  "entityType": "e_component",
+  "id": "e_6a5a6c4d6454dc4d22ff7bfa",
+  "key": "e_component:e_6a5a6c4d6454dc4d22ff7bfa",
+  "schemaVersion": 1,
+  "version": 417
+}

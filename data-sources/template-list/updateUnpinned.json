@@ -1,0 +1,148 @@
+{
+  "entity": {
+    "createdTime": 1792148217166,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335265,
+      "deployedBy": 3,
+      "entityVersion": 180,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4cc5e6d97cb61ead55cc20",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335271,
+    "modifiedTime": 1796129335271,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_jgDXO",
+              "payload": {
+                "dataSourceId": "e_6a4cc5e6d97cb61ead55cc22",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_DEjwo"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_ARIsG",
+              "payload": {
+                "dataSourceId": "e_6a4cc5e6d97cb61ead55cc2c",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_G5KGo"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_6kuRR",
+              "payload": {
+                "dataSourceId": "e_6a4cc5e6d97cb61ead55cc1f",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_pizAA"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_Fu5lF",
+              "payload": {
+                "dataSourceId": "e_6a4cc5e6d97cb61ead55cc1e",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_QV2fL"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_update_records",
+        "resourceVersion": 2438
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_D5faA",
+          "p": [
+            "var_D5faA['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToUpdate": "SINGLE",
+        "object_type": "cp_templates",
+        "page": {
+          "limit": 20,
+          "offset": 0
+        },
+        "skipIfBlank": false,
+        "skipSchemaValidation": true,
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ var_D5faA['value'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        },
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.isPinned",
+            "setValue": "false"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cc5e6d97cb61ead55cbf9",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "updateUnpinned",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 180
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4cc5e6d97cb61ead55cc20",
+  "key": "e_data_source:e_6a4cc5e6d97cb61ead55cc20",
+  "schemaVersion": 1,
+  "version": 180
+}

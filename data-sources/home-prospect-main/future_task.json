@@ -1,0 +1,122 @@
+{
+  "entity": {
+    "createdTime": 1792148215803,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332798,
+      "deployedBy": 3,
+      "entityVersion": 202,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a572fe787cd3b7aa8cbd805",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332803,
+    "modifiedTime": 1796129332803,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 824
+      },
+      "dpOn": [],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 2000000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "future_task",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const result = {};\nconst now = new Date();\n\ndata.objects.forEach(obj => {\n  const prospectId = obj?.properties?.prospectId;\n  const taskType = obj?.properties?.taskType;\n  const activityDate = obj?.properties?.activityDate;\n\n  if (!prospectId || !taskType || !activityDate) return;\n\n  const parsedDate = new Date(activityDate);\n  if (isNaN(parsedDate.getTime())) return;\n\n  // Only include tasks whose activityDate is in the future\n  if (parsedDate > now) {\n    if (!result[prospectId]) {\n      result[prospectId] = [];\n    }\n    result[prospectId].push(taskType);\n  }\n});\n\nreturn result;",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "properties": {
+          "0031W00002j0OAQQA2": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "003QO000006b69TYAQ": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "003QO000006c5pfYAA": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "003QO000006ehfWYAQ": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "003QO000006fUl4YAE": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "003QO000006hIhQYAU": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object"
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 202
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a572fe787cd3b7aa8cbd805",
+  "key": "e_data_source:e_6a572fe787cd3b7aa8cbd805",
+  "schemaVersion": 1,
+  "version": 202
+}

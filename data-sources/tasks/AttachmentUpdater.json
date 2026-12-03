@@ -1,0 +1,128 @@
+{
+  "entity": {
+    "createdTime": 1792148215770,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332743,
+      "deployedBy": 3,
+      "entityVersion": 176,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a57450c87cd3b7aa8cc15ec",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332747,
+    "modifiedTime": 1796129332747,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "executionType": "delay",
+              "id": "act_quCZM",
+              "payload": {
+                "method": "setPageVariable"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_AwUlP"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_eGJX4",
+              "payload": {}
+            },
+            "eventType": "onSuccess",
+            "id": "evt_iQIuA"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_pkVOU",
+              "payload": {
+                "title": "{{ e_6a57450c87cd3b7aa8cc15ec['data']?.['message'] || 'You do not have access to change this task.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6a57450c87cd3b7aa8cc15ec['data']?.['ok'] === false || e_6a57450c87cd3b7aa8cc15ec['data']?.['result'] === '403 ACCESS_DENIED') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_M3CT4"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 414
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.id"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a562bc42cabf850a0d8b24e",
+        "parameters": {
+          "attachmentList": "",
+          "id": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}",
+          "link": "",
+          "linkOrAttachment": "Link"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "AttachmentUpdater",
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 176
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a57450c87cd3b7aa8cc15ec",
+  "key": "e_data_source:e_6a57450c87cd3b7aa8cc15ec",
+  "schemaVersion": 1,
+  "version": 176
+}

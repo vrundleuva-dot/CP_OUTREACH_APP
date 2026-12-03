@@ -1,0 +1,97 @@
+{
+  "entity": {
+    "createdTime": 1794578849283,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323100,
+      "deployedBy": 3,
+      "entityVersion": 29,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af6f81e178a66120f85fb64",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323105,
+    "modifiedTime": 1796129323105,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_hO3zc",
+              "payload": {
+                "description": "{{ e_6af6f81e178a66120f85fb64['error']['message'] || 'The call data could not be read.' }}",
+                "title": "Couldn't read the call data",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_HqyHm"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3233
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.conversationId"
+        },
+        {
+          "p": "inputs.parameters.connectedTime"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_8pxPx",
+          "p": [
+            "var_8pxPx['value']"
+          ]
+        },
+        {
+          "id": "var_VskIx",
+          "p": [
+            "var_VskIx['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6f468cbdeda4054c59b0f",
+        "executeOnSameVM": false,
+        "parameters": {
+          "connectedTime": "{{ var_VskIx['value'] }}",
+          "conversationId": "{{ var_8pxPx['value'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "genesysGetCallData",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 29
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af6f81e178a66120f85fb64",
+  "key": "e_data_source:e_6af6f81e178a66120f85fb64",
+  "schemaVersion": 1,
+  "version": 29
+}

@@ -1,0 +1,92 @@
+{
+  "entity": {
+    "createdTime": 1795799594793,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321206,
+      "deployedBy": 3,
+      "entityVersion": 6,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b08a414dfeb7c2b380138d5",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321211,
+    "modifiedTime": 1796129321211,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ b_O8QlI['data']['taskType'] }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3187
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.parameters.taskType"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_O8QlI",
+          "p": [
+            "b_O8QlI['data']['taskType']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a55fbe75ace31237e967e37",
+        "parameters": {
+          "taskType": "{{ b_O8QlI['data']['taskType'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b088409466277122d4bd59f",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "genericAddTaskTemplates",
+      "parentId": "fd_g6eLM",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 6
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b08a414dfeb7c2b380138d5",
+  "key": "e_data_source:e_6b08a414dfeb7c2b380138d5",
+  "schemaVersion": 1,
+  "version": 6
+}

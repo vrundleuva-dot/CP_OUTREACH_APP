@@ -1,0 +1,111 @@
+{
+  "entity": {
+    "createdTime": 1793135515626,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330985,
+      "deployedBy": 3,
+      "entityVersion": 169,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ad9dbe7a965b11545958cc7",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330991,
+    "modifiedTime": 1796129330991,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_2jWwr",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6ad9dbe7a965b11545958cc7['data']['prospects'] }}"
+                },
+                "variableId": "var_OWM3D"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_FTq1g"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_B2L7E",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6ad9dbe7a965b11545958cc7['data']['totalCount'] }}"
+                },
+                "variableId": "var_jm45l"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_u8DVO"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3165
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.conditions"
+        },
+        {
+          "p": "inputs.parameters.matchMode"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_V28KK",
+          "p": [
+            "var_V28KK['value']"
+          ]
+        },
+        {
+          "id": "var_SH6Nn",
+          "p": [
+            "var_SH6Nn['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ad9d656f3b40669f5476364",
+        "parameters": {
+          "conditions": "{{ var_V28KK['value'] }}",
+          "matchMode": "{{ var_SH6Nn['value'] }}"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "aiPreviewProspects",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 169
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ad9dbe7a965b11545958cc7",
+  "key": "e_data_source:e_6ad9dbe7a965b11545958cc7",
+  "schemaVersion": 1,
+  "version": 169
+}

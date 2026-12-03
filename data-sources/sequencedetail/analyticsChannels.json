@@ -1,0 +1,120 @@
+{
+  "entity": {
+    "createdTime": 1793135514918,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129329983,
+      "deployedBy": 3,
+      "entityVersion": 158,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adb44c8925d282255251266",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329989,
+    "modifiedTime": 1796129329989,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "true"
+                },
+                "property": "{{ !(!!(e_6a4cca1b2dae9d196020c5f9['data']?.['properties']?.['lastRun']) || ['Live','Paused'].includes(e_6a4cca1b2dae9d196020c5f9['data']?.['properties']?.['status'])) }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3166
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.parameters.sequenceId"
+        },
+        {
+          "p": "inputs.parameters.dateRange"
+        },
+        {
+          "p": "inputs.parameters.fromDate"
+        },
+        {
+          "p": "inputs.parameters.toDate"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a4cca1b2dae9d196020c5f9",
+          "p": [
+            "e_6a4cca1b2dae9d196020c5f9['data']['properties']['lastRun']",
+            "e_6a4cca1b2dae9d196020c5f9['data']['properties']['status']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        },
+        {
+          "id": "func_WLhmg",
+          "p": [
+            "func_WLhmg['value']['dateRange']",
+            "func_WLhmg['value']['fromDate']",
+            "func_WLhmg['value']['toDate']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6adb435916cea46a5bb481cc",
+        "executeOnSameVM": false,
+        "parameters": {
+          "dateRange": "{{ func_WLhmg['value']?.['dateRange'] || 'ALL_TIME' }}",
+          "fromDate": "{{ func_WLhmg['value']?.['fromDate'] }}",
+          "repId": "ALL",
+          "sequenceId": "{{ pageInputs['seqId'] || 'e_6adb3217925d28225508ed55' }}",
+          "toDate": "{{ func_WLhmg['value']?.['toDate'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "analyticsChannels",
+      "options": {
+        "cacheConfig": {}
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 158
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adb44c8925d282255251266",
+  "key": "e_data_source:e_6adb44c8925d282255251266",
+  "schemaVersion": 1,
+  "version": 158
+}

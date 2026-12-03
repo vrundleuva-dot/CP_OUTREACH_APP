@@ -1,0 +1,119 @@
+{
+  "entity": {
+    "createdTime": 1793135513508,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328104,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfb12db373722e3c95f66c",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328109,
+    "modifiedTime": 1796129328109,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_0TBHr",
+              "payload": {
+                "description": "{{ (e_6adfb12db373722e3c95f66c['error'] && (e_6adfb12db373722e3c95f66c['error']['message'] || String(e_6adfb12db373722e3c95f66c['error']))) || 'Please try again.' }}",
+                "title": "Couldn't load the saved sending settings",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_hrCag"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_D93Pq",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ { \"dailyEmails\": String(e_6adfb12db373722e3c95f66c['data']?.['objects']?.[0]?.['properties']?.['value']?.['dailyEmailsPerMailbox'] ?? 200), \"gapMin\": String(e_6adfb12db373722e3c95f66c['data']?.['objects']?.[0]?.['properties']?.['value']?.['minGapMinutes'] ?? 2), \"winStart\": e_6adfb12db373722e3c95f66c['data']?.['objects']?.[0]?.['properties']?.['value']?.['sendWindowStart'] ?? '08:00', \"winEnd\": e_6adfb12db373722e3c95f66c['data']?.['objects']?.[0]?.['properties']?.['value']?.['sendWindowEnd'] ?? '18:00', \"days\": e_6adfb12db373722e3c95f66c['data']?.['objects']?.[0]?.['properties']?.['value']?.['workingDays'] ?? [\"Mon\", \"Tue\", \"Wed\", \"Thu\", \"Fri\"], \"bounceTh\": String(e_6adfb12db373722e3c95f66c['data']?.['objects']?.[0]?.['properties']?.['value']?.['bounceThresholdPct'] ?? 5), \"spamTh\": String(e_6adfb12db373722e3c95f66c['data']?.['objects']?.[0]?.['properties']?.['value']?.['spamThresholdPct'] ?? 0.3) } }}"
+                },
+                "variableId": "var_CrrjU"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_yCxA2"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_79vhx",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ { \"dailyEmails\": String(e_6adfb12db373722e3c95f66c['data']?.['objects']?.[0]?.['properties']?.['value']?.['dailyEmailsPerMailbox'] ?? 200), \"gapMin\": String(e_6adfb12db373722e3c95f66c['data']?.['objects']?.[0]?.['properties']?.['value']?.['minGapMinutes'] ?? 2), \"winStart\": e_6adfb12db373722e3c95f66c['data']?.['objects']?.[0]?.['properties']?.['value']?.['sendWindowStart'] ?? '08:00', \"winEnd\": e_6adfb12db373722e3c95f66c['data']?.['objects']?.[0]?.['properties']?.['value']?.['sendWindowEnd'] ?? '18:00', \"days\": e_6adfb12db373722e3c95f66c['data']?.['objects']?.[0]?.['properties']?.['value']?.['workingDays'] ?? [\"Mon\", \"Tue\", \"Wed\", \"Thu\", \"Fri\"], \"bounceTh\": String(e_6adfb12db373722e3c95f66c['data']?.['objects']?.[0]?.['properties']?.['value']?.['bounceThresholdPct'] ?? 5), \"spamTh\": String(e_6adfb12db373722e3c95f66c['data']?.['objects']?.[0]?.['properties']?.['value']?.['spamThresholdPct'] ?? 0.3) } }}"
+                },
+                "variableId": "var_KSbLC"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_YbORz"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16472
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sync_settings",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "org_sending"
+              },
+              "property": "properties_settingKey"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf6441dc07493166d132aa",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchOrgSendingSettings",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfb12db373722e3c95f66c",
+  "key": "e_data_source:e_6adfb12db373722e3c95f66c",
+  "schemaVersion": 1,
+  "version": 155
+}

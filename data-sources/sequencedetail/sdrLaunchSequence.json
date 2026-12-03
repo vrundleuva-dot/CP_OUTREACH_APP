@@ -1,0 +1,297 @@
+{
+  "entity": {
+    "createdTime": 1792148215837,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332875,
+      "deployedBy": 3,
+      "entityVersion": 176,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a56bc5a6454dc4d22ec5ec7",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332882,
+    "modifiedTime": 1796129332882,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_Li0zO",
+              "payload": {
+                "title": "Can you please retry again",
+                "type": "warning"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_4aawP"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_XtT2W",
+              "payload": {
+                "title": "Sequence Launched ",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "200"
+                      },
+                      "property": "{{ e_6a56bc5a6454dc4d22ec5ec7['data']['res'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Qu3DI"
+          },
+          {
+            "action": {
+              "actionType": "navigateToPage",
+              "executionType": "delay",
+              "id": "act_t8Do0",
+              "payload": {
+                "history": "push",
+                "overridePageAnimation": false,
+                "pageId": "e_6a4cca1b2dae9d196020c5e0",
+                "target": "_self"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "200"
+                      },
+                      "property": "{{ e_6a56bc5a6454dc4d22ec5ec7['data']['res'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ohtGK"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_pbcia",
+              "payload": {
+                "title": "Couldn't launch: the first version is waiting for approval",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "STARTS_WITH",
+                        "value": "NOT_LAUNCHED"
+                      },
+                      "property": "{{ e_6a56bc5a6454dc4d22ec5ec7['data']['res'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "CONTAINS",
+                        "value": "pending"
+                      },
+                      "property": "{{ e_6a56bc5a6454dc4d22ec5ec7['data']['res'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_4DpFD"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_bgrA3",
+              "payload": {
+                "title": "Couldn't launch: add at least one step first",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "STARTS_WITH",
+                        "value": "NOT_LAUNCHED"
+                      },
+                      "property": "{{ e_6a56bc5a6454dc4d22ec5ec7['data']['res'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "CONTAINS",
+                        "value": "NO_STEPS"
+                      },
+                      "property": "{{ e_6a56bc5a6454dc4d22ec5ec7['data']['res'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_CONTAINS",
+                        "value": "pending"
+                      },
+                      "property": "{{ e_6a56bc5a6454dc4d22ec5ec7['data']['res'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_9W59x"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Sjy68",
+              "payload": {
+                "title": "Couldn't launch: {{ e_6a56bc5a6454dc4d22ec5ec7['data']['res'] }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "STARTS_WITH",
+                        "value": "NOT_LAUNCHED"
+                      },
+                      "property": "{{ e_6a56bc5a6454dc4d22ec5ec7['data']['res'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_CONTAINS",
+                        "value": "pending"
+                      },
+                      "property": "{{ e_6a56bc5a6454dc4d22ec5ec7['data']['res'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_CONTAINS",
+                        "value": "NO_STEPS"
+                      },
+                      "property": "{{ e_6a56bc5a6454dc4d22ec5ec7['data']['res'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_NR5oa"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_r91IX",
+              "payload": {
+                "title": "Couldn't launch: {{ e_6a56bc5a6454dc4d22ec5ec7['data']['res'] || 'no result' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "200"
+                      },
+                      "property": "{{ e_6a56bc5a6454dc4d22ec5ec7['data']['res'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_REGEX",
+                        "value": "^NOT_LAUNCHED"
+                      },
+                      "property": "{{ e_6a56bc5a6454dc4d22ec5ec7['data']['res'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_KGzfz"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 414
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.seqId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a56bbd8b75e4008f9477ab1",
+        "parameters": {
+          "seqId": "{{ pageInputs['seqId'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "sdrLaunchSequence",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 176
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a56bc5a6454dc4d22ec5ec7",
+  "key": "e_data_source:e_6a56bc5a6454dc4d22ec5ec7",
+  "schemaVersion": 1,
+  "version": 176
+}

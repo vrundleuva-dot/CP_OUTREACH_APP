@@ -1,0 +1,108 @@
+{
+  "entity": {
+    "createdTime": 1795799594454,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796214000829,
+      "deployedBy": 3,
+      "entityVersion": 8,
+      "version": 132
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b09531af778261c39299c9d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796214000834,
+    "modifiedTime": 1796214000834,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16458
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[2].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_8eVQj",
+          "p": [
+            "func_8eVQj['value']"
+          ]
+        },
+        {
+          "id": "b_OACCw",
+          "p": [
+            "b_OACCw['state']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id"
+        ],
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "MQL"
+              },
+              "property": "properties_prospectRelationStage"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ (func_8eVQj['value'] || {})['isActing'] && (func_8eVQj['value'] || {})['ownerEmail'] ? { op: 'AND', values: [ { field: 'properties_prospectOwnerEmail', op: 'EQUAL', values: [(func_8eVQj['value'] || {})['ownerEmail']] } ] } : null }}"
+              }
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ (function(){ var st = b_OACCw['state'] || {}; var preset = st['dateRangePreset']; var dt = st['dateTimeFilter']; var ep = dt && (dt['epoch'] || dt); var s = ep && ep['startTime']; var e = ep && ep['endTime']; var hasDate = preset !== 'lifetime' && !(s === undefined || s === null || s === '' || e === undefined || e === null || e === ''); if (!hasDate) { return null; } var toMs = function (v) { var n = Number(v); if (isNaN(n)) { return new Date(v).getTime(); } return Math.abs(n) < 100000000000 ? n * 1000 : n; }; var ds = new Date(toMs(s) + 43200000); var de = new Date(toMs(e) - 43200000); var startMs = new Date(ds.getFullYear(), ds.getMonth(), ds.getDate(), 0, 0, 0, 0).getTime(); var endMs = new Date(de.getFullYear(), de.getMonth(), de.getDate(), 23, 59, 59, 999).getTime(); return { op: 'AND', values: [ { field: 'cTm', op: 'GTE', values: [startMs] }, { field: 'cTm', op: 'LTE', values: [endMs] } ] }; })() }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "stageCount_mql",
+      "options": {
+        "cacheConfig": {}
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 8
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b09531af778261c39299c9d",
+  "key": "e_data_source:e_6b09531af778261c39299c9d",
+  "schemaVersion": 1,
+  "version": 8
+}

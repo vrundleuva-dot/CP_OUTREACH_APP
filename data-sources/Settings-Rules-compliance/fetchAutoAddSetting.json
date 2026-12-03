@@ -1,0 +1,119 @@
+{
+  "entity": {
+    "createdTime": 1793135513130,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327555,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfd14fb373722e3cb1665e",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327561,
+    "modifiedTime": 1796129327561,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_hZ0Yi",
+              "payload": {
+                "description": "{{ (e_6adfd14fb373722e3cb1665e['error'] && (e_6adfd14fb373722e3cb1665e['error']['message'] || String(e_6adfd14fb373722e3cb1665e['error']))) || 'Please reload the page to try again.' }}",
+                "title": "Couldn't load the Pause all setting",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Cu7E7"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_W6sm3",
+              "payload": {
+                "operationDetails": {
+                  "operation": "MERGE",
+                  "value": "{{ { \"autoPaused\": !!(e_6adfd14fb373722e3cb1665e['data']?.['objects']?.[0]?.['properties']?.['value']?.['paused']) } }}"
+                },
+                "variableId": "var_6JLgx"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ozrt7"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_wOwBZ",
+              "payload": {
+                "operationDetails": {
+                  "operation": "MERGE",
+                  "value": "{{ { \"autoPaused\": !!(e_6adfd14fb373722e3cb1665e['data']?.['objects']?.[0]?.['properties']?.['value']?.['paused']) } }}"
+                },
+                "variableId": "var_MQ8vj"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_dI2Kv"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16472
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sync_settings",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "org_auto_add"
+              },
+              "property": "properties_settingKey"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchAutoAddSetting",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfd14fb373722e3cb1665e",
+  "key": "e_data_source:e_6adfd14fb373722e3cb1665e",
+  "schemaVersion": 1,
+  "version": 155
+}

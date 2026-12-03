@@ -1,0 +1,1639 @@
+{
+  "entity": {
+    "createdTime": 1792148221007,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129338034,
+      "deployedBy": 3,
+      "entityVersion": 7235,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6a4cca1b2dae9d196020c648",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129338045,
+    "modifiedTime": 1796129338045,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6a4cca1b2dae9d196020c5d2",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_0E4jO['component']['content']['placeholder']": {
+          "value": "Write a note\u2026"
+        },
+        "b_0xcga['component']['content']['value']": {
+          "value": "{{ (func_VHjGW['value'] || {})['contactsLine'] }}"
+        },
+        "b_18pKa['component']['content']['value']": {
+          "value": "Save opportunity"
+        },
+        "b_1ghiJ['component']['content']['value']": {
+          "value": "Products / features referenced"
+        },
+        "b_27eVp['component']['content']['value']": {
+          "value": "Matthew Logan"
+        },
+        "b_2Yb5g['component']['content']['value']": {
+          "value": "{{ ({ healthy: 'Healthy', watch_closely: 'Watch closely', needs_attention: 'Needs attention', at_risk: 'At risk', critical: 'Critical' })[String(b_gwS5u['context']['currentRow']['properties']['health_label'] ?? '').toLowerCase().replace(/ /g, '_')] || b_gwS5u['context']['currentRow']['properties']['health_label'] || '' }}"
+        },
+        "b_2ZRjz['component']['content']['value']": {
+          "value": "{{ 'First name <span style=\"color:#dc2626\">*</span>' + (/[^a-zA-Z\\s\\x27-]/.test(b_NpLTJ['value'] || '') ? ' <span style=\"color:#dc2626;font-size:11px;font-weight:400\">(letters only)</span>' : '') }}"
+        },
+        "b_2djXV['component']['content']['value']": {
+          "value": "Why this score"
+        },
+        "b_30xRK['component']['content']['value']": {
+          "value": "No engagement in the last 7 days"
+        },
+        "b_3Gqnh['component']['content']['value']": {
+          "value": "New opportunity"
+        },
+        "b_3HeiH['component']['content']['value']": {
+          "value": "{{ (func_Ve10t['value'] || {})['title'] || 'No tasks' }}"
+        },
+        "b_3N19K['component']['content']['value']": {
+          "value": "KEY COMPETITOR MENTIONS"
+        },
+        "b_3SGb3['component']['content']['options']['0']['label']": {
+          "value": "[S] Sales Generated"
+        },
+        "b_3SGb3['component']['content']['options']['1']['label']": {
+          "value": "[S] Sales Meeting"
+        },
+        "b_3SGb3['component']['content']['options']['10']['label']": {
+          "value": "[M] Marketing Email"
+        },
+        "b_3SGb3['component']['content']['options']['11']['label']": {
+          "value": "[M] Web Content"
+        },
+        "b_3SGb3['component']['content']['options']['12']['label']": {
+          "value": "[M] Web Form - RAQ"
+        },
+        "b_3SGb3['component']['content']['options']['13']['label']": {
+          "value": "[M] Web Form - Other"
+        },
+        "b_3SGb3['component']['content']['options']['14']['label']": {
+          "value": "[M] Search - Organic"
+        },
+        "b_3SGb3['component']['content']['options']['15']['label']": {
+          "value": "[M] Search - Paid"
+        },
+        "b_3SGb3['component']['content']['options']['16']['label']": {
+          "value": "[M] Social - Owned"
+        },
+        "b_3SGb3['component']['content']['options']['17']['label']": {
+          "value": "[M] Social - Paid"
+        },
+        "b_3SGb3['component']['content']['options']['18']['label']": {
+          "value": "[M] Third-Party Advertising"
+        },
+        "b_3SGb3['component']['content']['options']['19']['label']": {
+          "value": "[M] Corporate Event"
+        },
+        "b_3SGb3['component']['content']['options']['2']['label']": {
+          "value": "[S] Sales Phone Call"
+        },
+        "b_3SGb3['component']['content']['options']['20']['label']": {
+          "value": "[M] Tradeshow"
+        },
+        "b_3SGb3['component']['content']['options']['21']['label']": {
+          "value": "[M] Webinar"
+        },
+        "b_3SGb3['component']['content']['options']['22']['label']": {
+          "value": "[M] Chat"
+        },
+        "b_3SGb3['component']['content']['options']['23']['label']": {
+          "value": "[M] Sign up"
+        },
+        "b_3SGb3['component']['content']['options']['24']['label']": {
+          "value": "[M] List Purchase"
+        },
+        "b_3SGb3['component']['content']['options']['25']['label']": {
+          "value": "[M] Partner Sign Up"
+        },
+        "b_3SGb3['component']['content']['options']['26']['label']": {
+          "value": "[C] Partner Generated"
+        },
+        "b_3SGb3['component']['content']['options']['27']['label']": {
+          "value": "[C] Partner Event"
+        },
+        "b_3SGb3['component']['content']['options']['28']['label']": {
+          "value": "[C] Partner Referrals"
+        },
+        "b_3SGb3['component']['content']['options']['29']['label']": {
+          "value": "[C] Project Registration"
+        },
+        "b_3SGb3['component']['content']['options']['3']['label']": {
+          "value": "[S] Sales Email"
+        },
+        "b_3SGb3['component']['content']['options']['30']['label']": {
+          "value": "[C] Eaton Project Registration"
+        },
+        "b_3SGb3['component']['content']['options']['31']['label']": {
+          "value": "[C] Eaton Generated"
+        },
+        "b_3SGb3['component']['content']['options']['32']['label']": {
+          "value": "[C] Specification"
+        },
+        "b_3SGb3['component']['content']['options']['33']['label']": {
+          "value": "[C] Stocking"
+        },
+        "b_3SGb3['component']['content']['options']['34']['label']": {
+          "value": "[C] Training and Certification"
+        },
+        "b_3SGb3['component']['content']['options']['35']['label']": {
+          "value": "[Cx] Support Generated"
+        },
+        "b_3SGb3['component']['content']['options']['36']['label']": {
+          "value": "[OP] NOS - Driver App"
+        },
+        "b_3SGb3['component']['content']['options']['37']['label']": {
+          "value": "[OP] NOS - Station Owner"
+        },
+        "b_3SGb3['component']['content']['options']['4']['label']": {
+          "value": "[S] Sales+Partner Co-Sell"
+        },
+        "b_3SGb3['component']['content']['options']['5']['label']": {
+          "value": "[S] Eaton+CHPT Co-Sell"
+        },
+        "b_3SGb3['component']['content']['options']['6']['label']": {
+          "value": "[S] Renewals"
+        },
+        "b_3SGb3['component']['content']['options']['7']['label']": {
+          "value": "[M] SDR Phone Call"
+        },
+        "b_3SGb3['component']['content']['options']['8']['label']": {
+          "value": "[M] SDR Meeting"
+        },
+        "b_3SGb3['component']['content']['options']['9']['label']": {
+          "value": "[M] SDR Email"
+        },
+        "b_3SGb3['component']['content']['placeholder']": {
+          "value": "Select lead source"
+        },
+        "b_3SM79['component']['content']['value']": {
+          "value": "Outbound"
+        },
+        "b_3sAN0['component']['content']['value']": {
+          "value": "No prospects at this account yet."
+        },
+        "b_42OLZ['component']['content']['value']": {
+          "value": "{{ b_Ndu1n['context']['item']['properties']['taskName'] ||'No data' }}"
+        },
+        "b_4AzD2['component']['content']['value']": {
+          "value": "No opportunities at this account yet."
+        },
+        "b_4qnLU['component']['content']['value']": {
+          "value": "CRM integration and workflow automation."
+        },
+        "b_4wAci['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Next page"
+        },
+        "b_56REV['component']['content']['value']": {
+          "value": "{{ ((((e_6a4cca1b2dae9d196020c60b['data'] || {})['objects'] || [])[0] || {})['properties'] || {})['address'] || '\u2014' }}"
+        },
+        "b_5A9AU['component']['content']['value']": {
+          "value": "{{(((((e_6a4cca1b2dae9d196020c60b['data'] || {})['objects'] || [])[0] || {})['properties'] || {})['healthChangeReason']) || '' }}"
+        },
+        "b_5AtfM['component']['content']['value']": {
+          "value": "{{ (JSON.stringify((b_Xixju['filters'] || {})['filter'] || {}).indexOf('properties_status') > -1 || !!String((b_Xixju['filters'] || {})['search'] || '').trim()) ? 'Pick another status or clear your search.' : (((func_xwsrp['value'] || {})['sequences'] || {})['message'] || '') }}"
+        },
+        "b_5OiTr['component']['content']['value']": {
+          "value": "DUE RANGE"
+        },
+        "b_5oARd['component']['content']['options']['0']['label']": {
+          "value": "New"
+        },
+        "b_5oARd['component']['content']['options']['1']['label']": {
+          "value": "Contacted"
+        },
+        "b_5oARd['component']['content']['options']['2']['label']": {
+          "value": "Engaged"
+        },
+        "b_5oARd['component']['content']['options']['3']['label']": {
+          "value": "Nurture"
+        },
+        "b_5oARd['component']['content']['options']['4']['label']": {
+          "value": "Qualified"
+        },
+        "b_5oARd['component']['content']['options']['5']['label']": {
+          "value": "Disqualified"
+        },
+        "b_5oARd['component']['content']['placeholder']": {
+          "value": "Select stage"
+        },
+        "b_5oPCH['component']['content']['value']": {
+          "value": "Open prospect"
+        },
+        "b_5yiwC['component']['content']['value']": {
+          "value": "LinkedIn"
+        },
+        "b_667uq['component']['content']['value']": {
+          "value": "I'll start with a quick recap of where we left off with Tritium and the open items from last week."
+        },
+        "b_6hesb['component']['content']['value']": {
+          "value": "Filters"
+        },
+        "b_6qFtT['component']['content']['value']": {
+          "value": "Meetings"
+        },
+        "b_79gn0['component']['content']['placeholder']": {
+          "value": "YYYY-MM-DD"
+        },
+        "b_7Tqny['component']['content']['value']": {
+          "value": "Aisha Nkrumah"
+        },
+        "b_7bXhh['component']['content']['value']": {
+          "value": "KEY CALLOUTS"
+        },
+        "b_89tje['component']['content']['value']": {
+          "value": "No focus areas flagged right now."
+        },
+        "b_8APRd['component']['content']['value']": {
+          "value": "Loading signals\u2026"
+        },
+        "b_8QnEG['component']['content']['value']": {
+          "value": "MEETING DETAILS"
+        },
+        "b_8TIR1['component']['content']['value']": {
+          "value": "Matthew Logan"
+        },
+        "b_8hoRY['component']['content']['value']": {
+          "value": "Industry"
+        },
+        "b_8sNtI['component']['content']['value']": {
+          "value": "Couldn't load AI signals. Refresh the page to try again."
+        },
+        "b_9CpVR['component']['content']['value']": {
+          "value": "{{ 'LinkedIn URL' + ((b_dqW7T['value'] || '') !== '' && !/linkedin\\.com\\/in\\/[\\w-]+/i.test(b_dqW7T['value'] || '') ? ' <span style=\"color:#dc2626;font-size:11px;font-weight:400\">(invalid LinkedIn URL)</span>' : '') }}"
+        },
+        "b_9HrE8['component']['content']['value']": {
+          "value": "Emails"
+        },
+        "b_9P7ZD['component']['content']['value']": {
+          "value": "A champion will show here once identified."
+        },
+        "b_9k6ER['component']['content']['items']['0']['label']": {
+          "value": "AI Summary"
+        },
+        "b_9k6ER['component']['content']['items']['1']['label']": {
+          "value": "Transcript"
+        },
+        "b_9k6ER['component']['content']['items']['2']['label']": {
+          "value": "Call Coaching"
+        },
+        "b_9k6ER['component']['content']['items']['3']['label']": {
+          "value": "Highlights"
+        },
+        "b_ABHqC['component']['content']['value']": {
+          "value": "Meetings"
+        },
+        "b_ADbMZ['component']['content']['value']": {
+          "value": "{{ ((((e_6a4cca1b2dae9d196020c60b['data'] || {})['objects'] || [])[0] || {})['properties'] || {})['accountName'] || '\u2014' }}"
+        },
+        "b_APgho['component']['content']['value']": {
+          "value": "{{ (e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['healthScoreChange7d'] || 0) >= 0 ? '+' : '' }}{{ e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['healthScoreChange7d'] || 0 }} in the last 7 days"
+        },
+        "b_AWnXF['component']['content']['value']": {
+          "value": "{{ !e_6a4cca1b2dae9d196020c60b['data'] ? '\u2014' : ((e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['companySize'] === null || e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['companySize'] === undefined || e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['companySize'] === '' || isNaN(Number(e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['companySize']))) ? String(e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['companySize'] ?? '') : Number(e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['companySize']).toLocaleString('en-US')) }}"
+        },
+        "b_AglxB['component']['content']['value']": {
+          "value": "CRM sync"
+        },
+        "b_AvHF4['component']['content']['value']": {
+          "value": "No signals yet"
+        },
+        "b_B1Uod['component']['content']['value']": {
+          "value": "Champion fit"
+        },
+        "b_B75gX['component']['content']['addOns']['labelDetails']['label']": {
+          "value": "{{ b_hO65Q['context']['currentRow']['properties']['prospectName'] || '\u2014' }}"
+        },
+        "b_B8AVQ['component']['content']['value']": {
+          "value": "NEGATIVE REACTIONS"
+        },
+        "b_BVPf7['component']['content']['value']": {
+          "value": "Amount"
+        },
+        "b_BxCU9['component']['content']['value']": {
+          "value": "NEXT STEPS"
+        },
+        "b_CPhYr['component']['content']['value']": {
+          "value": "Executive briefing"
+        },
+        "b_D1Oxd['component']['content']['value']": {
+          "value": "AI COPILOT"
+        },
+        "b_D2WJT['component']['content']['value']": {
+          "value": "Show less"
+        },
+        "b_EPgGQ['component']['content']['placeholder']": {
+          "value": "Ask anything..."
+        },
+        "b_EjBsZ['component']['content']['value']": {
+          "value": "WHAT WENT WELL"
+        },
+        "b_Eq3CR['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_zQuyd['value'] || {})['prospectsTooltip'] || '' }}"
+        },
+        "b_Eq3CR['component']['content']['value']": {
+          "value": "Add prospect"
+        },
+        "b_Ezwse['component']['content']['value']": {
+          "value": "{{ (func_VHjGW['value'] || {})['labelText'] }}"
+        },
+        "b_FHYQJ['component']['content']['value']": {
+          "value": "{{ e_6a6742d3271a1b5f9e85f081['data'] ? e_6a6742d3271a1b5f9e85f081['data']['linkedIn'] : '\u2014' }}"
+        },
+        "b_FXlr3['component']['content']['value']": {
+          "value": "Funding stage"
+        },
+        "b_FfrVq['component']['content']['value']": {
+          "value": "\u2022 {{ b_ZV67y['context']['item'] }}"
+        },
+        "b_Fk6Ik['component']['content']['value']": {
+          "value": "{{ Math.floor(b_jy9D6['value']) }}"
+        },
+        "b_Frb04['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_GD4G6['component']['content']['value']": {
+          "value": "Owner *"
+        },
+        "b_GNaM4['component']['content']['inputs']['scope']": {
+          "value": "accounts"
+        },
+        "b_GRUzN['component']['content']['placeholder']": {
+          "value": "+1 (555) 123-4567"
+        },
+        "b_GVBGT['component']['content']['value']": {
+          "value": "{{ b_Ndu1n['context']['item']['properties']['activityDate'] ? new Date(b_Ndu1n['context']['item']['properties']['activityDate']).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) : 'No date present' }}"
+        },
+        "b_GaGhv['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_Gbhyz['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_H5ID8['component']['content']['value']": {
+          "value": "All time"
+        },
+        "b_HFJJv['component']['content']['value']": {
+          "value": "\u2022 {{ b_HzOWO['context']['item'] }}"
+        },
+        "b_HydPE['component']['content']['value']": {
+          "value": "Employees"
+        },
+        "b_I93og['component']['content']['value']": {
+          "value": "The executive briefing with Tritium centered on Aisha Nkrumah's priorities and open evaluation criteria. Overall sentiment is positive - stakeholders are aligned on next steps."
+        },
+        "b_IKYHe['component']['content']['placeholder']": {
+          "value": "Name, e.g. Alex Kim"
+        },
+        "b_IlAdh['component']['content']['value']": {
+          "value": "VIEW ALL"
+        },
+        "b_IoSmi['component']['content']['value']": {
+          "value": "{{ (e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['billingAddress'] && e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['billingAddress']['city']) ? (e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['billingAddress']['city'] + (e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['billingAddress']['state'] ? ', ' + e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['billingAddress']['state'] : '')) : (e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['address'] || '') }}"
+        },
+        "b_IpDaN['component']['content']['value']": {
+          "value": "06:10"
+        },
+        "b_J0yDE['component']['content']['value']": {
+          "value": "EXECUTIVE SUMMARY"
+        },
+        "b_JAgHe['component']['content']['value']": {
+          "value": "Manual"
+        },
+        "b_Jf5JD['component']['content']['options']['0']['label']": {
+          "value": "S1-Qualify"
+        },
+        "b_Jf5JD['component']['content']['options']['1']['label']": {
+          "value": "S2-Propose Value"
+        },
+        "b_Jf5JD['component']['content']['options']['10']['label']": {
+          "value": "S7-Order In Process"
+        },
+        "b_Jf5JD['component']['content']['options']['11']['label']": {
+          "value": "S6-Finalize Contract"
+        },
+        "b_Jf5JD['component']['content']['options']['12']['label']": {
+          "value": "S7-Sales Operations Close Review"
+        },
+        "b_Jf5JD['component']['content']['options']['13']['label']": {
+          "value": "Closed Won"
+        },
+        "b_Jf5JD['component']['content']['options']['14']['label']": {
+          "value": "Closed-Lost"
+        },
+        "b_Jf5JD['component']['content']['options']['15']['label']": {
+          "value": "Validation"
+        },
+        "b_Jf5JD['component']['content']['options']['16']['label']": {
+          "value": "Contract In Process"
+        },
+        "b_Jf5JD['component']['content']['options']['17']['label']": {
+          "value": "Finalize Contract"
+        },
+        "b_Jf5JD['component']['content']['options']['18']['label']": {
+          "value": "Transacting"
+        },
+        "b_Jf5JD['component']['content']['options']['19']['label']": {
+          "value": "Disqualified"
+        },
+        "b_Jf5JD['component']['content']['options']['2']['label']": {
+          "value": "S3-Validate Solution"
+        },
+        "b_Jf5JD['component']['content']['options']['20']['label']": {
+          "value": "Closed Won - Quota"
+        },
+        "b_Jf5JD['component']['content']['options']['3']['label']": {
+          "value": "S4-Propose Solution"
+        },
+        "b_Jf5JD['component']['content']['options']['4']['label']": {
+          "value": "S1-Lead"
+        },
+        "b_Jf5JD['component']['content']['options']['5']['label']": {
+          "value": "S2-Discovery and Qualification"
+        },
+        "b_Jf5JD['component']['content']['options']['6']['label']": {
+          "value": "S3-Validation and Value Proposition"
+        },
+        "b_Jf5JD['component']['content']['options']['7']['label']": {
+          "value": "S4-Competitive Evaluation"
+        },
+        "b_Jf5JD['component']['content']['options']['8']['label']": {
+          "value": "S5-Negotiate"
+        },
+        "b_Jf5JD['component']['content']['options']['9']['label']": {
+          "value": "S6-Commit"
+        },
+        "b_Jf5JD['component']['content']['placeholder']": {
+          "value": "Select a stage"
+        },
+        "b_JlzfG['component']['content']['value']": {
+          "value": "Meetings"
+        },
+        "b_JoXlP['component']['content']['placeholder']": {
+          "value": "San Francisco, CA"
+        },
+        "b_K9sKT['component']['content']['value']": {
+          "value": "{{ ((func_xwsrp['value'] || {})['notes'] || {})['message'] || '' }}"
+        },
+        "b_KHJaK['component']['content']['value']": {
+          "value": "Tasks"
+        },
+        "b_KOBlH['component']['content']['options']['0']['label']": {
+          "value": "Operations"
+        },
+        "b_KOBlH['component']['content']['options']['1']['label']": {
+          "value": "Finance"
+        },
+        "b_KOBlH['component']['content']['options']['2']['label']": {
+          "value": "IT"
+        },
+        "b_KOBlH['component']['content']['options']['3']['label']": {
+          "value": "Sales"
+        },
+        "b_KOBlH['component']['content']['options']['4']['label']": {
+          "value": "Executive"
+        },
+        "b_KOBlH['component']['content']['options']['5']['label']": {
+          "value": "Procurement"
+        },
+        "b_KOBlH['component']['content']['options']['6']['label']": {
+          "value": "Fleet"
+        },
+        "b_KOBlH['component']['content']['options']['7']['label']": {
+          "value": "Facilities"
+        },
+        "b_KOBlH['component']['content']['options']['8']['label']": {
+          "value": "Sustainability"
+        },
+        "b_KOBlH['component']['content']['options']['9']['label']": {
+          "value": "Other"
+        },
+        "b_KOBlH['component']['content']['placeholder']": {
+          "value": "Select persona"
+        },
+        "b_KccO7['component']['content']['value']": {
+          "value": "{{ ({ healthy: 'Healthy', needs_attention: 'Needs attention', at_risk: 'At risk' })[b_hO65Q['context']['currentRow']['properties']['healthLabel']] || '' }}"
+        },
+        "b_LRWfv['component']['content']['value']": {
+          "value": "{{ ((v) => (v === null || v === undefined || String(v).trim() === '') ? '\u2014' : v)((b_zHrdv['context']['currentRow']['properties'] || {})['taskType']) }}"
+        },
+        "b_LSe1Z['component']['content']['value']": {
+          "value": "Loading activity\u2026"
+        },
+        "b_LcpLs['component']['content']['value']": {
+          "value": "This month"
+        },
+        "b_Ltxtu['component']['content']['value']": {
+          "value": "{{ \n  b_XPZmK['context']['datum']['date']\n    ? new Date(b_XPZmK['context']['datum']['date']).toLocaleDateString('en-US', {\n        month: 'short',\n        day: 'numeric',\n        year: 'numeric'\n      })\n    : 'No date present'\n}}"
+        },
+        "b_MB0zC['component']['content']['value']": {
+          "value": "{{\n(() => {\n  const diff = Date.now() - b_b0RVh.context.item.createdTime;\n\n  const sec = Math.floor(diff / 1000);\n  const min = Math.floor(sec / 60);\n  const hr = Math.floor(min / 60);\n  const day = Math.floor(hr / 24);\n  const week = Math.floor(day / 7);\n  const month = Math.floor(day / 30);\n  const year = Math.floor(day / 365);\n\n  if (sec < 60) return \"Just now\";\n  if (min < 60) return `${min} min${min > 1 ? \"s\" : \"\"} ago`;\n  if (hr < 24) return `${hr} hour${hr > 1 ? \"s\" : \"\"} ago`;\n  if (day === 1) return \"Yesterday\";\n  if (day < 7) return `${day} day${day > 1 ? \"s\" : \"\"} ago`;\n  if (week < 5) return `${week} week${week > 1 ? \"s\" : \"\"} ago`;\n  if (month < 12) return `${month} month${month > 1 ? \"s\" : \"\"} ago`;\n  return `${year} year${year > 1 ? \"s\" : \"\"} ago`;\n})()\n}}"
+        },
+        "b_MC00z['component']['content']['value']": {
+          "value": "VP Product"
+        },
+        "b_MMZlb['component']['content']['value']": {
+          "value": "RECORDING"
+        },
+        "b_Mg0iV['component']['content']['value']": {
+          "value": "Show all"
+        },
+        "b_MgvMy['component']['content']['value']": {
+          "value": "Loading sequences\u2026"
+        },
+        "b_Mn4R7['component']['content']['value']": {
+          "value": "Calls"
+        },
+        "b_MspTZ['component']['content']['value']": {
+          "value": "Stage *"
+        },
+        "b_N5NzQ['component']['content']['value']": {
+          "value": "Account"
+        },
+        "b_NDYnE['component']['content']['value']": {
+          "value": "Title"
+        },
+        "b_NPgAj['component']['content']['value']": {
+          "value": "Review progress and align on scope for executive briefing."
+        },
+        "b_NScKf['component']['content']['value']": {
+          "value": "{{ e_6a6742d3271a1b5f9e85f081['data'] ? e_6a6742d3271a1b5f9e85f081['data']['emails'] : '\u2014' }}"
+        },
+        "b_NeJvS['component']['content']['value']": {
+          "value": "Calls"
+        },
+        "b_NfIFw['component']['content']['value']": {
+          "value": "{{ b_XPZmK['context']['datum']['inbound_activity'][1]['participants'] ? b_XPZmK['context']['datum']['inbound_activity'][1]['participants'] + ' Participants | ' : '' }}{{ b_XPZmK['context']['datum']['inbound_activity'][1]['type'] }}"
+        },
+        "b_NpLTJ['component']['content']['placeholder']": {
+          "value": "Jane"
+        },
+        "b_NwXSH['component']['content']['value']": {
+          "value": "\u201cAisha Nkrumah mentioned evaluating alternatives alongside our proposal.\u201d - Aisha Nkrumah"
+        },
+        "b_OJD1G['component']['content']['value']": {
+          "value": "Prior rollout delays cited as a concern for this initiative."
+        },
+        "b_Oqsmq['component']['content']['value']": {
+          "value": "{{ (b_FbXPV['context']['item']['properties']['description'] || '').replace(/\\{\\{/g, '&#123;&#123;').replace(/\\}\\}/g, '&#125;&#125;').replace(/[ \\t]+/g, ' ').replace(/\\n\\s*\\n+/g, '\\n').trim() || '-' }}"
+        },
+        "b_PHQzP['component']['content']['value']": {
+          "value": "30-day trend"
+        },
+        "b_PTfb6['component']['content']['value']": {
+          "value": "{{ b_XPZmK['context']['datum']['inbound_activity'][0]['participants'] ? b_XPZmK['context']['datum']['inbound_activity'][0]['participants'] + ' Participants | ' : '' }}{{ b_XPZmK['context']['datum']['inbound_activity'][0]['type'] }}"
+        },
+        "b_PvdG0['component']['content']['value']": {
+          "value": "Notes"
+        },
+        "b_QATGB['component']['content']['placeholder']": {
+          "value": "Cooper"
+        },
+        "b_QIl5y['component']['content']['value']": {
+          "value": "No relationships added yet"
+        },
+        "b_QJrOW['component']['content']['value']": {
+          "value": "Add prospect"
+        },
+        "b_QcGzf['component']['content']['label']": {
+          "value": "{{ (((b_hO65Q['context']['currentRow']['properties'] || {})['healthScore'] === null || (b_hO65Q['context']['currentRow']['properties'] || {})['healthScore'] === undefined || (b_hO65Q['context']['currentRow']['properties'] || {})['healthScore'] === '' || isNaN(Number((b_hO65Q['context']['currentRow']['properties'] || {})['healthScore']))) && !({ healthy: 'Healthy', needs_attention: 'Needs attention', at_risk: 'At risk', critical: 'Critical', not_engaged: 'Not engaged', do_not_contact: 'Do not contact' })[String((b_hO65Q['context']['currentRow']['properties'] || {})['healthLabel'] || '').toLowerCase().replace(/ /g, '_')]) ? '\u2014' : ((((b_hO65Q['context']['currentRow']['properties'] || {})['healthScore'] === null || (b_hO65Q['context']['currentRow']['properties'] || {})['healthScore'] === undefined || (b_hO65Q['context']['currentRow']['properties'] || {})['healthScore'] === '' || isNaN(Number((b_hO65Q['context']['currentRow']['properties'] || {})['healthScore']))) ? '\u2014' : Math.round(Number((b_hO65Q['context']['currentRow']['properties'] || {})['healthScore']))) + ' \u00b7 ' + (({ healthy: 'Healthy', needs_attention: 'Needs attention', at_risk: 'At risk', critical: 'Critical', not_engaged: 'Not engaged', do_not_contact: 'Do not contact' })[String((b_hO65Q['context']['currentRow']['properties'] || {})['healthLabel'] || '').toLowerCase().replace(/ /g, '_')] || (Number((b_hO65Q['context']['currentRow']['properties'] || {})['healthScore']) >= 70 ? 'Healthy' : Number((b_hO65Q['context']['currentRow']['properties'] || {})['healthScore']) >= 40 ? 'Needs attention' : 'At risk'))) }}"
+        },
+        "b_Qe2cX['component']['content']['value']": {
+          "value": "HQ"
+        },
+        "b_QkKXy['component']['content']['value']": {
+          "value": "Champions"
+        },
+        "b_Qwfs1['component']['content']['value']": {
+          "value": "WHAT CAN BE IMPROVED"
+        },
+        "b_R4BwF['component']['content']['value']": {
+          "value": "{{ (e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['companyMarketValuation'] === null || e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['companyMarketValuation'] === undefined || e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['companyMarketValuation'] === '') ? '' : (isNaN(Number(e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['companyMarketValuation'])) ? e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['companyMarketValuation'] : new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', notation: 'compact', maximumFractionDigits: 1 }).format(Number(e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['companyMarketValuation']))) }}"
+        },
+        "b_RUtLS['component']['content']['value']": {
+          "value": "48%"
+        },
+        "b_RZlPk['component']['content']['placeholder']": {
+          "value": "e.g. City of Burlington renewal"
+        },
+        "b_S0Hg4['component']['content']['value']": {
+          "value": "AI signals"
+        },
+        "b_SCFpK['component']['content']['value']": {
+          "value": "{{ ((((e_6a4cca1b2dae9d196020c60b['data'] || {})['objects'] || [])[0] || {})['properties'] || {})['accountName'] || '\u2014' }}"
+        },
+        "b_SYYkG['component']['content']['value']": {
+          "value": "Emails"
+        },
+        "b_Sb2Rc['component']['content']['placeholder']": {
+          "value": "jane@company.com"
+        },
+        "b_SrxM3['component']['content']['value']": {
+          "value": "Today"
+        },
+        "b_SsWz6['component']['content']['value']": {
+          "value": "Discovery"
+        },
+        "b_TJyHX['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_zQuyd['value'] || {})['prospectsTooltip'] || '' }}"
+        },
+        "b_TJyHX['component']['content']['value']": {
+          "value": "Add prospect"
+        },
+        "b_TWVne['component']['content']['value']": {
+          "value": "Health insights"
+        },
+        "b_TbvKV['component']['content']['value']": {
+          "value": "All"
+        },
+        "b_TeYKw['component']['content']['placeholder']": {
+          "value": "Search\u2026"
+        },
+        "b_TjEzw['component']['content']['value']": {
+          "value": "Fields marked <span style=\"color:#B42318\">*</span> are required."
+        },
+        "b_ToMAC['component']['content']['value']": {
+          "value": "{{ b_Ndu1n['context']['item']['properties']['activityDate'] || '-'}}"
+        },
+        "b_TpVZQ['component']['content']['value']": {
+          "value": "Health insights"
+        },
+        "b_U7i7l['component']['content']['value']": {
+          "value": "No health score yet"
+        },
+        "b_U7tLp['component']['content']['value']": {
+          "value": "Company <span style=\"color:#dc2626\">*</span>"
+        },
+        "b_UD6X6['component']['content']['value']": {
+          "value": "04:45"
+        },
+        "b_UzRTa['component']['content']['value']": {
+          "value": "Activity"
+        },
+        "b_VPEYf['component']['content']['value']": {
+          "value": "LinkedIn"
+        },
+        "b_VXqYM['component']['content']['value']": {
+          "value": "Market valuation"
+        },
+        "b_VXv2K['component']['content']['value']": {
+          "value": "No score movement to explain yet."
+        },
+        "b_Vt7pt['component']['content']['value']": {
+          "value": "Acquired / Public"
+        },
+        "b_VyMwy['component']['content']['value']": {
+          "value": "{{ (((((e_6a4cca1b2dae9d196020c60b['data'] || {})['objects'] || [])[0] || {})['properties'] || {})['insightsUpdatedAt']) ? 'Insights updated ' + new Date(Number((((((e_6a4cca1b2dae9d196020c60b['data'] || {})['objects'] || [])[0] || {})['properties'] || {})['insightsUpdatedAt']))).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) : '' }}"
+        },
+        "b_WF24b['component']['content']['placeholder']": {
+          "value": "Add a tag, e.g. Decision maker"
+        },
+        "b_WtvZW['component']['content']['value']": {
+          "value": "{{ 'Email <span style=\"color:#dc2626\">*</span>' + ((b_Sb2Rc['value'] || '') !== '' && !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(b_Sb2Rc['value'] || '') ? ' <span style=\"color:#dc2626;font-size:11px;font-weight:400\">(invalid email format)</span>' : '') }}"
+        },
+        "b_X2gmU['component']['content']['placeholder']": {
+          "value": "Context, priorities, or reason this prospect matters."
+        },
+        "b_XKWMX['component']['content']['primaryActions']['0']['placeholder']": {
+          "value": "Filter Notes..."
+        },
+        "b_XPZmK['component']['content']['tooltip']['header']['title']": {
+          "value": "<strong>{{ b_XPZmK['context']['datum']['product'] }}</strong>"
+        },
+        "b_Xixju['component']['content']['addOns']['topToolbar']['primaryActions']['0']['label']": {
+          "value": "All"
+        },
+        "b_Xixju['component']['content']['addOns']['topToolbar']['primaryActions']['1']['label']": {
+          "value": "Active"
+        },
+        "b_Xixju['component']['content']['addOns']['topToolbar']['primaryActions']['2']['label']": {
+          "value": "Paused"
+        },
+        "b_Xixju['component']['content']['addOns']['topToolbar']['primaryActions']['3']['label']": {
+          "value": "Completed"
+        },
+        "b_Xixju['component']['content']['addOns']['topToolbar']['primaryActions']['4']['label']": {
+          "value": "Exited"
+        },
+        "b_Xixju['component']['content']['columns']['0']['label']": {
+          "value": "STATUS"
+        },
+        "b_Xixju['component']['content']['columns']['1']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Xixju['component']['content']['columns']['1']['label']": {
+          "value": "PROSPECT"
+        },
+        "b_Xixju['component']['content']['columns']['2']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Xixju['component']['content']['columns']['2']['label']": {
+          "value": "SEQUENCE"
+        },
+        "b_Xixju['component']['content']['columns']['2']['value']": {
+          "value": "{{ ((v) => (v === null || v === undefined || String(v).trim() === '') ? '\u2014' : v)((b_Xixju['context']['currentRow']['properties'] || {})['sequenceName']) }}"
+        },
+        "b_Xixju['component']['content']['columns']['3']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Xixju['component']['content']['columns']['3']['label']": {
+          "value": "CURRENT STEP"
+        },
+        "b_Xixju['component']['content']['columns']['3']['value']": {
+          "value": "{{ ((v) => (v === null || v === undefined || String(v).trim() === '') ? '\u2014' : v)((b_Xixju['context']['currentRow']['properties'] || {})['currentStep']) }}"
+        },
+        "b_Xixju['component']['content']['columns']['4']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Xixju['component']['content']['columns']['4']['label']": {
+          "value": "LAST STEP"
+        },
+        "b_Xixju['component']['content']['columns']['4']['value']": {
+          "value": "{{ !func_Xqy2k['value'] ? '\u2026' : (func_Xqy2k['value']['lastStepReady'] ? (func_Xqy2k['value']['lastStep'][b_Xixju['context']['currentRow']['id']] || '\u2014') : '\u2026') }}"
+        },
+        "b_Xixju['component']['content']['columns']['5']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Xixju['component']['content']['columns']['5']['label']": {
+          "value": "STATE"
+        },
+        "b_Xixju['component']['content']['columns']['6']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Xixju['component']['content']['columns']['6']['label']": {
+          "value": "LAST CONTACTED"
+        },
+        "b_Xixju['component']['content']['columns']['6']['value']": {
+          "value": "{{ !func_Xqy2k['value'] ? '\u2026' : (func_Xqy2k['value']['lastContacted'][b_Xixju['context']['currentRow']['id']] || '\u2014') }}"
+        },
+        "b_Xixju['component']['content']['columns']['7']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Xixju['component']['content']['columns']['7']['label']": {
+          "value": "ADDED BY"
+        },
+        "b_Xixju['component']['content']['columns']['7']['value']": {
+          "value": "{{ ((v) => (v && v !== '\u2014' && v !== '\u2026') ? v : ((b_Xixju['context']['currentRow']['properties'] || {})['addedByName'] || undefined))(((func_Xqy2k['value'] || {})['addedBy'] || {})[b_Xixju['context']['currentRow']['id']]) }}"
+        },
+        "b_Xixju['component']['content']['columns']['8']['label']": {
+          "value": "Designation"
+        },
+        "b_Xixju['component']['content']['columns']['9']['label']": {
+          "value": "prospectId"
+        },
+        "b_XszOA['component']['content']['value']": {
+          "value": "Health insights"
+        },
+        "b_Y28MF['component']['content']['value']": {
+          "value": "{{ ((((e_6a4cca1b2dae9d196020c60b['data'] || {})['objects'] || [])[0] || {})['properties'] || {})['tags'] && ((((e_6a4cca1b2dae9d196020c60b['data'] || {})['objects'] || [])[0] || {})['properties'] || {})['tags'].length ? ((((e_6a4cca1b2dae9d196020c60b['data'] || {})['objects'] || [])[0] || {})['properties'] || {})['tags'].join(', ') : '\u2014' }}"
+        },
+        "b_YBFdJ['component']['content']['value']": {
+          "value": "AI INSIGHTS"
+        },
+        "b_YI6DQ['component']['content']['addOns']['labelDetails']['caption']": {
+          "value": "Host"
+        },
+        "b_YI6DQ['component']['content']['addOns']['labelDetails']['label']": {
+          "value": "Aisha Nkrumah"
+        },
+        "b_YLJ3W['component']['content']['value']": {
+          "value": "LinkedIn"
+        },
+        "b_YXwZB['component']['content']['value']": {
+          "value": "Overall sentiment is positive - stakeholders are aligned on next steps."
+        },
+        "b_Yl17h['component']['content']['value']": {
+          "value": "Associated champion"
+        },
+        "b_Ys1HB['component']['content']['label']": {
+          "value": "{{ (Number(b_dFByn['context']['item']['points'] || 0) > 0 ? '+' : '') + Number(b_dFByn['context']['item']['points'] || 0) }}"
+        },
+        "b_YzY5Z['component']['content']['value']": {
+          "value": "\u2014"
+        },
+        "b_ZA7QG['component']['content']['value']": {
+          "value": "Opened with a clear agenda and aligned on Aisha Nkrumah's priorities early."
+        },
+        "b_ZTNyl['component']['content']['value']": {
+          "value": "Follow-up"
+        },
+        "b_ZTb8Y['component']['content']['value']": {
+          "value": "Inbound"
+        },
+        "b_ZUlt0['component']['content']['value']": {
+          "value": "Insights appear once this account is scored."
+        },
+        "b_Zj3DD['component']['content']['value']": {
+          "value": "{{ ((func_xwsrp['value'] || {})['prospects'] || {})['message'] || '' }}"
+        },
+        "b_Zsmvu['component']['content']['value']": {
+          "value": "Aisha Nkrumah raised implementation timing, stakeholder buy-in, and integration requirements."
+        },
+        "b_ZtcH0['component']['content']['value']": {
+          "value": "{{ b_hO65Q['context']['currentRow']['properties']['accountName'] || '\u2014' }}"
+        },
+        "b_ZxQn3['component']['content']['value']": {
+          "value": "{{ e_6a6742d3271a1b5f9e85f081['data'] ? e_6a6742d3271a1b5f9e85f081['data']['all'] : '\u2014' }}"
+        },
+        "b_aKH1W['component']['content']['value']": {
+          "value": "11:44 AM"
+        },
+        "b_afzNf['component']['content']['value']": {
+          "value": "09:30"
+        },
+        "b_arhRG['component']['content']['value']": {
+          "value": "Source"
+        },
+        "b_bFeOB['component']['content']['defaultValue']": {
+          "value": "{{ userContext['name'] || '' }}"
+        },
+        "b_bFeOB['component']['content']['placeholder']": {
+          "value": "Owner's full name"
+        },
+        "b_bIsdH['component']['content']['value']": {
+          "value": "Our team reviewed the proposal overnight. The main questions are around implementation timing, stakeholder buy-in, and integration with our existing stack."
+        },
+        "b_bgZkh['component']['content']['value']": {
+          "value": "Score breakdown"
+        },
+        "b_brhYp['component']['content']['value']": {
+          "value": "<button style=\"width:106px;height:28px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0;border:none;border-radius:8px;background:#D97A53;color:#FFFFFF;font-family:Inter,Arial,sans-serif;font-size:12px;font-weight:600;line-height:1;cursor:pointer;white-space:nowrap;\">\n  <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\">\n    <path d=\"M8 5L18 12L8 19V5Z\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  </svg>\n  <span>Start Task</span>\n</button>"
+        },
+        "b_bsb1n['component']['content']['addOns']['tooltip']['content']": {
+          "value": "No Salesforce record linked"
+        },
+        "b_bsb1n['component']['content']['value']": {
+          "value": "Open in Salesforce"
+        },
+        "b_bsvjA['component']['content']['label']": {
+          "value": "{{ (var_KkDAn['value'] || []).length }} added"
+        },
+        "b_c2gUZ['component']['content']['value']": {
+          "value": "All"
+        },
+        "b_c85BI['component']['content']['value']": {
+          "value": "{{ ['IN_PROGRESS','PENDING'].includes((b_Xixju['context']['currentRow']['properties'] || {})['status']) ? 'Live' : 'Paused' }}"
+        },
+        "b_cCwp9['component']['content']['value']": {
+          "value": "{{ b_XPZmK['context']['datum']['outbound_activity'][1]['participants'] ? b_XPZmK['context']['datum']['outbound_activity'][1]['participants'] + ' Participants | ' : '' }}{{ b_XPZmK['context']['datum']['outbound_activity'][1]['type'] }}"
+        },
+        "b_cRBNd['component']['content']['label']": {
+          "value": "General note"
+        },
+        "b_cS3Dq['component']['content']['primaryActions']['0']['placeholder']": {
+          "value": "Search"
+        },
+        "b_chLP9['component']['content']['placeholder']": {
+          "value": "Amount in USD, e.g. 25000"
+        },
+        "b_ck08y['component']['content']['value']": {
+          "value": "{{ b_XPZmK['context']['datum']['outbound_activity'][0]['participants'] ? b_XPZmK['context']['datum']['outbound_activity'][0]['participants'] + ' Participants | ' : '' }}{{ b_XPZmK['context']['datum']['outbound_activity'][0]['type'] }}"
+        },
+        "b_czROO['component']['content']['value']": {
+          "value": "Where to focus"
+        },
+        "b_d0KuW['component']['content']['value']": {
+          "value": "Company details"
+        },
+        "b_d4wpm['component']['content']['label']": {
+          "value": "{{ (func_VHjGW['value'] || {})['tagText'] }}"
+        },
+        "b_dWVeN['component']['content']['value']": {
+          "value": "Generic"
+        },
+        "b_daoL6['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Remove relationship"
+        },
+        "b_djkTk['component']['content']['value']": {
+          "value": "STAGE"
+        },
+        "b_dqW7T['component']['content']['placeholder']": {
+          "value": "linkedin.com/in/..."
+        },
+        "b_draus['component']['content']['value']": {
+          "value": "Opportunities"
+        },
+        "b_dt88L['component']['content']['value']": {
+          "value": "Weekly engagement"
+        },
+        "b_dy5a1['component']['content']['value']": {
+          "value": "No prospects at this account yet."
+        },
+        "b_eTqFH['component']['content']['value']": {
+          "value": "{{ String(e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['lastContacted'] || '').split('-').length === 3 ? Number(String(e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['lastContacted']).split('-')[2]) + ' ' + ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][Number(String(e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['lastContacted']).split('-')[1]) - 1] + ' ' + String(e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['lastContacted']).split('-')[0] : String(e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['lastContacted'] || '') }}"
+        },
+        "b_eZRN2['component']['content']['options']['0']['label']": {
+          "value": "Manager"
+        },
+        "b_eZRN2['component']['content']['options']['1']['label']": {
+          "value": "Direct report"
+        },
+        "b_eZRN2['component']['content']['options']['2']['label']": {
+          "value": "Peer"
+        },
+        "b_eZRN2['component']['content']['placeholder']": {
+          "value": "Type"
+        },
+        "b_f9QIj['component']['content']['value']": {
+          "value": "Not set in Salesforce"
+        },
+        "b_fFW8p['component']['content']['value']": {
+          "value": "Loading opportunities\u2026"
+        },
+        "b_fMZMW['component']['content']['value']": {
+          "value": "{{ e_6a6742d3271a1b5f9e85f081['data'] ? e_6a6742d3271a1b5f9e85f081['data']['calls'] : '\u2014' }}"
+        },
+        "b_fMvdO['component']['content']['value']": {
+          "value": "Competitors mentioned"
+        },
+        "b_fThCG['component']['content']['value']": {
+          "value": "Opportunity name *"
+        },
+        "b_fhgW6['component']['content']['value']": {
+          "value": "{{ ((func_xwsrp['value'] || {})['prospects'] || {})['title'] || 'No prospects at this account yet' }}"
+        },
+        "b_fn1OC['component']['content']['items']['0']['label']": {
+          "value": "Overview"
+        },
+        "b_fn1OC['component']['content']['items']['1']['label']": {
+          "value": "Tasks"
+        },
+        "b_fn1OC['component']['content']['items']['2']['label']": {
+          "value": "Activities"
+        },
+        "b_fn1OC['component']['content']['items']['3']['label']": {
+          "value": "Sequences"
+        },
+        "b_fn1OC['component']['content']['items']['4']['label']": {
+          "value": "Opportunities"
+        },
+        "b_fn1OC['component']['content']['items']['5']['label']": {
+          "value": "Prospects"
+        },
+        "b_fn1OC['component']['content']['items']['6']['label']": {
+          "value": "Meetings"
+        },
+        "b_fpkiY['component']['content']['value']": {
+          "value": "VIEW ALL"
+        },
+        "b_fwCxU['component']['content']['value']": {
+          "value": "Outbound and inbound touches will chart here once logged."
+        },
+        "b_gCu2E['component']['content']['value']": {
+          "value": "Associated champion"
+        },
+        "b_gOVwK['component']['content']['value']": {
+          "value": "02:10"
+        },
+        "b_glfRQ['component']['content']['value']": {
+          "value": "Key discussion"
+        },
+        "b_gwS5u['component']['content']['addOns']['topToolbar']['primaryActions']['0']['label']": {
+          "value": "Filter"
+        },
+        "b_gwS5u['component']['content']['addOns']['topToolbar']['primaryActions']['1']['label']": {
+          "value": "Sort"
+        },
+        "b_gwS5u['component']['content']['addOns']['topToolbar']['primaryActions']['2']['label']": {
+          "value": "Keyword Search"
+        },
+        "b_gwS5u['component']['content']['columns']['0']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_gwS5u['component']['content']['columns']['0']['label']": {
+          "value": "OPPORTUNITY NAME"
+        },
+        "b_gwS5u['component']['content']['columns']['1']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_gwS5u['component']['content']['columns']['1']['label']": {
+          "value": "Account"
+        },
+        "b_gwS5u['component']['content']['columns']['10']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_gwS5u['component']['content']['columns']['10']['label']": {
+          "value": "Owner"
+        },
+        "b_gwS5u['component']['content']['columns']['10']['value']": {
+          "value": "{{ b_gwS5u['context']['currentRow']['properties']['owner_name'] || '\u2014' }}"
+        },
+        "b_gwS5u['component']['content']['columns']['11']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_gwS5u['component']['content']['columns']['11']['label']": {
+          "value": "CHAMPION"
+        },
+        "b_gwS5u['component']['content']['columns']['2']['label']": {
+          "value": "Health"
+        },
+        "b_gwS5u['component']['content']['columns']['3']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_gwS5u['component']['content']['columns']['3']['label']": {
+          "value": "Stage"
+        },
+        "b_gwS5u['component']['content']['columns']['4']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_gwS5u['component']['content']['columns']['4']['label']": {
+          "value": "Amount"
+        },
+        "b_gwS5u['component']['content']['columns']['4']['value']": {
+          "value": "{{ (b_gwS5u['context']['currentRow']['properties']['amount'] === null || b_gwS5u['context']['currentRow']['properties']['amount'] === undefined || b_gwS5u['context']['currentRow']['properties']['amount'] === '') ? '\u2014' : '$' + Math.round(Number(b_gwS5u['context']['currentRow']['properties']['amount'])).toLocaleString('en-US') }}"
+        },
+        "b_gwS5u['component']['content']['columns']['5']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_gwS5u['component']['content']['columns']['5']['label']": {
+          "value": "Close Date"
+        },
+        "b_gwS5u['component']['content']['columns']['6']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_gwS5u['component']['content']['columns']['6']['label']": {
+          "value": "Active Sequences"
+        },
+        "b_gwS5u['component']['content']['columns']['6']['value']": {
+          "value": "{{ (b_gwS5u['context']['currentRow']['properties']['activeSequenceCount'] == null || b_gwS5u['context']['currentRow']['properties']['activeSequenceCount'] === '') ? '\u2014' : b_gwS5u['context']['currentRow']['properties']['activeSequenceCount'] }}"
+        },
+        "b_gwS5u['component']['content']['columns']['7']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_gwS5u['component']['content']['columns']['7']['label']": {
+          "value": "NEXT STEPS"
+        },
+        "b_gwS5u['component']['content']['columns']['8']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_gwS5u['component']['content']['columns']['8']['label']": {
+          "value": "NEXT MEETING"
+        },
+        "b_gwS5u['component']['content']['columns']['8']['value']": {
+          "value": "{{ b_gwS5u['context']['currentRow']['properties']['next_meeting_at'] ? (new Date((b_gwS5u['context']['currentRow']['properties']['next_meeting_at'] < 1000000000000 ? b_gwS5u['context']['currentRow']['properties']['next_meeting_at'] * 1000 : b_gwS5u['context']['currentRow']['properties']['next_meeting_at'])).toLocaleDateString('en-CA') === new Date().toLocaleDateString('en-CA') ? 'Today' : new Date((b_gwS5u['context']['currentRow']['properties']['next_meeting_at'] < 1000000000000 ? b_gwS5u['context']['currentRow']['properties']['next_meeting_at'] * 1000 : b_gwS5u['context']['currentRow']['properties']['next_meeting_at'])).toLocaleDateString('en-CA')) : '\u2014' }}"
+        },
+        "b_gwS5u['component']['content']['columns']['9']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_gwS5u['component']['content']['columns']['9']['label']": {
+          "value": "LAST ACTIVITY"
+        },
+        "b_gwS5u['component']['content']['columns']['9']['value']": {
+          "value": "{{ b_gwS5u['context']['currentRow']['properties']['last_activity_at'] ? (new Date((b_gwS5u['context']['currentRow']['properties']['last_activity_at'] < 1000000000000 ? b_gwS5u['context']['currentRow']['properties']['last_activity_at'] * 1000 : b_gwS5u['context']['currentRow']['properties']['last_activity_at'])).toLocaleDateString('en-CA') === new Date().toLocaleDateString('en-CA') ? 'Today' : new Date((b_gwS5u['context']['currentRow']['properties']['last_activity_at'] < 1000000000000 ? b_gwS5u['context']['currentRow']['properties']['last_activity_at'] * 1000 : b_gwS5u['context']['currentRow']['properties']['last_activity_at'])).toLocaleDateString('en-CA')) : '\u2014' }}"
+        },
+        "b_hDEkL['component']['content']['value']": {
+          "value": "Add a manager, a direct report or a peer above."
+        },
+        "b_hFTi8['component']['content']['value']": {
+          "value": "{{ e_6a6742d3271a1b5f9e85f081['data'] ? e_6a6742d3271a1b5f9e85f081['data']['meetings'] : '\u2014' }}"
+        },
+        "b_hO65Q['component']['content']['addOns']['topToolbar']['primaryActions']['0']['label']": {
+          "value": "Filter"
+        },
+        "b_hO65Q['component']['content']['addOns']['topToolbar']['primaryActions']['1']['label']": {
+          "value": "Sort"
+        },
+        "b_hO65Q['component']['content']['addOns']['topToolbar']['primaryActions']['2']['label']": {
+          "value": "Keyword Search"
+        },
+        "b_hO65Q['component']['content']['columns']['0']['label']": {
+          "value": "Prospect Name"
+        },
+        "b_hO65Q['component']['content']['columns']['1']['label']": {
+          "value": "Health"
+        },
+        "b_hO65Q['component']['content']['columns']['10']['addOns']['fallbackValue']": {
+          "value": "-"
+        },
+        "b_hO65Q['component']['content']['columns']['10']['label']": {
+          "value": "Opps"
+        },
+        "b_hO65Q['component']['content']['columns']['10']['value']": {
+          "value": "{{ e_6a579f91e37aa80dd4b1e19f['data'][b_hO65Q['context']['currentRow']['properties']['accountName']] }}"
+        },
+        "b_hO65Q['component']['content']['columns']['11']['label']": {
+          "value": "STATUS"
+        },
+        "b_hO65Q['component']['content']['columns']['12']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_hO65Q['component']['content']['columns']['12']['label']": {
+          "value": "Last Contacted"
+        },
+        "b_hO65Q['component']['content']['columns']['12']['value']": {
+          "value": "{{ b_hO65Q['context']['currentRow']['properties']['lastContactedAt'] ? (new Date((isNaN(Number(b_hO65Q['context']['currentRow']['properties']['lastContactedAt'])) ? b_hO65Q['context']['currentRow']['properties']['lastContactedAt'] : (Number(b_hO65Q['context']['currentRow']['properties']['lastContactedAt']) < 1000000000000 ? Number(b_hO65Q['context']['currentRow']['properties']['lastContactedAt']) * 1000 : Number(b_hO65Q['context']['currentRow']['properties']['lastContactedAt'])))).toLocaleDateString('en-CA') === new Date().toLocaleDateString('en-CA') ? 'Today' : new Date((isNaN(Number(b_hO65Q['context']['currentRow']['properties']['lastContactedAt'])) ? b_hO65Q['context']['currentRow']['properties']['lastContactedAt'] : (Number(b_hO65Q['context']['currentRow']['properties']['lastContactedAt']) < 1000000000000 ? Number(b_hO65Q['context']['currentRow']['properties']['lastContactedAt']) * 1000 : Number(b_hO65Q['context']['currentRow']['properties']['lastContactedAt'])))).toLocaleDateString('en-CA')) : (b_hO65Q['context']['currentRow']['properties']['lastContacted'] || '\u2014') }}"
+        },
+        "b_hO65Q['component']['content']['columns']['13']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_hO65Q['component']['content']['columns']['13']['label']": {
+          "value": "Type"
+        },
+        "b_hO65Q['component']['content']['columns']['14']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_hO65Q['component']['content']['columns']['14']['label']": {
+          "value": "Lead source"
+        },
+        "b_hO65Q['component']['content']['columns']['14']['value']": {
+          "value": "{{ ((v) => (v === null || v === undefined || String(v).trim() === '') ? '\u2014' : v)((b_hO65Q['context']['currentRow']['properties'] || {})['LeadSource']) }}"
+        },
+        "b_hO65Q['component']['content']['columns']['2']['label']": {
+          "value": "Account"
+        },
+        "b_hO65Q['component']['content']['columns']['3']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_hO65Q['component']['content']['columns']['3']['label']": {
+          "value": "Stage"
+        },
+        "b_hO65Q['component']['content']['columns']['4']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_hO65Q['component']['content']['columns']['4']['label']": {
+          "value": "Active sequences"
+        },
+        "b_hO65Q['component']['content']['columns']['4']['value']": {
+          "value": "{{ !func_ewRNP['value'] ? '\u2026' : (func_ewRNP['value']['sequencesPending'] || String(func_ewRNP['value']['activeSequences'][b_hO65Q['context']['currentRow']['id']] || 0)) }}"
+        },
+        "b_hO65Q['component']['content']['columns']['5']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_hO65Q['component']['content']['columns']['5']['label']": {
+          "value": "Next task"
+        },
+        "b_hO65Q['component']['content']['columns']['5']['value']": {
+          "value": "{{ !func_ewRNP['value'] ? '\u2026' : (func_ewRNP['value']['tasksPending'] || func_ewRNP['value']['nextTask'][b_hO65Q['context']['currentRow']['id']] || '\u2014') }}"
+        },
+        "b_hO65Q['component']['content']['columns']['6']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_hO65Q['component']['content']['columns']['6']['label']": {
+          "value": "Persona"
+        },
+        "b_hO65Q['component']['content']['columns']['6']['value']": {
+          "value": "{{ b_hO65Q['context']['currentRow']['properties']['prospectDepartment'] || '\u2014' }}"
+        },
+        "b_hO65Q['component']['content']['columns']['7']['label']": {
+          "value": "Owner"
+        },
+        "b_hO65Q['component']['content']['columns']['8']['label']": {
+          "value": "Activity Sparkline"
+        },
+        "b_hO65Q['component']['content']['columns']['9']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_hO65Q['component']['content']['columns']['9']['label']": {
+          "value": "Last task"
+        },
+        "b_hO65Q['component']['content']['columns']['9']['value']": {
+          "value": "{{ !func_ewRNP['value'] ? '\u2026' : (func_ewRNP['value']['tasksPending'] || (func_ewRNP['value']['lastTask'] || {})[b_hO65Q['context']['currentRow']['id']] || '\u2014') }}"
+        },
+        "b_hXF7X['component']['content']['value']": {
+          "value": "03:45"
+        },
+        "b_htlye['component']['content']['value']": {
+          "value": "Location"
+        },
+        "b_i3hrg['component']['content']['value']": {
+          "value": "{{ ((((e_6a4cca1b2dae9d196020c60b['data'] || {})['objects'] || [])[0] || {})['properties'] || {})['companyWebSite'] || '\u2014' }}"
+        },
+        "b_jLaJG['component']['content']['value']": {
+          "value": "What's going well"
+        },
+        "b_jODYs['component']['content']['value']": {
+          "value": "Managers, reports and peers."
+        },
+        "b_jRKJ1['component']['content']['value']": {
+          "value": "Accounts \u203a"
+        },
+        "b_jg3DL['component']['content']['value']": {
+          "value": "No champion identified yet"
+        },
+        "b_jjoN3['component']['content']['value']": {
+          "value": "Automated"
+        },
+        "b_ju5JD['component']['content']['value']": {
+          "value": "Tasks"
+        },
+        "b_k0fTQ['component']['content']['addOns']['labelDetails']['label']": {
+          "value": "Salesforce"
+        },
+        "b_k0fTQ['component']['content']['fallbackText']": {
+          "value": "Salesforce"
+        },
+        "b_kCpaK['component']['content']['value']": {
+          "value": "Stage <span style=\"color:#dc2626\">*</span>"
+        },
+        "b_kL0sX['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_kWC13['component']['content']['value']": {
+          "value": "Add"
+        },
+        "b_l9gKM['component']['content']['label']": {
+          "value": "Prospects"
+        },
+        "b_lKwBQ['component']['content']['label']": {
+          "value": "{{ Number(b_FbXPV['context']['item']['properties']['points']) > 0 ? '+' + Number(b_FbXPV['context']['item']['properties']['points']) : String(b_FbXPV['context']['item']['properties']['points'] ?? '0') }}"
+        },
+        "b_lPDlu['component']['content']['value']": {
+          "value": "{{ (func_Ve10t['value'] || {})['message'] || '' }}"
+        },
+        "b_lPkqx['component']['content']['value']": {
+          "value": "Add"
+        },
+        "b_ld4E4['component']['content']['value']": {
+          "value": "Email"
+        },
+        "b_ldYnp['component']['content']['value']": {
+          "value": "{{ ((v) => (v === null || v === undefined || String(v).trim() === '') ? '\u2014' : v)((b_gwS5u['context']['currentRow']['properties'] || {})['health_score']) }}"
+        },
+        "b_luEDi['component']['content']['placeholder']": {
+          "value": "VP of Operations"
+        },
+        "b_lvwMU['component']['content']['value']": {
+          "value": "{{ Number(b_r8a35['context']['item']['value'] || 0) }}"
+        },
+        "b_mBfCR['component']['content']['value']": {
+          "value": "{{ (e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['billingAddress'] && e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['billingAddress']['street']) ? (e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['billingAddress']['street'] + (e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['billingAddress']['postalCode'] ? ', ' + e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['billingAddress']['postalCode'] : '')) : '' }}"
+        },
+        "b_mD3mN['component']['content']['value']": {
+          "value": "SPEAKERS"
+        },
+        "b_mH8WY['component']['content']['value']": {
+          "value": "01:20"
+        },
+        "b_mL4Ve['component']['content']['value']": {
+          "value": "{{ func_nfak9['value']['rangeStart'] }}\u2013{{ func_nfak9['value']['rangeEnd'] }} of {{ func_nfak9['value']['total'] }} signals"
+        },
+        "b_mSp2r['component']['content']['value']": {
+          "value": "{{ ((func_lHFMP['value'] || {})['descById'] || {})[b_Ndu1n['context']['item']['id']] || '-' }}"
+        },
+        "b_mzaJ8['component']['content']['value']": {
+          "value": "{{ ((func_xwsrp['value'] || {})['opportunities'] || {})['message'] || '' }}"
+        },
+        "b_n3Csp['component']['content']['value']": {
+          "value": "Suggested next step"
+        },
+        "b_nqOoM['component']['content']['value']": {
+          "value": "{{ (func_Ve10t['value'] || {})['buttonLabel'] || '' }}"
+        },
+        "b_nvQKQ['component']['content']['value']": {
+          "value": "Tags"
+        },
+        "b_o1hXM['component']['content']['value']": {
+          "value": "$130,000"
+        },
+        "b_o2eA0['component']['content']['options']['0']['label']": {
+          "value": "{{ ((((e_6a4cca1b2dae9d196020c60b['data'] || {})['objects'] || [])[0] || {})['properties'] || {})['accountName'] }}"
+        },
+        "b_o2eA0['component']['content']['placeholder']": {
+          "value": "Company"
+        },
+        "b_oOZw7['component']['content']['label']": {
+          "value": "{{ (((b_gwS5u['context']['currentRow']['properties'] || {})['health_score'] === null || (b_gwS5u['context']['currentRow']['properties'] || {})['health_score'] === undefined || (b_gwS5u['context']['currentRow']['properties'] || {})['health_score'] === '' || isNaN(Number((b_gwS5u['context']['currentRow']['properties'] || {})['health_score']))) && !({ healthy: 'Healthy', watch_closely: 'Watch closely', needs_attention: 'Watch closely', at_risk: 'At risk', critical: 'At risk', closed_lost: 'Closed lost' })[String((b_gwS5u['context']['currentRow']['properties'] || {})['health_label'] || '').toLowerCase().replace(/ /g, '_')]) ? '\u2014' : ((((b_gwS5u['context']['currentRow']['properties'] || {})['health_score'] === null || (b_gwS5u['context']['currentRow']['properties'] || {})['health_score'] === undefined || (b_gwS5u['context']['currentRow']['properties'] || {})['health_score'] === '' || isNaN(Number((b_gwS5u['context']['currentRow']['properties'] || {})['health_score']))) ? '\u2014' : Math.round(Number((b_gwS5u['context']['currentRow']['properties'] || {})['health_score']))) + ' \u00b7 ' + (({ healthy: 'Healthy', watch_closely: 'Watch closely', needs_attention: 'Watch closely', at_risk: 'At risk', critical: 'At risk', closed_lost: 'Closed lost' })[String((b_gwS5u['context']['currentRow']['properties'] || {})['health_label'] || '').toLowerCase().replace(/ /g, '_')] || (Number((b_gwS5u['context']['currentRow']['properties'] || {})['health_score']) >= 70 ? 'Healthy' : Number((b_gwS5u['context']['currentRow']['properties'] || {})['health_score']) >= 40 ? 'Watch closely' : 'At risk'))) }}"
+        },
+        "b_oQnbJ['component']['content']['value']": {
+          "value": "{{ (((((e_6a4cca1b2dae9d196020c60b['data'] || {})['objects'] || [])[0] || {})['properties'] || {}))['healthSuggestedAction'] }}"
+        },
+        "b_oRia9['component']['content']['primaryActions']['0']['label']": {
+          "value": "Custom"
+        },
+        "b_oZX7m['component']['content']['value']": {
+          "value": "{{ ((func_xwsrp['value'] || {})['activity'] || {})['title'] || 'No activity yet' }}"
+        },
+        "b_offyo['component']['content']['value']": {
+          "value": "View {{ e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['championName'] }}'s full profile"
+        },
+        "b_oiE09['component']['content']['value']": {
+          "value": "{{ e_6a50b59ad9254572004794aa['data'] ? ((func_vyXdx['value'] || {})['byType'] || {})['All'] : '\u2014' }}"
+        },
+        "b_opZKr['component']['content']['value']": {
+          "value": "OVERALL CALL SCORE"
+        },
+        "b_p7pWZ['component']['content']['value']": {
+          "value": "{{ (e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['companySize'] === null || e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['companySize'] === undefined || e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['companySize'] === '' || isNaN(Number(e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['companySize']))) ? String(e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['companySize'] ?? '') : Number(e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['companySize']).toLocaleString('en-US') }}"
+        },
+        "b_pYSNi['component']['content']['value']": {
+          "value": "ATTENDEES"
+        },
+        "b_pdPG8['component']['content']['value']": {
+          "value": "Loading notes\u2026"
+        },
+        "b_qQwOs['component']['content']['value']": {
+          "value": "General note"
+        },
+        "b_qYFLK['component']['content']['value']": {
+          "value": "Nothing flagged as going well yet."
+        },
+        "b_qbYtm['component']['content']['label']": {
+          "value": "Opportunites"
+        },
+        "b_qkh24['component']['content']['value']": {
+          "value": "KEY POINTS DISCUSSED"
+        },
+        "b_r8tEQ['component']['content']['value']": {
+          "value": "Aisha Nkrumah"
+        },
+        "b_rbljY['component']['content']['value']": {
+          "value": "{{ ((func_xwsrp['value'] || {})['opportunities'] || {})['title'] || 'No opportunities at this account yet' }}"
+        },
+        "b_rcBsV['component']['content']['placeholder']": {
+          "value": "Search transcript"
+        },
+        "b_s6vHb['component']['content']['value']": {
+          "value": "Sentiment & momentum"
+        },
+        "b_sTHs6['component']['content']['value']": {
+          "value": "Notes"
+        },
+        "b_sXs8Q['component']['content']['value']": {
+          "value": "{{ 'Last name <span style=\"color:#dc2626\">*</span>' + (/[^a-zA-Z\\s\\x27-]/.test(b_QATGB['value'] || '') ? ' <span style=\"color:#dc2626;font-size:11px;font-weight:400\">(letters only)</span>' : '') }}"
+        },
+        "b_saAY4['component']['content']['value']": {
+          "value": "KEY REQUIREMENTS MENTIONED"
+        },
+        "b_se7Lq['component']['content']['label']": {
+          "value": "Accounts"
+        },
+        "b_sfMnJ['component']['content']['options']['0']['label']": {
+          "value": "All priorities"
+        },
+        "b_sfMnJ['component']['content']['options']['1']['label']": {
+          "value": "High"
+        },
+        "b_sfMnJ['component']['content']['options']['2']['label']": {
+          "value": "Medium"
+        },
+        "b_sfMnJ['component']['content']['options']['3']['label']": {
+          "value": "Low"
+        },
+        "b_sfMnJ['component']['content']['placeholder']": {
+          "value": "Priority"
+        },
+        "b_tpW9P['component']['content']['value']": {
+          "value": "TIME"
+        },
+        "b_tzQLU['component']['content']['value']": {
+          "value": "This week"
+        },
+        "b_u2437['component']['content']['value']": {
+          "value": "New opportunity"
+        },
+        "b_u6ZMj['component']['content']['value']": {
+          "value": "{{ ((v) => (v === null || v === undefined || String(v).trim() === '') ? '\u2014' : v)((b_hO65Q['context']['currentRow']['properties'] || {})['healthScore']) }}"
+        },
+        "b_uBIQu['component']['content']['value']": {
+          "value": "{{ 'Phone' + (/[a-zA-Z]/.test(b_GRUzN['value'] || '') ? ' <span style=\"color:#dc2626;font-size:11px;font-weight:400\">(can\\'t contain letters)</span>' : '') }}"
+        },
+        "b_uDSpU['component']['content']['value']": {
+          "value": "Aisha Nkrumah"
+        },
+        "b_uVR70['component']['content']['value']": {
+          "value": "{{\n(() => {\n  try {\n    const oppData = b_tyVAv['currentData'] || [];\n    const oppNotes = var_ChgvJ['value'] || [];\n\n    const prospectData = b_Upiqf['currentData'] || [];\n    const prospectNotes = var_NuCKU['value'] || [];\n\n    const selected = [\n      ...oppData\n        .filter((_, index) => oppNotes[index])\n        .map(item => item.properties.opportunityName),\n      ...prospectData\n        .filter((_, index) => prospectNotes[index])\n        .map(item => item.properties.prospectName),\n      ...(b_cRBNd['value'] ? [\"General note\"] : [])\n    ];\n\n    let result;\n    if (selected.length === 0) result = \"General note\";\n    else if (selected.length === 1) result = selected[0];\n    else result = `${selected.length} selected`;\n\n    console.log('\u2705 Success | selected:', selected, '| result:', result);\n    return result;\n  } catch (err) {\n    console.error('\u274c Failed to compute selected label:', err);\n    return \"General note\";\n  }\n})()\n}}"
+        },
+        "b_ujvVp['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_urrwO['component']['content']['value']": {
+          "value": "{{ ((func_xwsrp['value'] || {})['notes'] || {})['title'] || 'No notes yet' }}"
+        },
+        "b_v2kyP['component']['content']['value']": {
+          "value": "Type"
+        },
+        "b_vDjAP['component']['content']['value']": {
+          "value": "Overdue"
+        },
+        "b_vLWbI['component']['content']['value']": {
+          "value": "Skipped ({{ e_6a50b59ad9254572004794aa['data'] ? ((func_vyXdx['value'] || {})['skipped'] || 0) : '\u2014' }})"
+        },
+        "b_vcPcn['component']['content']['value']": {
+          "value": "Meeting objective"
+        },
+        "b_vdufr['component']['content']['value']": {
+          "value": "Signals from emails, LinkedIn, events and news about this account will show up here."
+        },
+        "b_vgF2q['component']['content']['addOns']['labelDetails']['label']": {
+          "value": "{{ b_hO65Q['context']['currentRow']['properties']['prospectOwnerName'] || '\u2014' }}"
+        },
+        "b_vi2Oj['component']['content']['value']": {
+          "value": "Clear all"
+        },
+        "b_vjnwu['component']['content']['primaryActions']['0']['label']": {
+          "value": "All time"
+        },
+        "b_vjnwu['component']['content']['primaryActions']['1']['placeholder']": {
+          "value": "Search activity..."
+        },
+        "b_vjxxb['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Previous page"
+        },
+        "b_vuh31['component']['content']['value']": {
+          "value": "Last contacted"
+        },
+        "b_vy2vR['component']['content']['value']": {
+          "value": "DEAL VALUE"
+        },
+        "b_wRTOD['component']['content']['value']": {
+          "value": "Your Chats"
+        },
+        "b_wTuce['component']['content']['value']": {
+          "value": "Thanks for joining today - let's walk through the agenda for our executive briefing."
+        },
+        "b_wVJPi['component']['content']['placeholder']": {
+          "value": "Search tasks or prospects"
+        },
+        "b_wcgA7['component']['content']['placeholder']": {
+          "value": "Enter Value"
+        },
+        "b_weCSu['component']['content']['options']['0']['label']": {
+          "value": "All statuses"
+        },
+        "b_weCSu['component']['content']['options']['1']['label']": {
+          "value": "Due"
+        },
+        "b_weCSu['component']['content']['options']['2']['label']": {
+          "value": "Overdue"
+        },
+        "b_weCSu['component']['content']['options']['3']['label']": {
+          "value": "Pending"
+        },
+        "b_weCSu['component']['content']['options']['4']['label']": {
+          "value": "Completed"
+        },
+        "b_weCSu['component']['content']['options']['5']['label']": {
+          "value": "Skipped"
+        },
+        "b_weCSu['component']['content']['options']['6']['label']": {
+          "value": "Cancelled"
+        },
+        "b_weCSu['component']['content']['options']['7']['label']": {
+          "value": "Paused"
+        },
+        "b_weCSu['component']['content']['placeholder']": {
+          "value": "Task Status"
+        },
+        "b_wojli['component']['content']['value']": {
+          "value": "All"
+        },
+        "b_wrkQp['component']['content']['welcomeText']": {
+          "value": "Welcome {{ userContext['name'] }},\nHow can I help you today?"
+        },
+        "b_wrkQp['events']['2']['action']['payload']['title']": {
+          "value": "Voice Mode Connection Error"
+        },
+        "b_xCNsi['component']['content']['value']": {
+          "value": "Happy to go deeper on each of those - we can also share a phased rollout plan if that helps with internal alignment."
+        },
+        "b_xCxEV['component']['content']['value']": {
+          "value": "Ask more discovery questions before presenting the solution."
+        },
+        "b_xRk8T['component']['content']['value']": {
+          "value": "Loading prospects\u2026"
+        },
+        "b_xjCph['component']['content']['value']": {
+          "value": "{{ (JSON.stringify((b_Xixju['filters'] || {})['filter'] || {}).indexOf('properties_status') > -1 || !!String((b_Xixju['filters'] || {})['search'] || '').trim()) ? 'No sequences match this filter' : (((func_xwsrp['value'] || {})['sequences'] || {})['title'] || 'No sequences enrolled yet') }}"
+        },
+        "b_y64pf['component']['content']['value']": {
+          "value": "Relationships"
+        },
+        "b_y9wDO['component']['content']['value']": {
+          "value": "All"
+        },
+        "b_yTQ0c['component']['content']['value']": {
+          "value": "Details"
+        },
+        "b_yU6KO['component']['content']['value']": {
+          "value": "Link"
+        },
+        "b_ynR84['component']['content']['value']": {
+          "value": "Persona <span style=\"color:#dc2626\">*</span>"
+        },
+        "b_yqylq['component']['content']['value']": {
+          "value": "Prospects"
+        },
+        "b_yxBv2['component']['content']['value']": {
+          "value": "Implementation timeline raised as a key decision factor."
+        },
+        "b_yyZGn['component']['content']['value']": {
+          "value": "Send recap to Aisha Nkrumah with agreed action items and owners."
+        },
+        "b_zEcdY['component']['content']['value']": {
+          "value": "No opportunities at this account yet."
+        },
+        "b_zHrdv['component']['content']['columns']['0']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_zHrdv['component']['content']['columns']['0']['label']": {
+          "value": "Prospect name"
+        },
+        "b_zHrdv['component']['content']['columns']['0']['value']": {
+          "value": "{{ ((v) => (v === null || v === undefined || String(v).trim() === '') ? '\u2014' : v)((b_zHrdv['context']['currentRow']['properties'] || {})['prospectName']) }}"
+        },
+        "b_zHrdv['component']['content']['columns']['1']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_zHrdv['component']['content']['columns']['1']['label']": {
+          "value": "Task"
+        },
+        "b_zHrdv['component']['content']['columns']['1']['value']": {
+          "value": "{{ ((v) => (v === null || v === undefined || String(v).trim() === '') ? '\u2014' : v)(((b_zHrdv['context']['currentRow']['properties'] || {})['generic'] || {})['taskName']) }}"
+        },
+        "b_zHrdv['component']['content']['columns']['2']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_zHrdv['component']['content']['columns']['2']['label']": {
+          "value": "Priority"
+        },
+        "b_zHrdv['component']['content']['columns']['3']['label']": {
+          "value": "Type"
+        },
+        "b_zHrdv['component']['content']['columns']['4']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_zHrdv['component']['content']['columns']['4']['label']": {
+          "value": "Owner"
+        },
+        "b_zHrdv['component']['content']['columns']['4']['value']": {
+          "value": "{{ ((v) => (v === null || v === undefined || String(v).trim() === '') ? '\u2014' : v)((b_zHrdv['context']['currentRow']['properties'] || {})['ownerName'] || (b_zHrdv['context']['currentRow']['properties'] || {})['userEmail']) }}"
+        },
+        "b_zHrdv['component']['content']['columns']['5']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_zHrdv['component']['content']['columns']['5']['label']": {
+          "value": "Source"
+        },
+        "b_zHrdv['component']['content']['columns']['5']['value']": {
+          "value": "{{ (String(b_zHrdv['context']['currentRow']['properties']['source'] || '').toLowerCase() === 'manual') ? 'Manual' : 'Automated' }}"
+        },
+        "b_zHrdv['component']['content']['columns']['6']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_zHrdv['component']['content']['columns']['6']['label']": {
+          "value": "Due"
+        },
+        "b_zHrdv['component']['content']['columns']['6']['value']": {
+          "value": "{{ (() => { const p = b_zHrdv['context']['currentRow']['properties'] || {}; const t = p['dueTimeString']; const pad = (v) => String(v).padStart(2, '0'); let dt = null; if (p['year'] && p['month'] && p['day']) { dt = new Date(p['year'] + '-' + pad(p['month']) + '-' + pad(p['day']) + 'T' + (p['time'] || '00:00:00.000')); } else if (p['dueTime'] && Number(p['dueTime']) > 0) { dt = new Date(Number(p['dueTime'])); } if (!dt || isNaN(dt.getTime())) { return t || '\u2014'; } const now = new Date(); const sameDay = dt.getFullYear() === now.getFullYear() && dt.getMonth() === now.getMonth() && dt.getDate() === now.getDate(); const label = sameDay ? 'Today' : dt.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }); return t ? label + ' \u00b7 ' + t : label; })() }}"
+        },
+        "b_zHrdv['component']['content']['columns']['7']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_zHrdv['component']['content']['columns']['7']['label']": {
+          "value": "Sequence"
+        },
+        "b_zHrdv['component']['content']['columns']['7']['value']": {
+          "value": "{{ ((f, seqs) => { const n = String(f['sequenceName'] || '').trim(); if (n) return n; const id = String(f['sequenceId'] || '').trim(); if (!id) return '\u2014'; const s = seqs.find(x => x && x['id'] === id); const t = s && s['properties'] && s['properties']['title']; return t ? String(t) : (seqs.length ? id : '\u2014'); })((b_zHrdv['context']['currentRow']['properties'] || {}), (e_6adf00ef6e8cff53fad12679['data']?.['objects'] || [])) }}"
+        },
+        "b_zHrdv['component']['content']['rowActions']['0']['label']": {
+          "value": "Open task"
+        },
+        "b_zNJxD['component']['content']['value']": {
+          "value": "{{ ((func_xwsrp['value'] || {})['activity'] || {})['message'] || '' }}"
+        },
+        "b_zPBzr['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_zQuyd['value'] || {})['accountsTooltip'] || '' }}"
+        },
+        "b_zVfxU['component']['content']['value']": {
+          "value": "Owner"
+        },
+        "b_zi0cQ['component']['content']['value']": {
+          "value": "Calls"
+        },
+        "b_zjRJL['component']['content']['value']": {
+          "value": "Close date *"
+        },
+        "b_zlHwp['component']['content']['value']": {
+          "value": "{{ \n  b_XPZmK['context']['datum']['date']\n    ? new Date(b_XPZmK['context']['datum']['date']).toLocaleDateString('en-US', {\n        month: 'short',\n        day: 'numeric',\n        year: 'numeric'\n      })\n    : 'No date present'\n}}"
+        },
+        "b_zue93['component']['content']['value']": {
+          "value": "{{ e_6a6742d3271a1b5f9e85f081['data'] ? (e_6a6742d3271a1b5f9e85f081['data']['tasks'] || 0) : '\u2014' }}"
+        },
+        "b_zzANt['component']['content']['label']": {
+          "value": "{{ (func_k4k9l['value'] || {})['label'] }}"
+        },
+        "b_zzANt['component']['content']['tooltip']": {
+          "value": "{{ (func_k4k9l['value'] || {})['tooltip'] }}"
+        },
+        "b_zzyN1['component']['content']['value']": {
+          "value": "Loading weekly engagement\u2026"
+        }
+      }
+    },
+    "standard": false,
+    "version": 7235
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6a4cca1b2dae9d196020c648",
+  "key": "e_i18n_namespace:e_6a4cca1b2dae9d196020c648",
+  "schemaVersion": 1,
+  "version": 7235
+}

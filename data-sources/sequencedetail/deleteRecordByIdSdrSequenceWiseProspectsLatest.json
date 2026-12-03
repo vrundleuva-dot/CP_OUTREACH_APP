@@ -1,0 +1,84 @@
+{
+  "entity": {
+    "createdTime": 1792148216154,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333556,
+      "deployedBy": 3,
+      "entityVersion": 177,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a554e226454dc4d22e549ba",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333561,
+    "modifiedTime": 1796129333561,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_sAfgq",
+              "payload": {
+                "title": "Can you please retry again",
+                "type": "success"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_kcAn5"
+          }
+        ],
+        "successEvents": []
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_delete_record_by_id",
+        "resourceVersion": 824
+      },
+      "dP": [
+        {
+          "p": "inputs.entityId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_oo0Un",
+          "p": [
+            "var_oo0Un['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "entityId": "{{ var_oo0Un['value'] }}",
+        "object_type": "sdr_sequence_wise_prospects",
+        "writeThroughSessionVariables": false
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "deleteRecordByIdSdrSequenceWiseProspectsLatest",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 177
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a554e226454dc4d22e549ba",
+  "key": "e_data_source:e_6a554e226454dc4d22e549ba",
+  "schemaVersion": 1,
+  "version": 177
+}

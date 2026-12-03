@@ -1,0 +1,318 @@
+{
+  "entity": {
+    "createdTime": 1794432604921,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324355,
+      "deployedBy": 3,
+      "entityVersion": 50,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af4b1baa6554636e77b2f5d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324362,
+    "modifiedTime": 1796129324362,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_njaXn",
+              "payload": {
+                "description": "{{ (e_6af4b1baa6554636e77b2f5d['error']||{})['message'] || 'Please try again.' }}",
+                "title": "Couldn't assign the owner",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_6fPrm"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_x3Vqg",
+              "payload": {
+                "description": "{{ ((func_4RRaN['value'] || {})['on'] === true ? (({ 'pending': 'Saved; syncing to Salesforce', 'disabled': 'Saved in the app (Salesforce not connected)' })[(e_6af4b1baa6554636e77b2f5d['data'] || {})['sfStatus']] || '') : 'Saved in the app (Salesforce not connected)') }}",
+                "title": "{{ 'Assigned owner to ' + ((e_6af4b1baa6554636e77b2f5d['data']||{})['succeeded']||0) + ' prospect' + (((e_6af4b1baa6554636e77b2f5d['data']||{})['succeeded']||0) === 1 ? '' : 's') + '.' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GT",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6af4b1baa6554636e77b2f5d['data']||{})['succeeded']||0 }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6af4b1baa6554636e77b2f5d['data']||{})['failed']||0 }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_t89wb"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_SBDxv",
+              "payload": {
+                "description": "{{ ((func_4RRaN['value'] || {})['on'] === true ? (({ 'pending': 'Saved; syncing to Salesforce', 'disabled': 'Saved in the app (Salesforce not connected)' })[(e_6af4b1baa6554636e77b2f5d['data'] || {})['sfStatus']] || '') : 'Saved in the app (Salesforce not connected)') }}",
+                "title": "{{ 'Assigned owner to ' + ((e_6af4b1baa6554636e77b2f5d['data']||{})['succeeded']||0) + ' of ' + (((e_6af4b1baa6554636e77b2f5d['data']||{})['succeeded']||0) + ((e_6af4b1baa6554636e77b2f5d['data']||{})['failed']||0)) + ' prospects \u2014 ' + ((e_6af4b1baa6554636e77b2f5d['data']||{})['failed']||0) + ' failed.' }}",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GT",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6af4b1baa6554636e77b2f5d['data']||{})['succeeded']||0 }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "GT",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6af4b1baa6554636e77b2f5d['data']||{})['failed']||0 }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_WhKKY"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_rO8G0",
+              "payload": {
+                "description": "{{ (e_6af4b1baa6554636e77b2f5d['data']||{})['message'] || ((((e_6af4b1baa6554636e77b2f5d['data']||{})['results']||[])[0]||{})['error']) || 'Please try again.' }}",
+                "title": "Couldn't assign the owner",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6af4b1baa6554636e77b2f5d['data']||{})['succeeded']||0 }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_hKVUR"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_3hkd6",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_MJSWs",
+                  "payload": {
+                    "dataSourceId": "e_6ade0f185236864dd83ca99e",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_vEchP",
+                  "payload": {
+                    "blockId": "b_GDuoZ",
+                    "methodName": "clearRowSelection"
+                  }
+                }
+              ],
+              "payload": {
+                "modalId": "b_6I2MW",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GT",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6af4b1baa6554636e77b2f5d['data']||{})['succeeded']||0 }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_dbH4k"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_g1kxQ",
+              "onSuccessActions": [
+                {
+                  "actionType": "setInterfaceSessionStorage",
+                  "id": "act_Xtjsx",
+                  "payload": {
+                    "operation": "REMOVE",
+                    "path": "sdrActingAs"
+                  }
+                },
+                {
+                  "actionType": "executeScript",
+                  "id": "act_s5IcA",
+                  "payload": {
+                    "script": "setTimeout(function () {\n  e_6ade0f185236864dd83ca99e.trigger();\n  e_6adcba870881d2257a38a851.trigger();\n  e_6adcba58925d282255f85817.trigger();\n  e_6af4b708a6554636e77bb265.trigger();\n}, 500);"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "Your access to {{ sessionStorage['sdrActingAs']?.['ownerName'] || 'your colleague' }}'s work has ended",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((func_8eVQj['value'] || {})['isActing'] && (['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6af4b1baa6554636e77b2f5d['data'] || {})['code']) !== -1 || ['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6af4b1baa6554636e77b2f5d['data'] || {})['reasonCode']) !== -1)) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_UCLHU"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3229
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectIds"
+        },
+        {
+          "p": "inputs.parameters.ownerId"
+        },
+        {
+          "p": "inputs.parameters.ownerEmail"
+        },
+        {
+          "p": "inputs.parameters.ownerName"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_If6c5",
+          "p": [
+            "var_If6c5['value']",
+            "var_If6c5['value'].length"
+          ]
+        },
+        {
+          "id": "b_GDuoZ",
+          "p": [
+            "b_GDuoZ['selectedRows']"
+          ]
+        },
+        {
+          "id": "func_0EMrk",
+          "p": [
+            "func_0EMrk['value']"
+          ]
+        },
+        {
+          "id": "b_XczJ1",
+          "p": [
+            "b_XczJ1['value']"
+          ]
+        },
+        {
+          "id": "func_8eVQj",
+          "p": [
+            "func_8eVQj['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af4a3155add295706026920",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "assign_owner",
+          "ownerEmail": "{{ String(b_XczJ1['value'] || '').trim().toLowerCase() }}",
+          "ownerId": "{{ ((func_0EMrk['value'] || []).find(o => o.email === String(b_XczJ1['value'] || '').trim().toLowerCase()) || {}).sfId || '' }}",
+          "ownerName": "{{ ((func_0EMrk['value'] || []).find(o => o.email === String(b_XczJ1['value'] || '').trim().toLowerCase()) || {}).name || '' }}",
+          "prospectIds": "{{ (var_If6c5['value'] && var_If6c5['value'].length) ? var_If6c5['value'] : (b_GDuoZ['selectedRows'] || []).map(function (r) { return r.id; }) }}",
+          "viewAs": "{{ (func_8eVQj['value'] || {})['isActing'] ? ((func_8eVQj['value'] || {})['ownerEmail'] || '') : '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "bulkAssignOwnerCall",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 50
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af4b1baa6554636e77b2f5d",
+  "key": "e_data_source:e_6af4b1baa6554636e77b2f5d",
+  "schemaVersion": 1,
+  "version": 50
+}

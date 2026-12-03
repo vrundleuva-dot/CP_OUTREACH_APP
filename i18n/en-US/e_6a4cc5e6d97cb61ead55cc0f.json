@@ -1,0 +1,295 @@
+{
+  "entity": {
+    "createdTime": 1792148221356,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129338796,
+      "deployedBy": 3,
+      "entityVersion": 97,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6a4cc5e6d97cb61ead55cc76",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129338802,
+    "modifiedTime": 1796129338802,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6a4cc5e6d97cb61ead55cc0f",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_1SFM1['component']['content']['value']": {
+          "value": "Bounced"
+        },
+        "b_3hMBw['component']['content']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['replied'] }}%"
+        },
+        "b_7lqih['component']['content']['value']": {
+          "value": "Paused"
+        },
+        "b_CDtMV['component']['content']['value']": {
+          "value": "Bounced"
+        },
+        "b_CwySu['component']['content']['value']": {
+          "value": "Automated multi-touch outreach plays"
+        },
+        "b_E0WAJ['component']['content']['value']": {
+          "value": "{{ Math.round((b_tii7Q['context']['currentRow']['properties']['replied'] * (b_tii7Q['context']['currentRow']['properties']['activeCount'] + b_tii7Q['context']['currentRow']['properties']['pausedCount'] + b_tii7Q['context']['currentRow']['properties']['failedCount'] + b_tii7Q['context']['currentRow']['properties']['bouncedCount'] + b_tii7Q['context']['currentRow']['properties']['pendingCount'])) / 100) }}"
+        },
+        "b_GOyve['component']['content']['value']": {
+          "value": "Active"
+        },
+        "b_I8hH5['component']['content']['value']": {
+          "value": "Paused"
+        },
+        "b_IKCQh['component']['content']['value']": {
+          "value": "{{ b_PUBeA['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_LjoU1['component']['content']['value']": {
+          "value": "{{ Math.round((b_tii7Q['context']['currentRow']['properties']['opened'] * (b_tii7Q['context']['currentRow']['properties']['activeCount'] + b_tii7Q['context']['currentRow']['properties']['pausedCount'] + b_tii7Q['context']['currentRow']['properties']['failedCount'] + b_tii7Q['context']['currentRow']['properties']['bouncedCount'] + b_tii7Q['context']['currentRow']['properties']['pendingCount'])) / 100) }}"
+        },
+        "b_M3rr4['component']['content']['value']": {
+          "value": "{{ Math.round((b_PUBeA['context']['currentRow']['properties']['replied'] * (b_PUBeA['context']['currentRow']['properties']['activeCount'] + b_PUBeA['context']['currentRow']['properties']['pausedCount'] + b_PUBeA['context']['currentRow']['properties']['failedCount'] + b_PUBeA['context']['currentRow']['properties']['bouncedCount'] + b_PUBeA['context']['currentRow']['properties']['pendingCount'])) / 100) }}"
+        },
+        "b_OnEX3['component']['content']['schema']['layout']['field1']['ui:placeholder']": {
+          "value": "Enter Sequence Name"
+        },
+        "b_OnEX3['component']['content']['schema']['layout']['field2']['ui:placeholder']": {
+          "value": "Select Campaign Type"
+        },
+        "b_OnEX3['component']['content']['schema']['layout']['field3']['ui:placeholder']": {
+          "value": "eg: Store Operations Campaign"
+        },
+        "b_OnEX3['component']['content']['schema']['layout']['field4']['ui:placeholder']": {
+          "value": "Select Exit Conditions"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field1']['title']": {
+          "value": "Sequence Name"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field2']['oneOf']['0']['title']": {
+          "value": "Outbound"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field2']['oneOf']['1']['title']": {
+          "value": "Inbound"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field2']['oneOf']['2']['title']": {
+          "value": "Nurture"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field2']['oneOf']['3']['title']": {
+          "value": "Re-engagement"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field2']['title']": {
+          "value": "Campaign Type"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field3']['title']": {
+          "value": "Campaign / Goal"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field4']['items']['oneOf']['0']['title']": {
+          "value": "Option 1"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field4']['items']['oneOf']['1']['title']": {
+          "value": "Option 2"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field4']['items']['oneOf']['2']['title']": {
+          "value": "Option 3"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field4']['title']": {
+          "value": "Exit Conditions"
+        },
+        "b_PUBeA['component']['content']['addOns']['topToolbar']['primaryActions']['0']['label']": {
+          "value": "Filter"
+        },
+        "b_PUBeA['component']['content']['addOns']['topToolbar']['primaryActions']['1']['label']": {
+          "value": "Keyword Search"
+        },
+        "b_PUBeA['component']['content']['addOns']['topToolbar']['primaryActions']['2']['label']": {
+          "value": "Sort"
+        },
+        "b_PUBeA['component']['content']['columns']['0']['label']": {
+          "value": "name"
+        },
+        "b_PUBeA['component']['content']['columns']['1']['label']": {
+          "value": "status"
+        },
+        "b_PUBeA['component']['content']['columns']['10']['label']": {
+          "value": "Replied"
+        },
+        "b_PUBeA['component']['content']['columns']['11']['label']": {
+          "value": "meetings"
+        },
+        "b_PUBeA['component']['content']['columns']['11']['value']": {
+          "value": "2%"
+        },
+        "b_PUBeA['component']['content']['columns']['12']['label']": {
+          "value": "Last run"
+        },
+        "b_PUBeA['component']['content']['columns']['12']['value']": {
+          "value": "{{ Math.floor((Date.now() - b_PUBeA['context']['currentRow']['createdTime']) / 60000) < 60 ? Math.floor((Date.now() - b_PUBeA['context']['currentRow']['createdTime']) / 60000) + 'min ago' : Math.floor((Date.now() - b_PUBeA['context']['currentRow']['createdTime']) / 3600000) + 'hr ago' }}"
+        },
+        "b_PUBeA['component']['content']['columns']['13']['label']": {
+          "value": "owner"
+        },
+        "b_PUBeA['component']['content']['columns']['2']['label']": {
+          "value": "Score"
+        },
+        "b_PUBeA['component']['content']['columns']['3']['label']": {
+          "value": "active"
+        },
+        "b_PUBeA['component']['content']['columns']['4']['label']": {
+          "value": "paused"
+        },
+        "b_PUBeA['component']['content']['columns']['5']['label']": {
+          "value": "failed"
+        },
+        "b_PUBeA['component']['content']['columns']['6']['label']": {
+          "value": "bounced"
+        },
+        "b_PUBeA['component']['content']['columns']['7']['label']": {
+          "value": "pending"
+        },
+        "b_PUBeA['component']['content']['columns']['8']['addOns']['description']": {
+          "value": "bbb"
+        },
+        "b_PUBeA['component']['content']['columns']['8']['label']": {
+          "value": "total"
+        },
+        "b_PUBeA['component']['content']['columns']['9']['label']": {
+          "value": "Opened"
+        },
+        "b_PUBeA['component']['content']['columns']['9']['value']": {
+          "value": "{{ b_PUBeA['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_QkJDA['component']['content']['value']": {
+          "value": "Pending"
+        },
+        "b_UDBle['component']['content']['value']": {
+          "value": "Sequences"
+        },
+        "b_Z3Zxx['component']['content']['value']": {
+          "value": "{{ Math.round((b_PUBeA['context']['currentRow']['properties']['opened'] * (b_PUBeA['context']['currentRow']['properties']['activeCount'] + b_PUBeA['context']['currentRow']['properties']['pausedCount'] + b_PUBeA['context']['currentRow']['properties']['failedCount'] + b_PUBeA['context']['currentRow']['properties']['bouncedCount'] + b_PUBeA['context']['currentRow']['properties']['pendingCount'])) / 100) }}"
+        },
+        "b_a04yW['component']['content']['value']": {
+          "value": "Active"
+        },
+        "b_dxXqk['component']['content']['value']": {
+          "value": "{{ b_PUBeA['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_eB4k7['component']['content']['value']": {
+          "value": "{{ b_PUBeA['context']['currentRow']['properties']['replied'] }}%"
+        },
+        "b_fTsQ4['component']['content']['value']": {
+          "value": "{{ Math.round((b_PUBeA['context']['currentRow']['properties']['opened'] * (b_PUBeA['context']['currentRow']['properties']['activeCount'] + b_PUBeA['context']['currentRow']['properties']['pausedCount'] + b_PUBeA['context']['currentRow']['properties']['failedCount'] + b_PUBeA['context']['currentRow']['properties']['bouncedCount'] + b_PUBeA['context']['currentRow']['properties']['pendingCount'])) / 100) }}"
+        },
+        "b_gYChk['component']['content']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['noOfSteps'] }} steps \u00b7 {{ b_tii7Q['context']['currentRow']['properties']['noOfDays'] }}d"
+        },
+        "b_iWAp9['component']['content']['value']": {
+          "value": "Failed"
+        },
+        "b_joLEC['component']['content']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_n6RhL['component']['content']['value']": {
+          "value": "Pending"
+        },
+        "b_p3dBK['component']['content']['value']": {
+          "value": "Create New Sequence"
+        },
+        "b_r3JBG['component']['content']['value']": {
+          "value": "+ Create Sequence"
+        },
+        "b_tii7Q['component']['content']['addOns']['topToolbar']['primaryActions']['0']['label']": {
+          "value": "Filter"
+        },
+        "b_tii7Q['component']['content']['addOns']['topToolbar']['primaryActions']['1']['label']": {
+          "value": "Keyword Search"
+        },
+        "b_tii7Q['component']['content']['addOns']['topToolbar']['primaryActions']['2']['label']": {
+          "value": "Sort"
+        },
+        "b_tii7Q['component']['content']['columns']['0']['label']": {
+          "value": "name"
+        },
+        "b_tii7Q['component']['content']['columns']['1']['label']": {
+          "value": "status"
+        },
+        "b_tii7Q['component']['content']['columns']['10']['label']": {
+          "value": "Replied"
+        },
+        "b_tii7Q['component']['content']['columns']['11']['label']": {
+          "value": "meetings"
+        },
+        "b_tii7Q['component']['content']['columns']['11']['value']": {
+          "value": "2%"
+        },
+        "b_tii7Q['component']['content']['columns']['12']['label']": {
+          "value": "Last run"
+        },
+        "b_tii7Q['component']['content']['columns']['12']['value']": {
+          "value": "{{ Math.floor((Date.now() - b_tii7Q['context']['currentRow']['createdTime']) / 60000) < 60 ? Math.floor((Date.now() - b_tii7Q['context']['currentRow']['createdTime']) / 60000) + 'min ago' : Math.floor((Date.now() - b_tii7Q['context']['currentRow']['createdTime']) / 3600000) + 'hr ago' }}"
+        },
+        "b_tii7Q['component']['content']['columns']['13']['label']": {
+          "value": "owner"
+        },
+        "b_tii7Q['component']['content']['columns']['2']['label']": {
+          "value": "Score"
+        },
+        "b_tii7Q['component']['content']['columns']['3']['label']": {
+          "value": "active"
+        },
+        "b_tii7Q['component']['content']['columns']['4']['label']": {
+          "value": "paused"
+        },
+        "b_tii7Q['component']['content']['columns']['5']['label']": {
+          "value": "failed"
+        },
+        "b_tii7Q['component']['content']['columns']['6']['label']": {
+          "value": "bounced"
+        },
+        "b_tii7Q['component']['content']['columns']['7']['label']": {
+          "value": "pending"
+        },
+        "b_tii7Q['component']['content']['columns']['8']['addOns']['description']": {
+          "value": "bbb"
+        },
+        "b_tii7Q['component']['content']['columns']['8']['label']": {
+          "value": "total"
+        },
+        "b_tii7Q['component']['content']['columns']['9']['label']": {
+          "value": "Opened"
+        },
+        "b_tii7Q['component']['content']['columns']['9']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_uZonN['component']['content']['value']": {
+          "value": "{{ b_PUBeA['context']['currentRow']['properties']['noOfSteps'] }} steps \u00b7 {{ b_PUBeA['context']['currentRow']['properties']['noOfDays'] }}d"
+        },
+        "b_vhMgV['component']['content']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_wdoZl['component']['content']['value']": {
+          "value": "Continue"
+        },
+        "b_wr4qa['component']['content']['value']": {
+          "value": "Failed"
+        },
+        "b_x2ijm['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_zuL0S['component']['content']['value']": {
+          "value": "{{ Math.round((b_tii7Q['context']['currentRow']['properties']['opened'] * (b_tii7Q['context']['currentRow']['properties']['activeCount'] + b_tii7Q['context']['currentRow']['properties']['pausedCount'] + b_tii7Q['context']['currentRow']['properties']['failedCount'] + b_tii7Q['context']['currentRow']['properties']['bouncedCount'] + b_tii7Q['context']['currentRow']['properties']['pendingCount'])) / 100) }}"
+        }
+      }
+    },
+    "standard": false,
+    "version": 97
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6a4cc5e6d97cb61ead55cc76",
+  "key": "e_i18n_namespace:e_6a4cc5e6d97cb61ead55cc76",
+  "schemaVersion": 1,
+  "version": 97
+}

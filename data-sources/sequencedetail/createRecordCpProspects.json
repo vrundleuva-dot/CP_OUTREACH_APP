@@ -1,0 +1,191 @@
+{
+  "entity": {
+    "createdTime": 1792148216282,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333790,
+      "deployedBy": 3,
+      "entityVersion": 181,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a53d93a87cd3b7aa8abd7fe",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333796,
+    "modifiedTime": 1796129333796,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_IEcAK",
+              "payload": {
+                "title": "Failed to create record!",
+                "type": "success"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_8orUT"
+          }
+        ],
+        "successEvents": []
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_create_record",
+        "resourceVersion": 758
+      },
+      "dP": [
+        {
+          "p": "inputs.record.name"
+        },
+        {
+          "p": "inputs.record.status"
+        },
+        {
+          "p": "inputs.record.scoreChange"
+        },
+        {
+          "p": "inputs.record.score"
+        },
+        {
+          "p": "inputs.record.designation"
+        },
+        {
+          "p": "inputs.record.accountName"
+        },
+        {
+          "p": "inputs.record.opportunityName"
+        },
+        {
+          "p": "inputs.record.latestActivity"
+        },
+        {
+          "p": "inputs.record.phoneNumber"
+        },
+        {
+          "p": "inputs.record.emailAddress"
+        },
+        {
+          "p": "inputs.record.linkedinId"
+        },
+        {
+          "p": "inputs.record.aiBrief"
+        },
+        {
+          "p": "inputs.record.aiSignals"
+        },
+        {
+          "p": "inputs.record.champion"
+        },
+        {
+          "p": "inputs.record.logoIcon"
+        },
+        {
+          "p": "inputs.record.next_steps"
+        },
+        {
+          "p": "inputs.record.columnChart"
+        },
+        {
+          "p": "inputs.record.prospectLogo"
+        },
+        {
+          "p": "inputs.record.step"
+        },
+        {
+          "p": "inputs.record.accountId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_S5DBJ",
+          "p": [
+            "b_S5DBJ['selectedRows'][0]['properties']['name']",
+            "b_S5DBJ['selectedRows'][0]['properties']['status']",
+            "b_S5DBJ['selectedRows'][0]['properties']['scoreChange']",
+            "b_S5DBJ['selectedRows'][0]['properties']['score']",
+            "b_S5DBJ['selectedRows'][0]['properties']['designation']",
+            "b_S5DBJ['selectedRows'][0]['properties']['accountName']",
+            "b_S5DBJ['selectedRows'][0]['properties']['opportunityName']",
+            "b_S5DBJ['selectedRows'][0]['properties']['latestActivity']",
+            "b_S5DBJ['selectedRows'][0]['properties']['phoneNumber']",
+            "b_S5DBJ['selectedRows'][0]['properties']['emailAddress']",
+            "b_S5DBJ['selectedRows'][0]['properties']['linkedinId']",
+            "b_S5DBJ['selectedRows'][0]['properties']['aiBrief']",
+            "b_S5DBJ['selectedRows'][0]['properties']['aiSignals']",
+            "b_S5DBJ['selectedRows'][0]['properties']['champion']",
+            "b_S5DBJ['selectedRows'][0]['properties']['logoIcon']",
+            "b_S5DBJ['selectedRows'][0]['properties']['next_steps']",
+            "b_S5DBJ['selectedRows'][0]['properties']['columnChart']",
+            "b_S5DBJ['selectedRows'][0]['properties']['prospectLogo']",
+            "b_S5DBJ['selectedRows'][0]['properties']['step']",
+            "b_S5DBJ['selectedRows'][0]['properties']['accountId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "batching": false,
+        "object_type": "cp_prospects",
+        "record": {
+          "accountId": "{{ b_S5DBJ['selectedRows'][0]['properties']['accountId'] }}",
+          "accountName": "{{ b_S5DBJ['selectedRows'][0]['properties']['accountName'] }}",
+          "aiBrief": "{{ b_S5DBJ['selectedRows'][0]['properties']['aiBrief'] }}",
+          "aiSignals": "{{ b_S5DBJ['selectedRows'][0]['properties']['aiSignals'] }}",
+          "champion": "{{ b_S5DBJ['selectedRows'][0]['properties']['champion'] }}",
+          "columnChart": "{{ b_S5DBJ['selectedRows'][0]['properties']['columnChart'] }}",
+          "designation": "{{ b_S5DBJ['selectedRows'][0]['properties']['designation'] }}",
+          "emailAddress": "{{ b_S5DBJ['selectedRows'][0]['properties']['emailAddress'] }}",
+          "isSelected": "false",
+          "latestActivity": "{{ b_S5DBJ['selectedRows'][0]['properties']['latestActivity'] }}",
+          "linkedinId": "{{ b_S5DBJ['selectedRows'][0]['properties']['linkedinId'] }}",
+          "logoIcon": "{{ b_S5DBJ['selectedRows'][0]['properties']['logoIcon'] }}",
+          "name": "{{ b_S5DBJ['selectedRows'][0]['properties']['name'] }}",
+          "next_steps": "{{ b_S5DBJ['selectedRows'][0]['properties']['next_steps'] }}",
+          "opportunityName": "{{ b_S5DBJ['selectedRows'][0]['properties']['opportunityName'] }}",
+          "phoneNumber": "{{ b_S5DBJ['selectedRows'][0]['properties']['phoneNumber'] }}",
+          "prospectLogo": "{{ b_S5DBJ['selectedRows'][0]['properties']['prospectLogo'] }}",
+          "score": "{{ b_S5DBJ['selectedRows'][0]['properties']['score'] }}",
+          "scoreChange": "{{ b_S5DBJ['selectedRows'][0]['properties']['scoreChange'] }}",
+          "status": "{{ b_S5DBJ['selectedRows'][0]['properties']['status'] }}",
+          "step": "{{ b_S5DBJ['selectedRows'][0]['properties']['step'] }}"
+        },
+        "skipIfBlank": false,
+        "useRawPayload": false,
+        "useUuid": false,
+        "writeThroughSessionVariables": false
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "createRecordCpProspects",
+      "options": {
+        "cacheConfig": {}
+      },
+      "parentId": "fd_wY13s",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 181
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a53d93a87cd3b7aa8abd7fe",
+  "key": "e_data_source:e_6a53d93a87cd3b7aa8abd7fe",
+  "schemaVersion": 1,
+  "version": 181
+}

@@ -1,0 +1,95 @@
+{
+  "entity": {
+    "createdTime": 1792148217142,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335207,
+      "deployedBy": 3,
+      "entityVersion": 180,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4cc5e6d97cb61ead55cc2b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335212,
+    "modifiedTime": 1796129335212,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 2231
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a4cc5e6d97cb61ead55cc3e",
+          "p": [
+            "e_6a4cc5e6d97cb61ead55cc3e['data']['properties']['accountName']",
+            "e_6a4cc5e6d97cb61ead55cc3e['data']['properties']['opportunityName']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_opportunities_object",
+        "page": {
+          "limit": 20,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ e_6a4cc5e6d97cb61ead55cc3e['data']['properties']['accountName'] }}"
+              },
+              "property": "properties_accountName"
+            },
+            {
+              "filter": {
+                "operator": "NOT_EQUAL",
+                "value": "{{ e_6a4cc5e6d97cb61ead55cc3e['data']['properties']['opportunityName'] }}"
+              },
+              "property": "properties_opportunityName"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cc5e6d97cb61ead55cc03",
+      "name": "dataSource41",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 180
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4cc5e6d97cb61ead55cc2b",
+  "key": "e_data_source:e_6a4cc5e6d97cb61ead55cc2b",
+  "schemaVersion": 1,
+  "version": 180
+}

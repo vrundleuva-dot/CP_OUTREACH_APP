@@ -1,0 +1,72 @@
+{
+  "entity": {
+    "createdTime": 1793694194904,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326020,
+      "deployedBy": 3,
+      "entityVersion": 83,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae98d63ae865d00f414a3fe",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326024,
+    "modifiedTime": 1796129326024,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_LkZfO",
+              "payload": {
+                "title": "Couldn't check your SDR Admin access. Settings are read-only for now.",
+                "type": "warning"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_UWOzM"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3201
+      },
+      "dpOn": [],
+      "inputs": {
+        "automationId": "6ae98a5ce1b032214b1b79be",
+        "executeOnSameVM": false,
+        "parameters": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf643d08f9657954457a6f",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "sdrAdminCheck",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 83
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae98d63ae865d00f414a3fe",
+  "key": "e_data_source:e_6ae98d63ae865d00f414a3fe",
+  "schemaVersion": 1,
+  "version": 83
+}

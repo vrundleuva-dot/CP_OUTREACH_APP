@@ -1,0 +1,116 @@
+{
+  "entity": {
+    "createdTime": 1793461307178,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326300,
+      "deployedBy": 3,
+      "entityVersion": 111,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae5f1dbb4f0d14b27a47cce",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326305,
+    "modifiedTime": 1796129326305,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_lzCOm",
+              "payload": {
+                "title": "Couldn't load history. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_3iKHQ"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3197
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.category"
+        },
+        {
+          "p": "inputs.parameters.userIds"
+        },
+        {
+          "p": "inputs.parameters.actions"
+        },
+        {
+          "p": "inputs.parameters.page"
+        },
+        {
+          "p": "inputs.parameters.pageSize"
+        },
+        {
+          "p": "inputs.parameters.timeZone"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_rdwpB",
+          "p": [
+            "var_rdwpB['value']"
+          ]
+        },
+        {
+          "id": "var_Hghwv",
+          "p": [
+            "var_Hghwv['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6addfe82f3cd5f19ed8e7be8",
+        "executeOnSameVM": false,
+        "parameters": {
+          "actions": "{{ [] }}",
+          "category": "{{ var_rdwpB['value'] && var_rdwpB['value'] !== 'All' ? var_rdwpB['value'] : '' }}",
+          "datePreset": "LAST_30",
+          "entityId": "",
+          "entityType": "admin_settings",
+          "page": "{{ 0 }}",
+          "pageSize": "{{ 50 }}",
+          "search": "",
+          "timeZone": "{{ Intl.DateTimeFormat().resolvedOptions().timeZone || 'America/New_York' }}",
+          "userIds": "{{ Array.isArray(var_Hghwv['value']) ? var_Hghwv['value'] : [] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf643d08f9657954457a6f",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "adminHistoryLog",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 111
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae5f1dbb4f0d14b27a47cce",
+  "key": "e_data_source:e_6ae5f1dbb4f0d14b27a47cce",
+  "schemaVersion": 1,
+  "version": 111
+}

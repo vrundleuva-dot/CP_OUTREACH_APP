@@ -1,0 +1,172 @@
+{
+  "entity": {
+    "createdTime": 1793135514613,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129329563,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adc772b925d282255ed1d57",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329569,
+    "modifiedTime": 1796129329569,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_hUBhf",
+              "payload": {
+                "title": "Couldn't check this sequence's prospects. Please try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_1av49"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_AqlXU",
+              "payload": {
+                "description": "Link at least one prospect to this sequence before launching.",
+                "title": "Please select a prospect first",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "LT",
+                        "value": "1"
+                      },
+                      "property": "{{ Number(e_6adc772b925d282255ed1d57['data']?.['total'] ?? (e_6adc772b925d282255ed1d57['data']?.['objects'] || []).length) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_j0zZM"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_W1uLt",
+              "payload": {
+                "dataSourceId": "e_6a56bc5a6454dc4d22ec5ec7",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GTE",
+                        "value": "1"
+                      },
+                      "property": "{{ Number(e_6adc772b925d282255ed1d57['data']?.['total'] ?? (e_6adc772b925d282255ed1d57['data']?.['objects'] || []).length) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_UgNGj"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16457
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequence_wise_prospects",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['seqId'] || '__no_sequence__' }}"
+              },
+              "property": "properties_sequenceId"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ op: 'AND', values: [ { field: 'properties_removedAt', op: 'MISSING', values: [] } ] }) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "countSequenceEnrolments",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adc772b925d282255ed1d57",
+  "key": "e_data_source:e_6adc772b925d282255ed1d57",
+  "schemaVersion": 1,
+  "version": 155
+}

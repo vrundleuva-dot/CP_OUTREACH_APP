@@ -1,0 +1,574 @@
+{
+  "entity": {
+    "createdTime": 1793135522979,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335633,
+      "deployedBy": 3,
+      "entityVersion": 84,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6adf8d0db373722e3c8ee426",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335641,
+    "modifiedTime": 1796129335641,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6adf6441dc07493166d132aa",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_04RXE['component']['content']['value']": {
+          "value": "The widest hours any sequence can send in, in each sequence's selected time zone (the prospect's or the rep's). Sequences can only narrow it."
+        },
+        "b_0F6sM['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_0Ve0P['component']['content']['value']": {
+          "value": "Over"
+        },
+        "b_3CVIQ['component']['content']['value']": {
+          "value": "Mon"
+        },
+        "b_3YvdE['component']['content']['value']": {
+          "value": "{{ (func_cZXmv['value'] || {})['holidayEmptySubtitle'] || '' }}"
+        },
+        "b_5vwDA['component']['content']['value']": {
+          "value": "Auto-pause on high bounce rate"
+        },
+        "b_7RbzQ['component']['content']['value']": {
+          "value": "{{ (func_cZXmv['value'] || {})['daysLine'] }}"
+        },
+        "b_87mIx['component']['content']['value']": {
+          "value": "{{ (func_cZXmv['value'] || {})['holidayEmptyTitle'] || 'No holidays yet' }}"
+        },
+        "b_9Cr2v['component']['content']['value']": {
+          "value": "Org send window"
+        },
+        "b_9OHET['component']['content']['value']": {
+          "value": "% marked as spam"
+        },
+        "b_AqxU8['component']['content']['value']": {
+          "value": "Thu"
+        },
+        "b_Buk3m['component']['content']['value']": {
+          "value": "{{ (func_cZXmv['value'] || {})['windowLine'] }}"
+        },
+        "b_FikqP['component']['content']['value']": {
+          "value": "per mailbox, across all sequences"
+        },
+        "b_HQAat['component']['content']['value']": {
+          "value": "Loading sending settings\u2026"
+        },
+        "b_Hcujv['component']['content']['columns']['0']['label']": {
+          "value": "Holiday"
+        },
+        "b_Hcujv['component']['content']['columns']['1']['label']": {
+          "value": "Date"
+        },
+        "b_Hcujv['component']['content']['columns']['2']['label']": {
+          "value": "Applies to"
+        },
+        "b_Hcujv['component']['content']['columns']['3']['label']": {
+          "value": "Added by"
+        },
+        "b_Hcujv['component']['content']['rowActions']['0']['label']": {
+          "value": "Remove"
+        },
+        "b_K7yYD['component']['content']['value']": {
+          "value": "Days any sequence can run on. Sequences can only remove days."
+        },
+        "b_LO7qY['component']['content']['value']": {
+          "value": "24:00"
+        },
+        "b_MHLdt['component']['content']['value']": {
+          "value": "Daily emails per mailbox"
+        },
+        "b_PH7sO['component']['content']['value']": {
+          "value": "12:00"
+        },
+        "b_PZZF9['component']['content']['value']": {
+          "value": "% bounced in 7 days"
+        },
+        "b_PqxEy['component']['content']['value']": {
+          "value": "Tue"
+        },
+        "b_Pvv5f['component']['content']['value']": {
+          "value": "{{ var_CrrjU['value']['winStart'] || '00:00' }}"
+        },
+        "b_RlMUV['component']['appearance']['emptyMessage']": {
+          "value": "{{ (func_cZXmv['value'] || {})['mailboxEmptyMessage'] || '' }}"
+        },
+        "b_RlMUV['component']['content']['columns']['0']['label']": {
+          "value": "Mailbox"
+        },
+        "b_RlMUV['component']['content']['columns']['1']['label']": {
+          "value": "Owner"
+        },
+        "b_RlMUV['component']['content']['columns']['2']['label']": {
+          "value": "Status"
+        },
+        "b_RlMUV['component']['content']['columns']['3']['label']": {
+          "value": "Sends today"
+        },
+        "b_RlMUV['component']['content']['columns']['4']['label']": {
+          "value": "Bounce \u00b7 7d"
+        },
+        "b_TuS1j['component']['content']['value']": {
+          "value": "Discard"
+        },
+        "b_TuS1j['events']['1']['action']['payload']['title']": {
+          "value": "Changes discarded."
+        },
+        "b_UnR63['component']['content']['value']": {
+          "value": "Add"
+        },
+        "b_VzKGH['component']['content']['value']": {
+          "value": "00:00"
+        },
+        "b_XsdGL['component']['content']['value']": {
+          "value": "{{ (func_cZXmv['value'] || {})['spamLine'] }}"
+        },
+        "b_Y4hnJ['component']['content']['value']": {
+          "value": "From"
+        },
+        "b_Z2DEM['component']['content']['value']": {
+          "value": "No automatic emails go out on these days. Sends due that day move to the next working day."
+        },
+        "b_Z614E['component']['content']['value']": {
+          "value": "Gap between automatic emails"
+        },
+        "b_cdblf['component']['content']['value']": {
+          "value": "{{ (func_cZXmv['value'] || {})['dirtyText'] }}"
+        },
+        "b_d1wph['component']['content']['value']": {
+          "value": "minutes, same mailbox"
+        },
+        "b_drqzL['component']['content']['value']": {
+          "value": "to"
+        },
+        "b_eIhpq['component']['content']['value']": {
+          "value": "Over"
+        },
+        "b_fbW4F['component']['content']['value']": {
+          "value": "Fri"
+        },
+        "b_gDyVE['component']['content']['value']": {
+          "value": "Sun"
+        },
+        "b_gGzXE['component']['content']['value']": {
+          "value": "06:00"
+        },
+        "b_iYCWU['component']['content']['options']['0']['label']": {
+          "value": "00:00"
+        },
+        "b_iYCWU['component']['content']['options']['1']['label']": {
+          "value": "00:30"
+        },
+        "b_iYCWU['component']['content']['options']['10']['label']": {
+          "value": "05:00"
+        },
+        "b_iYCWU['component']['content']['options']['11']['label']": {
+          "value": "05:30"
+        },
+        "b_iYCWU['component']['content']['options']['12']['label']": {
+          "value": "06:00"
+        },
+        "b_iYCWU['component']['content']['options']['13']['label']": {
+          "value": "06:30"
+        },
+        "b_iYCWU['component']['content']['options']['14']['label']": {
+          "value": "07:00"
+        },
+        "b_iYCWU['component']['content']['options']['15']['label']": {
+          "value": "07:30"
+        },
+        "b_iYCWU['component']['content']['options']['16']['label']": {
+          "value": "08:00"
+        },
+        "b_iYCWU['component']['content']['options']['17']['label']": {
+          "value": "08:30"
+        },
+        "b_iYCWU['component']['content']['options']['18']['label']": {
+          "value": "09:00"
+        },
+        "b_iYCWU['component']['content']['options']['19']['label']": {
+          "value": "09:30"
+        },
+        "b_iYCWU['component']['content']['options']['2']['label']": {
+          "value": "01:00"
+        },
+        "b_iYCWU['component']['content']['options']['20']['label']": {
+          "value": "10:00"
+        },
+        "b_iYCWU['component']['content']['options']['21']['label']": {
+          "value": "10:30"
+        },
+        "b_iYCWU['component']['content']['options']['22']['label']": {
+          "value": "11:00"
+        },
+        "b_iYCWU['component']['content']['options']['23']['label']": {
+          "value": "11:30"
+        },
+        "b_iYCWU['component']['content']['options']['24']['label']": {
+          "value": "12:00"
+        },
+        "b_iYCWU['component']['content']['options']['25']['label']": {
+          "value": "12:30"
+        },
+        "b_iYCWU['component']['content']['options']['26']['label']": {
+          "value": "13:00"
+        },
+        "b_iYCWU['component']['content']['options']['27']['label']": {
+          "value": "13:30"
+        },
+        "b_iYCWU['component']['content']['options']['28']['label']": {
+          "value": "14:00"
+        },
+        "b_iYCWU['component']['content']['options']['29']['label']": {
+          "value": "14:30"
+        },
+        "b_iYCWU['component']['content']['options']['3']['label']": {
+          "value": "01:30"
+        },
+        "b_iYCWU['component']['content']['options']['30']['label']": {
+          "value": "15:00"
+        },
+        "b_iYCWU['component']['content']['options']['31']['label']": {
+          "value": "15:30"
+        },
+        "b_iYCWU['component']['content']['options']['32']['label']": {
+          "value": "16:00"
+        },
+        "b_iYCWU['component']['content']['options']['33']['label']": {
+          "value": "16:30"
+        },
+        "b_iYCWU['component']['content']['options']['34']['label']": {
+          "value": "17:00"
+        },
+        "b_iYCWU['component']['content']['options']['35']['label']": {
+          "value": "17:30"
+        },
+        "b_iYCWU['component']['content']['options']['36']['label']": {
+          "value": "18:00"
+        },
+        "b_iYCWU['component']['content']['options']['37']['label']": {
+          "value": "18:30"
+        },
+        "b_iYCWU['component']['content']['options']['38']['label']": {
+          "value": "19:00"
+        },
+        "b_iYCWU['component']['content']['options']['39']['label']": {
+          "value": "19:30"
+        },
+        "b_iYCWU['component']['content']['options']['4']['label']": {
+          "value": "02:00"
+        },
+        "b_iYCWU['component']['content']['options']['40']['label']": {
+          "value": "20:00"
+        },
+        "b_iYCWU['component']['content']['options']['41']['label']": {
+          "value": "20:30"
+        },
+        "b_iYCWU['component']['content']['options']['42']['label']": {
+          "value": "21:00"
+        },
+        "b_iYCWU['component']['content']['options']['43']['label']": {
+          "value": "21:30"
+        },
+        "b_iYCWU['component']['content']['options']['44']['label']": {
+          "value": "22:00"
+        },
+        "b_iYCWU['component']['content']['options']['45']['label']": {
+          "value": "22:30"
+        },
+        "b_iYCWU['component']['content']['options']['46']['label']": {
+          "value": "23:00"
+        },
+        "b_iYCWU['component']['content']['options']['47']['label']": {
+          "value": "23:30"
+        },
+        "b_iYCWU['component']['content']['options']['48']['label']": {
+          "value": "24:00"
+        },
+        "b_iYCWU['component']['content']['options']['5']['label']": {
+          "value": "02:30"
+        },
+        "b_iYCWU['component']['content']['options']['6']['label']": {
+          "value": "03:00"
+        },
+        "b_iYCWU['component']['content']['options']['7']['label']": {
+          "value": "03:30"
+        },
+        "b_iYCWU['component']['content']['options']['8']['label']": {
+          "value": "04:00"
+        },
+        "b_iYCWU['component']['content']['options']['9']['label']": {
+          "value": "04:30"
+        },
+        "b_iYCWU['component']['content']['placeholder']": {
+          "value": "Time"
+        },
+        "b_ibsJO['component']['content']['value']": {
+          "value": "Org working days"
+        },
+        "b_jDVQx['component']['content']['value']": {
+          "value": "Mailboxes & deliverability"
+        },
+        "b_jUy6n['component']['content']['value']": {
+          "value": "Wed"
+        },
+        "b_juyWy['component']['content']['value']": {
+          "value": "Org holiday list"
+        },
+        "b_ko2gn['component']['content']['value']": {
+          "value": "Mailboxes"
+        },
+        "b_lWgvr['component']['content']['value']": {
+          "value": "Auto-pause on spam complaints"
+        },
+        "b_mORB0['component']['content']['value']": {
+          "value": "{{ (func_cZXmv['value'] || {})['dailyLine'] }}"
+        },
+        "b_pxXGm['component']['content']['value']": {
+          "value": "{{ (func_cZXmv['value'] || {})['gapLine'] }}"
+        },
+        "b_qAFGO['component']['content']['value']": {
+          "value": "Save changes"
+        },
+        "b_qQ5Va['component']['content']['value']": {
+          "value": "18:00"
+        },
+        "b_rkc8q['component']['content']['value']": {
+          "value": "Only SDR Admins can change these settings."
+        },
+        "b_rrxoB['component']['content']['value']": {
+          "value": "Sending limits & send window"
+        },
+        "b_s9g3h['component']['content']['value']": {
+          "value": "{{ var_CrrjU['value']['winEnd'] || '24:00' }}"
+        },
+        "b_tHIaU['component']['content']['value']": {
+          "value": "Add holiday"
+        },
+        "b_uGcE8['component']['content']['schema']['layout']['countries']['ui:placeholder']": {
+          "value": "{{ (func_7W0PI['value'] || {})['countriesPlaceholder'] || 'Loading\u2026' }}"
+        },
+        "b_uGcE8['component']['content']['schema']['layout']['date']['ui:placeholder']": {
+          "value": "Pick a date"
+        },
+        "b_uGcE8['component']['content']['schema']['layout']['name']['ui:placeholder']": {
+          "value": "e.g. Company shutdown"
+        },
+        "b_uGcE8['component']['content']['schema']['layout']['zones']['ui:placeholder']": {
+          "value": "{{ (func_7W0PI['value'] || {})['zonesPlaceholder'] || 'Loading\u2026' }}"
+        },
+        "b_uGcE8['component']['content']['schema']['schema']['properties']['countries']['title']": {
+          "value": "Countries"
+        },
+        "b_uGcE8['component']['content']['schema']['schema']['properties']['date']['title']": {
+          "value": "Date"
+        },
+        "b_uGcE8['component']['content']['schema']['schema']['properties']['name']['title']": {
+          "value": "Holiday name"
+        },
+        "b_uGcE8['component']['content']['schema']['schema']['properties']['scope']['oneOf']['0']['title']": {
+          "value": "All countries & time zones"
+        },
+        "b_uGcE8['component']['content']['schema']['schema']['properties']['scope']['oneOf']['1']['title']": {
+          "value": "Specific countries"
+        },
+        "b_uGcE8['component']['content']['schema']['schema']['properties']['scope']['oneOf']['2']['title']": {
+          "value": "Specific time zones"
+        },
+        "b_uGcE8['component']['content']['schema']['schema']['properties']['scope']['title']": {
+          "value": "Applies to"
+        },
+        "b_uGcE8['component']['content']['schema']['schema']['properties']['zones']['title']": {
+          "value": "Time zones"
+        },
+        "b_uStTv['component']['content']['options']['0']['label']": {
+          "value": "00:00"
+        },
+        "b_uStTv['component']['content']['options']['1']['label']": {
+          "value": "00:30"
+        },
+        "b_uStTv['component']['content']['options']['10']['label']": {
+          "value": "05:00"
+        },
+        "b_uStTv['component']['content']['options']['11']['label']": {
+          "value": "05:30"
+        },
+        "b_uStTv['component']['content']['options']['12']['label']": {
+          "value": "06:00"
+        },
+        "b_uStTv['component']['content']['options']['13']['label']": {
+          "value": "06:30"
+        },
+        "b_uStTv['component']['content']['options']['14']['label']": {
+          "value": "07:00"
+        },
+        "b_uStTv['component']['content']['options']['15']['label']": {
+          "value": "07:30"
+        },
+        "b_uStTv['component']['content']['options']['16']['label']": {
+          "value": "08:00"
+        },
+        "b_uStTv['component']['content']['options']['17']['label']": {
+          "value": "08:30"
+        },
+        "b_uStTv['component']['content']['options']['18']['label']": {
+          "value": "09:00"
+        },
+        "b_uStTv['component']['content']['options']['19']['label']": {
+          "value": "09:30"
+        },
+        "b_uStTv['component']['content']['options']['2']['label']": {
+          "value": "01:00"
+        },
+        "b_uStTv['component']['content']['options']['20']['label']": {
+          "value": "10:00"
+        },
+        "b_uStTv['component']['content']['options']['21']['label']": {
+          "value": "10:30"
+        },
+        "b_uStTv['component']['content']['options']['22']['label']": {
+          "value": "11:00"
+        },
+        "b_uStTv['component']['content']['options']['23']['label']": {
+          "value": "11:30"
+        },
+        "b_uStTv['component']['content']['options']['24']['label']": {
+          "value": "12:00"
+        },
+        "b_uStTv['component']['content']['options']['25']['label']": {
+          "value": "12:30"
+        },
+        "b_uStTv['component']['content']['options']['26']['label']": {
+          "value": "13:00"
+        },
+        "b_uStTv['component']['content']['options']['27']['label']": {
+          "value": "13:30"
+        },
+        "b_uStTv['component']['content']['options']['28']['label']": {
+          "value": "14:00"
+        },
+        "b_uStTv['component']['content']['options']['29']['label']": {
+          "value": "14:30"
+        },
+        "b_uStTv['component']['content']['options']['3']['label']": {
+          "value": "01:30"
+        },
+        "b_uStTv['component']['content']['options']['30']['label']": {
+          "value": "15:00"
+        },
+        "b_uStTv['component']['content']['options']['31']['label']": {
+          "value": "15:30"
+        },
+        "b_uStTv['component']['content']['options']['32']['label']": {
+          "value": "16:00"
+        },
+        "b_uStTv['component']['content']['options']['33']['label']": {
+          "value": "16:30"
+        },
+        "b_uStTv['component']['content']['options']['34']['label']": {
+          "value": "17:00"
+        },
+        "b_uStTv['component']['content']['options']['35']['label']": {
+          "value": "17:30"
+        },
+        "b_uStTv['component']['content']['options']['36']['label']": {
+          "value": "18:00"
+        },
+        "b_uStTv['component']['content']['options']['37']['label']": {
+          "value": "18:30"
+        },
+        "b_uStTv['component']['content']['options']['38']['label']": {
+          "value": "19:00"
+        },
+        "b_uStTv['component']['content']['options']['39']['label']": {
+          "value": "19:30"
+        },
+        "b_uStTv['component']['content']['options']['4']['label']": {
+          "value": "02:00"
+        },
+        "b_uStTv['component']['content']['options']['40']['label']": {
+          "value": "20:00"
+        },
+        "b_uStTv['component']['content']['options']['41']['label']": {
+          "value": "20:30"
+        },
+        "b_uStTv['component']['content']['options']['42']['label']": {
+          "value": "21:00"
+        },
+        "b_uStTv['component']['content']['options']['43']['label']": {
+          "value": "21:30"
+        },
+        "b_uStTv['component']['content']['options']['44']['label']": {
+          "value": "22:00"
+        },
+        "b_uStTv['component']['content']['options']['45']['label']": {
+          "value": "22:30"
+        },
+        "b_uStTv['component']['content']['options']['46']['label']": {
+          "value": "23:00"
+        },
+        "b_uStTv['component']['content']['options']['47']['label']": {
+          "value": "23:30"
+        },
+        "b_uStTv['component']['content']['options']['48']['label']": {
+          "value": "24:00"
+        },
+        "b_uStTv['component']['content']['options']['5']['label']": {
+          "value": "02:30"
+        },
+        "b_uStTv['component']['content']['options']['6']['label']": {
+          "value": "03:00"
+        },
+        "b_uStTv['component']['content']['options']['7']['label']": {
+          "value": "03:30"
+        },
+        "b_uStTv['component']['content']['options']['8']['label']": {
+          "value": "04:00"
+        },
+        "b_uStTv['component']['content']['options']['9']['label']": {
+          "value": "04:30"
+        },
+        "b_uStTv['component']['content']['placeholder']": {
+          "value": "Time"
+        },
+        "b_v3RQ2['component']['content']['value']": {
+          "value": "A paused or disconnected mailbox stops sending; its prospects wait, or move to another mailbox in rotation."
+        },
+        "b_vvxk3['component']['content']['value']": {
+          "value": "{{ (func_cZXmv['value'] || {})['settingsLine'] || '' }}"
+        },
+        "b_yQNOh['component']['content']['value']": {
+          "value": "Sat"
+        },
+        "b_yhrCA['component']['content']['value']": {
+          "value": "{{ (func_cZXmv['value'] || {})['bounceLine'] }}"
+        },
+        "b_z31GP['component']['content']['options']['data']['0']['label']": {
+          "value": "Upcoming"
+        },
+        "b_z31GP['component']['content']['options']['data']['1']['label']": {
+          "value": "All"
+        },
+        "b_zC2BP['component']['content']['value']": {
+          "value": "Holidays & calendar"
+        }
+      }
+    },
+    "standard": false,
+    "version": 84
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6adf8d0db373722e3c8ee426",
+  "key": "e_i18n_namespace:e_6adf8d0db373722e3c8ee426",
+  "schemaVersion": 1,
+  "version": 84
+}

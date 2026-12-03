@@ -1,0 +1,126 @@
+{
+  "entity": {
+    "createdTime": 1792148215337,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331793,
+      "deployedBy": 3,
+      "entityVersion": 175,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a61c1e7271a1b5f9e6f5e24",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331798,
+    "modifiedTime": 1796129331798,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 657
+      },
+      "dP": [
+        {
+          "p": "inputs.searchField.expression"
+        },
+        {
+          "p": "inputs.page.limit"
+        },
+        {
+          "p": "inputs.page.offset"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_yVNUt",
+          "p": [
+            "b_yVNUt['state']['search']"
+          ]
+        },
+        {
+          "id": "b_0cRvb",
+          "p": [
+            "b_0cRvb['pagination']['pageSize']",
+            "b_0cRvb['pagination']['offset']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['opportunityId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": "{{ b_0cRvb['pagination']['pageSize'] }}",
+          "offset": "{{ b_0cRvb['pagination']['offset'] }}",
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_yVNUt['state']['search'] }}",
+          "fields": [
+            "properties_prospectName",
+            "properties_lastName",
+            "properties_firstName"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "CONTAINS",
+                "value": "{{ pageInputs['opportunityId'] }}"
+              },
+              "property": "properties_effectsOpportunity"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchRecordsSdrProspectsNotes",
+      "options": {
+        "cacheConfig": {}
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 175
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a61c1e7271a1b5f9e6f5e24",
+  "key": "e_data_source:e_6a61c1e7271a1b5f9e6f5e24",
+  "schemaVersion": 1,
+  "version": 175
+}

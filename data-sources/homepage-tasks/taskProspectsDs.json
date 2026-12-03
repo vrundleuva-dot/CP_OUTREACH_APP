@@ -1,0 +1,80 @@
+{
+  "entity": {
+    "createdTime": 1793135515822,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331099,
+      "deployedBy": 3,
+      "entityVersion": 170,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ad8d4c4c32eef320f9faf21",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331105,
+    "modifiedTime": 1796129331105,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16452
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 5000
+        },
+        "sortBy": [
+          {
+            "field": "properties_prospectName",
+            "order": "ASC"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "NOT_STARTS_WITH",
+                "value": "ZZTEST"
+              },
+              "property": "properties_prospectName"
+            },
+            {
+              "filter": {
+                "operator": "EXISTS"
+              },
+              "property": "properties_prospectName"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "taskProspectsDs",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 170
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ad8d4c4c32eef320f9faf21",
+  "key": "e_data_source:e_6ad8d4c4c32eef320f9faf21",
+  "schemaVersion": 1,
+  "version": 170
+}

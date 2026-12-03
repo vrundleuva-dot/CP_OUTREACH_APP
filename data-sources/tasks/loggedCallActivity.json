@@ -1,0 +1,111 @@
+{
+  "entity": {
+    "createdTime": 1793285288265,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326843,
+      "deployedBy": 3,
+      "entityVersion": 134,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae32b8f18c68d63d61db2c8",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326848,
+    "modifiedTime": 1796129326848,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16479
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_activity_latest",
+        "page": {
+          "limit": 5,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [
+          {
+            "field": "cTm",
+            "order": "DESC"
+          }
+        ],
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+              },
+              "property": "properties_taskId"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "loggedCallActivity",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 134
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae32b8f18c68d63d61db2c8",
+  "key": "e_data_source:e_6ae32b8f18c68d63d61db2c8",
+  "schemaVersion": 1,
+  "version": 134
+}

@@ -1,0 +1,180 @@
+{
+  "entity": {
+    "createdTime": 1795376438493,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322140,
+      "deployedBy": 3,
+      "entityVersion": 10,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b01fe914ca0e24bf1a035c5",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322148,
+    "modifiedTime": 1796129322148,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_LqdCI",
+              "payload": {
+                "description": "{{ ((e_6b01fe914ca0e24bf1a035c5['error'] || {})['message']) || '' }}",
+                "title": "Could not link the prospect. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_qySEo"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_DPKfn",
+              "payload": {
+                "blockId": "b_9NCWq",
+                "methodName": "refetchData"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_JC6s9"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Qqpz9",
+              "payload": {
+                "autoHideDuration": 6000,
+                "description": "{{ ((e_6b01fe914ca0e24bf1a035c5['data'] || {})['message']) || 'No details were returned.' }}",
+                "title": "The prospect was not linked to this opportunity",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ ((e_6b01fe914ca0e24bf1a035c5['data'] || {})['status']) || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_7qlID"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_iEs3B",
+              "payload": {
+                "autoHideDuration": 6000,
+                "description": "{{ ((e_6b01fe914ca0e24bf1a035c5['data'] || {}))['sfMessage'] || 'The link is saved in the app only.' }}",
+                "title": "Salesforce did not link the prospect",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "refused"
+                      },
+                      "property": "{{ ((e_6b01fe914ca0e24bf1a035c5['data'] || {}))['sfStatus'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_zY7tH"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3270
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.opportunityRecordId"
+        },
+        {
+          "p": "inputs.parameters.prospectRecordId"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a4e4b7af0fc262d964318e9",
+          "p": [
+            "e_6a4e4b7af0fc262d964318e9['data']"
+          ]
+        },
+        {
+          "id": "e_6afeb469b59baa08e088df9e",
+          "p": [
+            "e_6afeb469b59baa08e088df9e['data']"
+          ]
+        },
+        {
+          "id": "func_4g5tC",
+          "p": [
+            "func_4g5tC['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b01f74a53064d20415894e9",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "link_prospect",
+          "opportunityRecordId": "{{ ((e_6a4e4b7af0fc262d964318e9['data'] || {})['id']) || '' }}",
+          "prospectRecordId": "{{ ((e_6afeb469b59baa08e088df9e['data'] || {})['prospectRecordId']) || '' }}",
+          "viewAs": "{{ (func_4g5tC['value'] || {})['ownerEmail'] || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "linkProspectGuarded",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 10
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b01fe914ca0e24bf1a035c5",
+  "key": "e_data_source:e_6b01fe914ca0e24bf1a035c5",
+  "schemaVersion": 1,
+  "version": 10
+}

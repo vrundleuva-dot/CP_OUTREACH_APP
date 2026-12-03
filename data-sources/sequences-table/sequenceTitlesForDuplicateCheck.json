@@ -1,0 +1,93 @@
+{
+  "entity": {
+    "createdTime": 1793135512936,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327342,
+      "deployedBy": 3,
+      "entityVersion": 154,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae07df333138b70eddac41f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327347,
+    "modifiedTime": 1796129327347,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16473
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_gz1k6",
+          "p": [
+            "func_gz1k6['value']",
+            "func_gz1k6['value']['ownerEmail']"
+          ]
+        },
+        {
+          "id": "var_qfX3H",
+          "p": [
+            "var_qfX3H['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "properties.title",
+          "properties.isArchive"
+        ],
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequences",
+        "page": {
+          "limit": 1000,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ (func_gz1k6['value'] || {})['isActing'] ? func_gz1k6['value']['ownerEmail'] : var_qfX3H['value'] }}"
+              },
+              "property": "properties_owner"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "sequenceTitlesForDuplicateCheck",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 154
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae07df333138b70eddac41f",
+  "key": "e_data_source:e_6ae07df333138b70eddac41f",
+  "schemaVersion": 1,
+  "version": 154
+}

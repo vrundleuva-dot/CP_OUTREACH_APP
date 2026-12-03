@@ -1,0 +1,149 @@
+{
+  "entity": {
+    "createdTime": 1793135513093,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327517,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfd14fb373722e3cb16662",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327521,
+    "modifiedTime": 1796129327521,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_0FA1J",
+              "payload": {
+                "description": "{{ (e_6adfd14fb373722e3cb16662['error'] && (e_6adfd14fb373722e3cb16662['error']['message'] || String(e_6adfd14fb373722e3cb16662['error']))) || 'Please reload the page to try again.' }}",
+                "title": "Couldn't load the call settings",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Rj1SV"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_tf04F",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (Array.isArray(e_6adfd14fb373722e3cb16662['data']?.['objects']?.[0]?.['properties']?.['value']?.['outcomes']) && e_6adfd14fb373722e3cb16662['data']?.['objects']?.[0]?.['properties']?.['value']['outcomes'].length ? e_6adfd14fb373722e3cb16662['data']?.['objects']?.[0]?.['properties']?.['value']['outcomes'] : null) || var_YHyKw['value'] }}"
+                },
+                "variableId": "var_YHyKw"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_uaKzK"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_jU1sx",
+              "payload": {
+                "operationDetails": {
+                  "operation": "MERGE",
+                  "value": "{{ { \"requireNotes\": !!(e_6adfd14fb373722e3cb16662['data']?.['objects']?.[0]?.['properties']?.['value']?.['requireNotes']) } }}"
+                },
+                "variableId": "var_6JLgx"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_phGEt"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_KptqW",
+              "payload": {
+                "operationDetails": {
+                  "operation": "MERGE",
+                  "value": "{{ { \"requireNotes\": !!(e_6adfd14fb373722e3cb16662['data']?.['objects']?.[0]?.['properties']?.['value']?.['requireNotes']), \"outcomes\": var_YHyKw['value'] } }}"
+                },
+                "variableId": "var_MQ8vj"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_B9eMh"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_ilzUm",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ ((var_YHyKw['value'] || [])[0] || {})['code'] || '' }}"
+                },
+                "variableId": "var_MCqD7"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_zquAN"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16472
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sync_settings",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "org_call_settings"
+              },
+              "property": "properties_settingKey"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchCallSettings",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfd14fb373722e3cb16662",
+  "key": "e_data_source:e_6adfd14fb373722e3cb16662",
+  "schemaVersion": 1,
+  "version": 155
+}

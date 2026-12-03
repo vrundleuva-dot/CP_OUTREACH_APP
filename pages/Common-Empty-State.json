@@ -1,0 +1,518 @@
+{
+  "entity": {
+    "createdTime": 1793195581273,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129301452,
+      "deployedBy": 3,
+      "entityVersion": 78,
+      "version": 122
+    },
+    "entityType": "e_component",
+    "id": "e_6ae198aba6043b291a0e2ed3",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129301459,
+    "modifiedTime": 1796129301459,
+    "ownerUserId": 3,
+    "properties": {
+      "blocks": {
+        "b_2MV8P": {
+          "component": {
+            "appearance": {
+              "featured": {
+                "color": "white"
+              },
+              "size": "md",
+              "transparent": {
+                "color": "text-brand-primary"
+              },
+              "variant": "transparent"
+            },
+            "componentType": "Icon",
+            "content": {
+              "icon": "{{ pageInputs['icon'] }}"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.icon"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "emptyStateIcon",
+          "dpOn": [
+            {
+              "id": "pageInputs",
+              "p": [
+                "pageInputs['icon']"
+              ]
+            }
+          ],
+          "id": "b_2MV8P",
+          "parentId": "b_9WutK",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_4LqMH": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "column",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-xs"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "pb-3xl",
+                    "t": "pt-4xl"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_9WutK",
+                "b_P9Orh",
+                "b_52HbR",
+                "b_A9EPA",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "emptyStateRoot",
+          "dpOn": [],
+          "id": "b_4LqMH",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_52HbR": {
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": "text-secondary",
+              "styles": {
+                "maxWidth": {
+                  "custom": "360px"
+                }
+              },
+              "variant": "text-xsm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ pageInputs['subtext'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "emptyStateSubtext",
+          "dpOn": [
+            {
+              "id": "pageInputs",
+              "p": [
+                "pageInputs['subtext']"
+              ]
+            }
+          ],
+          "id": "b_52HbR",
+          "parentId": "b_4LqMH",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_9WutK": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "column",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#FAF6EFFF"
+                },
+                "borderColor": {
+                  "all": {
+                    "custom": "var(--border-secondary)"
+                  }
+                },
+                "borderRadius": {
+                  "all": "rounded-full"
+                },
+                "borderStyle": {
+                  "all": "border-solid"
+                },
+                "borderWidth": {
+                  "all": "1px"
+                },
+                "gap": {
+                  "all": "gap-md"
+                },
+                "height": {
+                  "custom": "40px"
+                },
+                "layout": "flex-shrink-0",
+                "margin": {
+                  "custom": {
+                    "b": "mb-md"
+                  }
+                },
+                "minHeight": {
+                  "custom": "40px"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": {
+                  "custom": "40px"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_2MV8P",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "emptyStateBadge",
+          "dpOn": [],
+          "id": "b_9WutK",
+          "parentId": "b_4LqMH",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_A9EPA": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "sm",
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "t": "mt-md"
+                  }
+                },
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "{{ pageInputs['actionLabel'] || 'Clear filters' }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "emptyStateActionButton",
+          "dpOn": [
+            {
+              "id": "pageInputs",
+              "p": [
+                "pageInputs['actionLabel']",
+                "pageInputs['showAction']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "emitPageEvent",
+                "id": "act_tdIhD",
+                "payload": {
+                  "eventType": "onActionClick"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_X8hjd"
+            }
+          ],
+          "id": "b_A9EPA",
+          "parentId": "b_4LqMH",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "true"
+                    },
+                    "property": "{{ pageInputs['showAction'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_P9Orh": {
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": "text-primary",
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ pageInputs['heading'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "emptyStateHeading",
+          "dpOn": [
+            {
+              "id": "pageInputs",
+              "p": [
+                "pageInputs['heading']"
+              ]
+            }
+          ],
+          "id": "b_P9Orh",
+          "parentId": "b_4LqMH",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "footer_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "footer",
+          "dpOn": [],
+          "id": "footer_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "header_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "header",
+          "dpOn": [],
+          "id": "header_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "root_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-workspace",
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "height": "h-full",
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_4LqMH",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body",
+          "dpOn": [],
+          "id": "root_id",
+          "visibility": {
+            "value": true
+          }
+        }
+      },
+      "componentType": "MODULE",
+      "dataSources": {},
+      "events": [
+        {
+          "eventType": "onActionClick",
+          "label": "On action click"
+        }
+      ],
+      "flags": {
+        "shouldUseBuiltDependencies": true
+      },
+      "inboundEvents": [],
+      "inputSchema": {
+        "schema": {
+          "properties": {
+            "actionLabel": {
+              "type": "string"
+            },
+            "heading": {
+              "type": "string"
+            },
+            "icon": {
+              "type": "string"
+            },
+            "showAction": {
+              "type": "boolean"
+            },
+            "subtext": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "icon",
+            "heading"
+          ]
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfaceType": "application",
+      "layout": {
+        "body": "root_id",
+        "footer": "footer_id",
+        "header": "header_id"
+      },
+      "metadata": {
+        "_blockCounter": {
+          "Button": 1,
+          "Icon": 1,
+          "Stack": 2,
+          "Typography": 2
+        },
+        "_pageEventCounter": 1,
+        "_version": 2
+      },
+      "name": "Common - Empty State",
+      "outputSchema": {
+        "schema": {
+          "properties": {},
+          "required": []
+        }
+      },
+      "pageVariables": {}
+    },
+    "standard": false,
+    "version": 78
+  },
+  "entityType": "e_component",
+  "id": "e_6ae198aba6043b291a0e2ed3",
+  "key": "e_component:e_6ae198aba6043b291a0e2ed3",
+  "schemaVersion": 1,
+  "version": 78
+}

@@ -1,0 +1,328 @@
+{
+  "entity": {
+    "createdTime": 1795376438512,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322187,
+      "deployedBy": 3,
+      "entityVersion": 11,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b01f7924ca0e24bf19fdf1f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322192,
+    "modifiedTime": 1796129322192,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_KZ9Nt",
+              "payload": {
+                "title": "Could not delete the selected prospect(s). Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Sw3a0"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_PoE5I",
+              "onSuccessActions": [
+                {
+                  "actionType": "setInterfaceSessionStorage",
+                  "id": "act_nkRGp",
+                  "payload": {
+                    "operation": "REMOVE",
+                    "path": "sdrActingAs"
+                  }
+                },
+                {
+                  "actionType": "executeScript",
+                  "id": "act_fL3ca",
+                  "payload": {
+                    "script": "setTimeout(function () {\n  e_6ade0f185236864dd83ca99e.trigger();\n  e_6adcba870881d2257a38a851.trigger();\n  e_6adcba58925d282255f85817.trigger();\n  e_6af4b708a6554636e77bb265.trigger();\n}, 500);"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "Your access to {{ sessionStorage['sdrActingAs']?.['ownerName'] || 'your colleague' }}'s work has ended",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((func_8eVQj['value'] || {})['isActing'] && (['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6b01f7924ca0e24bf19fdf1f['data'] || {})['code']) !== -1 || ['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6b01f7924ca0e24bf19fdf1f['data'] || {})['reasonCode']) !== -1)) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Z2U8q"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_sCIZA",
+              "payload": {
+                "title": "{{ 'Deleted ' + ((e_6b01f7924ca0e24bf19fdf1f['data']||{})['succeeded'] || 0) + ' prospect(s)' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (e_6b01f7924ca0e24bf19fdf1f['data']||{})['ok'] === true && ((e_6b01f7924ca0e24bf19fdf1f['data']||{})['succeeded'] || 0) >= (b_GDuoZ['selectedRows']||[]).length ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_4RT9p"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ewOql",
+              "payload": {
+                "title": "{{ 'Deleted ' + ((e_6b01f7924ca0e24bf19fdf1f['data']||{})['succeeded'] || 0) + ' of ' + (b_GDuoZ['selectedRows']||[]).length + ' selected \u2014 ' + ((b_GDuoZ['selectedRows']||[]).length - ((e_6b01f7924ca0e24bf19fdf1f['data']||{})['succeeded'] || 0)) + ' could not be removed. They may already be gone or you no longer have access to them.' }}",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (e_6b01f7924ca0e24bf19fdf1f['data']||{})['ok'] === true && ((e_6b01f7924ca0e24bf19fdf1f['data']||{})['succeeded'] || 0) < (b_GDuoZ['selectedRows']||[]).length ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_YHNyK"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_94AeJ",
+              "payload": {
+                "title": "{{ (e_6b01f7924ca0e24bf19fdf1f['data']||{})['message'] || 'Could not delete the selected prospect(s). Try again.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ (e_6b01f7924ca0e24bf19fdf1f['data']||{})['ok'] === true ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_sJ9VC"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_aWTay",
+              "payload": {
+                "dataSourceId": "e_6ade0f185236864dd83ca99e",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_lQVQg"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_SVOW8",
+              "payload": {
+                "dataSourceId": "e_6adcba58925d282255f85817",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_adeH7"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_SjnaK",
+              "payload": {
+                "dataSourceId": "e_6adcba870881d2257a38a851",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_baOMT"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_RNrMz",
+              "payload": {
+                "blockId": "b_GDuoZ",
+                "methodName": "clearRowSelection"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ODg24"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_KpjB8",
+              "payload": {
+                "blockId": "b_sCBUu",
+                "methodName": "hideModal"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_2pnOd"
+          },
+          {
+            "action": {
+              "actionType": "executeScript",
+              "id": "act_HWnXR",
+              "payload": {
+                "script": "e_6b09531adfeb7c2b38100173.trigger();\ne_6b09531a466277122d663b77.trigger();\ne_6b09531adfeb7c2b3810016c.trigger();\ne_6b09531a466277122d663b7f.trigger();\ne_6b09531a466277122d663b76.trigger();\ne_6b09531adfeb7c2b3810016a.trigger();\ne_6b09531a466277122d663b7b.trigger();\ne_6b09531af778261c39299c9f.trigger();\ne_6b09531a466277122d663b75.trigger();\ne_6b09531a466277122d663b7a.trigger();\ne_6b09531adfeb7c2b38100170.trigger();\ne_6b09531a466277122d663b7d.trigger();\ne_6b09531adfeb7c2b38100168.trigger();\ne_6b09531a466277122d663b71.trigger();\ne_6b09531a466277122d663b82.trigger();\ne_6b09531af778261c39299c9d.trigger();\ne_6b09531adfeb7c2b3810016e.trigger();\ne_6b09531af778261c39299ca1.trigger();"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ilIGH"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_kDPku",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": ""
+                },
+                "variableId": "var_qxBY3"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ZZ8oG"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_F4qQh",
+              "payload": {
+                "blockId": "b_yFZU6",
+                "methodName": "hideContextualDialog"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_VPAEK"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3270
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectIds"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_If6c5",
+          "p": [
+            "var_If6c5['value']",
+            "var_If6c5['value'].length"
+          ]
+        },
+        {
+          "id": "b_GDuoZ",
+          "p": [
+            "b_GDuoZ['selectedRows']"
+          ]
+        },
+        {
+          "id": "func_8eVQj",
+          "p": [
+            "func_8eVQj['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af4a3155add295706026920",
+        "parameters": {
+          "action": "delete_prospects",
+          "prospectIds": "{{ (var_If6c5['value'] && var_If6c5['value'].length) ? var_If6c5['value'] : (b_GDuoZ['selectedRows'] || []).map(function (r) { return r.id; }) }}",
+          "viewAs": "{{ (func_8eVQj['value'] || {})['isActing'] ? ((func_8eVQj['value'] || {})['ownerEmail'] || '') : '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "bulkDeleteProspectsCall",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 11
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b01f7924ca0e24bf19fdf1f",
+  "key": "e_data_source:e_6b01f7924ca0e24bf19fdf1f",
+  "schemaVersion": 1,
+  "version": 11
+}

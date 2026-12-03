@@ -1,0 +1,80 @@
+{
+  "entity": {
+    "createdTime": 1793820750227,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325823,
+      "deployedBy": 3,
+      "entityVersion": 64,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6aeb78c45d720460d9b4e9dd",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325828,
+    "modifiedTime": 1796129325828,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16509
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_uoB35",
+          "p": [
+            "func_uoB35.value.selected.salesforceObject",
+            "func_uoB35.value.selected.sourceField"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "OBJ_cm_opportunity",
+        "page": {
+          "limit": 1,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ op: 'AND', values: [ { field: 'properties_' + (func_uoB35?.value?.selected?.salesforceObject === 'Opportunity' ? func_uoB35.value.selected.sourceField : 'opportunity_name'), op: 'EXISTS', values: [] }, { field: 'properties_' + (func_uoB35?.value?.selected?.salesforceObject === 'Opportunity' ? func_uoB35.value.selected.sourceField : 'opportunity_name'), op: 'NOT_EQUAL', values: [''] } ] }) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5c0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "variable_sample_opportunity",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 64
+  },
+  "entityType": "e_data_source",
+  "id": "e_6aeb78c45d720460d9b4e9dd",
+  "key": "e_data_source:e_6aeb78c45d720460d9b4e9dd",
+  "schemaVersion": 1,
+  "version": 64
+}

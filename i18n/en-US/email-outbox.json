@@ -1,0 +1,265 @@
+{
+  "entity": {
+    "createdTime": 1795807590782,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335489,
+      "deployedBy": 3,
+      "entityVersion": 6,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6b09c488dfeb7c2b382e51b9",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335494,
+    "modifiedTime": 1796129335494,
+    "ownerUserId": 795,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6b0883f5dfeb7c2b38fcc921",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_1Mhck['component']['content']['value']": {
+          "value": "Close"
+        },
+        "b_2MD3e['component']['content']['value']": {
+          "value": "{{ (func_njGzF['value'] || {})['Drafted'] || 0 }}"
+        },
+        "b_2RrBp['component']['content']['value']": {
+          "value": "Clear"
+        },
+        "b_4O4XB['component']['content']['value']": {
+          "value": "Activity"
+        },
+        "b_5u0Li['component']['content']['value']": {
+          "value": "Every email sent, scheduled or drafted by you and your team."
+        },
+        "b_6Fsb6['component']['content']['description']": {
+          "value": "Check your connection and try again."
+        },
+        "b_6Fsb6['component']['content']['title']": {
+          "value": "Couldn't load the outbox"
+        },
+        "b_9q9D6['component']['content']['value']": {
+          "value": "Total"
+        },
+        "b_AXqpU['component']['content']['value']": {
+          "value": "{{ (func_njGzF['value'] || {})['Clicked'] || 0 }}"
+        },
+        "b_BASAZ['component']['content']['value']": {
+          "value": "Clicked"
+        },
+        "b_C7Wsc['component']['content']['value']": {
+          "value": "{{ ((var_Or0B9['value'] || []).length > 0 || (var_6dqWJ['value'] || []).length > 0 || ((var_2AGDN['value'] || '').trim() !== '')) ? 'No activity matches these filters' : 'No activity in the last 7 days' }}"
+        },
+        "b_Epx8x['component']['content']['value']": {
+          "value": "Message"
+        },
+        "b_IF34P['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Previous page"
+        },
+        "b_IIMkl['component']['content']['value']": {
+          "value": "Drafted"
+        },
+        "b_IkgHz['component']['content']['placeholder']": {
+          "value": "Search emails"
+        },
+        "b_JY55U['component']['content']['value']": {
+          "value": "{{ (func_njGzF['value'] || {})['Delivered'] || 0 }}"
+        },
+        "b_KcdPx['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Refresh emails"
+        },
+        "b_L6WQH['component']['content']['value']": {
+          "value": "{{ (func_njGzF['value'] || {})['Failed'] || 0 }}"
+        },
+        "b_N8vEW['component']['content']['value']": {
+          "value": "Unopened"
+        },
+        "b_O7kXX['component']['content']['value']": {
+          "value": "Opened"
+        },
+        "b_OjYfG['component']['content']['value']": {
+          "value": "{{ (func_njGzF['value'] || {})['Delivering'] || 0 }}"
+        },
+        "b_PI5Wi['component']['content']['value']": {
+          "value": "{{ ((var_Or0B9['value'] || []).length > 0 || (var_6dqWJ['value'] || []).length > 0 || ((var_2AGDN['value'] || '').trim() !== '')) ? 'Try adjusting your filters to see more.' : 'Outbound emails will show up here once a sequence starts sending.' }}"
+        },
+        "b_QF70D['component']['content']['label']": {
+          "value": "hidden column"
+        },
+        "b_SSmgQ['component']['content']['value']": {
+          "value": "Replied"
+        },
+        "b_VVTxX['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Next page"
+        },
+        "b_Vd23K['component']['content']['value']": {
+          "value": "{{ (var_Or0B9['value'] || []).length ? 'Sender \u00b7 ' + var_Or0B9['value'].length : 'Sender' }}"
+        },
+        "b_Vednf['component']['content']['columns']['0']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Vednf['component']['content']['columns']['0']['label']": {
+          "value": "Recipient"
+        },
+        "b_Vednf['component']['content']['columns']['1']['addOns']['fallbackValue']": {
+          "value": "(no subject)"
+        },
+        "b_Vednf['component']['content']['columns']['1']['label']": {
+          "value": "Content"
+        },
+        "b_Vednf['component']['content']['columns']['2']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Vednf['component']['content']['columns']['2']['label']": {
+          "value": "State"
+        },
+        "b_Vednf['component']['content']['columns']['3']['label']": {
+          "value": "Sender"
+        },
+        "b_Vednf['component']['content']['columns']['4']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Vednf['component']['content']['columns']['4']['label']": {
+          "value": "Latest activity"
+        },
+        "b_Vednf['component']['content']['columns']['5']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Vednf['component']['content']['columns']['5']['label']": {
+          "value": "Account"
+        },
+        "b_Vednf['component']['content']['columns']['6']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Vednf['component']['content']['columns']['6']['label']": {
+          "value": "Created"
+        },
+        "b_Vednf['component']['content']['columns']['7']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Vednf['component']['content']['columns']['7']['label']": {
+          "value": "Completed on"
+        },
+        "b_Vednf['component']['content']['rowActions']['0']['label']": {
+          "value": "View email"
+        },
+        "b_VqLhr['component']['content']['value']": {
+          "value": "Delivering"
+        },
+        "b_W59fT['component']['content']['value']": {
+          "value": "{{ b_Vednf['selectedRow']['properties']['subject'] || '(no subject)' }}"
+        },
+        "b_XZNAI['component']['content']['fields']['0']['content']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_XZNAI['component']['content']['fields']['0']['content']['label']": {
+          "value": "To"
+        },
+        "b_XZNAI['component']['content']['fields']['1']['content']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_XZNAI['component']['content']['fields']['1']['content']['label']": {
+          "value": "From"
+        },
+        "b_XZNAI['component']['content']['fields']['2']['content']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_XZNAI['component']['content']['fields']['2']['content']['label']": {
+          "value": "Sequence"
+        },
+        "b_XZNAI['component']['content']['fields']['3']['content']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_XZNAI['component']['content']['fields']['3']['content']['label']": {
+          "value": "Scheduled to send"
+        },
+        "b_XZNAI['component']['content']['fields']['4']['content']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_XZNAI['component']['content']['fields']['4']['content']['label']": {
+          "value": "Sent"
+        },
+        "b_XZNAI['component']['content']['fields']['5']['content']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_XZNAI['component']['content']['fields']['5']['content']['label']": {
+          "value": "Latest activity"
+        },
+        "b_Y3Mns['component']['content']['value']": {
+          "value": "{{ (func_njGzF['value'] || {})['Opened'] || 0 }}"
+        },
+        "b_ZWSHS['component']['content']['value']": {
+          "value": "{{ (var_6dqWJ['value'] || []).length ? 'State \u00b7 ' + var_6dqWJ['value'].length : 'State' }}"
+        },
+        "b_a28AD['component']['content']['value']": {
+          "value": "{{ b_Vednf['selectedRow']['properties']['bodyText'] || 'No message body is saved for this email.' }}"
+        },
+        "b_aNIws['component']['content']['schema']['schema']['properties']['senders']['title']": {
+          "value": "Senders"
+        },
+        "b_ahVuX['component']['content']['value']": {
+          "value": "Scheduled"
+        },
+        "b_bWBWy['component']['content']['value']": {
+          "value": "Message"
+        },
+        "b_emOWp['component']['content']['value']": {
+          "value": "Delivered"
+        },
+        "b_gX87a['component']['content']['value']": {
+          "value": "{{ (func_njGzF['value'] || {})['Scheduled'] || 0 }}"
+        },
+        "b_hJMbI['component']['content']['value']": {
+          "value": "{{ (func_njGzF['value'] || {})['ALL'] || 0 }}"
+        },
+        "b_lyPGj['component']['content']['value']": {
+          "value": "Activity"
+        },
+        "b_mLeVW['component']['content']['value']": {
+          "value": "{{ (func_LMh1s['value'] || {})['showing'] || 'Showing 0 of 0' }}"
+        },
+        "b_oDjbU['component']['content']['value']": {
+          "value": "{{ (func_njGzF['value'] || {})['Unopened'] || 0 }}"
+        },
+        "b_oSAVH['component']['content']['value']": {
+          "value": "Clear"
+        },
+        "b_p8vnQ['component']['content']['inputs']['pageKey']": {
+          "value": "email_outbox"
+        },
+        "b_qRARc['component']['content']['value']": {
+          "value": "{{ (func_njGzF['value'] || {})['Replied'] || 0 }}"
+        },
+        "b_rRdrw['component']['content']['value']": {
+          "value": "Failed"
+        },
+        "b_rmgjV['component']['content']['value']": {
+          "value": "Email outbox"
+        },
+        "b_v61yP['component']['content']['value']": {
+          "value": "Email"
+        },
+        "b_xmwOq['component']['content']['schema']['schema']['properties']['states']['title']": {
+          "value": "States"
+        },
+        "b_yItqv['component']['content']['value']": {
+          "value": "{{ (func_LMh1s['value'] || {})['page'] || 'Page 1 of 1' }}"
+        },
+        "b_yxxqo['component']['content']['label']": {
+          "value": "hidden column"
+        }
+      }
+    },
+    "standard": false,
+    "version": 6
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6b09c488dfeb7c2b382e51b9",
+  "key": "e_i18n_namespace:e_6b09c488dfeb7c2b382e51b9",
+  "schemaVersion": 1,
+  "version": 6
+}

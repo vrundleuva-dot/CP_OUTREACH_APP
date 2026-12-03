@@ -1,0 +1,86 @@
+{
+  "entity": {
+    "createdTime": 1794355240057,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324759,
+      "deployedBy": 3,
+      "entityVersion": 55,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af3890efe6f61465b203462",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324765,
+    "modifiedTime": 1796129324765,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_jCTLM",
+              "payload": {
+                "functionId": "func_0EMrk"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_5jvlx"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_DK2ma",
+              "payload": {
+                "functionId": "func_0EMrk"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_42SLP"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3229
+      },
+      "dpOn": [],
+      "inputs": {
+        "automationId": "6ae639956c50a7193c02806a",
+        "executeOnSameVM": false,
+        "parameters": {
+          "excludeSelf": false
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "assignOwnerRepList",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 55
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af3890efe6f61465b203462",
+  "key": "e_data_source:e_6af3890efe6f61465b203462",
+  "schemaVersion": 1,
+  "version": 55
+}

@@ -1,0 +1,135 @@
+{
+  "entity": {
+    "createdTime": 1792148215863,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332931,
+      "deployedBy": 3,
+      "entityVersion": 177,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a5670996454dc4d22eb3a02",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332937,
+    "modifiedTime": 1796129332937,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "executionType": "delay",
+              "id": "act_VfVYW",
+              "payload": {
+                "method": "setPageVariable"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_YJ5wR"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_g2yRJ",
+              "payload": {
+                "title": "{{ e_6a5670996454dc4d22eb3a02['data']?.['message'] || 'You do not have access to change this task.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6a5670996454dc4d22eb3a02['data']?.['ok'] === false || e_6a5670996454dc4d22eb3a02['data']?.['result'] === '403 ACCESS_DENIED') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_lix2n"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 414
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.index"
+        },
+        {
+          "p": "inputs.parameters.status"
+        },
+        {
+          "p": "inputs.parameters.id"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_0TeHk",
+          "p": [
+            "var_0TeHk['value']"
+          ]
+        },
+        {
+          "id": "var_fmVIj",
+          "p": [
+            "var_fmVIj['value']"
+          ]
+        },
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a55eef93e134e5497a1f790",
+        "parameters": {
+          "id": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}",
+          "index": "{{ var_0TeHk['value'] }}",
+          "status": "{{ var_fmVIj['value'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "taskTickerUpdate",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 177
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a5670996454dc4d22eb3a02",
+  "key": "e_data_source:e_6a5670996454dc4d22eb3a02",
+  "schemaVersion": 1,
+  "version": 177
+}

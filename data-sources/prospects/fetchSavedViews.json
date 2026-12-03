@@ -1,0 +1,110 @@
+{
+  "entity": {
+    "createdTime": 1794432604943,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324418,
+      "deployedBy": 3,
+      "entityVersion": 48,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af4b03ea9e4d66ca4d8c6e0",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324423,
+    "modifiedTime": 1796129324423,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16517
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[1].filters[1].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_saved_views",
+        "page": {
+          "limit": 100,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "sortBy": [
+          {
+            "field": "properties_sortOrder",
+            "order": "ASC"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": [
+                  "system",
+                  "team"
+                ]
+              },
+              "property": "properties_scope"
+            },
+            {
+              "filters": [
+                {
+                  "filter": {
+                    "operator": "EQUAL",
+                    "value": "private"
+                  },
+                  "property": "properties_scope"
+                },
+                {
+                  "filter": {
+                    "operator": "EQUAL",
+                    "value": "{{ String(userContext?.['id'] ?? '') }}"
+                  },
+                  "property": "properties_ownerId"
+                }
+              ],
+              "operator": "AND"
+            }
+          ],
+          "operator": "OR"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e6",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchSavedViews",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 48
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af4b03ea9e4d66ca4d8c6e0",
+  "key": "e_data_source:e_6af4b03ea9e4d66ca4d8c6e0",
+  "schemaVersion": 1,
+  "version": 48
+}

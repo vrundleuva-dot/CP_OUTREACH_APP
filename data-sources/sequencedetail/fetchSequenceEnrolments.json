@@ -1,0 +1,187 @@
+{
+  "entity": {
+    "createdTime": 1793135514678,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129329670,
+      "deployedBy": 3,
+      "entityVersion": 160,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adb9bee0881d2257aa26ec0",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329677,
+    "modifiedTime": 1796129329677,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_RKYJr",
+              "payload": {
+                "blockId": "b_4eWPg",
+                "methodName": "clearRowSelection"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Ji30A"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_HeWs5",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ [] }}"
+                },
+                "variableId": "var_77Fl7"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_xiPO5"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16454
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[2].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[3].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[4].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.sortBy[0].additionalSorts"
+        },
+        {
+          "p": "inputs.page.limit"
+        },
+        {
+          "p": "inputs.page.offset"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        },
+        {
+          "id": "b_4eWPg",
+          "p": [
+            "b_4eWPg['filters']['filter']",
+            "b_4eWPg['filters']['sort']",
+            "b_4eWPg['filters']['sort'].length",
+            "b_4eWPg['content']['page']['size']",
+            "b_4eWPg['content']['page']['offset']"
+          ]
+        },
+        {
+          "id": "func_F8EIy",
+          "p": [
+            "func_F8EIy['value']"
+          ]
+        },
+        {
+          "id": "var_46eoH",
+          "p": [
+            "var_46eoH['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequence_wise_prospects",
+        "page": {
+          "limit": "{{ b_4eWPg['content']['page']['size'] }}",
+          "offset": "{{ b_4eWPg['content']['page']['offset'] }}",
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [
+          {
+            "additionalSorts": "{{ ((b_4eWPg['filters']['sort'] && b_4eWPg['filters']['sort'].length > 0) ? b_4eWPg['filters']['sort'] : []).concat([{ 'field': 'id', 'order': 'DESC' }]) }}"
+          }
+        ],
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['seqId'] || '__no_sequence__' }}"
+              },
+              "property": "properties_sequenceId"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ b_4eWPg['filters']['filter'] }}"
+              }
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ func_F8EIy['value'] }}"
+              }
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ (function(){ var v = var_46eoH['value']; if (!v) { return null; } if (v === 'manual') { return { op: 'AND', values: [ { field: 'properties_source', op: 'EQUAL', values: [ 'manual' ] } ] }; } if (v === 'rule') { return { op: 'AND', values: [ { op: 'OR', values: [ { field: 'properties_source', op: 'EQUAL', values: [ 'rule' ] }, { field: 'properties_ruleId', op: 'EXISTS', values: [] } ] } ] }; } if (String(v).indexOf('summary:') === 0) { return { op: 'AND', values: [ { field: 'properties_ruleSummary', op: 'EQUAL', values: [ String(v).slice(8) ] }, { field: 'properties_ruleId', op: 'MISSING', values: [] } ] }; } return { op: 'AND', values: [ { field: 'properties_ruleId', op: 'EQUAL', values: [ v ] } ] }; })() }}"
+              }
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ op: 'AND', values: [ { field: 'properties_removedAt', op: 'MISSING', values: [] } ] }) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchSequenceEnrolments",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 160
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adb9bee0881d2257aa26ec0",
+  "key": "e_data_source:e_6adb9bee0881d2257aa26ec0",
+  "schemaVersion": 1,
+  "version": 160
+}

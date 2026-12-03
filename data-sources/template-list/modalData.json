@@ -1,0 +1,87 @@
+{
+  "entity": {
+    "createdTime": 1792148216737,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334541,
+      "deployedBy": 3,
+      "entityVersion": 181,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4d431fac1c9e65047e0ce8",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334546,
+    "modifiedTime": 1796129334546,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 653
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_zMR7A",
+          "p": [
+            "var_zMR7A['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "SINGLE",
+        "object_type": "cp_templates",
+        "page": {
+          "limit": 20,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ var_zMR7A['value'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5ca",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "modalData",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 181
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4d431fac1c9e65047e0ce8",
+  "key": "e_data_source:e_6a4d431fac1c9e65047e0ce8",
+  "schemaVersion": 1,
+  "version": 181
+}

@@ -1,0 +1,264 @@
+{
+  "entity": {
+    "createdTime": 1795376438427,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322008,
+      "deployedBy": 3,
+      "entityVersion": 10,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0202aaa7df17570a745034",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322015,
+    "modifiedTime": 1796129322015,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_qSWVL",
+              "payload": {
+                "title": "Couldn't update the opportunity. Please try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_kUSkZ"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_QnrMx",
+              "payload": {
+                "description": "{{ ((e_6b06b369f778261c39ddd42b?.['data']?.['objects']?.[0]?.['properties']?.['salesforceEnabled'] !== true) || (e_6b0202aaa7df17570a745034['data'] || {})['sfStatus'] === 'disabled') ? 'Saved in the app (Salesforce not connected)' : ((e_6b0202aaa7df17570a745034['data'] || {})['sfStatus'] === 'pending' ? 'Saved; syncing to Salesforce' : '') }}",
+                "title": "Opportunity updated",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6b0202aaa7df17570a745034['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_NIyza"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_YzEGt",
+              "payload": {
+                "modalId": "b_qkslW",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6b0202aaa7df17570a745034['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_PUajV"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_jPccA",
+              "payload": {
+                "dataSourceId": "e_6a4cfcab9e17db0d2934165e",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6b0202aaa7df17570a745034['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_d3Sra"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_EQHY8",
+              "payload": {
+                "title": "{{ e_6b0202aaa7df17570a745034['data']['message'] || 'Couldn\\'t update the opportunity. Please try again.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6b0202aaa7df17570a745034['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_WK6Wf"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_zL9qy",
+              "payload": {
+                "description": "{{ (e_6b0202aaa7df17570a745034['data'] || {})['sfMessage'] || 'The change is saved in the app.' }}",
+                "title": "Salesforce did not accept this change",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6b0202aaa7df17570a745034['data']['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "refused"
+                      },
+                      "property": "{{ (e_6b0202aaa7df17570a745034['data'] || {})['sfStatus'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ e_6b06b369f778261c39ddd42b?.['data']?.['objects']?.[0]?.['properties']?.['salesforceEnabled'] === true ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_PIuYk"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3270
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.opportunityRecordId"
+        },
+        {
+          "p": "inputs.parameters.fields"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_k61KY",
+          "p": [
+            "b_k61KY['selectedRow']['id']"
+          ]
+        },
+        {
+          "id": "b_zz5CP",
+          "p": [
+            "b_zz5CP['data']['stage']",
+            "b_zz5CP['data']['amount']",
+            "b_zz5CP['data']['closeDate']",
+            "b_zz5CP['data']['nextStep']",
+            "b_zz5CP['data']['forecastCategory']"
+          ]
+        },
+        {
+          "id": "func_W4L8p",
+          "p": [
+            "func_W4L8p['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b01f74a53064d20415894e9",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "update_fields",
+          "fields": "{{ { \"stage\": b_zz5CP['data']['stage'], \"amount\": b_zz5CP['data']['amount'], \"close_date\": (function (v) { if (v === undefined || v === null || v === '') { return v; } if (typeof v === 'number') { return v; } var n = Number(v); if (!isNaN(n)) { return n; } var p = Date.parse(String(v)); return isNaN(p) ? v : p; })(b_zz5CP['data']['closeDate']), \"next_steps\": b_zz5CP['data']['nextStep'], \"aiForecastCategory\": b_zz5CP['data']['forecastCategory'] } }}",
+          "opportunityRecordId": "{{ b_k61KY['selectedRow']['id'] }}",
+          "viewAs": "{{ ((func_W4L8p['value'] || {})['viewAs']) || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d6",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "updateOppFromDrawerGuarded",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 10
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0202aaa7df17570a745034",
+  "key": "e_data_source:e_6b0202aaa7df17570a745034",
+  "schemaVersion": 1,
+  "version": 10
+}

@@ -1,0 +1,258 @@
+{
+  "entity": {
+    "createdTime": 1795890425937,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129320167,
+      "deployedBy": 3,
+      "entityVersion": 4,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0abdb5f778261c39556ef2",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129320172,
+    "modifiedTime": 1796129320172,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ijsTt",
+              "payload": {
+                "title": "Could not archive the selected prospect(s). Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_bMZI8"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_sq6S8",
+              "payload": {
+                "title": "{{ 'Archived ' + ((e_6b0abdb5f778261c39556ef2['data']||{})['succeeded'] || 0) + ' prospect(s)' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (e_6b0abdb5f778261c39556ef2['data']||{})['ok'] === true && ((e_6b0abdb5f778261c39556ef2['data']||{})['succeeded'] || 0) >= (b_GDuoZ['selectedRows']||[]).length ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_vCG1D"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_89AOc",
+              "payload": {
+                "title": "{{ 'Archived ' + ((e_6b0abdb5f778261c39556ef2['data']||{})['succeeded'] || 0) + ' of ' + (b_GDuoZ['selectedRows']||[]).length + ' selected \u2014 some could not be archived.' }}",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (e_6b0abdb5f778261c39556ef2['data']||{})['ok'] === true && ((e_6b0abdb5f778261c39556ef2['data']||{})['succeeded'] || 0) < (b_GDuoZ['selectedRows']||[]).length ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_c4dU1"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_e1D5M",
+              "payload": {
+                "title": "{{ (e_6b0abdb5f778261c39556ef2['data']||{})['message'] || 'Could not archive the selected prospect(s). Try again.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ (e_6b0abdb5f778261c39556ef2['data']||{})['ok'] === true ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_EMlps"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_5hrMz",
+              "payload": {
+                "blockId": "b_GDuoZ",
+                "methodName": "clearRowSelection"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Vqlb1"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_P33IF",
+              "payload": {
+                "blockId": "b_mhbwy",
+                "methodName": "hideModal"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_HaZbx"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_IAEDJ",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": ""
+                },
+                "variableId": "var_qxBY3"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_B3EAG"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_WIv0p",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": ""
+                },
+                "variableId": "var_a3aHj"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_RtEnD"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_uiwOd",
+              "payload": {
+                "blockId": "b_yFZU6",
+                "methodName": "hideContextualDialog"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_imFD3"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3270
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectIds"
+        },
+        {
+          "p": "inputs.parameters.archiveReason"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_If6c5",
+          "p": [
+            "var_If6c5['value']",
+            "var_If6c5['value'].length"
+          ]
+        },
+        {
+          "id": "b_GDuoZ",
+          "p": [
+            "b_GDuoZ['selectedRows']"
+          ]
+        },
+        {
+          "id": "var_a3aHj",
+          "p": [
+            "var_a3aHj['value']"
+          ]
+        },
+        {
+          "id": "b_mW7op",
+          "p": [
+            "b_mW7op['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af4a3155add295706026920",
+        "parameters": {
+          "action": "archive",
+          "archiveReason": "{{ (var_If6c5['value'] && var_If6c5['value'].length) ? var_a3aHj['value'] : b_mW7op['value'] }}",
+          "prospectIds": "{{ (var_If6c5['value'] && var_If6c5['value'].length) ? var_If6c5['value'] : (b_GDuoZ['selectedRows'] || []).map(function (r) { return r.id; }) }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "bulkArchiveProspectsCall",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 4
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0abdb5f778261c39556ef2",
+  "key": "e_data_source:e_6b0abdb5f778261c39556ef2",
+  "schemaVersion": 1,
+  "version": 4
+}

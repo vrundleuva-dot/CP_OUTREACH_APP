@@ -1,0 +1,87 @@
+{
+  "entity": {
+    "createdTime": 1796123793596,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129319801,
+      "deployedBy": 3,
+      "entityVersion": 0,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0eac91308c2f23b30dc560",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129319807,
+    "modifiedTime": 1796129319807,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records"
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_9O9Br",
+          "p": [
+            "var_9O9Br['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "OBJ_cm_opportunity",
+        "page": {
+          "limit": 50,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ (((var_9O9Br['value']||{})['properties']||{})['accountId']) || '' }}"
+              },
+              "property": "properties_account_id"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": false
+              },
+              "property": "properties_is_closed"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "openOpportunitiesForProspectAccount",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 0
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0eac91308c2f23b30dc560",
+  "key": "e_data_source:e_6b0eac91308c2f23b30dc560",
+  "schemaVersion": 1,
+  "version": 0
+}

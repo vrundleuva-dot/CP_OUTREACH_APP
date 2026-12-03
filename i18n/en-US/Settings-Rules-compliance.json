@@ -1,0 +1,442 @@
+{
+  "entity": {
+    "createdTime": 1793135523001,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335670,
+      "deployedBy": 3,
+      "entityVersion": 96,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6adf8a8e33138b70ed507e58",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335677,
+    "modifiedTime": 1796129335677,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6adf644108f9657954457b82",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_0gYsC['component']['content']['value']": {
+          "value": "Auto-add rules"
+        },
+        "b_0nHE4['component']['content']['value']": {
+          "value": "Unsubscribe footer"
+        },
+        "b_0qG40['component']['content']['value']": {
+          "value": "When a prospect matches all of"
+        },
+        "b_1QxJe['component']['content']['value']": {
+          "value": "fixed"
+        },
+        "b_1bbC4['component']['content']['placeholder']": {
+          "value": "Reason (optional)"
+        },
+        "b_1rMzb['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_4QEsh['component']['content']['value']": {
+          "value": "Discard"
+        },
+        "b_4QEsh['events']['4']['action']['payload']['title']": {
+          "value": "Changes discarded."
+        },
+        "b_5yoSN['component']['content']['value']": {
+          "value": "Footer text"
+        },
+        "b_6HC9U['component']['content']['value']": {
+          "value": "Create rule"
+        },
+        "b_6k0Tr['component']['content']['value']": {
+          "value": "Save call"
+        },
+        "b_6k0Tr['events']['0']['action']['payload']['title']": {
+          "value": "Preview only: reps log calls from the Tasks page."
+        },
+        "b_80KCN['component']['content']['placeholder']": {
+          "value": "What was discussed?"
+        },
+        "b_8sH4e['component']['content']['value']": {
+          "value": "Re-enrolment cooldown"
+        },
+        "b_9Au9l['component']['content']['value']": {
+          "value": "Every rule that adds prospects automatically, admin-made and each sequence\u2019s AI rules, in priority order."
+        },
+        "b_9m1ss['component']['content']['value']": {
+          "value": "New rules go to the bottom of the priority list. Drag them up to have them checked earlier."
+        },
+        "b_BR6jR['component']['content']['value']": {
+          "value": "{{ e_6adfd14ffe800f2db8300f0a['error'] ? \"Couldn't load the auto-add rules. Reload the page to try again.\" : (func_uCXll['value'] ? func_uCXll['value']['stateText'] : 'Loading auto-add rules\u2026') }}"
+        },
+        "b_Be9fk['component']['content']['value']": {
+          "value": "Label reps see"
+        },
+        "b_BiBWe['component']['content']['value']": {
+          "value": "Loading settings\u2026"
+        },
+        "b_Bzcvz['component']['content']['value']": {
+          "value": "{{ String(func_6DRxb['value']['selected']['code'] || '').indexOf('custom_new_') === 0 ? 'Set from the label when you save' : func_6DRxb['value']['selected']['code'] }}"
+        },
+        "b_CIl4a['component']['content']['value']": {
+          "value": "{{ b_iUjqs['context']['item']['type'] + ' \u00b7 ' + b_iUjqs['context']['item']['reason'] }}"
+        },
+        "b_DFoXk['component']['content']['placeholder']": {
+          "value": "No limit"
+        },
+        "b_G2UNH['component']['content']['value']": {
+          "value": "Loading the do-not-contact list\u2026"
+        },
+        "b_GWEQc['component']['content']['value']": {
+          "value": "What reps pick in Log call. Rename freely; system values can only be hidden."
+        },
+        "b_HOIHt['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_HRQTO['component']['content']['value']": {
+          "value": "Log call \u00b7 Ben A. (preview)"
+        },
+        "b_Jn1sy['component']['content']['value']": {
+          "value": "Who must never be contacted by any sequence."
+        },
+        "b_LyccB['component']['content']['value']": {
+          "value": "Opportunity created"
+        },
+        "b_NSzBH['component']['content']['value']": {
+          "value": "Add"
+        },
+        "b_O7Cgp['component']['content']['value']": {
+          "value": "Create rule"
+        },
+        "b_O8VTt['component']['content']['value']": {
+          "value": "In each sequence they show as"
+        },
+        "b_OFHlj['component']['content']['options']['0']['label']": {
+          "value": "None"
+        },
+        "b_OFHlj['component']['content']['placeholder']": {
+          "value": "Pick an outcome"
+        },
+        "b_OFMUe['component']['content']['value']": {
+          "value": "Sequence"
+        },
+        "b_OKUHm['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Move down"
+        },
+        "b_PtdAz['component']['content']['value']": {
+          "value": "Couldn't load the do-not-contact list. Reload the page to try again."
+        },
+        "b_Q1Uyq['component']['content']['value']": {
+          "value": "Exit every sequence"
+        },
+        "b_QJ4Ka['component']['content']['value']": {
+          "value": "Pause all"
+        },
+        "b_RDzsL['component']['content']['value']": {
+          "value": "Add notes to save this call."
+        },
+        "b_RRCDU['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Move up"
+        },
+        "b_SA1tK['component']['content']['value']": {
+          "value": "\u2192"
+        },
+        "b_SNxMv['component']['content']['value']": {
+          "value": "Create auto-add rule"
+        },
+        "b_Sif6P['component']['content']['value']": {
+          "value": "No tasks are created for prospects whose email or account domain is on this list. Remove a domain to let their sequences continue."
+        },
+        "b_T9Osn['component']['content']['value']": {
+          "value": "Checked every time someone adds a prospect to a sequence, by hand or by a rule."
+        },
+        "b_TJmzs['component']['content']['value']": {
+          "value": "Remove"
+        },
+        "b_TZ42d['component']['content']['value']": {
+          "value": "Block"
+        },
+        "b_U40m6['component']['content']['value']": {
+          "value": "{{ func_6DRxb['value']['selected']['shown'] ? 'Reps can pick it in Log call.' : 'Hidden: reps won\u2019t see it in Log call.' }}"
+        },
+        "b_Ujp3z['component']['content']['value']": {
+          "value": "The outcomes reps pick after a call, and whether notes are required."
+        },
+        "b_ViDij['component']['content']['value']": {
+          "value": "Outcome"
+        },
+        "b_XKPvZ['component']['content']['value']": {
+          "value": "Each sequence decides"
+        },
+        "b_XYHWi['component']['content']['value']": {
+          "value": "Required call notes"
+        },
+        "b_Y4RKl['component']['content']['placeholder']": {
+          "value": "Text added to the footer of every automatic email"
+        },
+        "b_YCy12['component']['content']['label']": {
+          "value": "Owner of the enrolled prospect"
+        },
+        "b_YCy12['component']['content']['options']['0']['label']": {
+          "value": "Record owner (from Salesforce)"
+        },
+        "b_YCy12['component']['content']['options']['1']['label']": {
+          "value": "A specific rep"
+        },
+        "b_YCy12['component']['content']['placeholder']": {
+          "value": "Choose an owner"
+        },
+        "b_YEHRT['component']['content']['value']": {
+          "value": "Unsubscribe scope"
+        },
+        "b_ZCxBS['component']['content']['label']": {
+          "value": "Set by admin"
+        },
+        "b_a8r6h['component']['content']['value']": {
+          "value": "days"
+        },
+        "b_afxNK['component']['content']['value']": {
+          "value": "No one is on the do-not-contact list"
+        },
+        "b_av2rs['component']['content']['value']": {
+          "value": "Sequence decides"
+        },
+        "b_bQbsV['component']['content']['options']['0']['label']": {
+          "value": "is"
+        },
+        "b_bQbsV['component']['content']['options']['1']['label']": {
+          "value": "contains"
+        },
+        "b_bQbsV['component']['content']['options']['2']['label']": {
+          "value": "is one of"
+        },
+        "b_bQbsV['component']['content']['placeholder']": {
+          "value": "Operator"
+        },
+        "b_buzit['component']['content']['value']": {
+          "value": "Save changes"
+        },
+        "b_buzit['events']['1']['action']['payload']['title']": {
+          "value": "Saved. Logged in History."
+        },
+        "b_buzit['events']['4']['action']['payload']['description']": {
+          "value": "The enrolment checks were not saved."
+        },
+        "b_buzit['events']['4']['action']['payload']['title']": {
+          "value": "{{ ((var_6JLgx['value'] || {})['maxSeq'] === '' || (var_6JLgx['value'] || {})['maxSeq'] === null || (var_6JLgx['value'] || {})['maxSeq'] === undefined || (Number.isInteger((var_6JLgx['value'] || {})['maxSeq']) && (var_6JLgx['value'] || {})['maxSeq'] >= 1)) ? 'Re-enrolment cooldown must be empty or a whole number of days, 1 or more.' : 'Max active sequences must be empty or a whole number of 1 or more.' }}"
+        },
+        "b_buzit['events']['6']['action']['payload']['description']": {
+          "value": "The call settings were not saved."
+        },
+        "b_buzit['events']['6']['action']['payload']['title']": {
+          "value": "Give every call outcome a label."
+        },
+        "b_cKkpt['component']['content']['value']": {
+          "value": "Add outcome"
+        },
+        "b_cKkpt['events']['2']['action']['payload']['title']": {
+          "value": "New outcome added and selected. Type its label."
+        },
+        "b_dCcgH['component']['content']['value']": {
+          "value": "Shown in Log call"
+        },
+        "b_eD6Mp['component']['content']['value']": {
+          "value": "Add condition"
+        },
+        "b_gQBIT['component']['content']['options']['0']['label']": {
+          "value": "Lead source"
+        },
+        "b_gQBIT['component']['content']['options']['1']['label']": {
+          "value": "Title"
+        },
+        "b_gQBIT['component']['content']['options']['10']['label']": {
+          "value": "Email"
+        },
+        "b_gQBIT['component']['content']['options']['11']['label']": {
+          "value": "Health score"
+        },
+        "b_gQBIT['component']['content']['options']['2']['label']": {
+          "value": "Department"
+        },
+        "b_gQBIT['component']['content']['options']['3']['label']": {
+          "value": "Stage"
+        },
+        "b_gQBIT['component']['content']['options']['4']['label']": {
+          "value": "Persona"
+        },
+        "b_gQBIT['component']['content']['options']['5']['label']": {
+          "value": "Account name"
+        },
+        "b_gQBIT['component']['content']['options']['6']['label']": {
+          "value": "Country"
+        },
+        "b_gQBIT['component']['content']['options']['7']['label']": {
+          "value": "State"
+        },
+        "b_gQBIT['component']['content']['options']['8']['label']": {
+          "value": "City"
+        },
+        "b_gQBIT['component']['content']['options']['9']['label']": {
+          "value": "Prospect name"
+        },
+        "b_gQBIT['component']['content']['placeholder']": {
+          "value": "Field"
+        },
+        "b_gSSCz['component']['content']['placeholder']": {
+          "value": "No wait"
+        },
+        "b_hSLd7['component']['content']['value']": {
+          "value": "{{ b_ayBBc['context']['item']['addedText'] + ' added this week' }}"
+        },
+        "b_hdJto['component']['content']['value']": {
+          "value": "Reports and automations use it, so it can't be changed or deleted."
+        },
+        "b_hztiH['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_jIcyu['component']['content']['value']": {
+          "value": "Max active sequences per prospect"
+        },
+        "b_jTdJ8['component']['content']['value']": {
+          "value": "Preview Log call"
+        },
+        "b_jereo['component']['content']['value']": {
+          "value": "Compliance"
+        },
+        "b_l1BeX['component']['content']['placeholder']": {
+          "value": "email@company.com or @domain.com"
+        },
+        "b_lAUHP['component']['content']['value']": {
+          "value": "{{ 'Preview: ' + func_aXCJo['value']['pre'] }}"
+        },
+        "b_lKjMv['component']['content']['value']": {
+          "value": "The opt-out line automatic emails carry, and who decides whether a sequence's emails carry it."
+        },
+        "b_mGvm5['component']['content']['value']": {
+          "value": "greyed out, and the owner can't switch them off."
+        },
+        "b_mIecp['component']['content']['value']": {
+          "value": "Let reps enrol a prospect again in a sequence they were in before. Off blocks it on every sequence."
+        },
+        "b_mnOnm['component']['content']['value']": {
+          "value": "Org wide"
+        },
+        "b_nbcnb['component']['content']['value']": {
+          "value": "Add an email or a whole domain above, and no sequence will contact them."
+        },
+        "b_oeZgC['component']['content']['value']": {
+          "value": "Rules you switch on here are mandatory in every sequence. The prospect leaves all their sequences."
+        },
+        "b_qi3cg['component']['content']['placeholder']": {
+          "value": "{{ b_k6fxq['context']['item']['op'] === 'IN' ? 'Values, separated by commas' : 'Value' }}"
+        },
+        "b_rCTzC['component']['content']['defaultValue']": {
+          "value": "{{ ((var_YHyKw['value'] || []).find(function (o) { return o.code === var_MCqD7['value']; }) || {})['label'] }}"
+        },
+        "b_rCTzC['component']['content']['placeholder']": {
+          "value": "Outcome label"
+        },
+        "b_ruOlk['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Remove condition"
+        },
+        "b_sVesn['component']['content']['value']": {
+          "value": "Enrolment checks"
+        },
+        "b_snyvy['component']['content']['label']": {
+          "value": "Add to sequence"
+        },
+        "b_snyvy['component']['content']['options']['0']['label']": {
+          "value": "Inbound Fast Follow"
+        },
+        "b_snyvy['component']['content']['options']['1']['label']": {
+          "value": "Fleet Canada"
+        },
+        "b_snyvy['component']['content']['options']['2']['label']": {
+          "value": "AI SDR Demo \u00b7 FY26 Enterprise Outbound"
+        },
+        "b_snyvy['component']['content']['options']['3']['label']": {
+          "value": "Nurture \u00b7 Reheat"
+        },
+        "b_snyvy['component']['content']['placeholder']": {
+          "value": "Choose a sequence"
+        },
+        "b_to9ul['component']['content']['value']": {
+          "value": "{{ b_iUjqs['context']['item']['by'] + ' \u00b7 ' + b_iUjqs['context']['item']['date'] }}"
+        },
+        "b_u7Jh4['component']['content']['value']": {
+          "value": "All rules are paused. No one is added automatically until you switch this off."
+        },
+        "b_uPMIq['component']['content']['value']": {
+          "value": "{{ '\u00b7 ' + b_ayBBc['context']['item']['owner'] + ' \u00b7 ' + b_ayBBc['context']['item']['sourceLabel'] + ' \u00b7' }}"
+        },
+        "b_uiKx9['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_umZ7a['component']['content']['value']": {
+          "value": "Added to emails so a prospect can unsubscribe. Org wide: every email; Sequence: only sequences that turn it on."
+        },
+        "b_v1SE9['component']['content']['value']": {
+          "value": "Allow re-enrolment"
+        },
+        "b_vc2Xw['component']['content']['value']": {
+          "value": "Call settings"
+        },
+        "b_vi5Rm['component']['content']['label']": {
+          "value": "Checked first"
+        },
+        "b_w8fz6['component']['content']['value']": {
+          "value": "Pick one to rename it or hide it from Log call."
+        },
+        "b_y1uP8['component']['content']['label']": {
+          "value": "Outcome *"
+        },
+        "b_y1uP8['component']['content']['options']['0']['label']": {
+          "value": "Option 1"
+        },
+        "b_y1uP8['component']['content']['options']['1']['label']": {
+          "value": "Option 2"
+        },
+        "b_y1uP8['component']['content']['options']['2']['label']": {
+          "value": "Option 3"
+        },
+        "b_y1uP8['component']['content']['placeholder']": {
+          "value": "Select an outcome"
+        },
+        "b_y1y1g['component']['content']['value']": {
+          "value": "Shown in the Log call dropdown. Rename freely."
+        },
+        "b_yVFrY['component']['content']['label']": {
+          "value": "Rep"
+        },
+        "b_yVFrY['component']['content']['options']['0']['label']": {
+          "value": "None"
+        },
+        "b_yVFrY['component']['content']['placeholder']": {
+          "value": "Choose a rep"
+        },
+        "b_yX8b3['component']['content']['value']": {
+          "value": "Global exit rules"
+        },
+        "b_ylrvj['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Drag to reorder"
+        },
+        "b_zPKln['component']['content']['value']": {
+          "value": "{{ 'Do-not-contact list \u00b7 ' + (var_g3FKr['value'] || []).length }}"
+        },
+        "b_zwlVo['component']['content']['value']": {
+          "value": "System value"
+        }
+      }
+    },
+    "standard": false,
+    "version": 96
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6adf8a8e33138b70ed507e58",
+  "key": "e_i18n_namespace:e_6adf8a8e33138b70ed507e58",
+  "schemaVersion": 1,
+  "version": 96
+}

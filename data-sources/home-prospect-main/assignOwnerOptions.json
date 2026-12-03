@@ -1,0 +1,125 @@
+{
+  "entity": {
+    "createdTime": 1794355240155,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324999,
+      "deployedBy": 3,
+      "entityVersion": 56,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af32aea49de75340f3a5f65",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325007,
+    "modifiedTime": 1796129325007,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_cysdY",
+              "payload": {
+                "description": "Please try again.",
+                "title": "Couldn't load the owner list",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_519vs"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_rpVNV",
+              "payload": {
+                "functionId": "func_0EMrk"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_RMBxM"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_vMyCW",
+              "payload": {
+                "functionId": "func_0EMrk"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ZeJVe"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_aggregate_records",
+        "resourceVersion": 2827
+      },
+      "dpOn": [],
+      "inputs": {
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 500,
+          "offset": 0
+        },
+        "projections": [
+          {
+            "aggregationFunction": "GROUP",
+            "alias": "ownerEmail",
+            "name": "properties_prospectOwnerEmail"
+          },
+          {
+            "aggregationFunction": "GROUP",
+            "alias": "ownerName",
+            "name": "properties_prospectOwnerName"
+          },
+          {
+            "aggregationFunction": "GROUP",
+            "alias": "ownerId",
+            "name": "properties_prospectOwnerId"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EXISTS"
+              },
+              "property": "properties_prospectOwnerEmail"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "assignOwnerOptions",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 56
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af32aea49de75340f3a5f65",
+  "key": "e_data_source:e_6af32aea49de75340f3a5f65",
+  "schemaVersion": 1,
+  "version": 56
+}

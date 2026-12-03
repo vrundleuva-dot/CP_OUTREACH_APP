@@ -1,0 +1,119 @@
+{
+  "entity": {
+    "createdTime": 1794313613464,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325114,
+      "deployedBy": 3,
+      "entityVersion": 59,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af305398d8b477b07320109",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325121,
+    "modifiedTime": 1796129325121,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_zCud4",
+              "payload": {
+                "position": "bottom-center",
+                "title": "Couldn't save reminder settings.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_4fFco"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_update_record_by_id",
+        "type": "APPLICATION"
+      },
+      "dP": [
+        {
+          "p": "inputs.recordId"
+        },
+        {
+          "p": "inputs.record.reminderEnabled"
+        },
+        {
+          "p": "inputs.record.reminderMinutesBefore"
+        },
+        {
+          "p": "inputs.record.defaultAgenda"
+        },
+        {
+          "p": "inputs.record.owner_id"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        },
+        {
+          "id": "b_fGMzR",
+          "p": [
+            "b_fGMzR['value']"
+          ]
+        },
+        {
+          "id": "b_t3b1T",
+          "p": [
+            "b_t3b1T['value']"
+          ]
+        },
+        {
+          "id": "b_MpLT2",
+          "p": [
+            "b_MpLT2['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "OBJ_sdr_rep_setting",
+        "record": {
+          "defaultAgenda": "{{ b_MpLT2['value'] }}",
+          "owner_id": "{{ userContext['id'] }}",
+          "reminderEnabled": "{{ b_fGMzR['value'] }}",
+          "reminderMinutesBefore": "{{ Number(b_t3b1T['value']) }}"
+        },
+        "recordId": "{{ userContext['id'] }}",
+        "upsert": true
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6ae2589195bd7673ce589bbf",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "saveReminderSettings",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 59
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af305398d8b477b07320109",
+  "key": "e_data_source:e_6af305398d8b477b07320109",
+  "schemaVersion": 1,
+  "version": 59
+}

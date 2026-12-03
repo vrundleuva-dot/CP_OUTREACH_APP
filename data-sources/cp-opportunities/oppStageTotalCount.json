@@ -1,0 +1,90 @@
+{
+  "entity": {
+    "createdTime": 1793135514137,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129329052,
+      "deployedBy": 3,
+      "entityVersion": 157,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adcba600881d2257a38a6bc",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329057,
+    "modifiedTime": 1796129329057,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16458
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_W4L8p",
+          "p": [
+            "func_W4L8p['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "properties.amount",
+          "properties.stage"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "OBJ_cm_opportunity",
+        "page": {
+          "limit": 1000,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ ((func_W4L8p['value'] || {})['ownerFilter']) || null }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d6",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "oppStageTotalCount",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 157
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adcba600881d2257a38a6bc",
+  "key": "e_data_source:e_6adcba600881d2257a38a6bc",
+  "schemaVersion": 1,
+  "version": 157
+}

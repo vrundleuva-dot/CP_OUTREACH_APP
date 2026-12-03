@@ -1,0 +1,62 @@
+{
+  "entity": {
+    "createdTime": 1793359099740,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326626,
+      "deployedBy": 3,
+      "entityVersion": 124,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae47b1eb4f0d14b274c5643",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326632,
+    "modifiedTime": 1796129326632,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16481
+      },
+      "dpOn": [],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_variable_for_templates",
+        "page": {
+          "limit": 200,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchKnownTemplateVariables",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 124
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae47b1eb4f0d14b274c5643",
+  "key": "e_data_source:e_6ae47b1eb4f0d14b274c5643",
+  "schemaVersion": 1,
+  "version": 124
+}

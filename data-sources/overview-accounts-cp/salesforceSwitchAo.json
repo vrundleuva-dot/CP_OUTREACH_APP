@@ -1,0 +1,75 @@
+{
+  "entity": {
+    "createdTime": 1795799595114,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321844,
+      "deployedBy": 3,
+      "entityVersion": 6,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b06a011466277122d06d74e",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321849,
+    "modifiedTime": 1796129321849,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16561
+      },
+      "dpOn": [],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.settingKey",
+          "properties.salesforceEnabled"
+        ],
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sync_settings",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "default"
+              },
+              "property": "properties_settingKey"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "salesforceSwitchAo",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 6
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b06a011466277122d06d74e",
+  "key": "e_data_source:e_6b06a011466277122d06d74e",
+  "schemaVersion": 1,
+  "version": 6
+}

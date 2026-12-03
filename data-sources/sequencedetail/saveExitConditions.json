@@ -1,0 +1,253 @@
+{
+  "entity": {
+    "createdTime": 1793135514997,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330059,
+      "deployedBy": 3,
+      "entityVersion": 158,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adb2bfa5236864dd899c10d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330065,
+    "modifiedTime": 1796129330065,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Tveng",
+              "payload": {
+                "title": "Couldn't save exit conditions",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_UFSqK"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_SHBoe",
+              "payload": {
+                "title": "{{ e_6adb2bfa5236864dd899c10d['data']['message'] || 'Exit conditions not saved' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ e_6adb2bfa5236864dd899c10d['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_bz0YU"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_cBSdV",
+              "onSuccessActions": [
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_jD10t",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb2bfa5236864dd899c10d['data']['steps'] || [] }}"
+                    },
+                    "variableId": "var_zoee2"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_7pZGe",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb2bfa5236864dd899c10d['data']['reheatSequenceOptions'] || [] }}"
+                    },
+                    "variableId": "var_T7Xtq"
+                  }
+                }
+              ],
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ ((cur, rr) => ((base) => Object.assign(base, { \"health_threshold\": Object.assign({}, base['health_threshold'] || {}, { \"value\": (rr['health_threshold'] || {})['value'] == null ? '' : String(rr['health_threshold']['value']) }), \"natural_finish\": Object.assign({}, base['natural_finish'] || {}, { \"reheatAfterDays\": (rr['natural_finish'] || {})['reheatAfterDays'] == null ? ((base['natural_finish'] || {})['reheatAfterDays'] == null ? '' : String(base['natural_finish']['reheatAfterDays'])) : String(rr['natural_finish']['reheatAfterDays']), \"reheatSequenceId\": (rr['natural_finish'] || {})['reheatSequenceId'] == null ? '' : String(rr['natural_finish']['reheatSequenceId']) }) }))(Object.keys(cur).reduce((acc, k) => Object.assign(acc, { [k]: Object.assign({}, cur[k], rr[k] || {}) }), {})))(var_DhnLW['value'] || {}, e_6adb2bfa5236864dd899c10d['data']['exitRules'] || {}) }}"
+                },
+                "variableId": "var_DhnLW"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6adb2bfa5236864dd899c10d['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_xpBk5"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_earQ9",
+              "payload": {
+                "dataSourceId": "e_6addbf40925d282255266cef",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{e_6adb2bfa5236864dd899c10d['data']['status']}}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_HGvDN"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_33OLY",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ ((u) => ({ \"enabled\": u['lockedByOrg'] === true ? true : u['enabled'] !== false, \"lockedByOrg\": u['lockedByOrg'] === true }))(e_6adb2bfa5236864dd899c10d['data']['unsubscribeFooter'] || {}) }}"
+                },
+                "variableId": "var_mZ8x7"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6adb2bfa5236864dd899c10d['data']['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EXISTS"
+                      },
+                      "property": "{{ e_6adb2bfa5236864dd899c10d['data']['unsubscribeFooter'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_2FRqF"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3166
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.sequenceId"
+        },
+        {
+          "p": "inputs.parameters.exitRules"
+        },
+        {
+          "p": "inputs.parameters.unsubscribeFooterEnabled"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        },
+        {
+          "id": "var_DhnLW",
+          "p": [
+            "var_DhnLW['value']"
+          ]
+        },
+        {
+          "id": "var_mZ8x7",
+          "p": [
+            "var_mZ8x7['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6adb29d889c09520f1baa7b6",
+        "executeOnSameVM": false,
+        "parameters": {
+          "exitRules": "{{ ((r) => Object.assign({}, r, { \"health_threshold\": Object.assign({}, r['health_threshold'] || {}, String(((r['health_threshold'] || {})['value']) == null ? '' : (r['health_threshold'] || {})['value']).trim() === '' ? { \"value\": undefined, \"clearValue\": true } : { \"value\": Number(String((r['health_threshold'] || {})['value']).trim()), \"clearValue\": false }), \"natural_finish\": Object.assign({}, r['natural_finish'] || {}, { \"reheatAfterDays\": String(((r['natural_finish'] || {})['reheatAfterDays']) == null ? '' : (r['natural_finish'] || {})['reheatAfterDays']).trim() === '' ? undefined : Number(String((r['natural_finish'] || {})['reheatAfterDays']).trim()), \"reheatSequenceId\": (r['natural_finish'] || {})['reheatSequenceId'] == null ? '' : String((r['natural_finish'] || {})['reheatSequenceId']) }) }))(var_DhnLW['value'] || {}) }}",
+          "sequenceId": "{{ pageInputs['seqId'] }}",
+          "unsubscribeFooterEnabled": "{{ (var_mZ8x7['value'] || {})['enabled'] !== false }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "saveExitConditions",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 158
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adb2bfa5236864dd899c10d",
+  "key": "e_data_source:e_6adb2bfa5236864dd899c10d",
+  "schemaVersion": 1,
+  "version": 158
+}

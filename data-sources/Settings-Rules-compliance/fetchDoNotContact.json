@@ -1,0 +1,83 @@
+{
+  "entity": {
+    "createdTime": 1793135513360,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327864,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfb9dafe800f2db8105374",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327870,
+    "modifiedTime": 1796129327870,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_rBAEe",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (e_6adfb9dafe800f2db8105374['data']?.['objects'] || []).map(function (o) { var p = o['properties'] || {}; return { \"id\": o['id'], \"value\": p['entryValue'] || '', \"type\": p['entryType'] === 'domain' ? 'Domain' : 'Email', \"reason\": p['reason'] || 'No reason given', \"by\": p['addedByName'] || p['addedByEmail'] || 'Unknown', \"date\": o['createdTime'] ? new Date(o['createdTime']).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) : '' }; }) }}"
+                },
+                "variableId": "var_g3FKr"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_E4p42"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16472
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "OBJ_sdr_do_not_contact",
+        "page": {
+          "limit": 200,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "sortBy": [
+          {
+            "field": "cTm",
+            "order": "DESC"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchDoNotContact",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfb9dafe800f2db8105374",
+  "key": "e_data_source:e_6adfb9dafe800f2db8105374",
+  "schemaVersion": 1,
+  "version": 155
+}

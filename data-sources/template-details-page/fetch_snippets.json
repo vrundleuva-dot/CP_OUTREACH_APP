@@ -1,0 +1,98 @@
+{
+  "entity": {
+    "createdTime": 1792148217190,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335324,
+      "deployedBy": 3,
+      "entityVersion": 180,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4cc5e6d97cb61ead55cc1d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335330,
+    "modifiedTime": 1796129335330,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 2442
+      },
+      "dpOn": [],
+      "inputs": {
+        "fields": [
+          "properties.category"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_snippets_for_templates",
+        "page": {
+          "limit": 2000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cc5e6d97cb61ead55cbef",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetch_snippets",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const result = Object.entries(\n  data.objects.reduce((acc, { properties: { category } }) => {\n    acc[category] = (acc[category] || 0) + 1;\n    return acc;\n  }, {})\n).map(([category, count]) => ({\n  category,\n  count\n}));\n\nreturn result;",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "items": {
+          "properties": {
+            "category": {
+              "type": "string"
+            },
+            "count": {
+              "type": "integer"
+            }
+          },
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 180
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4cc5e6d97cb61ead55cc1d",
+  "key": "e_data_source:e_6a4cc5e6d97cb61ead55cc1d",
+  "schemaVersion": 1,
+  "version": 180
+}

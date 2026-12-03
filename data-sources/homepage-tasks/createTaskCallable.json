@@ -1,0 +1,550 @@
+{
+  "entity": {
+    "createdTime": 1793472141918,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326205,
+      "deployedBy": 3,
+      "entityVersion": 107,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae61c94b4f0d14b27c30bdb",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326211,
+    "modifiedTime": 1796129326211,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_mSujD",
+              "payload": {
+                "description": "{{ e_6ae61c94b4f0d14b27c30bdb['error']['message'] }}",
+                "title": "Could not add the task. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_1ksx0"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_DTchJ",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ false }}"
+                },
+                "variableId": "var_1lh3J"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_A2mqq"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_mguIY",
+              "payload": {
+                "description": "{{ ((e_6b06a0caf778261c39db2b26?.['data']?.['objects']?.[0]?.['properties']?.['salesforceEnabled'] !== true) || (e_6ae61c94b4f0d14b27c30bdb['data'] || {})['sfStatus'] === 'disabled') ? 'Saved in the app (Salesforce not connected)' : ((e_6ae61c94b4f0d14b27c30bdb['data'] || {})['sfStatus'] === 'pending' ? 'Saved; syncing to Salesforce' : '') }}",
+                "title": "{{ ((b_yG0Up['data'] || {})['stepTitle'] || 'Task') + ' added, due ' + (func_Kx0zD['value']['utcTimeEpoch'] ? new Date(func_Kx0zD['value']['utcTimeEpoch']).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: var_ZB8Dk['value'] || undefined }) : 'with no due time') }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae61c94b4f0d14b27c30bdb['data']['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "OK"
+                      },
+                      "property": "{{ e_6ae61c94b4f0d14b27c30bdb['data']['code'] }}"
+                    }
+                  ],
+                  "operator": "OR"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_0Cl6o"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_8BzTt",
+              "payload": {
+                "description": "The task was added. Check before you reach out.",
+                "position": "bottom-center",
+                "title": "{{ (e_6ae61c94b4f0d14b27c30bdb['data'] || {})['dncMessage'] || 'This prospect is on the do-not-contact list' }}",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (function () { var d = e_6ae61c94b4f0d14b27c30bdb['data'] || {}; var ok = d.status === 'ok' || d.code === 'OK'; var w = d.dncWarning === true || String(d.dncWarning).toLowerCase() === 'true'; return ok && w ? 'yes' : 'no'; })() }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_f6VdS"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_m5bXa",
+              "payload": {
+                "modalId": "b_DiHqo",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae61c94b4f0d14b27c30bdb['data']['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "OK"
+                      },
+                      "property": "{{ e_6ae61c94b4f0d14b27c30bdb['data']['code'] }}"
+                    }
+                  ],
+                  "operator": "OR"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_eUig0"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_YV8ck",
+              "payload": {
+                "dataSourceId": "e_6a4f7c9dd92545720039a9fc",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae61c94b4f0d14b27c30bdb['data']['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "OK"
+                      },
+                      "property": "{{ e_6ae61c94b4f0d14b27c30bdb['data']['code'] }}"
+                    }
+                  ],
+                  "operator": "OR"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_8bvym"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_wGonA",
+              "payload": {
+                "dataSourceId": "e_6ace46e070b66f5702f6448b",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae61c94b4f0d14b27c30bdb['data']['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "OK"
+                      },
+                      "property": "{{ e_6ae61c94b4f0d14b27c30bdb['data']['code'] }}"
+                    }
+                  ],
+                  "operator": "OR"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_6bsl9"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_KhcX1",
+              "payload": {
+                "title": "{{ (function () { var title = (b_yG0Up['data'] || {})['stepTitle']; var isBlankTitle = typeof title === 'string' && title.trim() === ''; var raw = e_6ae61c94b4f0d14b27c30bdb['data']['message'] || 'Could not add the task. Try again.'; if (isBlankTitle && typeof raw === 'string' && raw.indexOf('stepTitle') !== -1) { return 'Please enter a task title.'; } return raw; })() }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EXISTS"
+                      },
+                      "property": "{{ e_6ae61c94b4f0d14b27c30bdb['data'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae61c94b4f0d14b27c30bdb['data']['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "OK"
+                      },
+                      "property": "{{ e_6ae61c94b4f0d14b27c30bdb['data']['code'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_QIri2"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_JWYml",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ false }}"
+                },
+                "variableId": "var_1lh3J"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EXISTS"
+                      },
+                      "property": "{{ e_6ae61c94b4f0d14b27c30bdb['data'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae61c94b4f0d14b27c30bdb['data']['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "OK"
+                      },
+                      "property": "{{ e_6ae61c94b4f0d14b27c30bdb['data']['code'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_uv84K"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_YxgvL",
+              "payload": {
+                "description": "{{ (e_6ae61c94b4f0d14b27c30bdb['data'] || {})['sfMessage'] || 'The change is saved in the app.' }}",
+                "title": "Salesforce did not accept this change",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "refused"
+                      },
+                      "property": "{{ (e_6ae61c94b4f0d14b27c30bdb['data'] || {})['sfStatus'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_wHUgp"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3197
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.viewAs"
+        },
+        {
+          "p": "inputs.parameters.stepTitle"
+        },
+        {
+          "p": "inputs.parameters.taskType"
+        },
+        {
+          "p": "inputs.parameters.description"
+        },
+        {
+          "p": "inputs.parameters.priority"
+        },
+        {
+          "p": "inputs.parameters.executionMode"
+        },
+        {
+          "p": "inputs.parameters.autoExec"
+        },
+        {
+          "p": "inputs.parameters.ownerName"
+        },
+        {
+          "p": "inputs.parameters.timeZone"
+        },
+        {
+          "p": "inputs.parameters.day"
+        },
+        {
+          "p": "inputs.parameters.month"
+        },
+        {
+          "p": "inputs.parameters.year"
+        },
+        {
+          "p": "inputs.parameters.time"
+        },
+        {
+          "p": "inputs.parameters.dueTimeString"
+        },
+        {
+          "p": "inputs.parameters.utcTimeEpoch"
+        },
+        {
+          "p": "inputs.parameters.prospectId"
+        },
+        {
+          "p": "inputs.parameters.prospectName"
+        },
+        {
+          "p": "inputs.parameters.accountId"
+        },
+        {
+          "p": "inputs.parameters.accountName"
+        },
+        {
+          "p": "inputs.parameters.callScript"
+        },
+        {
+          "p": "inputs.parameters.emails"
+        },
+        {
+          "p": "inputs.parameters.linkedIn"
+        },
+        {
+          "p": "inputs.parameters.meetings"
+        },
+        {
+          "p": "inputs.parameters.generic"
+        },
+        {
+          "p": "inputs.parameters.links"
+        },
+        {
+          "p": "inputs.parameters.attachments"
+        },
+        {
+          "p": "inputs.parameters.templateId"
+        },
+        {
+          "p": "inputs.parameters.templateVersionId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_CXg6p",
+          "p": [
+            "func_CXg6p['value']"
+          ]
+        },
+        {
+          "id": "b_yG0Up",
+          "p": [
+            "b_yG0Up['data']['stepTitle']",
+            "b_yG0Up['data']['taskType']",
+            "b_yG0Up['data']['description']",
+            "b_yG0Up['data']['priority']",
+            "b_yG0Up['data']['executionMode']",
+            "b_yG0Up['data']['callScript']",
+            "b_yG0Up['data']['emailSubject']",
+            "b_yG0Up['data']['emailBody']",
+            "b_yG0Up['data']['emailCc']",
+            "b_yG0Up['data']['emailBcc']",
+            "b_yG0Up['data']['emailAttachments']",
+            "b_yG0Up['data']['linkedinMessage']",
+            "b_yG0Up['data']['meetingTitle']",
+            "b_yG0Up['data']['meetingType']",
+            "b_yG0Up['data']['meetingDuration']",
+            "b_yG0Up['data']['meetingAttendees']",
+            "b_yG0Up['data']['meetingAgenda']",
+            "b_yG0Up['data']['genericSteps']",
+            "b_yG0Up['data']['genericLinks']",
+            "b_yG0Up['data']['genericAttachments']",
+            "b_yG0Up['data']['templateId']",
+            "b_yG0Up['data']['templateVersionId']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['name']"
+          ]
+        },
+        {
+          "id": "var_ZB8Dk",
+          "p": [
+            "var_ZB8Dk['value']"
+          ]
+        },
+        {
+          "id": "func_Kx0zD",
+          "p": [
+            "func_Kx0zD['value']['day']",
+            "func_Kx0zD['value']['month']",
+            "func_Kx0zD['value']['year']",
+            "func_Kx0zD['value']['time']",
+            "func_Kx0zD['value']['dueTimeString']",
+            "func_Kx0zD['value']['utcTimeEpoch']"
+          ]
+        },
+        {
+          "id": "func_gihYz",
+          "p": [
+            "func_gihYz['value']['prospectId']",
+            "func_gihYz['value']['prospectName']",
+            "func_gihYz['value']['accountId']",
+            "func_gihYz['value']['accountName']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae61686662b51356c8b6b91",
+        "executeOnSameVM": false,
+        "parameters": {
+          "accountId": "{{ func_gihYz['value']['accountId'] }}",
+          "accountName": "{{ func_gihYz['value']['accountName'] }}",
+          "attachments": "{{ b_yG0Up['data']['taskType'] === 'Email' ? (b_yG0Up['data']['emailAttachments'] || []) : (b_yG0Up['data']['taskType'] === 'Generic' ? (b_yG0Up['data']['genericAttachments'] || []) : []) }}",
+          "autoExec": "{{ (b_yG0Up['data']['taskType'] === 'Email' && b_yG0Up['data']['executionMode'] === 'automatic') ? 'true' : 'false' }}",
+          "callScript": "{{ b_yG0Up['data']['taskType'] === 'Call' ? (b_yG0Up['data']['callScript'] || '') : '' }}",
+          "day": "{{ func_Kx0zD['value']['day'] }}",
+          "description": "{{ b_yG0Up['data']['description'] || '' }}",
+          "dueTimeString": "{{ func_Kx0zD['value']['dueTimeString'] }}",
+          "emails": "{{ { subject: b_yG0Up['data']['taskType'] === 'Email' ? (b_yG0Up['data']['emailSubject'] || '') : '', emailContent: b_yG0Up['data']['taskType'] === 'Email' ? (b_yG0Up['data']['emailBody'] || '') : '', cc: (b_yG0Up['data']['emailCc'] || '').split(',').map(function(s){return s.trim();}).filter(Boolean), bcc: (b_yG0Up['data']['emailBcc'] || '').split(',').map(function(s){return s.trim();}).filter(Boolean), attachments: b_yG0Up['data']['taskType'] === 'Email' ? (b_yG0Up['data']['emailAttachments'] || []).map(function (a) { return JSON.stringify({ url: a.url, name: a.name, size: a.size || 0, type: a.mimeType || '' }); }) : [] } }}",
+          "executionMode": "{{ (b_yG0Up['data']['taskType'] === 'Email' ? b_yG0Up['data']['executionMode'] : 'manual') || 'manual' }}",
+          "generic": "{{ { taskName: b_yG0Up['data']['stepTitle'] || '', taskDesc: b_yG0Up['data']['description'] || '', stepsToComplete: (b_yG0Up['data']['genericSteps'] || []).map(function(s){ return {stepname: (s && s.stepname) || '', stepDesc: (s && s.stepDesc) || '', stepStatus: false}; }), links: b_yG0Up['data']['taskType'] === 'Generic' ? (b_yG0Up['data']['genericLinks'] || []).map(function (s) { return JSON.stringify({ url: s, label: s }); }) : [], attachments: b_yG0Up['data']['taskType'] === 'Generic' ? (b_yG0Up['data']['genericAttachments'] || []).map(function (a) { return JSON.stringify({ url: a.url, name: a.name, size: a.size || 0, type: a.mimeType || '' }); }) : [] } }}",
+          "linkedIn": "{{ { draftMessage: b_yG0Up['data']['taskType'] === 'LinkedIn' ? (b_yG0Up['data']['linkedinMessage'] || '') : '' } }}",
+          "links": "{{ b_yG0Up['data']['taskType'] === 'Generic' ? (b_yG0Up['data']['genericLinks'] || []) : [] }}",
+          "meetings": "{{ { title: b_yG0Up['data']['meetingTitle'] || '', meetingType: b_yG0Up['data']['meetingType'] || '', duration: String(b_yG0Up['data']['meetingDuration'] || ''), startTime: b_yG0Up['data']['taskType'] === 'Meeting' ? String(func_Kx0zD['value']['time'] || '').slice(0, 5) : '', attendees: (b_yG0Up['data']['meetingAttendees'] || '').split(',').map(function(s){return s.trim();}).filter(Boolean), agendaMessage: b_yG0Up['data']['meetingAgenda'] || '' } }}",
+          "month": "{{ func_Kx0zD['value']['month'] }}",
+          "ownerName": "{{ (func_CXg6p['value'] || {})['isActing'] ? ((func_CXg6p['value'] || {})['ownerName'] || '') : userContext['name'] }}",
+          "priority": "{{ ({low:'Low',medium:'Medium',high:'High'})[b_yG0Up['data']['priority']] || 'Medium' }}",
+          "prospectId": "{{ func_gihYz['value']['prospectId'] }}",
+          "prospectName": "{{ func_gihYz['value']['prospectName'] }}",
+          "stepTitle": "{{ b_yG0Up['data']['stepTitle'] }}",
+          "taskStatus": "pending",
+          "taskType": "{{ b_yG0Up['data']['taskType'] }}",
+          "templateId": "{{ b_yG0Up['data']['templateId'] || '' }}",
+          "templateVersionId": "{{ b_yG0Up['data']['templateVersionId'] || '' }}",
+          "time": "{{ func_Kx0zD['value']['time'] }}",
+          "timeZone": "{{ var_ZB8Dk['value'] }}",
+          "utcTimeEpoch": "{{ func_Kx0zD['value']['utcTimeEpoch'] }}",
+          "viewAs": "{{ (func_CXg6p['value'] || {})['ownerEmail'] || '' }}",
+          "visibility": 1,
+          "year": "{{ func_Kx0zD['value']['year'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "createTaskCallable",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 107
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae61c94b4f0d14b27c30bdb",
+  "key": "e_data_source:e_6ae61c94b4f0d14b27c30bdb",
+  "schemaVersion": 1,
+  "version": 107
+}

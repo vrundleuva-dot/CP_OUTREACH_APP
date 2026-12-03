@@ -1,0 +1,92 @@
+{
+  "entity": {
+    "createdTime": 1795799594953,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321533,
+      "deployedBy": 3,
+      "entityVersion": 13,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b08851ff778261c3917825a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321538,
+    "modifiedTime": 1796129321538,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": []
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16561
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 500,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "sortBy": [
+          {
+            "order": "ASC",
+            "property": "properties_dueTime"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "LinkedIn"
+              },
+              "property": "properties_taskType"
+            },
+            {
+              "filter": {
+                "operator": "IN",
+                "value": [
+                  "pending",
+                  "in_progress",
+                  "waiting",
+                  "deferred",
+                  "paused"
+                ]
+              },
+              "property": "properties_taskStatus"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b088473f778261c3917742f",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "linkedInTasksDs",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 13
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b08851ff778261c3917825a",
+  "key": "e_data_source:e_6b08851ff778261c3917825a",
+  "schemaVersion": 1,
+  "version": 13
+}

@@ -1,0 +1,263 @@
+{
+  "entity": {
+    "createdTime": 1793259679537,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326900,
+      "deployedBy": 3,
+      "entityVersion": 135,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae25d7b29ad2148060d651e",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326906,
+    "modifiedTime": 1796129326906,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_cTTQB",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "Something went wrong booking this meeting. Please try again."
+                },
+                "variableId": "var_P48O7"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_NG1cH"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Rjz1z",
+              "payload": {
+                "title": "Booking failed",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_CgE7z"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_w3IjV",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": false
+                },
+                "variableId": "var_T4nUA"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_vkeML"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_JgEHb",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6ae25d7b29ad2148060d651e['data']['errorMessage'] }}"
+                },
+                "variableId": "var_P48O7"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ String(e_6ae25d7b29ad2148060d651e['data']['result']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_4OzqO"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_OtB7S",
+              "onSuccessActions": [
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_A1xfB",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6ae25d7b29ad2148060d651e['data']['meetingId'] }}"
+                    },
+                    "variableId": "var_AbElw"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_CuCzZ",
+                  "payload": {
+                    "dataSourceId": "e_6ae384ef95bd7673ceabc3d7",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "get"
+                },
+                "variableId": "var_b6Yal"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ String(e_6ae25d7b29ad2148060d651e['data']['result']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_xEuzi"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_K7d8e",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": false
+                },
+                "variableId": "var_T4nUA"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_a7Zys"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3189
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.slug"
+        },
+        {
+          "p": "inputs.parameters.startEpochOfCall"
+        },
+        {
+          "p": "inputs.parameters.endEpochOfCall"
+        },
+        {
+          "p": "inputs.parameters.prospectName"
+        },
+        {
+          "p": "inputs.parameters.prospectEmail"
+        },
+        {
+          "p": "inputs.parameters.agenda"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageParams",
+          "p": [
+            "pageParams['sdrSlug']"
+          ]
+        },
+        {
+          "id": "var_KrM0F",
+          "p": [
+            "var_KrM0F['value']"
+          ]
+        },
+        {
+          "id": "var_DssdL",
+          "p": [
+            "var_DssdL['value']"
+          ]
+        },
+        {
+          "id": "b_Dkl8w",
+          "p": [
+            "b_Dkl8w['value']"
+          ]
+        },
+        {
+          "id": "b_kMvZR",
+          "p": [
+            "b_kMvZR['value']"
+          ]
+        },
+        {
+          "id": "b_HqoZc",
+          "p": [
+            "b_HqoZc['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae2581436c5dc7be2111b9c",
+        "parameters": {
+          "agenda": "{{ b_HqoZc['value'] }}",
+          "endEpochOfCall": "{{ var_DssdL['value'] }}",
+          "prospectEmail": "{{ b_kMvZR['value'] }}",
+          "prospectName": "{{ b_Dkl8w['value'] }}",
+          "slug": "{{ pageParams['sdrSlug'] }}",
+          "startEpochOfCall": "{{ var_KrM0F['value'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6ae258ed95bd7673ce58a366",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "bookMeeting",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 135
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae25d7b29ad2148060d651e",
+  "key": "e_data_source:e_6ae25d7b29ad2148060d651e",
+  "schemaVersion": 1,
+  "version": 135
+}

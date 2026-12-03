@@ -1,0 +1,63 @@
+{
+  "entity": {
+    "createdTime": 1792148215301,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331700,
+      "deployedBy": 3,
+      "entityVersion": 173,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a6853359e57cf2cf5ad6066",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331704,
+    "modifiedTime": 1796129331704,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 1002
+      },
+      "dpOn": [],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_account",
+        "page": {
+          "limit": 20000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "fetchRecordsSdrAccounts",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 173
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a6853359e57cf2cf5ad6066",
+  "key": "e_data_source:e_6a6853359e57cf2cf5ad6066",
+  "schemaVersion": 1,
+  "version": 173
+}

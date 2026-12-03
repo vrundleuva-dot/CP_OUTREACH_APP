@@ -1,0 +1,113 @@
+{
+  "entity": {
+    "createdTime": 1795799594987,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321604,
+      "deployedBy": 3,
+      "entityVersion": 6,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b06b456dfeb7c2b38c17b80",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321609,
+    "modifiedTime": 1796129321609,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "no"
+                },
+                "property": "{{ pageInputs['isAdmin'] === true ? 'yes' : 'no' }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16561
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['isAdmin']"
+          ]
+        },
+        {
+          "id": "func_nNQio",
+          "p": [
+            "func_nNQio['value']['success']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sync_logs",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ func_nNQio['value']['success'] }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b06b300f778261c39ddc56c",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "syncLogCountSuccess",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 6
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b06b456dfeb7c2b38c17b80",
+  "key": "e_data_source:e_6b06b456dfeb7c2b38c17b80",
+  "schemaVersion": 1,
+  "version": 6
+}

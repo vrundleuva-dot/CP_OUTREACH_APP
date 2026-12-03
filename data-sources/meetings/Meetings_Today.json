@@ -1,0 +1,147 @@
+{
+  "entity": {
+    "createdTime": 1793135514293,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129329166,
+      "deployedBy": 3,
+      "entityVersion": 170,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adcb7355236864dd81c6963",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329172,
+    "modifiedTime": 1796129329172,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodInterval": 60000,
+          "runQueryPeriodically": true
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_4cWAP",
+              "onSuccessActions": [
+                {
+                  "actionType": "setInterfaceSessionStorage",
+                  "id": "act_7USae",
+                  "payload": {
+                    "operation": "REMOVE",
+                    "path": "sdrActingAs"
+                  }
+                },
+                {
+                  "actionType": "executeScript",
+                  "id": "act_XZBsS",
+                  "payload": {
+                    "script": "setTimeout(function () {\n  e_6adcb7330881d2257a36cb5e.trigger();\n  e_6af2ce2c50d3391987096c90.trigger();\n  e_6adcb7355236864dd81c6963.trigger();\n  e_6adcb737925d282255f5bef2.trigger();\n  if ((func_84K63['value'] || {})['isActing']) {\n    e_6b01a33043e6812bfbbe291e.trigger();\n  }\n}, 500);"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "Your access to {{ sessionStorage['sdrActingAs']?.['ownerName'] || 'your colleague' }}'s work has ended",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (!!(sessionStorage['sdrActingAs'] || {})['ownerEmail'] && (((e_6adcb7355236864dd81c6963['data'] || {})['code'] === 'ACCESS_DENIED') || ['NO_GRANT', 'AREA_NOT_GRANTED'].indexOf((e_6adcb7355236864dd81c6963['data'] || {})['reasonCode']) !== -1)) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_4xRrT"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3170
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.rangeStartEpoch"
+        },
+        {
+          "p": "inputs.parameters.rangeEndEpoch"
+        },
+        {
+          "p": "inputs.parameters.nowEpoch"
+        },
+        {
+          "p": "inputs.parameters.ownerId"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_Inqko",
+          "p": [
+            "func_Inqko['value']"
+          ]
+        },
+        {
+          "id": "func_84K63",
+          "p": [
+            "func_84K63['value']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['sdrId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6adcb126cac0655fe37d46cd",
+        "parameters": {
+          "nowEpoch": "{{ func_Inqko['value'] || Date.now() }}",
+          "ownerId": "{{ (func_84K63['value'] || {})['isActing'] ? '' : pageInputs['sdrId'] }}",
+          "queryType": "today",
+          "rangeEndEpoch": "{{ new Date(new Date().setHours(23,59,59,999)).getTime() }}",
+          "rangeStartEpoch": "{{ new Date(new Date().setHours(0,0,0,0)).getTime() }}",
+          "viewAs": "{{ (func_84K63['value'] || {})['isActing'] ? ((func_84K63['value'] || {})['ownerEmail'] || '') : '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adcb22f5236864dd81bfaee",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Meetings_Today",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 170
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adcb7355236864dd81c6963",
+  "key": "e_data_source:e_6adcb7355236864dd81c6963",
+  "schemaVersion": 1,
+  "version": 170
+}

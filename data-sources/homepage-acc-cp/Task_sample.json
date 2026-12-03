@@ -1,0 +1,321 @@
+{
+  "entity": {
+    "createdTime": 1792148215761,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332724,
+      "deployedBy": 3,
+      "entityVersion": 202,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a574d77e37aa80dd4b1041d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332729,
+    "modifiedTime": 1796129332729,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 824
+      },
+      "dpOn": [],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 20000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Task_sample",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const validDates = new Set();\nconst today = new Date();\nfor (let i = 6; i >= 0; i--) {\n  const d = new Date(today);\n  d.setDate(d.getDate() - i);\n  const dateKey =\n    d.getFullYear() + \"-\" +\n    String(d.getMonth() + 1).padStart(2, \"0\") + \"-\" +\n    String(d.getDate()).padStart(2, \"0\");\n  validDates.add(dateKey);\n}\n\nconst mappedData = {};\n\ndata.objects.forEach(obj => {\n  const accountId = obj?.properties?.accountId;\n  const taskStatus = obj?.properties?.taskStatus;\n  const isInbound = obj?.properties?.isInbound;\n  const activityDateStr = obj?.properties?.activityDate;\n\n  if (!accountId || !activityDateStr) return;\n\n  const d = new Date(activityDateStr);\n  if (isNaN(d.getTime())) return;\n\n  const dateKey =\n    d.getFullYear() + \"-\" +\n    String(d.getMonth() + 1).padStart(2, \"0\") + \"-\" +\n    String(d.getDate()).padStart(2, \"0\");\n\n  if (!validDates.has(dateKey)) return;\n\n  if (!mappedData[accountId]) {\n    mappedData[accountId] = {};\n  }\n\n  const newDirection = isInbound ? \"prospect_to_account\" : \"account_to_prospect\";\n  const existing = mappedData[accountId][dateKey];\n\n  if (!existing) {\n    mappedData[accountId][dateKey] = {\n      status: taskStatus ?? null,\n      direction: newDirection\n    };\n  } else if (existing.direction !== newDirection && existing.direction !== \"both\") {\n    // A different direction already happened this day \u2014 mark as both\n    mappedData[accountId][dateKey] = {\n      status: taskStatus ?? existing.status,\n      direction: \"both\"\n    };\n  } else {\n    // Same direction repeating \u2014 just update status (last one wins)\n    mappedData[accountId][dateKey] = {\n      status: taskStatus ?? existing.status,\n      direction: existing.direction\n    };\n  }\n});\n\nreturn {\n  mappedData\n};",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "properties": {
+          "mappedData": {
+            "properties": {
+              "0011W00001u6GpsQAE": {
+                "properties": {
+                  "2026-07-16": {
+                    "properties": {
+                      "direction": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "0011W000025GJnEQAW": {
+                "properties": {
+                  "2026-07-16": {
+                    "properties": {
+                      "direction": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "001QL00001pWm8UYAS": {
+                "properties": {
+                  "2026-07-16": {
+                    "properties": {
+                      "direction": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "001QL000028W9FXYA0": {
+                "properties": {
+                  "2026-07-16": {
+                    "properties": {
+                      "direction": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "300788": {
+                "properties": {
+                  "2026-07-14": {
+                    "properties": {
+                      "direction": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2026-07-15": {
+                    "properties": {
+                      "direction": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2026-07-20": {
+                    "properties": {
+                      "direction": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "C26456 Baierl Toyota": {
+                "properties": {
+                  "2026-07-15": {
+                    "properties": {
+                      "direction": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "acc_amn_621": {
+                "properties": {
+                  "2026-07-14": {
+                    "properties": {
+                      "direction": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "acc_amzn_999": {
+                "properties": {
+                  "2026-07-14": {
+                    "properties": {
+                      "direction": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "acc_fedex_001": {
+                "properties": {
+                  "2026-07-14": {
+                    "properties": {
+                      "direction": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2026-07-15": {
+                    "properties": {
+                      "direction": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2026-07-16": {
+                    "properties": {
+                      "direction": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "acc_fino_458": {
+                "properties": {
+                  "2026-07-14": {
+                    "properties": {
+                      "direction": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2026-07-17": {
+                    "properties": {
+                      "direction": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "acc_wasl_794": {
+                "properties": {
+                  "2026-07-14": {
+                    "properties": {
+                      "direction": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2026-07-15": {
+                    "properties": {
+                      "direction": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "type": "object"
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 202
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a574d77e37aa80dd4b1041d",
+  "key": "e_data_source:e_6a574d77e37aa80dd4b1041d",
+  "schemaVersion": 1,
+  "version": 202
+}

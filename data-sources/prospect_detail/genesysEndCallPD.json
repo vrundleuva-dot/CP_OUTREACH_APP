@@ -1,0 +1,117 @@
+{
+  "entity": {
+    "createdTime": 1794578849256,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323024,
+      "deployedBy": 3,
+      "entityVersion": 29,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af6fe87746b8e003d127ebd",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323029,
+    "modifiedTime": 1796129323029,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_E6Vuz",
+              "payload": {
+                "description": "{{ e_6af6fe87746b8e003d127ebd['error']['message'] || 'Please try again.' }}",
+                "title": "Couldn't end the call",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_SJXcx"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3233
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.conversationId"
+        },
+        {
+          "p": "inputs.parameters.participantId"
+        },
+        {
+          "p": "inputs.parameters.connectedTime"
+        },
+        {
+          "p": "inputs.parameters.number"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_ZdFxY",
+          "p": [
+            "var_ZdFxY['value']"
+          ]
+        },
+        {
+          "id": "var_mFmn2",
+          "p": [
+            "var_mFmn2['value']"
+          ]
+        },
+        {
+          "id": "var_uSsW4",
+          "p": [
+            "var_uSsW4['value']"
+          ]
+        },
+        {
+          "id": "var_ipIht",
+          "p": [
+            "var_ipIht['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6f4691f80814e6f3d84e1",
+        "executeOnSameVM": false,
+        "parameters": {
+          "connectedTime": "{{ var_uSsW4['value'] }}",
+          "conversationId": "{{ var_ZdFxY['value'] }}",
+          "number": "{{ var_ipIht['value'] }}",
+          "participantId": "{{ var_mFmn2['value'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "genesysEndCallPD",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 29
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af6fe87746b8e003d127ebd",
+  "key": "e_data_source:e_6af6fe87746b8e003d127ebd",
+  "schemaVersion": 1,
+  "version": 29
+}

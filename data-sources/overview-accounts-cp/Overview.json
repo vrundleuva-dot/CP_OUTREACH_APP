@@ -1,0 +1,87 @@
+{
+  "entity": {
+    "createdTime": 1792148216909,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334705,
+      "deployedBy": 3,
+      "entityVersion": 183,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4cca1b2dae9d196020c60b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334710,
+    "modifiedTime": 1796129334710,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodInterval": 60000,
+          "runQueryPeriodically": true
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 2230
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['accountNumber']",
+            "pageInputs['var_accSelected']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_account",
+        "page": {
+          "limit": 20000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ pageInputs['accountNumber'] ? ({ op: 'AND', values: [{ field: 'properties_accountNumber', op: 'EQUAL', values: [pageInputs['accountNumber']] }] }) : ({ op: 'AND', values: [{ field: 'properties_accountName', op: 'EQUAL', values: [pageInputs['var_accSelected']] }] }) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Overview",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 183
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4cca1b2dae9d196020c60b",
+  "key": "e_data_source:e_6a4cca1b2dae9d196020c60b",
+  "schemaVersion": 1,
+  "version": 183
+}

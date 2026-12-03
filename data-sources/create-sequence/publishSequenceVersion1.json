@@ -1,0 +1,301 @@
+{
+  "entity": {
+    "createdTime": 1793135514525,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129329447,
+      "deployedBy": 3,
+      "entityVersion": 156,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adc8f5c5236864dd8147c7a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329452,
+    "modifiedTime": 1796129329452,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_EkVrH",
+              "payload": {
+                "title": "Sequence saved, but publishing failed. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_wJqEK"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_xVu32",
+              "payload": {
+                "title": "Sequence saved and published as Version {{ e_6adc8f5c5236864dd8147c7a['data']['versionNumber'] }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "published"
+                      },
+                      "property": "{{ e_6adc8f5c5236864dd8147c7a['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_IQDjh"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_3ZNic",
+              "payload": {
+                "title": "Sequence saved. Version {{ e_6adc8f5c5236864dd8147c7a['data']['versionNumber'] }} is waiting for approval",
+                "type": "info"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "draft"
+                      },
+                      "property": "{{ e_6adc8f5c5236864dd8147c7a['data']['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "pending"
+                      },
+                      "property": "{{ e_6adc8f5c5236864dd8147c7a['data']['approvalStatus'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_t5blo"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Fcadk",
+              "payload": {
+                "title": "Sequence saved, but not published: add at least one step first",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "NO_STEPS"
+                      },
+                      "property": "{{ e_6adc8f5c5236864dd8147c7a['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_wAbT9"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_5lmug",
+              "payload": {
+                "title": "Sequence saved, but not published: sign in to publish",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "NOT_AUTHORIZED"
+                      },
+                      "property": "{{ e_6adc8f5c5236864dd8147c7a['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_XbdgK"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_vxfkf",
+              "payload": {
+                "title": "Sequence saved, but not published ({{ e_6adc8f5c5236864dd8147c7a['data']['status'] || 'no result' }})",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_IN",
+                        "value": "{{ ['published','draft','NO_STEPS','NOT_AUTHORIZED'] }}"
+                      },
+                      "property": "{{ e_6adc8f5c5236864dd8147c7a['data']['status'] }}"
+                    },
+                    {
+                      "filters": [
+                        {
+                          "filter": {
+                            "operator": "EQUAL",
+                            "value": "draft"
+                          },
+                          "property": "{{ e_6adc8f5c5236864dd8147c7a['data']['status'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "NOT_EQUAL",
+                            "value": "pending"
+                          },
+                          "property": "{{ e_6adc8f5c5236864dd8147c7a['data']['approvalStatus'] }}"
+                        }
+                      ],
+                      "operator": "AND"
+                    }
+                  ],
+                  "operator": "OR"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_mcOB0"
+          },
+          {
+            "action": {
+              "actionType": "navigateToPage",
+              "id": "act_yZaZw",
+              "payload": {
+                "history": "push",
+                "overridePageAnimation": false,
+                "pageId": "e_6a4cca1b2dae9d196020c5e1",
+                "pageInputs": {
+                  "seqId": "{{ pageInputs['seqId'] }}"
+                },
+                "target": "_self"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "published"
+                      },
+                      "property": "{{ e_6adc8f5c5236864dd8147c7a['data']['status'] }}"
+                    },
+                    {
+                      "filters": [
+                        {
+                          "filter": {
+                            "operator": "EQUAL",
+                            "value": "draft"
+                          },
+                          "property": "{{ e_6adc8f5c5236864dd8147c7a['data']['status'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "EQUAL",
+                            "value": "pending"
+                          },
+                          "property": "{{ e_6adc8f5c5236864dd8147c7a['data']['approvalStatus'] }}"
+                        }
+                      ],
+                      "operator": "AND"
+                    }
+                  ],
+                  "operator": "OR"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_O8ZcI"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3169
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.sequenceId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ad92502e7d884757a634bbd",
+        "executeOnSameVM": false,
+        "parameters": {
+          "publishNotes": "Published from sequence page",
+          "sequenceId": "{{pageInputs['seqId']}}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a564c0fe37aa80dd4ab9c54",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "publishSequenceVersion1",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 156
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adc8f5c5236864dd8147c7a",
+  "key": "e_data_source:e_6adc8f5c5236864dd8147c7a",
+  "schemaVersion": 1,
+  "version": 156
+}

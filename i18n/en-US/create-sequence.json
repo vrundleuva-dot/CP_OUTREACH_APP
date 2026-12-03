@@ -1,0 +1,1885 @@
+{
+  "entity": {
+    "createdTime": 1792148220819,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129337771,
+      "deployedBy": 3,
+      "entityVersion": 598,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6a564cb0271a1b5f9e3026fb",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129337787,
+    "modifiedTime": 1796129337787,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6a564c0fe37aa80dd4ab9c54",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_1wOk0['component']['content']['value']": {
+          "value": "Pending"
+        },
+        "b_2RDwU['component']['content']['schema']['layout']['field1']['ui:placeholder']": {
+          "value": "Select task"
+        },
+        "b_2RDwU['component']['content']['schema']['layout']['field2']['ui:placeholder']": {
+          "value": "Select task"
+        },
+        "b_2RDwU['component']['content']['schema']['schema']['properties']['field1']['title']": {
+          "value": "Email Received"
+        },
+        "b_2RDwU['component']['content']['schema']['schema']['properties']['field2']['title']": {
+          "value": "Email not received"
+        },
+        "b_2RDwU['component']['content']['schema']['schema']['properties']['field3']['title']": {
+          "value": "Health Score (max value)"
+        },
+        "b_2RDwU['component']['content']['schema']['schema']['properties']['field4']['title']": {
+          "value": "Health Score (min value)"
+        },
+        "b_2RDwU['events']['0']['action']['payload']['title']": {
+          "value": "Form submitted successfully"
+        },
+        "b_2ps4f['component']['content']['value']": {
+          "value": "Create Sequence"
+        },
+        "b_3PY9V['component']['content']['value']": {
+          "value": "Attachments"
+        },
+        "b_3QzJ9['component']['content']['value']": {
+          "value": "VP Sales"
+        },
+        "b_5CuvB['component']['content']['value']": {
+          "value": "Submit"
+        },
+        "b_5CuvB['events']['0']['action']['onSuccessActions']['1']['payload']['title']": {
+          "value": "Exit Condition Edited"
+        },
+        "b_5Evnu['component']['content']['schema']['layout']['agenda']['ui:placeholder']": {
+          "value": "e.g. Introductions, current process, next steps"
+        },
+        "b_5Evnu['component']['content']['schema']['layout']['attendees']['ui:placeholder']": {
+          "value": "name@company.com, another@company.com"
+        },
+        "b_5Evnu['component']['content']['schema']['layout']['bcc']['ui:placeholder']": {
+          "value": "name@company.com, another@company.com"
+        },
+        "b_5Evnu['component']['content']['schema']['layout']['callScript']['ui:placeholder']": {
+          "value": "Write what to say on the call"
+        },
+        "b_5Evnu['component']['content']['schema']['layout']['cc']['ui:placeholder']": {
+          "value": "name@company.com, another@company.com"
+        },
+        "b_5Evnu['component']['content']['schema']['layout']['description']['ui:placeholder']": {
+          "value": "What this step is for"
+        },
+        "b_5Evnu['component']['content']['schema']['layout']['durationMin']['ui:placeholder']": {
+          "value": "Select a duration"
+        },
+        "b_5Evnu['component']['content']['schema']['layout']['emailBody']['ui:placeholder']": {
+          "value": "Write the email"
+        },
+        "b_5Evnu['component']['content']['schema']['layout']['emailSubject']['ui:placeholder']": {
+          "value": "Email subject"
+        },
+        "b_5Evnu['component']['content']['schema']['layout']['linkedInMessage']['ui:placeholder']": {
+          "value": "Write the LinkedIn message"
+        },
+        "b_5Evnu['component']['content']['schema']['layout']['meetingTitle']['ui:placeholder']": {
+          "value": "e.g. Intro call"
+        },
+        "b_5Evnu['component']['content']['schema']['layout']['meetingType']['ui:placeholder']": {
+          "value": "Select or type a type"
+        },
+        "b_5Evnu['component']['content']['schema']['layout']['stepsToComplete']['items']['stepDesc']['ui:placeholder']": {
+          "value": "Add a short description"
+        },
+        "b_5Evnu['component']['content']['schema']['layout']['stepsToComplete']['items']['stepname']['ui:placeholder']": {
+          "value": "Step name"
+        },
+        "b_5Evnu['component']['content']['schema']['layout']['templateId']['ui:placeholder']": {
+          "value": "Select a template"
+        },
+        "b_5Evnu['component']['content']['schema']['layout']['templateVersionId']['ui:placeholder']": {
+          "value": "{{ b_5Evnu?.['data']?.['templateId'] ? 'Latest version' : 'Pick a template first' }}"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['agenda']['title']": {
+          "value": "What to cover"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['attendees']['title']": {
+          "value": "Extra attendees"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['bcc']['title']": {
+          "value": "Bcc"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['callScript']['title']": {
+          "value": "Script"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['cc']['title']": {
+          "value": "Cc"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['description']['title']": {
+          "value": "Description"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['0']['title']": {
+          "value": "15 min"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['1']['title']": {
+          "value": "30 min"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['2']['title']": {
+          "value": "45 min"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['3']['title']": {
+          "value": "60 min"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['4']['title']": {
+          "value": "90 min"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['durationMin']['title']": {
+          "value": "Duration"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['fileType']['title']": {
+          "value": "File Extension"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['id']['title']": {
+          "value": "ID"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['isUploaded']['title']": {
+          "value": "Is Uploaded"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['mimeType']['title']": {
+          "value": "Mime Type"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['name']['title']": {
+          "value": "Name"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['progress']['title']": {
+          "value": "Progress"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['size']['title']": {
+          "value": "Size"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['source']['title']": {
+          "value": "Source"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['sourceType']['title']": {
+          "value": "Source Type"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['url']['title']": {
+          "value": "URL"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['emailAttachments']['title']": {
+          "value": "Files"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['emailBody']['title']": {
+          "value": "Body"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['emailSubject']['title']": {
+          "value": "Subject"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['fieldSecAgenda']['title']": {
+          "value": "Agenda heading"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['fieldSecAttachments']['title']": {
+          "value": "Attachments heading"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['fieldSecInstructions']['title']": {
+          "value": "Instructions heading"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['fieldSecMeeting']['title']": {
+          "value": "Meeting details heading"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['fieldSecMessage']['title']": {
+          "value": "Message heading"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['fieldSecRecipients']['title']": {
+          "value": "Recipients heading"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['fieldSecResources']['title']": {
+          "value": "Resources heading"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['fieldSecTemplate']['title']": {
+          "value": "Template heading"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['linkedInMessage']['title']": {
+          "value": "Message text"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['links']['title']": {
+          "value": "Links"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['meetingStartTime']['title']": {
+          "value": "Start time"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['meetingTitle']['title']": {
+          "value": "Title"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['0']['title']": {
+          "value": "Discovery"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['1']['title']": {
+          "value": "Demo"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['2']['title']": {
+          "value": "Follow-up"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['3']['title']": {
+          "value": "Qualification"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['4']['title']": {
+          "value": "Technical deep dive"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['5']['title']": {
+          "value": "Proposal / pricing review"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['6']['title']": {
+          "value": "Negotiation"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['7']['title']": {
+          "value": "Kickoff / onboarding"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['8']['title']": {
+          "value": "Check-in"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['meetingType']['title']": {
+          "value": "Meeting type"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['stepsToComplete']['items']['properties']['stepDesc']['title']": {
+          "value": "Description"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['stepsToComplete']['items']['properties']['stepname']['title']": {
+          "value": "Step"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['stepsToComplete']['title']": {
+          "value": "Steps to complete"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['fileType']['title']": {
+          "value": "File Extension"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['id']['title']": {
+          "value": "ID"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['isUploaded']['title']": {
+          "value": "Is Uploaded"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['mimeType']['title']": {
+          "value": "Mime Type"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['name']['title']": {
+          "value": "Name"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['progress']['title']": {
+          "value": "Progress"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['size']['title']": {
+          "value": "Size"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['source']['title']": {
+          "value": "Source"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['sourceType']['title']": {
+          "value": "Source Type"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['url']['title']": {
+          "value": "URL"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['taskAttachments']['title']": {
+          "value": "Attachments"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['templateId']['title']": {
+          "value": "Name"
+        },
+        "b_5Evnu['component']['content']['schema']['schema']['properties']['templateVersionId']['title']": {
+          "value": "Version"
+        },
+        "b_5an7T['component']['content']['value']": {
+          "value": "Choose what this step does and when it runs."
+        },
+        "b_5hwco['component']['content']['value']": {
+          "value": "Instructions"
+        },
+        "b_5umRz['component']['content']['value']": {
+          "value": "Resources"
+        },
+        "b_65NWM['component']['content']['value']": {
+          "value": "build or adjust the sequence steps for you."
+        },
+        "b_720Vu['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Remove condition"
+        },
+        "b_7NKbO['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_98JOg['component']['content']['value']": {
+          "value": "Agenda"
+        },
+        "b_9Twzw['component']['content']['value']": {
+          "value": "Attachments"
+        },
+        "b_9X3D5['component']['content']['schema']['layout']['blockingNonBlocking']['ui:placeholder']": {
+          "value": "Choose how the sequence continues"
+        },
+        "b_9X3D5['component']['content']['schema']['layout']['field1']['ui:placeholder']": {
+          "value": "Enter Day"
+        },
+        "b_9X3D5['component']['content']['schema']['layout']['field2']['ui:placeholder']": {
+          "value": "Enter Time"
+        },
+        "b_9X3D5['component']['content']['schema']['layout']['field3']['ui:placeholder']": {
+          "value": "Enter Step Title"
+        },
+        "b_9X3D5['component']['content']['schema']['layout']['field4']['ui:placeholder']": {
+          "value": "Select Priority"
+        },
+        "b_9X3D5['component']['content']['schema']['layout']['field5']['ui:placeholder']": {
+          "value": "Select Action Type"
+        },
+        "b_9X3D5['component']['content']['schema']['layout']['field6']['ui:placeholder']": {
+          "value": "Select execution mode"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['blockingNonBlocking']['oneOf']['0']['title']": {
+          "value": "Continue without waiting"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['blockingNonBlocking']['oneOf']['1']['title']": {
+          "value": "Pause until this step is completed"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['blockingNonBlocking']['title']": {
+          "value": "Sequence flow"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['field1']['title']": {
+          "value": "Day"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['field2']['title']": {
+          "value": "Time"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['field3']['title']": {
+          "value": "Step Title"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['field4']['oneOf']['0']['title']": {
+          "value": "Low"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['field4']['oneOf']['1']['title']": {
+          "value": "Medium"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['field4']['oneOf']['2']['title']": {
+          "value": "High"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['field4']['title']": {
+          "value": "Priority"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['field5']['oneOf']['0']['title']": {
+          "value": "Email"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['field5']['oneOf']['1']['title']": {
+          "value": "Call"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['field5']['oneOf']['2']['title']": {
+          "value": "LinkedIn"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['field5']['oneOf']['3']['title']": {
+          "value": "Task"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['field5']['oneOf']['4']['title']": {
+          "value": "Meeting"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['field5']['title']": {
+          "value": "Action Type"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['field6']['oneOf']['0']['title']": {
+          "value": "Manual"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['field6']['oneOf']['1']['title']": {
+          "value": "Automatic"
+        },
+        "b_9X3D5['component']['content']['schema']['schema']['properties']['field6']['title']": {
+          "value": "Execution Mode"
+        },
+        "b_9X3D5['events']['0']['action']['payload']['title']": {
+          "value": "Form submitted successfully"
+        },
+        "b_AmGw7['component']['content']['value']": {
+          "value": "Add {{ b_S5DBJ.selectedRows.length}} Prospects"
+        },
+        "b_B4XFV['component']['content']['value']": {
+          "value": "QUICK STARTS"
+        },
+        "b_B6RUm['component']['content']['value']": {
+          "value": "Conditions"
+        },
+        "b_BZD1V['component']['content']['welcomeText']": {
+          "value": "Welcome {{ userContext['name'] }},\nHow can I help you today?"
+        },
+        "b_BZD1V['events']['2']['action']['payload']['title']": {
+          "value": "Voice Mode Connection Error"
+        },
+        "b_CpbTb['component']['content']['title']": {
+          "value": "This sequence can't be saved until this is fixed"
+        },
+        "b_DBQxT['component']['content']['placeholder']": {
+          "value": "{{b_BZD1V['aiAgent']['conversationPlaceholder'] || 'Ask anything...'}}"
+        },
+        "b_EAFLO['component']['content']['schema']['layout']['blockingNonBlocking']['ui:placeholder']": {
+          "value": "Choose how the sequence continues"
+        },
+        "b_EAFLO['component']['content']['schema']['layout']['field1']['ua:validationRules']['0']['errorMessage']": {
+          "value": "Day must be a whole number, 1 or more"
+        },
+        "b_EAFLO['component']['content']['schema']['layout']['field1']['ui:placeholder']": {
+          "value": "Enter Day"
+        },
+        "b_EAFLO['component']['content']['schema']['layout']['field3']['ui:placeholder']": {
+          "value": "Enter Step Title"
+        },
+        "b_EAFLO['component']['content']['schema']['layout']['field4']['ui:placeholder']": {
+          "value": "Select Priority"
+        },
+        "b_EAFLO['component']['content']['schema']['layout']['field5']['ui:placeholder']": {
+          "value": "Select Action Type"
+        },
+        "b_EAFLO['component']['content']['schema']['layout']['field6']['ui:placeholder']": {
+          "value": "Select execution mode"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['blockingNonBlocking']['oneOf']['0']['title']": {
+          "value": "Continue without waiting"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['blockingNonBlocking']['oneOf']['1']['title']": {
+          "value": "Pause until this step is completed"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['blockingNonBlocking']['title']": {
+          "value": "Sequence flow"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['field1']['title']": {
+          "value": "Day"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['field3']['title']": {
+          "value": "Step Title"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['field4']['oneOf']['0']['title']": {
+          "value": "Low"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['field4']['oneOf']['1']['title']": {
+          "value": "Medium"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['field4']['oneOf']['2']['title']": {
+          "value": "High"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['field4']['title']": {
+          "value": "Priority"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['field5']['oneOf']['0']['title']": {
+          "value": "Email"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['field5']['oneOf']['1']['title']": {
+          "value": "Call"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['field5']['oneOf']['2']['title']": {
+          "value": "LinkedIn"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['field5']['oneOf']['3']['title']": {
+          "value": "Task"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['field5']['oneOf']['4']['title']": {
+          "value": "Meeting"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['field5']['title']": {
+          "value": "Action Type"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['field6']['oneOf']['0']['title']": {
+          "value": "Manual"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['field6']['oneOf']['1']['title']": {
+          "value": "Automatic"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['field6']['title']": {
+          "value": "Execution Mode"
+        },
+        "b_EAFLO['component']['content']['schema']['schema']['properties']['field7']['title']": {
+          "value": "Time"
+        },
+        "b_EAFLO['events']['0']['action']['payload']['title']": {
+          "value": "Form submitted successfully"
+        },
+        "b_EZvtc['component']['content']['value']": {
+          "value": "Edit Exit Condition"
+        },
+        "b_EpGAm['component']['content']['value']": {
+          "value": "Attachments"
+        },
+        "b_F0PSP['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_FeJtd['component']['content']['value']": {
+          "value": "Failed"
+        },
+        "b_GURav['component']['content']['value']": {
+          "value": "Meeting details"
+        },
+        "b_GcohT['component']['content']['value']": {
+          "value": "Add prospects"
+        },
+        "b_IRAOD['component']['content']['value']": {
+          "value": "{{ String(b_9X3D5?.['data']?.['field5'] || '').toLowerCase() === 'call' ? 'Call script' : 'Template' }}"
+        },
+        "b_IRwMn['component']['content']['items']['0']['label']": {
+          "value": "If conditions are met"
+        },
+        "b_IRwMn['component']['content']['items']['1']['label']": {
+          "value": "Otherwise"
+        },
+        "b_JFTxk['component']['content']['value']": {
+          "value": "Recipients"
+        },
+        "b_JVd3Q['component']['content']['value']": {
+          "value": "Create an outreach sequence focused on branch workflows, approvals, compliance tracking, and faster customer service."
+        },
+        "b_KFBpn['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_KdWu8['component']['content']['schema']['layout']['agenda']['ui:placeholder']": {
+          "value": "e.g. Introductions, current process, next steps"
+        },
+        "b_KdWu8['component']['content']['schema']['layout']['attendees']['ui:placeholder']": {
+          "value": "name@company.com, another@company.com"
+        },
+        "b_KdWu8['component']['content']['schema']['layout']['bcc']['ui:placeholder']": {
+          "value": "name@company.com, another@company.com"
+        },
+        "b_KdWu8['component']['content']['schema']['layout']['callScript']['ui:placeholder']": {
+          "value": "Write what to say on the call"
+        },
+        "b_KdWu8['component']['content']['schema']['layout']['cc']['ui:placeholder']": {
+          "value": "name@company.com, another@company.com"
+        },
+        "b_KdWu8['component']['content']['schema']['layout']['description']['ui:placeholder']": {
+          "value": "What this step is for"
+        },
+        "b_KdWu8['component']['content']['schema']['layout']['durationMin']['ui:placeholder']": {
+          "value": "Select a duration"
+        },
+        "b_KdWu8['component']['content']['schema']['layout']['emailBody']['ui:placeholder']": {
+          "value": "Write the email"
+        },
+        "b_KdWu8['component']['content']['schema']['layout']['emailSubject']['ui:placeholder']": {
+          "value": "Email subject"
+        },
+        "b_KdWu8['component']['content']['schema']['layout']['linkedInMessage']['ui:placeholder']": {
+          "value": "Write the LinkedIn message"
+        },
+        "b_KdWu8['component']['content']['schema']['layout']['meetingTitle']['ui:placeholder']": {
+          "value": "e.g. Intro call"
+        },
+        "b_KdWu8['component']['content']['schema']['layout']['meetingType']['ui:placeholder']": {
+          "value": "Select or type a type"
+        },
+        "b_KdWu8['component']['content']['schema']['layout']['stepsToComplete']['items']['stepDesc']['ui:placeholder']": {
+          "value": "Add a short description"
+        },
+        "b_KdWu8['component']['content']['schema']['layout']['stepsToComplete']['items']['stepname']['ui:placeholder']": {
+          "value": "Step name"
+        },
+        "b_KdWu8['component']['content']['schema']['layout']['templateId']['ui:placeholder']": {
+          "value": "Select a template"
+        },
+        "b_KdWu8['component']['content']['schema']['layout']['templateVersionId']['ui:placeholder']": {
+          "value": "{{ b_KdWu8?.['data']?.['templateId'] ? 'Latest version' : 'Pick a template first' }}"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['agenda']['title']": {
+          "value": "What to cover"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['attendees']['title']": {
+          "value": "Extra attendees"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['bcc']['title']": {
+          "value": "Bcc"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['callScript']['title']": {
+          "value": "Script"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['cc']['title']": {
+          "value": "Cc"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['description']['title']": {
+          "value": "Description"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['0']['title']": {
+          "value": "15 min"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['1']['title']": {
+          "value": "30 min"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['2']['title']": {
+          "value": "45 min"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['3']['title']": {
+          "value": "60 min"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['4']['title']": {
+          "value": "90 min"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['durationMin']['title']": {
+          "value": "Duration"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['fileType']['title']": {
+          "value": "File Extension"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['id']['title']": {
+          "value": "ID"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['isUploaded']['title']": {
+          "value": "Is Uploaded"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['mimeType']['title']": {
+          "value": "Mime Type"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['name']['title']": {
+          "value": "Name"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['progress']['title']": {
+          "value": "Progress"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['size']['title']": {
+          "value": "Size"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['source']['title']": {
+          "value": "Source"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['sourceType']['title']": {
+          "value": "Source Type"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['url']['title']": {
+          "value": "URL"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['emailAttachments']['title']": {
+          "value": "Files"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['emailBody']['title']": {
+          "value": "Body"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['emailSubject']['title']": {
+          "value": "Subject"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['fieldSecAgenda']['title']": {
+          "value": "Agenda heading"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['fieldSecAttachments']['title']": {
+          "value": "Attachments heading"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['fieldSecInstructions']['title']": {
+          "value": "Instructions heading"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['fieldSecMeeting']['title']": {
+          "value": "Meeting details heading"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['fieldSecMessage']['title']": {
+          "value": "Message heading"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['fieldSecRecipients']['title']": {
+          "value": "Recipients heading"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['fieldSecResources']['title']": {
+          "value": "Resources heading"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['fieldSecTemplate']['title']": {
+          "value": "Template heading"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['linkedInMessage']['title']": {
+          "value": "Message text"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['links']['title']": {
+          "value": "Links"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['meetingStartTime']['title']": {
+          "value": "Start time"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['meetingTitle']['title']": {
+          "value": "Title"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['0']['title']": {
+          "value": "Discovery"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['1']['title']": {
+          "value": "Demo"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['2']['title']": {
+          "value": "Follow-up"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['3']['title']": {
+          "value": "Qualification"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['4']['title']": {
+          "value": "Technical deep dive"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['5']['title']": {
+          "value": "Proposal / pricing review"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['6']['title']": {
+          "value": "Negotiation"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['7']['title']": {
+          "value": "Kickoff / onboarding"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['8']['title']": {
+          "value": "Check-in"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['meetingType']['title']": {
+          "value": "Meeting type"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['stepsToComplete']['items']['properties']['stepDesc']['title']": {
+          "value": "Description"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['stepsToComplete']['items']['properties']['stepname']['title']": {
+          "value": "Step"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['stepsToComplete']['title']": {
+          "value": "Steps to complete"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['fileType']['title']": {
+          "value": "File Extension"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['id']['title']": {
+          "value": "ID"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['isUploaded']['title']": {
+          "value": "Is Uploaded"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['mimeType']['title']": {
+          "value": "Mime Type"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['name']['title']": {
+          "value": "Name"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['progress']['title']": {
+          "value": "Progress"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['size']['title']": {
+          "value": "Size"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['source']['title']": {
+          "value": "Source"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['sourceType']['title']": {
+          "value": "Source Type"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['url']['title']": {
+          "value": "URL"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['taskAttachments']['title']": {
+          "value": "Attachments"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['templateId']['title']": {
+          "value": "Name"
+        },
+        "b_KdWu8['component']['content']['schema']['schema']['properties']['templateVersionId']['title']": {
+          "value": "Version"
+        },
+        "b_LhLH2['component']['content']['value']": {
+          "value": "Add step"
+        },
+        "b_OYlyw['component']['content']['value']": {
+          "value": "Instructions"
+        },
+        "b_PV1ZY['component']['content']['schema']['layout']['field1']['ui:placeholder']": {
+          "value": "Select task"
+        },
+        "b_PV1ZY['component']['content']['schema']['layout']['field2']['ui:placeholder']": {
+          "value": "Select task"
+        },
+        "b_PV1ZY['component']['content']['schema']['layout']['field5']['ui:placeholder']": {
+          "value": "Select Task"
+        },
+        "b_PV1ZY['component']['content']['schema']['layout']['field6']['ui:placeholder']": {
+          "value": "Select Task"
+        },
+        "b_PV1ZY['component']['content']['schema']['schema']['properties']['field1']['title']": {
+          "value": "Email Replied"
+        },
+        "b_PV1ZY['component']['content']['schema']['schema']['properties']['field2']['title']": {
+          "value": "Email Not Replied"
+        },
+        "b_PV1ZY['component']['content']['schema']['schema']['properties']['field3']['title']": {
+          "value": "Health Score (max value)"
+        },
+        "b_PV1ZY['component']['content']['schema']['schema']['properties']['field4']['title']": {
+          "value": "Health Score (min value)"
+        },
+        "b_PV1ZY['component']['content']['schema']['schema']['properties']['field5']['title']": {
+          "value": "Email Opened"
+        },
+        "b_PV1ZY['component']['content']['schema']['schema']['properties']['field6']['title']": {
+          "value": "Email Not Opened"
+        },
+        "b_PV1ZY['events']['0']['action']['payload']['title']": {
+          "value": "Form submitted successfully"
+        },
+        "b_R0Y00['component']['content']['value']": {
+          "value": "Agenda"
+        },
+        "b_R3LRT['component']['content']['label']": {
+          "value": "Reply"
+        },
+        "b_RyIzy['component']['content']['value']": {
+          "value": "Recipients"
+        },
+        "b_S5DBJ['component']['content']['addOns']['topToolbar']['primaryActions']['0']['label']": {
+          "value": "Filter"
+        },
+        "b_S5DBJ['component']['content']['addOns']['topToolbar']['primaryActions']['1']['label']": {
+          "value": "Sort"
+        },
+        "b_S5DBJ['component']['content']['addOns']['topToolbar']['primaryActions']['2']['label']": {
+          "value": "Keyword Search"
+        },
+        "b_S5DBJ['component']['content']['columns']['0']['addOns']['caption']": {
+          "value": "{{ b_S5DBJ['context']['currentRow']['properties']['prospectDesignation'] }} | {{ b_S5DBJ['context']['currentRow']['properties']['accountName'] }}"
+        },
+        "b_S5DBJ['component']['content']['columns']['0']['label']": {
+          "value": "PROSPECT NAME"
+        },
+        "b_SJ9xI['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Remove condition"
+        },
+        "b_TomKv['component']['content']['value']": {
+          "value": "{{ var_CtMEb['value']?.['operation'] === 'edit_step' ? 'Update how this step runs.' : 'Choose what this step does and when it runs.' }}"
+        },
+        "b_UAJKn['component']['content']['value']": {
+          "value": "Start with an email, LinkedIn touch, call, or conditional branch."
+        },
+        "b_Uj8wV['component']['content']['schema']['layout']['blockingNonBlocking']['ui:placeholder']": {
+          "value": "Choose how the sequence continues"
+        },
+        "b_Uj8wV['component']['content']['schema']['layout']['field1']['ua:validationRules']['0']['errorMessage']": {
+          "value": "Day must be a whole number, 1 or more"
+        },
+        "b_Uj8wV['component']['content']['schema']['layout']['field1']['ua:validationRules']['1']['errorMessage']": {
+          "value": "{{ func_4AkEX['value']?.['dayMessage'] }}"
+        },
+        "b_Uj8wV['component']['content']['schema']['layout']['field1']['ui:placeholder']": {
+          "value": "Enter Day"
+        },
+        "b_Uj8wV['component']['content']['schema']['layout']['field3']['ui:placeholder']": {
+          "value": "Enter Step Title"
+        },
+        "b_Uj8wV['component']['content']['schema']['layout']['field4']['ui:placeholder']": {
+          "value": "Select Priority"
+        },
+        "b_Uj8wV['component']['content']['schema']['layout']['field5']['ui:placeholder']": {
+          "value": "Select Action Type"
+        },
+        "b_Uj8wV['component']['content']['schema']['layout']['field6']['ui:placeholder']": {
+          "value": "Select execution mode"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['blockingNonBlocking']['oneOf']['0']['title']": {
+          "value": "Continue without waiting"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['blockingNonBlocking']['oneOf']['1']['title']": {
+          "value": "Pause until this step is completed"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['blockingNonBlocking']['title']": {
+          "value": "Sequence flow"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['field1']['title']": {
+          "value": "Day"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['field2']['title']": {
+          "value": "Time"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['field3']['title']": {
+          "value": "Step Title"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['field4']['oneOf']['0']['title']": {
+          "value": "Low"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['field4']['oneOf']['1']['title']": {
+          "value": "Medium"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['field4']['oneOf']['2']['title']": {
+          "value": "High"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['field4']['title']": {
+          "value": "Priority"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['field5']['oneOf']['0']['title']": {
+          "value": "Email"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['field5']['oneOf']['1']['title']": {
+          "value": "Call"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['field5']['oneOf']['2']['title']": {
+          "value": "LinkedIn"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['field5']['oneOf']['3']['title']": {
+          "value": "Task"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['field5']['oneOf']['4']['title']": {
+          "value": "Meeting"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['field5']['title']": {
+          "value": "Action Type"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['field6']['oneOf']['0']['title']": {
+          "value": "Manual"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['field6']['oneOf']['1']['title']": {
+          "value": "Automatic"
+        },
+        "b_Uj8wV['component']['content']['schema']['schema']['properties']['field6']['title']": {
+          "value": "Execution Mode"
+        },
+        "b_Uj8wV['events']['0']['action']['payload']['title']": {
+          "value": "Form submitted successfully"
+        },
+        "b_VRqsd['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_WPebZ['component']['content']['value']": {
+          "value": "Add day"
+        },
+        "b_WfBE4['component']['content']['value']": {
+          "value": "Edit Exit Condition"
+        },
+        "b_WouFz['component']['content']['value']": {
+          "value": "Create an outreach sequence focused on ticket resolution escalation tracking, and operational visibility."
+        },
+        "b_WrYcZ['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Remove condition"
+        },
+        "b_XNgVI['component']['content']['schema']['layout']['field1']['ui:placeholder']": {
+          "value": "Select task"
+        },
+        "b_XNgVI['component']['content']['schema']['layout']['field2']['ui:placeholder']": {
+          "value": "Select task"
+        },
+        "b_XNgVI['component']['content']['schema']['layout']['field5']['ui:placeholder']": {
+          "value": "Select Task"
+        },
+        "b_XNgVI['component']['content']['schema']['layout']['field6']['ui:placeholder']": {
+          "value": "Select Task"
+        },
+        "b_XNgVI['component']['content']['schema']['schema']['properties']['field1']['title']": {
+          "value": "Email Replied"
+        },
+        "b_XNgVI['component']['content']['schema']['schema']['properties']['field2']['title']": {
+          "value": "Email Not Replied"
+        },
+        "b_XNgVI['component']['content']['schema']['schema']['properties']['field3']['title']": {
+          "value": "Health Score (max value)"
+        },
+        "b_XNgVI['component']['content']['schema']['schema']['properties']['field4']['title']": {
+          "value": "Health Score (min value)"
+        },
+        "b_XNgVI['component']['content']['schema']['schema']['properties']['field5']['title']": {
+          "value": "Email Opened"
+        },
+        "b_XNgVI['component']['content']['schema']['schema']['properties']['field6']['title']": {
+          "value": "Email Not Opened"
+        },
+        "b_XNgVI['events']['0']['action']['payload']['title']": {
+          "value": "Form submitted successfully"
+        },
+        "b_XOZ7h['component']['content']['value']": {
+          "value": "{{ String(b_EAFLO?.['data']?.['field5'] || '').toLowerCase() === 'call' ? 'Call script' : 'Template' }}"
+        },
+        "b_XTLl0['component']['content']['value']": {
+          "value": "Resources"
+        },
+        "b_XTn1Z['component']['content']['value']": {
+          "value": "Instructions"
+        },
+        "b_XWVxb['component']['content']['value']": {
+          "value": "Outbound"
+        },
+        "b_XcS4X['component']['content']['value']": {
+          "value": "Resources"
+        },
+        "b_Y9fQn['component']['content']['value']": {
+          "value": "Message"
+        },
+        "b_YPkFk['component']['content']['value']": {
+          "value": "Recipients"
+        },
+        "b_Z9x9M['component']['content']['value']": {
+          "value": "Message"
+        },
+        "b_Ziyj2['component']['content']['value']": {
+          "value": "Meeting details"
+        },
+        "b_ZkriU['component']['content']['value']": {
+          "value": "Recipients"
+        },
+        "b_Zlq2A['component']['content']['value']": {
+          "value": "Sequence Builder"
+        },
+        "b_ZtR6M['component']['content']['value']": {
+          "value": "Agenda"
+        },
+        "b_aL2ID['component']['content']['schema']['layout']['agenda']['ui:placeholder']": {
+          "value": "e.g. Introductions, current process, next steps"
+        },
+        "b_aL2ID['component']['content']['schema']['layout']['attendees']['ui:placeholder']": {
+          "value": "name@company.com, another@company.com"
+        },
+        "b_aL2ID['component']['content']['schema']['layout']['bcc']['ui:placeholder']": {
+          "value": "name@company.com, another@company.com"
+        },
+        "b_aL2ID['component']['content']['schema']['layout']['callScript']['ui:placeholder']": {
+          "value": "Write what to say on the call"
+        },
+        "b_aL2ID['component']['content']['schema']['layout']['cc']['ui:placeholder']": {
+          "value": "name@company.com, another@company.com"
+        },
+        "b_aL2ID['component']['content']['schema']['layout']['description']['ui:placeholder']": {
+          "value": "What this step is for"
+        },
+        "b_aL2ID['component']['content']['schema']['layout']['durationMin']['ui:placeholder']": {
+          "value": "Select a duration"
+        },
+        "b_aL2ID['component']['content']['schema']['layout']['emailBody']['ui:placeholder']": {
+          "value": "Write the email"
+        },
+        "b_aL2ID['component']['content']['schema']['layout']['emailSubject']['ui:placeholder']": {
+          "value": "Email subject"
+        },
+        "b_aL2ID['component']['content']['schema']['layout']['linkedInMessage']['ui:placeholder']": {
+          "value": "Write the LinkedIn message"
+        },
+        "b_aL2ID['component']['content']['schema']['layout']['meetingTitle']['ui:placeholder']": {
+          "value": "e.g. Intro call"
+        },
+        "b_aL2ID['component']['content']['schema']['layout']['meetingType']['ui:placeholder']": {
+          "value": "Select or type a type"
+        },
+        "b_aL2ID['component']['content']['schema']['layout']['stepsToComplete']['items']['stepDesc']['ui:placeholder']": {
+          "value": "Add a short description"
+        },
+        "b_aL2ID['component']['content']['schema']['layout']['stepsToComplete']['items']['stepname']['ui:placeholder']": {
+          "value": "Step name"
+        },
+        "b_aL2ID['component']['content']['schema']['layout']['templateId']['ui:placeholder']": {
+          "value": "Select a template"
+        },
+        "b_aL2ID['component']['content']['schema']['layout']['templateVersionId']['ui:placeholder']": {
+          "value": "{{ b_aL2ID?.['data']?.['templateId'] ? 'Latest version' : 'Pick a template first' }}"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['agenda']['title']": {
+          "value": "What to cover"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['attendees']['title']": {
+          "value": "Extra attendees"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['bcc']['title']": {
+          "value": "Bcc"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['callScript']['title']": {
+          "value": "Script"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['cc']['title']": {
+          "value": "Cc"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['description']['title']": {
+          "value": "Description"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['0']['title']": {
+          "value": "15 min"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['1']['title']": {
+          "value": "30 min"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['2']['title']": {
+          "value": "45 min"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['3']['title']": {
+          "value": "60 min"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['4']['title']": {
+          "value": "90 min"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['durationMin']['title']": {
+          "value": "Duration"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['fileType']['title']": {
+          "value": "File Extension"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['id']['title']": {
+          "value": "ID"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['isUploaded']['title']": {
+          "value": "Is Uploaded"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['mimeType']['title']": {
+          "value": "Mime Type"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['name']['title']": {
+          "value": "Name"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['progress']['title']": {
+          "value": "Progress"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['size']['title']": {
+          "value": "Size"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['source']['title']": {
+          "value": "Source"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['sourceType']['title']": {
+          "value": "Source Type"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['url']['title']": {
+          "value": "URL"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['emailAttachments']['title']": {
+          "value": "Files"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['emailBody']['title']": {
+          "value": "Body"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['emailSubject']['title']": {
+          "value": "Subject"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['fieldSecAgenda']['title']": {
+          "value": "Agenda heading"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['fieldSecAttachments']['title']": {
+          "value": "Attachments heading"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['fieldSecInstructions']['title']": {
+          "value": "Instructions heading"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['fieldSecMeeting']['title']": {
+          "value": "Meeting details heading"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['fieldSecMessage']['title']": {
+          "value": "Message heading"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['fieldSecRecipients']['title']": {
+          "value": "Recipients heading"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['fieldSecResources']['title']": {
+          "value": "Resources heading"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['fieldSecTemplate']['title']": {
+          "value": "Template heading"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['linkedInMessage']['title']": {
+          "value": "Message text"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['links']['title']": {
+          "value": "Links"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['meetingStartTime']['title']": {
+          "value": "Start time"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['meetingTitle']['title']": {
+          "value": "Title"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['0']['title']": {
+          "value": "Discovery"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['1']['title']": {
+          "value": "Demo"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['2']['title']": {
+          "value": "Follow-up"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['3']['title']": {
+          "value": "Qualification"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['4']['title']": {
+          "value": "Technical deep dive"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['5']['title']": {
+          "value": "Proposal / pricing review"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['6']['title']": {
+          "value": "Negotiation"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['7']['title']": {
+          "value": "Kickoff / onboarding"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['8']['title']": {
+          "value": "Check-in"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['meetingType']['title']": {
+          "value": "Meeting type"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['stepsToComplete']['items']['properties']['stepDesc']['title']": {
+          "value": "Description"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['stepsToComplete']['items']['properties']['stepname']['title']": {
+          "value": "Step"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['stepsToComplete']['title']": {
+          "value": "Steps to complete"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['fileType']['title']": {
+          "value": "File Extension"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['id']['title']": {
+          "value": "ID"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['isUploaded']['title']": {
+          "value": "Is Uploaded"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['mimeType']['title']": {
+          "value": "Mime Type"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['name']['title']": {
+          "value": "Name"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['progress']['title']": {
+          "value": "Progress"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['size']['title']": {
+          "value": "Size"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['source']['title']": {
+          "value": "Source"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['sourceType']['title']": {
+          "value": "Source Type"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['url']['title']": {
+          "value": "URL"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['taskAttachments']['title']": {
+          "value": "Attachments"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['templateId']['title']": {
+          "value": "Name"
+        },
+        "b_aL2ID['component']['content']['schema']['schema']['properties']['templateVersionId']['title']": {
+          "value": "Version"
+        },
+        "b_b7QuZ['component']['content']['value']": {
+          "value": "Resources"
+        },
+        "b_c8mPN['component']['content']['value']": {
+          "value": "Suggestions"
+        },
+        "b_cb5NT['component']['content']['value']": {
+          "value": "Edit Exit Condition"
+        },
+        "b_csBod['component']['content']['value']": {
+          "value": "Instructions"
+        },
+        "b_dOgGI['component']['content']['value']": {
+          "value": "Message"
+        },
+        "b_eXtqz['component']['content']['options']['data']['0']['label']": {
+          "value": "Standard Step"
+        },
+        "b_eXtqz['component']['content']['options']['data']['1']['label']": {
+          "value": "Conditional Step"
+        },
+        "b_eoc01['component']['content']['value']": {
+          "value": "Submit"
+        },
+        "b_eoc01['events']['0']['action']['onSuccessActions']['1']['payload']['title']": {
+          "value": "Exit Condition Edited"
+        },
+        "b_fZbON['component']['content']['value']": {
+          "value": "Outcome Conditions"
+        },
+        "b_gPqFj['component']['content']['value']": {
+          "value": "Message"
+        },
+        "b_hoLkg['component']['content']['value']": {
+          "value": "{{ var_CtMEb['value']?.['operation'] === 'edit_step' ? 'Save changes' : 'Add step' }}"
+        },
+        "b_huzz8['component']['content']['value']": {
+          "value": "Paused"
+        },
+        "b_jDKW4['component']['content']['value']": {
+          "value": "{{ var_CtMEb['value']?.['operation'] === 'edit_step' ? 'Edit step' : 'Add step' }}"
+        },
+        "b_jsS6P['component']['content']['value']": {
+          "value": "Add condition"
+        },
+        "b_ka2yF['component']['content']['value']": {
+          "value": "Create an outreach sequence focused on store execution, inventory visibility, and workflow automation."
+        },
+        "b_kwgYy['component']['content']['value']": {
+          "value": "Save"
+        },
+        "b_lKQTM['component']['content']['value']": {
+          "value": "{{ String(b_Uj8wV?.['data']?.['field5'] || '').toLowerCase() === 'call' ? 'Call script' : 'Template' }}"
+        },
+        "b_lPw0c['component']['content']['value']": {
+          "value": "{{ String(b_sqpNo?.['data']?.['field5'] || '').toLowerCase() === 'call' ? 'Call script' : 'Template' }}"
+        },
+        "b_mZEli['component']['content']['value']": {
+          "value": "Add at least one condition to save this step"
+        },
+        "b_mtdrZ['component']['content']['value']": {
+          "value": "Bounced"
+        },
+        "b_mxdCH['component']['content']['value']": {
+          "value": "Add First Step"
+        },
+        "b_nCh6C['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Remove condition"
+        },
+        "b_nrmo7['component']['content']['value']": {
+          "value": "Describe the outreach you want to run, and I'll "
+        },
+        "b_nyFQi['component']['content']['value']": {
+          "value": "Meeting details"
+        },
+        "b_pVZZs['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Remove condition"
+        },
+        "b_pqMen['component']['content']['value']": {
+          "value": "Meeting details"
+        },
+        "b_q5lvn['component']['content']['value']": {
+          "value": "Exit on: "
+        },
+        "b_qUgIm['component']['content']['value']": {
+          "value": "Add First Step"
+        },
+        "b_rxyBk['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_sPqYF['component']['content']['options']['data']['0']['label']": {
+          "value": "Manual"
+        },
+        "b_sPqYF['component']['content']['options']['data']['1']['label']": {
+          "value": "Set Rule"
+        },
+        "b_simvY['component']['content']['schema']['layout']['condition1']['ui:placeholder']": {
+          "value": "Select a condition"
+        },
+        "b_simvY['component']['content']['schema']['layout']['condition2']['ui:placeholder']": {
+          "value": "Select a condition"
+        },
+        "b_simvY['component']['content']['schema']['layout']['condition3']['ui:placeholder']": {
+          "value": "Select a condition"
+        },
+        "b_simvY['component']['content']['schema']['layout']['condition4']['ui:placeholder']": {
+          "value": "Select a condition"
+        },
+        "b_simvY['component']['content']['schema']['layout']['condition5']['ui:placeholder']": {
+          "value": "Select a condition"
+        },
+        "b_simvY['component']['content']['schema']['layout']['field1']['ua:validationRules']['0']['errorMessage']": {
+          "value": "Day must be a whole number, 1 or more"
+        },
+        "b_simvY['component']['content']['schema']['layout']['field1']['ua:validationRules']['1']['errorMessage']": {
+          "value": "{{ func_4AkEX['value']?.['dayMessage'] }}"
+        },
+        "b_simvY['component']['content']['schema']['layout']['field1']['ui:placeholder']": {
+          "value": "Enter Day"
+        },
+        "b_simvY['component']['content']['schema']['layout']['outcomes1']['ui:placeholder']": {
+          "value": "Select one or more outcomes"
+        },
+        "b_simvY['component']['content']['schema']['layout']['outcomes2']['ui:placeholder']": {
+          "value": "Select one or more outcomes"
+        },
+        "b_simvY['component']['content']['schema']['layout']['outcomes3']['ui:placeholder']": {
+          "value": "Select one or more outcomes"
+        },
+        "b_simvY['component']['content']['schema']['layout']['outcomes4']['ui:placeholder']": {
+          "value": "Select one or more outcomes"
+        },
+        "b_simvY['component']['content']['schema']['layout']['outcomes5']['ui:placeholder']": {
+          "value": "Select one or more outcomes"
+        },
+        "b_simvY['component']['content']['schema']['layout']['prevStep1']['ui:placeholder']": {
+          "value": "Select a previous step"
+        },
+        "b_simvY['component']['content']['schema']['layout']['prevStep2']['ui:placeholder']": {
+          "value": "Select a previous step"
+        },
+        "b_simvY['component']['content']['schema']['layout']['prevStep3']['ui:placeholder']": {
+          "value": "Select a previous step"
+        },
+        "b_simvY['component']['content']['schema']['layout']['prevStep4']['ui:placeholder']": {
+          "value": "Select a previous step"
+        },
+        "b_simvY['component']['content']['schema']['layout']['prevStep5']['ui:placeholder']": {
+          "value": "Select a previous step"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['condition1']['title']": {
+          "value": "Condition"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['condition2']['title']": {
+          "value": "Condition"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['condition3']['title']": {
+          "value": "Condition"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['condition4']['title']": {
+          "value": "Condition"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['condition5']['title']": {
+          "value": "Condition"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['field1']['title']": {
+          "value": "Day"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['field2']['title']": {
+          "value": "Time"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['fieldAddCondition']['title']": {
+          "value": "Add condition"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['fieldCondHeading']['title']": {
+          "value": "Conditions heading"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['fieldDel1']['title']": {
+          "value": "Remove condition 1"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['fieldDel2']['title']": {
+          "value": "Remove condition 2"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['fieldDel3']['title']": {
+          "value": "Remove condition 3"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['fieldDel4']['title']": {
+          "value": "Remove condition 4"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['fieldDel5']['title']": {
+          "value": "Remove condition 5"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['mainOperator']['oneOf']['0']['title']": {
+          "value": "All conditions (AND)"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['mainOperator']['oneOf']['1']['title']": {
+          "value": "Any condition (OR)"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['mainOperator']['title']": {
+          "value": "Match"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['outcomes1']['title']": {
+          "value": "Outcomes"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['outcomes2']['title']": {
+          "value": "Outcomes"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['outcomes3']['title']": {
+          "value": "Outcomes"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['outcomes4']['title']": {
+          "value": "Outcomes"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['outcomes5']['title']": {
+          "value": "Outcomes"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['prevStep1']['title']": {
+          "value": "Previous step"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['prevStep2']['title']": {
+          "value": "Previous step"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['prevStep3']['title']": {
+          "value": "Previous step"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['prevStep4']['title']": {
+          "value": "Previous step"
+        },
+        "b_simvY['component']['content']['schema']['schema']['properties']['prevStep5']['title']": {
+          "value": "Previous step"
+        },
+        "b_simvY['events']['0']['action']['payload']['title']": {
+          "value": "Form submitted successfully"
+        },
+        "b_sqpNo['component']['content']['schema']['layout']['blockingNonBlocking']['ui:placeholder']": {
+          "value": "Choose how the sequence continues"
+        },
+        "b_sqpNo['component']['content']['schema']['layout']['field1']['ui:placeholder']": {
+          "value": "Enter Day"
+        },
+        "b_sqpNo['component']['content']['schema']['layout']['field2']['ui:placeholder']": {
+          "value": "Enter Time"
+        },
+        "b_sqpNo['component']['content']['schema']['layout']['field3']['ui:placeholder']": {
+          "value": "Enter Step Title"
+        },
+        "b_sqpNo['component']['content']['schema']['layout']['field4']['ui:placeholder']": {
+          "value": "Select Priority"
+        },
+        "b_sqpNo['component']['content']['schema']['layout']['field5']['ui:placeholder']": {
+          "value": "Select Action Type"
+        },
+        "b_sqpNo['component']['content']['schema']['layout']['field6']['ui:placeholder']": {
+          "value": "Select execution mode"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['blockingNonBlocking']['oneOf']['0']['title']": {
+          "value": "Continue without waiting"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['blockingNonBlocking']['oneOf']['1']['title']": {
+          "value": "Pause until this step is completed"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['blockingNonBlocking']['title']": {
+          "value": "Sequence flow"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['field1']['title']": {
+          "value": "Day"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['field2']['title']": {
+          "value": "Time"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['field3']['title']": {
+          "value": "Step Title"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['field4']['oneOf']['0']['title']": {
+          "value": "Low"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['field4']['oneOf']['1']['title']": {
+          "value": "Medium"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['field4']['oneOf']['2']['title']": {
+          "value": "High"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['field4']['title']": {
+          "value": "Priority"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['field5']['oneOf']['0']['title']": {
+          "value": "Email"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['field5']['oneOf']['1']['title']": {
+          "value": "Call"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['field5']['oneOf']['2']['title']": {
+          "value": "LinkedIn"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['field5']['oneOf']['3']['title']": {
+          "value": "Task"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['field5']['oneOf']['4']['title']": {
+          "value": "Meeting"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['field5']['title']": {
+          "value": "Action Type"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['field6']['oneOf']['0']['title']": {
+          "value": "Manual"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['field6']['oneOf']['1']['title']": {
+          "value": "Automatic"
+        },
+        "b_sqpNo['component']['content']['schema']['schema']['properties']['field6']['title']": {
+          "value": "Execution Mode"
+        },
+        "b_sqpNo['events']['0']['action']['payload']['title']": {
+          "value": "Form submitted successfully"
+        },
+        "b_tHfPi['component']['content']['value']": {
+          "value": "Add Rule"
+        },
+        "b_vViR6['component']['content']['value']": {
+          "value": "Attachments"
+        },
+        "b_yMtEb['component']['content']['schema']['layout']['agenda']['ui:placeholder']": {
+          "value": "e.g. Introductions, current process, next steps"
+        },
+        "b_yMtEb['component']['content']['schema']['layout']['attendees']['ui:placeholder']": {
+          "value": "name@company.com, another@company.com"
+        },
+        "b_yMtEb['component']['content']['schema']['layout']['bcc']['ui:placeholder']": {
+          "value": "name@company.com, another@company.com"
+        },
+        "b_yMtEb['component']['content']['schema']['layout']['callScript']['ui:placeholder']": {
+          "value": "Write what to say on the call"
+        },
+        "b_yMtEb['component']['content']['schema']['layout']['cc']['ui:placeholder']": {
+          "value": "name@company.com, another@company.com"
+        },
+        "b_yMtEb['component']['content']['schema']['layout']['description']['ui:placeholder']": {
+          "value": "What this step is for"
+        },
+        "b_yMtEb['component']['content']['schema']['layout']['durationMin']['ui:placeholder']": {
+          "value": "Select a duration"
+        },
+        "b_yMtEb['component']['content']['schema']['layout']['emailBody']['ui:placeholder']": {
+          "value": "Write the email"
+        },
+        "b_yMtEb['component']['content']['schema']['layout']['emailSubject']['ui:placeholder']": {
+          "value": "Email subject"
+        },
+        "b_yMtEb['component']['content']['schema']['layout']['linkedInMessage']['ui:placeholder']": {
+          "value": "Write the LinkedIn message"
+        },
+        "b_yMtEb['component']['content']['schema']['layout']['meetingTitle']['ui:placeholder']": {
+          "value": "e.g. Intro call"
+        },
+        "b_yMtEb['component']['content']['schema']['layout']['meetingType']['ui:placeholder']": {
+          "value": "Select or type a type"
+        },
+        "b_yMtEb['component']['content']['schema']['layout']['stepsToComplete']['items']['stepDesc']['ui:placeholder']": {
+          "value": "Add a short description"
+        },
+        "b_yMtEb['component']['content']['schema']['layout']['stepsToComplete']['items']['stepname']['ui:placeholder']": {
+          "value": "Step name"
+        },
+        "b_yMtEb['component']['content']['schema']['layout']['templateId']['ui:placeholder']": {
+          "value": "Select a template"
+        },
+        "b_yMtEb['component']['content']['schema']['layout']['templateVersionId']['ui:placeholder']": {
+          "value": "{{ b_yMtEb?.['data']?.['templateId'] ? 'Latest version' : 'Pick a template first' }}"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['agenda']['title']": {
+          "value": "What to cover"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['attendees']['title']": {
+          "value": "Extra attendees"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['bcc']['title']": {
+          "value": "Bcc"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['callScript']['title']": {
+          "value": "Script"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['cc']['title']": {
+          "value": "Cc"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['description']['title']": {
+          "value": "Description"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['0']['title']": {
+          "value": "15 min"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['1']['title']": {
+          "value": "30 min"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['2']['title']": {
+          "value": "45 min"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['3']['title']": {
+          "value": "60 min"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['durationMin']['oneOf']['4']['title']": {
+          "value": "90 min"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['durationMin']['title']": {
+          "value": "Duration"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['fileType']['title']": {
+          "value": "File Extension"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['id']['title']": {
+          "value": "ID"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['isUploaded']['title']": {
+          "value": "Is Uploaded"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['mimeType']['title']": {
+          "value": "Mime Type"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['name']['title']": {
+          "value": "Name"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['progress']['title']": {
+          "value": "Progress"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['size']['title']": {
+          "value": "Size"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['source']['title']": {
+          "value": "Source"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['sourceType']['title']": {
+          "value": "Source Type"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['url']['title']": {
+          "value": "URL"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['emailAttachments']['title']": {
+          "value": "Files"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['emailBody']['title']": {
+          "value": "Body"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['emailSubject']['title']": {
+          "value": "Subject"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['fieldSecAgenda']['title']": {
+          "value": "Agenda heading"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['fieldSecAttachments']['title']": {
+          "value": "Attachments heading"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['fieldSecInstructions']['title']": {
+          "value": "Instructions heading"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['fieldSecMeeting']['title']": {
+          "value": "Meeting details heading"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['fieldSecMessage']['title']": {
+          "value": "Message heading"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['fieldSecRecipients']['title']": {
+          "value": "Recipients heading"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['fieldSecResources']['title']": {
+          "value": "Resources heading"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['fieldSecTemplate']['title']": {
+          "value": "Template heading"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['linkedInMessage']['title']": {
+          "value": "Message text"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['links']['title']": {
+          "value": "Links"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['meetingStartTime']['title']": {
+          "value": "Start time"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['meetingTitle']['title']": {
+          "value": "Title"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['0']['title']": {
+          "value": "Discovery"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['1']['title']": {
+          "value": "Demo"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['2']['title']": {
+          "value": "Follow-up"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['3']['title']": {
+          "value": "Qualification"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['4']['title']": {
+          "value": "Technical deep dive"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['5']['title']": {
+          "value": "Proposal / pricing review"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['6']['title']": {
+          "value": "Negotiation"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['7']['title']": {
+          "value": "Kickoff / onboarding"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['8']['title']": {
+          "value": "Check-in"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['meetingType']['title']": {
+          "value": "Meeting type"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['stepsToComplete']['items']['properties']['stepDesc']['title']": {
+          "value": "Description"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['stepsToComplete']['items']['properties']['stepname']['title']": {
+          "value": "Step"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['stepsToComplete']['title']": {
+          "value": "Steps to complete"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['fileType']['title']": {
+          "value": "File Extension"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['id']['title']": {
+          "value": "ID"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['isUploaded']['title']": {
+          "value": "Is Uploaded"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['mimeType']['title']": {
+          "value": "Mime Type"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['name']['title']": {
+          "value": "Name"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['progress']['title']": {
+          "value": "Progress"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['size']['title']": {
+          "value": "Size"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['source']['title']": {
+          "value": "Source"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['sourceType']['title']": {
+          "value": "Source Type"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['taskAttachments']['items']['properties']['url']['title']": {
+          "value": "URL"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['taskAttachments']['title']": {
+          "value": "Attachments"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['templateId']['title']": {
+          "value": "Name"
+        },
+        "b_yMtEb['component']['content']['schema']['schema']['properties']['templateVersionId']['title']": {
+          "value": "Version"
+        },
+        "b_yUgIc['component']['content']['value']": {
+          "value": "Add step"
+        },
+        "b_yhyMc['component']['content']['schema']['layout']['field1']['ui:placeholder']": {
+          "value": "Select Relation Stage"
+        },
+        "b_yhyMc['component']['content']['schema']['layout']['field2']['ui:placeholder']": {
+          "value": "Select Designation"
+        },
+        "b_yhyMc['component']['content']['schema']['layout']['field3']['ui:placeholder']": {
+          "value": "Select Depeartment"
+        },
+        "b_yhyMc['component']['content']['schema']['schema']['properties']['field1']['oneOf']['0']['title']": {
+          "value": "Option 1"
+        },
+        "b_yhyMc['component']['content']['schema']['schema']['properties']['field1']['oneOf']['1']['title']": {
+          "value": "Option 2"
+        },
+        "b_yhyMc['component']['content']['schema']['schema']['properties']['field1']['oneOf']['2']['title']": {
+          "value": "Option 3"
+        },
+        "b_yhyMc['component']['content']['schema']['schema']['properties']['field1']['title']": {
+          "value": "Relation Stage"
+        },
+        "b_yhyMc['component']['content']['schema']['schema']['properties']['field2']['oneOf']['0']['title']": {
+          "value": "Option 1"
+        },
+        "b_yhyMc['component']['content']['schema']['schema']['properties']['field2']['oneOf']['1']['title']": {
+          "value": "Option 2"
+        },
+        "b_yhyMc['component']['content']['schema']['schema']['properties']['field2']['oneOf']['2']['title']": {
+          "value": "Option 3"
+        },
+        "b_yhyMc['component']['content']['schema']['schema']['properties']['field2']['title']": {
+          "value": "Designation"
+        },
+        "b_yhyMc['component']['content']['schema']['schema']['properties']['field3']['oneOf']['0']['title']": {
+          "value": "Option 1"
+        },
+        "b_yhyMc['component']['content']['schema']['schema']['properties']['field3']['oneOf']['1']['title']": {
+          "value": "Option 2"
+        },
+        "b_yhyMc['component']['content']['schema']['schema']['properties']['field3']['oneOf']['2']['title']": {
+          "value": "Option 3"
+        },
+        "b_yhyMc['component']['content']['schema']['schema']['properties']['field3']['title']": {
+          "value": "Department"
+        },
+        "b_yhyMc['component']['content']['schema']['schema']['properties']['field4']['title']": {
+          "value": "Health Score"
+        },
+        "b_yhyMc['events']['0']['action']['payload']['title']": {
+          "value": "Form submitted successfully"
+        },
+        "b_yjy2W['component']['content']['value']": {
+          "value": "Active"
+        },
+        "b_z77pV['component']['content']['value']": {
+          "value": "Agenda"
+        }
+      }
+    },
+    "standard": false,
+    "version": 598
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6a564cb0271a1b5f9e3026fb",
+  "key": "e_i18n_namespace:e_6a564cb0271a1b5f9e3026fb",
+  "schemaVersion": 1,
+  "version": 598
+}

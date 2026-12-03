@@ -1,0 +1,474 @@
+{
+  "entity": {
+    "createdTime": 1792148216093,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333431,
+      "deployedBy": 3,
+      "entityVersion": 184,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a560a386454dc4d22e7b04a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333437,
+    "modifiedTime": 1796129333437,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}"
+              },
+              {
+                "filter": {
+                  "operator": "MAX_LENGTH",
+                  "value": "0"
+                },
+                "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}"
+              }
+            ],
+            "operator": "OR"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "executionType": "delay",
+              "id": "act_FTltW",
+              "payload": {
+                "method": "setPageVariable"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_z46VH"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_piwvd",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": true
+                },
+                "variableId": "var_u5nnB"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ var_u5nnB['value'] }}"
+                    },
+                    {
+                      "filters": [
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a509cb995c542323d18ac42['data'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a509cb995c542323d18ac42['error'] }}"
+                        }
+                      ],
+                      "operator": "OR"
+                    },
+                    {
+                      "filters": [
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a55263a87cd3b7aa8bf9094['data'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a55263a87cd3b7aa8bf9094['error'] }}"
+                        }
+                      ],
+                      "operator": "OR"
+                    },
+                    {
+                      "filters": [
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6ad91c83f74f296705c5910a['data'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6ad91c83f74f296705c5910a['error'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "MISSING"
+                          },
+                          "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+                        }
+                      ],
+                      "operator": "OR"
+                    },
+                    {
+                      "filters": [
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a560a386454dc4d22e7b04a['data'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a560a386454dc4d22e7b04a['error'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "MISSING"
+                          },
+                          "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "MAX_LENGTH",
+                            "value": "0"
+                          },
+                          "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}"
+                        }
+                      ],
+                      "operator": "OR"
+                    },
+                    {
+                      "filters": [
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a572d7987cd3b7aa8cbd183['data'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a572d7987cd3b7aa8cbd183['error'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "MISSING"
+                          },
+                          "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "MAX_LENGTH",
+                            "value": "0"
+                          },
+                          "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}"
+                        }
+                      ],
+                      "operator": "OR"
+                    },
+                    {
+                      "filters": [
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a54d5df6454dc4d22e07d1e['data'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a54d5df6454dc4d22e07d1e['error'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "MISSING"
+                          },
+                          "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['accountId'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "MAX_LENGTH",
+                            "value": "0"
+                          },
+                          "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['accountId'] }}"
+                        }
+                      ],
+                      "operator": "OR"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_cvufT"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_BO6Ws",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": true
+                },
+                "variableId": "var_u5nnB"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ var_u5nnB['value'] }}"
+                    },
+                    {
+                      "filters": [
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a509cb995c542323d18ac42['data'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a509cb995c542323d18ac42['error'] }}"
+                        }
+                      ],
+                      "operator": "OR"
+                    },
+                    {
+                      "filters": [
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a55263a87cd3b7aa8bf9094['data'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a55263a87cd3b7aa8bf9094['error'] }}"
+                        }
+                      ],
+                      "operator": "OR"
+                    },
+                    {
+                      "filters": [
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6ad91c83f74f296705c5910a['data'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6ad91c83f74f296705c5910a['error'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "MISSING"
+                          },
+                          "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+                        }
+                      ],
+                      "operator": "OR"
+                    },
+                    {
+                      "filters": [
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a560a386454dc4d22e7b04a['data'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a560a386454dc4d22e7b04a['error'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "MISSING"
+                          },
+                          "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "MAX_LENGTH",
+                            "value": "0"
+                          },
+                          "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}"
+                        }
+                      ],
+                      "operator": "OR"
+                    },
+                    {
+                      "filters": [
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a572d7987cd3b7aa8cbd183['data'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a572d7987cd3b7aa8cbd183['error'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "MISSING"
+                          },
+                          "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "MAX_LENGTH",
+                            "value": "0"
+                          },
+                          "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}"
+                        }
+                      ],
+                      "operator": "OR"
+                    },
+                    {
+                      "filters": [
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a54d5df6454dc4d22e07d1e['data'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "EXISTS"
+                          },
+                          "property": "{{ e_6a54d5df6454dc4d22e07d1e['error'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "MISSING"
+                          },
+                          "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['accountId'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "MAX_LENGTH",
+                            "value": "0"
+                          },
+                          "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['accountId'] }}"
+                        }
+                      ],
+                      "operator": "OR"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_HaZfW"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 407
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].property"
+        },
+        {
+          "p": "inputs.parameters.prospectId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a5609553e134e5497a58e08",
+        "executeOnSameVM": false,
+        "parameters": {
+          "prospectId": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Fetch_Prospects_Data",
+      "options": {
+        "cacheConfig": {}
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 184
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a560a386454dc4d22e7b04a",
+  "key": "e_data_source:e_6a560a386454dc4d22e7b04a",
+  "schemaVersion": 1,
+  "version": 184
+}

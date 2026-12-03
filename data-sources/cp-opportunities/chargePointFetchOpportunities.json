@@ -1,0 +1,100 @@
+{
+  "entity": {
+    "createdTime": 1792148217049,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335024,
+      "deployedBy": 3,
+      "entityVersion": 180,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4cc5e6d97cb61ead55cc43",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335029,
+    "modifiedTime": 1796129335029,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 1019
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.stage"
+        },
+        {
+          "p": "inputs.parameters.sortField"
+        },
+        {
+          "p": "inputs.parameters.sortOrder"
+        },
+        {
+          "p": "inputs.parameters.search"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_NMVC9",
+          "p": [
+            "var_NMVC9['value']"
+          ]
+        },
+        {
+          "id": "var_Dx4jO",
+          "p": [
+            "var_Dx4jO['value']"
+          ]
+        },
+        {
+          "id": "var_zREJj",
+          "p": [
+            "var_zREJj['value']"
+          ]
+        },
+        {
+          "id": "b_Obs0c",
+          "p": [
+            "b_Obs0c['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a436e70d9815a217ad9939c",
+        "parameters": {
+          "search": "{{ b_Obs0c['value'] }}",
+          "sortField": "{{ var_Dx4jO['value'] }}",
+          "sortOrder": "{{ var_zREJj['value'] }}",
+          "stage": "{{ var_NMVC9['value'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cc5e6d97cb61ead55cc05",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "chargePointFetchOpportunities",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 180
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4cc5e6d97cb61ead55cc43",
+  "key": "e_data_source:e_6a4cc5e6d97cb61ead55cc43",
+  "schemaVersion": 1,
+  "version": 180
+}

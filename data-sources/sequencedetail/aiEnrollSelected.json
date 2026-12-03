@@ -1,0 +1,442 @@
+{
+  "entity": {
+    "createdTime": 1793135515524,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330827,
+      "deployedBy": 3,
+      "entityVersion": 167,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ada33ef1a10ec0c91368ae1",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330834,
+    "modifiedTime": 1796129330834,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_CTjXU",
+              "payload": {
+                "title": "Failed to enroll prospects. Please retry.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_JJuxZ"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_CDIZZ",
+              "payload": {
+                "blockId": "b_S5DBJ",
+                "methodName": "refetchData"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_92fHe"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_gkiV1",
+              "payload": {
+                "blockId": "b_4eWPg",
+                "methodName": "refetchData"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_8p2gl"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_psUKb",
+              "payload": {
+                "dataSourceId": "e_6ada811d60be2b6a71a67724",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Rk455"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_C9BLU",
+              "payload": {
+                "dataSourceId": "e_6adb45ba0881d2257a7c6d88",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Aked5"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_JIzG5",
+              "payload": {
+                "dataSourceId": "e_6adb45ba925d28225526a82c",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_3uomg"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_WDfMj",
+              "payload": {
+                "dataSourceId": "e_6adb45ba925d28225526a839",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_VxnDp"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_MjmPc",
+              "payload": {
+                "modalId": "b_p4iDw",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ ((e_6ada33ef1a10ec0c91368ae1['data'] || {})['status'] === 'ok' || (!(e_6ada33ef1a10ec0c91368ae1['data'] || {})['status'] && !/^(ACCESS_DENIED|NO_PUBLISHED|ARCHIVED)/.test(String((e_6ada33ef1a10ec0c91368ae1['data'] || {})['message'] || '')) && (Number((e_6ada33ef1a10ec0c91368ae1['data'] || {})['enrolledCount']) > 0 || (e_6ada33ef1a10ec0c91368ae1['data'] || {})['skipped'] != null || (e_6ada33ef1a10ec0c91368ae1['data'] || {})['skippedCount'] != null))) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_j0CHt"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_5etpI",
+              "payload": {
+                "title": "{{ (e_6ada33ef1a10ec0c91368ae1['data'] || {})['keepAdding'] === true ? ('Rule saved \u00b7 ' + (Number((e_6ada33ef1a10ec0c91368ae1['data'] || {})['enrolledCount']) || 0) + ' prospects added') : 'Prospects enrolled successfully' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ ((e_6ada33ef1a10ec0c91368ae1['data'] || {})['status'] === 'ok' || (!(e_6ada33ef1a10ec0c91368ae1['data'] || {})['status'] && !/^(ACCESS_DENIED|NO_PUBLISHED|ARCHIVED)/.test(String((e_6ada33ef1a10ec0c91368ae1['data'] || {})['message'] || '')) && (Number((e_6ada33ef1a10ec0c91368ae1['data'] || {})['enrolledCount']) > 0 || (e_6ada33ef1a10ec0c91368ae1['data'] || {})['skipped'] != null || (e_6ada33ef1a10ec0c91368ae1['data'] || {})['skippedCount'] != null))) }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "false"
+                      },
+                      "property": "{{ (((e_6ada33ef1a10ec0c91368ae1['data'] || {})['skipped'] || []).length > 0 || Number((e_6ada33ef1a10ec0c91368ae1['data'] || {})['skippedCount']) > 0) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_2X2lM"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_SqDhl",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "define"
+                },
+                "variableId": "var_wuQbI"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ ((e_6ada33ef1a10ec0c91368ae1['data'] || {})['status'] === 'ok' || (!(e_6ada33ef1a10ec0c91368ae1['data'] || {})['status'] && !/^(ACCESS_DENIED|NO_PUBLISHED|ARCHIVED)/.test(String((e_6ada33ef1a10ec0c91368ae1['data'] || {})['message'] || '')) && (Number((e_6ada33ef1a10ec0c91368ae1['data'] || {})['enrolledCount']) > 0 || (e_6ada33ef1a10ec0c91368ae1['data'] || {})['skipped'] != null || (e_6ada33ef1a10ec0c91368ae1['data'] || {})['skippedCount'] != null))) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Hpc3A"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_1FCsv",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ [] }}"
+                },
+                "variableId": "var_65xH6"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ ((e_6ada33ef1a10ec0c91368ae1['data'] || {})['status'] === 'ok' || (!(e_6ada33ef1a10ec0c91368ae1['data'] || {})['status'] && !/^(ACCESS_DENIED|NO_PUBLISHED|ARCHIVED)/.test(String((e_6ada33ef1a10ec0c91368ae1['data'] || {})['message'] || '')) && (Number((e_6ada33ef1a10ec0c91368ae1['data'] || {})['enrolledCount']) > 0 || (e_6ada33ef1a10ec0c91368ae1['data'] || {})['skipped'] != null || (e_6ada33ef1a10ec0c91368ae1['data'] || {})['skippedCount'] != null))) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_bjQi9"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_6BOiX",
+              "onSuccessActions": [
+                {
+                  "actionType": "triggerFunction",
+                  "id": "act_W0in9",
+                  "payload": {
+                    "functionId": "func_ogvdP"
+                  }
+                },
+                {
+                  "actionType": "controlModal",
+                  "id": "act_yguvg",
+                  "payload": {
+                    "modalId": "b_hpiyy",
+                    "operation": "show"
+                  }
+                }
+              ],
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "aiSelected"
+                },
+                "variableId": "var_5wbKC"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ ((e_6ada33ef1a10ec0c91368ae1['data'] || {})['status'] === 'ok' || (!(e_6ada33ef1a10ec0c91368ae1['data'] || {})['status'] && !/^(ACCESS_DENIED|NO_PUBLISHED|ARCHIVED)/.test(String((e_6ada33ef1a10ec0c91368ae1['data'] || {})['message'] || '')) && (Number((e_6ada33ef1a10ec0c91368ae1['data'] || {})['enrolledCount']) > 0 || (e_6ada33ef1a10ec0c91368ae1['data'] || {})['skipped'] != null || (e_6ada33ef1a10ec0c91368ae1['data'] || {})['skippedCount'] != null))) }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ (((e_6ada33ef1a10ec0c91368ae1['data'] || {})['skipped'] || []).length > 0 || Number((e_6ada33ef1a10ec0c91368ae1['data'] || {})['skippedCount']) > 0) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_D4m4k"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_duBa8",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ String((e_6ada33ef1a10ec0c91368ae1['data'] || {})['message'] || '').replace(/^(ACCESS_DENIED|NO_PUBLISHED_VERSION|ARCHIVED)\\s*:\\s*/, '') || 'Could not link prospects. Please try again.' }}"
+                },
+                "variableId": "var_ZVVx9"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "false"
+                      },
+                      "property": "{{ ((e_6ada33ef1a10ec0c91368ae1['data'] || {})['status'] === 'ok' || (!(e_6ada33ef1a10ec0c91368ae1['data'] || {})['status'] && !/^(ACCESS_DENIED|NO_PUBLISHED|ARCHIVED)/.test(String((e_6ada33ef1a10ec0c91368ae1['data'] || {})['message'] || '')) && (Number((e_6ada33ef1a10ec0c91368ae1['data'] || {})['enrolledCount']) > 0 || (e_6ada33ef1a10ec0c91368ae1['data'] || {})['skipped'] != null || (e_6ada33ef1a10ec0c91368ae1['data'] || {})['skippedCount'] != null))) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Rgm9B"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_weTUq",
+              "payload": {
+                "dataSourceId": "e_6adb1b2e0905960470b15221",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ ((e_6ada33ef1a10ec0c91368ae1['data'] || {})['status'] === 'ok' || (!(e_6ada33ef1a10ec0c91368ae1['data'] || {})['status'] && !/^(ACCESS_DENIED|NO_PUBLISHED|ARCHIVED)/.test(String((e_6ada33ef1a10ec0c91368ae1['data'] || {})['message'] || '')) && (Number((e_6ada33ef1a10ec0c91368ae1['data'] || {})['enrolledCount']) > 0 || (e_6ada33ef1a10ec0c91368ae1['data'] || {})['skipped'] != null || (e_6ada33ef1a10ec0c91368ae1['data'] || {})['skippedCount'] != null))) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_IAUXx"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3165
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectIds"
+        },
+        {
+          "p": "inputs.parameters.seqId"
+        },
+        {
+          "p": "inputs.parameters.seqName"
+        },
+        {
+          "p": "inputs.parameters.conditions"
+        },
+        {
+          "p": "inputs.parameters.matchMode"
+        },
+        {
+          "p": "inputs.parameters.keepAdding"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_65xH6",
+          "p": [
+            "var_65xH6['value']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        },
+        {
+          "id": "e_6a4cca1b2dae9d196020c5f9",
+          "p": [
+            "e_6a4cca1b2dae9d196020c5f9['data']['properties']['title']"
+          ]
+        },
+        {
+          "id": "var_V28KK",
+          "p": [
+            "var_V28KK['value']"
+          ]
+        },
+        {
+          "id": "var_SH6Nn",
+          "p": [
+            "var_SH6Nn['value']"
+          ]
+        },
+        {
+          "id": "b_uJhyN",
+          "p": [
+            "b_uJhyN['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ada2817b4bca45ceaf0f674",
+        "executeOnSameVM": false,
+        "parameters": {
+          "conditions": "{{ (var_V28KK['value'] || []).map((r) => ({ field: r['field'], operator: r['operator'], value: r['value'] })) }}",
+          "keepAdding": "{{ b_uJhyN['value'] !== false }}",
+          "matchMode": "{{ var_SH6Nn['value'] }}",
+          "prospectIds": "{{ var_65xH6['value'] }}",
+          "seqId": "{{ pageInputs['seqId'] }}",
+          "seqName": "{{ e_6a4cca1b2dae9d196020c5f9['data']['properties']['title'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "aiEnrollSelected",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 167
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ada33ef1a10ec0c91368ae1",
+  "key": "e_data_source:e_6ada33ef1a10ec0c91368ae1",
+  "schemaVersion": 1,
+  "version": 167
+}

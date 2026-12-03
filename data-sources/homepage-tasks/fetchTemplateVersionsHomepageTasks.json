@@ -1,0 +1,61 @@
+{
+  "entity": {
+    "createdTime": 1793195585368,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327132,
+      "deployedBy": 3,
+      "entityVersion": 153,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae1e4d9e5de100499339473",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327161,
+    "modifiedTime": 1796129327161,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16475
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_template_versions",
+        "page": {
+          "limit": 200,
+          "paginateBy": "OFFSET"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchTemplateVersionsHomepageTasks",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 153
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae1e4d9e5de100499339473",
+  "key": "e_data_source:e_6ae1e4d9e5de100499339473",
+  "schemaVersion": 1,
+  "version": 153
+}

@@ -1,0 +1,250 @@
+{
+  "entity": {
+    "createdTime": 1795799611488,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335539,
+      "deployedBy": 3,
+      "entityVersion": 18,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6b091f8af778261c39237c04",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335545,
+    "modifiedTime": 1796129335545,
+    "ownerUserId": 795,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6b088555f778261c391789bb",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_0WiYA['component']['content']['schema']['schema']['properties']['values']['title']": {
+          "value": "Dispositions"
+        },
+        "b_4j6M8['component']['content']['value']": {
+          "value": "{{ (func_4ePti['value'] && func_4ePti['value']['counts'] && func_4ePti['value']['counts']['all']) || 0 }}"
+        },
+        "b_4u1Uz['component']['content']['value']": {
+          "value": "{{ (var_tjR58['value'] || []).length ? 'State \u00b7 ' + (var_tjR58['value'] || []).length : 'State' }}"
+        },
+        "b_62g82['component']['content']['value']": {
+          "value": "Calls"
+        },
+        "b_7HZIC['component']['content']['schema']['schema']['properties']['values']['title']": {
+          "value": "Purposes"
+        },
+        "b_DwlT2['component']['content']['value']": {
+          "value": "{{ (func_4ePti['value'] && func_4ePti['value']['counts'] && func_4ePti['value']['counts']['no_vm']) || 0 }}"
+        },
+        "b_E0G4U['component']['content']['value']": {
+          "value": "Couldn't load calls. Try again."
+        },
+        "b_H7z8x['component']['content']['value']": {
+          "value": "{{ (func_4ePti['value'] && func_4ePti['value']['counts'] && func_4ePti['value']['counts']['meeting_set']) || 0 }}"
+        },
+        "b_In5o8['component']['content']['value']": {
+          "value": "Call recording"
+        },
+        "b_KRFU2['component']['content']['value']": {
+          "value": "Log call"
+        },
+        "b_KUGwq['component']['content']['value']": {
+          "value": "Not answered \u2013 No VM"
+        },
+        "b_L2JRS['component']['content']['value']": {
+          "value": "Gatekeeper"
+        },
+        "b_M8D8R['component']['content']['value']": {
+          "value": "{{ ((var_t2D6c['value'] || []).length > 0 || (var_tjR58['value'] || []).length > 0 || (var_3IJI5['value'] || []).length > 0 || (var_KeXVw['value'] || []).length > 0 || ((b_dvhaV['value'] || '').trim() !== '') || ((var_xHDo9['value'] || 'all') !== 'all')) ? 'Try adjusting your filters to see more.' : 'Calls will show up here once your sequences start dialing.' }}"
+        },
+        "b_NkGdv['component']['content']['value']": {
+          "value": "Close"
+        },
+        "b_OTNBi['component']['appearance']['emptyMessage']": {
+          "value": "No calls match these filters."
+        },
+        "b_OTNBi['component']['content']['columns']['0']['addOns']['description']": {
+          "value": "{{ b_OTNBi['context']['currentRow']['ui']['prospectPhone'] || '' }}"
+        },
+        "b_OTNBi['component']['content']['columns']['0']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_OTNBi['component']['content']['columns']['0']['label']": {
+          "value": "Prospect"
+        },
+        "b_OTNBi['component']['content']['columns']['1']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_OTNBi['component']['content']['columns']['1']['label']": {
+          "value": "User"
+        },
+        "b_OTNBi['component']['content']['columns']['2']['addOns']['description']": {
+          "value": "{{ b_OTNBi['context']['currentRow']['ui']['date'] || '' }}"
+        },
+        "b_OTNBi['component']['content']['columns']['2']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_OTNBi['component']['content']['columns']['2']['label']": {
+          "value": "Time & date"
+        },
+        "b_OTNBi['component']['content']['columns']['3']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_OTNBi['component']['content']['columns']['3']['label']": {
+          "value": "State"
+        },
+        "b_OTNBi['component']['content']['columns']['4']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_OTNBi['component']['content']['columns']['4']['label']": {
+          "value": "Duration"
+        },
+        "b_OTNBi['component']['content']['columns']['5']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_OTNBi['component']['content']['columns']['5']['label']": {
+          "value": "Purpose"
+        },
+        "b_OTNBi['component']['content']['columns']['6']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_OTNBi['component']['content']['columns']['6']['label']": {
+          "value": "Disposition"
+        },
+        "b_OTNBi['component']['content']['columns']['7']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_OTNBi['component']['content']['columns']['7']['label']": {
+          "value": "Notes"
+        },
+        "b_OTNBi['component']['content']['rowActions']['0']['label']": {
+          "value": "Play"
+        },
+        "b_P0dIi['component']['content']['value']": {
+          "value": "{{ (func_4ePti['value'] && func_4ePti['value']['counts'] && func_4ePti['value']['counts']['not_interested']) || 0 }}"
+        },
+        "b_QPdCo['component']['content']['options']['0']['label']": {
+          "value": "Time & date (default)"
+        },
+        "b_QPdCo['component']['content']['options']['1']['label']": {
+          "value": "Time & date (oldest)"
+        },
+        "b_QPdCo['component']['content']['options']['2']['label']": {
+          "value": "Prospect"
+        },
+        "b_QPdCo['component']['content']['options']['3']['label']": {
+          "value": "User"
+        },
+        "b_QPdCo['component']['content']['placeholder']": {
+          "value": "Time & date"
+        },
+        "b_R428F['component']['content']['value']": {
+          "value": "{{ (func_4ePti['value'] && func_4ePti['value']['counts'] && func_4ePti['value']['counts']['left_vm']) || 0 }}"
+        },
+        "b_T18Lb['component']['content']['value']": {
+          "value": "Answered \u2013 Meeting set"
+        },
+        "b_UDy2r['component']['content']['value']": {
+          "value": "Logged and dialed calls with disposition, recording and notes."
+        },
+        "b_USY85['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Forward 10 seconds"
+        },
+        "b_Vunkw['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Back 10 seconds"
+        },
+        "b_XxDGW['component']['content']['value']": {
+          "value": "Answered \u2013 Not interested"
+        },
+        "b_ZCkZt['component']['content']['value']": {
+          "value": "{{ (var_t2D6c['value'] || []).length ? 'User \u00b7 ' + (var_t2D6c['value'] || []).length : 'User' }}"
+        },
+        "b_dvhaV['component']['content']['placeholder']": {
+          "value": "Search calls"
+        },
+        "b_e1nc1['component']['content']['schema']['schema']['properties']['values']['title']": {
+          "value": "States"
+        },
+        "b_ei3aQ['component']['content']['value']": {
+          "value": "Not answered \u2013 Left VM"
+        },
+        "b_gE1yK['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Play or pause"
+        },
+        "b_gafEb['component']['content']['schema']['schema']['properties']['values']['title']": {
+          "value": "Users"
+        },
+        "b_hGGMw['component']['content']['value']": {
+          "value": "Clear"
+        },
+        "b_jJGf5['component']['content']['value']": {
+          "value": "{{ (func_4ePti['value'] && func_4ePti['value']['counts'] && func_4ePti['value']['counts']['bad_number']) || 0 }}"
+        },
+        "b_jmQTr['component']['content']['value']": {
+          "value": "{{ (b_QPdCo['value'] && b_QPdCo['value'] !== 'time_desc') ? 'Sort \u00b7 1' : 'Sort' }}"
+        },
+        "b_mACx2['component']['content']['inputs']['pageKey']": {
+          "value": "calls"
+        },
+        "b_mLQo2['component']['content']['value']": {
+          "value": "Clear"
+        },
+        "b_nBPPA['component']['content']['label']": {
+          "value": "hidden column"
+        },
+        "b_nrxUf['component']['content']['value']": {
+          "value": "Loading calls\u2026"
+        },
+        "b_nzegW['component']['content']['value']": {
+          "value": "Total"
+        },
+        "b_o3JuY['component']['content']['label']": {
+          "value": "hidden column"
+        },
+        "b_pw2hB['component']['content']['value']": {
+          "value": "Clear"
+        },
+        "b_r0zRT['component']['content']['value']": {
+          "value": "{{ b_qxBXK['selectedItem']['id'] || '1.0' }}x"
+        },
+        "b_rpVsC['component']['content']['value']": {
+          "value": "{{ (var_3IJI5['value'] || []).length ? 'Disposition \u00b7 ' + (var_3IJI5['value'] || []).length : 'Disposition' }}"
+        },
+        "b_szczl['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Refresh calls"
+        },
+        "b_tHX6H['component']['content']['value']": {
+          "value": "{{ ((var_t2D6c['value'] || []).length > 0 || (var_tjR58['value'] || []).length > 0 || (var_3IJI5['value'] || []).length > 0 || (var_KeXVw['value'] || []).length > 0 || ((b_dvhaV['value'] || '').trim() !== '') || ((var_xHDo9['value'] || 'all') !== 'all')) ? 'No activity matches these filters' : 'No activity in the last 7 days' }}"
+        },
+        "b_tYtvM['component']['content']['label']": {
+          "value": "hidden column"
+        },
+        "b_tszAn['component']['content']['value']": {
+          "value": "{{ (function(){ var field = b_QPdCo['value']; if (!field) return ''; var map = { 'time_desc': {id:'_colTime', label:'Time & date'}, 'time_asc': {id:'_colTime', label:'Time & date'}, 'user': {id:'_colUser', label:'User'} }; var m = map[field]; if (!m) return ''; var vis = (var_fTwJn['value'] || {})[m.id]; if (vis === true) return ''; return 'Sorted by ' + m.label + ' \\u00b7 hidden column'; })() }}"
+        },
+        "b_u2dTN['component']['content']['value']": {
+          "value": "Clear"
+        },
+        "b_vPxej['component']['content']['value']": {
+          "value": "{{ (func_4ePti['value'] && func_4ePti['value']['counts'] && func_4ePti['value']['counts']['gatekeeper']) || 0 }}"
+        },
+        "b_vdNIw['component']['content']['value']": {
+          "value": "Activity"
+        },
+        "b_wZBY0['component']['content']['value']": {
+          "value": "Bad number"
+        }
+      }
+    },
+    "standard": false,
+    "version": 18
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6b091f8af778261c39237c04",
+  "key": "e_i18n_namespace:e_6b091f8af778261c39237c04",
+  "schemaVersion": 1,
+  "version": 18
+}

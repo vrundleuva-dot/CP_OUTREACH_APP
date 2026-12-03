@@ -1,0 +1,136 @@
+{
+  "entity": {
+    "createdTime": 1792148215308,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331718,
+      "deployedBy": 3,
+      "entityVersion": 174,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a674c0b9e57cf2cf5a57edc",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331723,
+    "modifiedTime": 1796129331723,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 827
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['prospectId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_activity_latest",
+        "page": {
+          "limit": 1000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "",
+          "fields": []
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "CONTAINS",
+                "value": "{{ pageInputs['prospectId'] }}"
+              },
+              "property": "properties_prospectId"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "fetchRecordsSdrActivityLatest1",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const all = data.objects.length;\nlet calls = 0;\nlet meetings = 0;\nlet emails = 0;\nlet linkedIn = 0;\nlet tasks = 0;\nlet other = 0;\n\ndata.objects.forEach(item => {\n  const type = (item.properties?.channel || item.properties?.taskType || \"\").toLowerCase();\n  const taskType = (item.properties?.taskType || \"\").toLowerCase();\n\n  if (type.includes(\"call\")) {\n    calls++;\n  } else if (type.includes(\"meeting\")) {\n    meetings++;\n  } else if (type.includes(\"email\")) {\n    emails++;\n  } else if (type.includes(\"linkedin\") || type.includes(\"linked in\")) {\n    linkedIn++;\n  } else {\n    other++;\n  }\n\n  if (taskType.includes(\"task\")) {\n    tasks++;\n  }\n});\n\nreturn {\n  all,\n  calls,\n  meetings,\n  emails,\n  linkedIn,\n  tasks,\n  other\n};",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "properties": {
+          "all": {
+            "type": "integer"
+          },
+          "calls": {
+            "type": "integer"
+          },
+          "emails": {
+            "type": "integer"
+          },
+          "linkedIn": {
+            "type": "integer"
+          },
+          "meetings": {
+            "type": "integer"
+          },
+          "other": {
+            "type": "integer"
+          },
+          "tasks": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 174
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a674c0b9e57cf2cf5a57edc",
+  "key": "e_data_source:e_6a674c0b9e57cf2cf5a57edc",
+  "schemaVersion": 1,
+  "version": 174
+}

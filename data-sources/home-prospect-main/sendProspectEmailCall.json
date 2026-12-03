@@ -1,0 +1,246 @@
+{
+  "entity": {
+    "createdTime": 1794355240117,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324910,
+      "deployedBy": 3,
+      "entityVersion": 55,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af32de558206354bd1d5e07",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324915,
+    "modifiedTime": 1796129324915,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_zGQfW",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (e_6af32de558206354bd1d5e07['error'] || {})['message'] || 'The email could not be sent. Please try again.' }}"
+                },
+                "variableId": "var_BvSzV"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Akem7"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_TAe9j",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlModal",
+                  "id": "act_qLrOw",
+                  "payload": {
+                    "modalId": "b_ByprX",
+                    "operation": "hide"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_XitiW",
+                  "payload": {
+                    "dataSourceId": "e_6ade0f185236864dd83ca99e",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "{{ e_6af32de558206354bd1d5e07['data']['message'] || 'Email sent' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6af32de558206354bd1d5e07['data']['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_hrIjL"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_BZliX",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (e_6af32de558206354bd1d5e07['data'] || {})['code'] === 'NO_MAILBOX' ? 'Connect your Outlook mailbox to send' : (e_6af32de558206354bd1d5e07['data']['message'] || 'The email could not be sent.') }}"
+                },
+                "variableId": "var_BvSzV"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6af32de558206354bd1d5e07['data']['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_HDkDz"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_GaNT4",
+              "onSuccessActions": [
+                {
+                  "actionType": "setInterfaceSessionStorage",
+                  "id": "act_L4QO6",
+                  "payload": {
+                    "operation": "REMOVE",
+                    "path": "sdrActingAs"
+                  }
+                },
+                {
+                  "actionType": "executeScript",
+                  "id": "act_nzi8N",
+                  "payload": {
+                    "script": "setTimeout(function () {\n  e_6ade0f185236864dd83ca99e.trigger();\n  e_6adcba870881d2257a38a851.trigger();\n  e_6adcba58925d282255f85817.trigger();\n  e_6af4b708a6554636e77bb265.trigger();\n}, 500);"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "Your access to {{ sessionStorage['sdrActingAs']?.['ownerName'] || 'your colleague' }}'s work has ended",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((func_8eVQj['value'] || {})['isActing'] && (['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6af32de558206354bd1d5e07['data'] || {})['code']) !== -1 || ['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6af32de558206354bd1d5e07['data'] || {})['reasonCode']) !== -1)) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Np1co"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 417
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectId"
+        },
+        {
+          "p": "inputs.parameters.subject"
+        },
+        {
+          "p": "inputs.parameters.body"
+        },
+        {
+          "p": "inputs.parameters.toList"
+        },
+        {
+          "p": "inputs.parameters.ccList"
+        },
+        {
+          "p": "inputs.parameters.bccList"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_wzo7W",
+          "p": [
+            "var_wzo7W['value']"
+          ]
+        },
+        {
+          "id": "b_B2yTq",
+          "p": [
+            "b_B2yTq['data']"
+          ]
+        },
+        {
+          "id": "func_8eVQj",
+          "p": [
+            "func_8eVQj['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af32ae3525c4d593f719316",
+        "parameters": {
+          "bccList": "{{ (b_B2yTq['data'] || {})['emailBcc'] || '' }}",
+          "body": "{{ (b_B2yTq['data'] || {})['emailBody'] || '' }}",
+          "ccList": "{{ (b_B2yTq['data'] || {})['emailCc'] || '' }}",
+          "prospectId": "{{ var_wzo7W['value'] }}",
+          "subject": "{{ (b_B2yTq['data'] || {})['emailSubject'] || '' }}",
+          "toList": "{{ (b_B2yTq['data'] || {})['emailTo'] || '' }}",
+          "viewAs": "{{ (func_8eVQj['value'] || {})['isActing'] ? ((func_8eVQj['value'] || {})['ownerEmail'] || '') : '' }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "sendProspectEmailCall",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 55
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af32de558206354bd1d5e07",
+  "key": "e_data_source:e_6af32de558206354bd1d5e07",
+  "schemaVersion": 1,
+  "version": 55
+}

@@ -1,0 +1,163 @@
+{
+  "entity": {
+    "createdTime": 1792148215432,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331979,
+      "deployedBy": 3,
+      "entityVersion": 177,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a59e2686454dc4d22fa780b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331985,
+    "modifiedTime": 1796129331985,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 827
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[2].filter.value"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_NeNQy",
+          "p": [
+            "func_NeNQy['value']"
+          ]
+        },
+        {
+          "id": "var_YhMFH",
+          "p": [
+            "var_YhMFH['value']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['prospectId']"
+          ]
+        },
+        {
+          "id": "b_KiR04",
+          "p": [
+            "b_KiR04.currentData"
+          ]
+        },
+        {
+          "id": "var_jIgWo",
+          "p": [
+            "var_jIgWo['value']"
+          ]
+        },
+        {
+          "id": "b_31uXz",
+          "p": [
+            "b_31uXz['value']",
+            "b_31uXz['content']['label']"
+          ]
+        },
+        {
+          "id": "b_F2cID",
+          "p": [
+            "b_F2cID['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_notes",
+        "page": {
+          "limit": 20000000,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_F2cID['value'] }}",
+          "fields": [
+            "properties_content"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [],
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ (func_NeNQy['value'] || {})['isActing'] ? [(func_NeNQy['value'] || {})['ownerEmail'], (func_NeNQy['value'] || {})['ownerName']].filter(Boolean) : [var_YhMFH['value']] }}"
+              },
+              "property": "properties_authorName"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['prospectId'] }}"
+              },
+              "property": "properties_ProspectID"
+            },
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{\n[\n  ...((b_KiR04.currentData || [])\n    .filter((_, index) => (var_jIgWo['value'] || [])[index])\n    .map(item => item.properties.opportunityName)),\n\n  ...(b_31uXz['value'] ? [b_31uXz['content']['label'], 'Task note'] : [])\n\n]\n}}"
+              },
+              "property": "properties_category"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "FetchNotes_copy_copy",
+      "options": {
+        "cacheConfig": {}
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 177
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a59e2686454dc4d22fa780b",
+  "key": "e_data_source:e_6a59e2686454dc4d22fa780b",
+  "schemaVersion": 1,
+  "version": 177
+}

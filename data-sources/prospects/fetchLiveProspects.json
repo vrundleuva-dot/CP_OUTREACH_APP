@@ -1,0 +1,82 @@
+{
+  "entity": {
+    "createdTime": 1793135514027,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328933,
+      "deployedBy": 3,
+      "entityVersion": 157,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adce62e0881d2257a405707",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328939,
+    "modifiedTime": 1796129328939,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 2230,
+        "type": "APPLICATION"
+      },
+      "dpOn": [],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 40,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "NOT_STARTS_WITH",
+                "value": "ZZTEST"
+              },
+              "property": "properties_prospectName"
+            },
+            {
+              "filter": {
+                "operator": "EXISTS"
+              },
+              "property": "properties_prospectName"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e6",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchLiveProspects",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 157
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adce62e0881d2257a405707",
+  "key": "e_data_source:e_6adce62e0881d2257a405707",
+  "schemaVersion": 1,
+  "version": 157
+}

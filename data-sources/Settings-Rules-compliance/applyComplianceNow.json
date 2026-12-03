@@ -1,0 +1,132 @@
+{
+  "entity": {
+    "createdTime": 1793135513414,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327941,
+      "deployedBy": 3,
+      "entityVersion": 156,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfb9da33138b70ed663cfc",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327950,
+    "modifiedTime": 1796129327950,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_mjBN9",
+              "payload": {
+                "description": "{{ (e_6adfb9da33138b70ed663cfc['error'] && (e_6adfb9da33138b70ed663cfc['error']['message'] || String(e_6adfb9da33138b70ed663cfc['error']))) || 'Please try again.' }}",
+                "title": "{{ var_c4APA['value'] + ' Running sequences were not re-checked yet.' }}",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_YICF4"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_oCpsP",
+              "payload": {
+                "title": "{{ var_c4APA['value'] + (String(var_l37TP['value'] || '') === 'exit' ? ' Applies to every running sequence within about a minute.' : ' Applies to every email and running sequence within about a minute.') }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ String(e_6adfb9da33138b70ed663cfc['data']?.['status'] || '') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_bqgrX"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_vXLoM",
+              "payload": {
+                "description": "{{ e_6adfb9da33138b70ed663cfc['data']?.['message'] || 'They pick the change up on their next run.' }}",
+                "title": "{{ var_c4APA['value'] + ' Running sequences were not re-checked yet.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ String(e_6adfb9da33138b70ed663cfc['data']?.['status'] || '') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_FIpjk"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3184
+      },
+      "dpOn": [],
+      "inputs": {
+        "automationId": "6adfa7a67a139502c862061d",
+        "parameters": {
+          "mailboxId": "",
+          "reason": "compliance"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "applyComplianceNow",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 156
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfb9da33138b70ed663cfc",
+  "key": "e_data_source:e_6adfb9da33138b70ed663cfc",
+  "schemaVersion": 1,
+  "version": 156
+}

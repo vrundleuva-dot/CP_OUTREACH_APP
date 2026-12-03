@@ -1,0 +1,80 @@
+{
+  "entity": {
+    "createdTime": 1793135513160,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327597,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfd14fb373722e3cb16651",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327602,
+    "modifiedTime": 1796129327602,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_KwvNe",
+              "payload": {
+                "description": "{{ (e_6adfd14fb373722e3cb16651['error'] && (e_6adfd14fb373722e3cb16651['error']['message'] || String(e_6adfd14fb373722e3cb16651['error']))) || 'Please reload the page to try again.' }}",
+                "title": "Couldn't load the list of reps",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_BPUmN"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_aggregate_records",
+        "resourceVersion": 2784
+      },
+      "dpOn": [],
+      "inputs": {
+        "object_type": "OBJ_sdr_rep_setting",
+        "page": {
+          "limit": 500,
+          "offset": 0
+        },
+        "projections": [
+          {
+            "aggregationFunction": "GROUP",
+            "alias": "id",
+            "name": "id"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchRuleRepOptions",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfd14fb373722e3cb16651",
+  "key": "e_data_source:e_6adfd14fb373722e3cb16651",
+  "schemaVersion": 1,
+  "version": 155
+}

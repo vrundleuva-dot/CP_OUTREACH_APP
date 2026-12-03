@@ -1,0 +1,115 @@
+{
+  "entity": {
+    "createdTime": 1792148215880,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332970,
+      "deployedBy": 3,
+      "entityVersion": 174,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a564c0fe37aa80dd4ab9c63",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332976,
+    "modifiedTime": 1796129332976,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_rPBad",
+              "payload": {
+                "title": "Failed to delete prospect",
+                "type": "success"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_aOoXU"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "executionType": "delay",
+              "id": "act_Ps1T1",
+              "payload": {
+                "blockId": "b_4eWPg",
+                "methodName": "refetchData"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_pzwhF"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_delete_records",
+        "resourceVersion": 2238
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_vWPDZ",
+          "p": [
+            "var_vWPDZ['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToDelete": "SINGLE",
+        "object_type": "cp_sequence_wise_prospects",
+        "page": {
+          "limit": 20,
+          "offset": 0
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ var_vWPDZ['value'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        },
+        "writeThroughSessionVariables": false
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a564c0fe37aa80dd4ab9c54",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "delete_prospect_from_seq",
+      "parentId": "fd_wY13s",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 174
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a564c0fe37aa80dd4ab9c63",
+  "key": "e_data_source:e_6a564c0fe37aa80dd4ab9c63",
+  "schemaVersion": 1,
+  "version": 174
+}

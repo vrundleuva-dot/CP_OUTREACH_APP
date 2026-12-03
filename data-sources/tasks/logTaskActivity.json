@@ -1,0 +1,259 @@
+{
+  "entity": {
+    "createdTime": 1792148215054,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331119,
+      "deployedBy": 3,
+      "entityVersion": 162,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ad1e79e99f8a5651724a0c8",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331124,
+    "modifiedTime": 1796129331124,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_pWGi2",
+              "payload": {
+                "functionId": "func_TUfdM"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ZKiUi"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_9GFgv",
+              "onSuccessActions": [
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_Vdugu",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6a509cb995c542323d18ac42['data']['index'] }}"
+                    },
+                    "variableId": "var_ZwMLC"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_55N4T",
+                  "payload": {
+                    "dataSourceId": "e_6a509cb995c542323d18ac42",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_eqaMK",
+                  "payload": {
+                    "dataSourceId": "e_6a55263a87cd3b7aa8bf9094",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_Sh7uF",
+                  "payload": {
+                    "dataSourceId": "e_6ad91c83f74f296705c5910a",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "true"
+                },
+                "variableId": "var_w9WHL"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "MISSING"
+                      },
+                      "property": "{{ e_6ad1e79e99f8a5651724a0c8['error'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "IN",
+                        "value": "{{ ['logged','already_logged'] }}"
+                      },
+                      "property": "{{ e_6ad1e79e99f8a5651724a0c8['data']?.['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(((var_Xjm5o['value'] || {})['action'] !== 'scheduled') && (String(e_6a509cb995c542323d18ac42['data']?.['object']?.['properties']?.['taskType'] || '') !== 'Call' || Object.prototype.hasOwnProperty.call(var_Xjm5o['value'] || {}, 'callOutcome'))) }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "MISSING"
+                      },
+                      "property": "{{ func_TUfdM['value']['nextId'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_aiMNE"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_oWP91",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ func_TUfdM['value']['nextId'] || var_B3SwE['value'] }}"
+                },
+                "variableId": "var_B3SwE"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "MISSING"
+                      },
+                      "property": "{{ e_6ad1e79e99f8a5651724a0c8['error'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "IN",
+                        "value": "{{ ['logged','already_logged'] }}"
+                      },
+                      "property": "{{ e_6ad1e79e99f8a5651724a0c8['data']?.['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(((var_Xjm5o['value'] || {})['action'] !== 'scheduled') && (String(e_6a509cb995c542323d18ac42['data']?.['object']?.['properties']?.['taskType'] || '') !== 'Call' || Object.prototype.hasOwnProperty.call(var_Xjm5o['value'] || {}, 'callOutcome'))) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_rUH08"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3156
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskId"
+        },
+        {
+          "p": "inputs.parameters.action"
+        },
+        {
+          "p": "inputs.parameters.details"
+        },
+        {
+          "p": "inputs.parameters.subject"
+        },
+        {
+          "p": "inputs.parameters.startDateTime"
+        },
+        {
+          "p": "inputs.parameters.endDateTime"
+        },
+        {
+          "p": "inputs.parameters.location"
+        },
+        {
+          "p": "inputs.parameters.callOutcome"
+        },
+        {
+          "p": "inputs.parameters.notes"
+        },
+        {
+          "p": "inputs.parameters.callDurationSeconds"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_Xjm5o",
+          "p": [
+            "var_Xjm5o['value']['taskId']",
+            "var_Xjm5o['value']['action']",
+            "var_Xjm5o['value']['details']",
+            "var_Xjm5o['value']['subject']",
+            "var_Xjm5o['value']['startDateTime']",
+            "var_Xjm5o['value']['endDateTime']",
+            "var_Xjm5o['value']['location']",
+            "var_Xjm5o['value']['callOutcome']",
+            "var_Xjm5o['value']['notes']",
+            "var_Xjm5o['value']['callDurationSeconds']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ad1e649baada8326ed7602e",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "{{ var_Xjm5o['value']['action'] }}",
+          "callDurationSeconds": "{{ var_Xjm5o['value']['callDurationSeconds'] }}",
+          "callOutcome": "{{ var_Xjm5o['value']['callOutcome'] }}",
+          "details": "{{ var_Xjm5o['value']['details'] }}",
+          "endDateTime": "{{ var_Xjm5o['value']['endDateTime'] }}",
+          "location": "{{ var_Xjm5o['value']['location'] }}",
+          "notes": "{{ var_Xjm5o['value']['notes'] }}",
+          "startDateTime": "{{ var_Xjm5o['value']['startDateTime'] }}",
+          "subject": "{{ var_Xjm5o['value']['subject'] }}",
+          "taskId": "{{ var_Xjm5o['value']['taskId'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "logTaskActivity",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 162
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ad1e79e99f8a5651724a0c8",
+  "key": "e_data_source:e_6ad1e79e99f8a5651724a0c8",
+  "schemaVersion": 1,
+  "version": 162
+}

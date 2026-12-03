@@ -1,0 +1,92 @@
+{
+  "entity": {
+    "createdTime": 1792148216602,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334313,
+      "deployedBy": 3,
+      "entityVersion": 183,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4e49aaf0fc262d964315e9",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334318,
+    "modifiedTime": 1796129334318,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodInterval": 60000,
+          "runQueryPeriodically": true
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 657
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['prospectId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "SINGLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 20,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [
+          {
+            "field": "properties_effectsOpportunity",
+            "order": "DESC"
+          }
+        ],
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ op: 'OR', values: [ { field: 'properties_prospectId', op: 'EQUAL', values: [pageInputs['prospectId'] || ''] }, { field: 'id', op: 'EQUAL', values: [pageInputs['prospectId'] || ''] } ] }) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "fetchRecordsSdrProspects",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 183
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4e49aaf0fc262d964315e9",
+  "key": "e_data_source:e_6a4e49aaf0fc262d964315e9",
+  "schemaVersion": 1,
+  "version": 183
+}

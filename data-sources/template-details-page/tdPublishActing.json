@@ -1,0 +1,367 @@
+{
+  "entity": {
+    "createdTime": 1795376438358,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321864,
+      "deployedBy": 3,
+      "entityVersion": 10,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b02e842a7df17570ab6426f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321870,
+    "modifiedTime": 1796129321870,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_xZFxQ",
+              "payload": {
+                "title": "The template could not be published",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_HIsrt"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_Gwa8a",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5ec",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ String(e_6b02e842a7df17570ab6426f?.['data']?.['allowed']) === 'true' ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_L8p2R"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_G8lFp",
+              "payload": {
+                "dataSourceId": "e_6a4e42b0ac1c9e65048399f9",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ String(e_6b02e842a7df17570ab6426f?.['data']?.['allowed']) === 'true' ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_6HMV1"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_sxSSW",
+              "payload": {
+                "title": "Template Deployed Successfully. ",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ String(e_6b02e842a7df17570ab6426f?.['data']?.['allowed']) === 'true' ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_o0tGD"
+          },
+          {
+            "action": {
+              "actionType": "navigateToPage",
+              "id": "act_dKkxo",
+              "payload": {
+                "history": "push",
+                "overridePageAnimation": false,
+                "pageId": "e_6a4cca1b2dae9d196020c5c0",
+                "pageInputs": {
+                  "templateId": "{{ e_6b02e842a7df17570ab6426f['data']['newlyCreatedTempId'] }}"
+                },
+                "target": "_self"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ String(pageInputs?.['isNewTemplate']) === 'true' && String(e_6b02e842a7df17570ab6426f?.['data']?.['allowed']) === 'true' ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_U3mAv"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "delayDuration": 200,
+              "id": "act_NplDR",
+              "payload": {
+                "dataSourceId": "e_6b02e8421f109f760896d36f",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ func_UHPmI?.['value']?.['logEdit'] === true && String(e_6b02e842a7df17570ab6426f?.['data']?.['allowed']) === 'true' ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_2xoT3"
+          },
+          {
+            "action": {
+              "actionType": "navigateToPage",
+              "delayDuration": 1400,
+              "executionType": "delay",
+              "id": "act_IuffH",
+              "payload": {
+                "history": "push",
+                "overridePageAnimation": false,
+                "pageId": "e_6a4cca1b2dae9d196020c5ca",
+                "pageInputs": {},
+                "target": "_self"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ String(e_6b02e842a7df17570ab6426f?.['data']?.['allowed']) === 'true' ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_vtTQN"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_kZhbH",
+              "payload": {
+                "title": "{{ e_6b02e842a7df17570ab6426f?.['data']?.['reasonCode'] === 'VIEW_ONLY' ? 'View only access from ' + ((func_Ok67S['value'] || {})['ownerName'] || '') : (e_6b02e842a7df17570ab6426f?.['data']?.['reasonCode'] === 'NO_GRANT' ? 'Your access from ' + ((func_Ok67S['value'] || {})['ownerName'] || '') + ' has ended' : (e_6b02e842a7df17570ab6426f?.['data']?.['message'] || 'This action could not be completed')) }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ String(e_6b02e842a7df17570ab6426f?.['data']?.['allowed']) === 'true' ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_oIUwF"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 334
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.action"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        },
+        {
+          "p": "inputs.parameters.templateId"
+        },
+        {
+          "p": "inputs.parameters.isNewTemplate"
+        },
+        {
+          "p": "inputs.parameters.name"
+        },
+        {
+          "p": "inputs.parameters.type"
+        },
+        {
+          "p": "inputs.parameters.ownerTeam"
+        },
+        {
+          "p": "inputs.parameters.subjectLine"
+        },
+        {
+          "p": "inputs.parameters.messageBody"
+        },
+        {
+          "p": "inputs.parameters.publishNotes"
+        },
+        {
+          "p": "inputs.parameters.snippetIds"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['isNewTemplate']",
+            "pageInputs['templateId']"
+          ]
+        },
+        {
+          "id": "func_Ok67S",
+          "p": [
+            "func_Ok67S['value']['viewAs']"
+          ]
+        },
+        {
+          "id": "b_MgCGn",
+          "p": [
+            "b_MgCGn['data']['field1']",
+            "b_MgCGn['data']['field2']",
+            "b_MgCGn['data']['field3']"
+          ]
+        },
+        {
+          "id": "b_O5Nli",
+          "p": [
+            "b_O5Nli['value']"
+          ]
+        },
+        {
+          "id": "b_FvA5r",
+          "p": [
+            "b_FvA5r['value']"
+          ]
+        },
+        {
+          "id": "b_tSmnH",
+          "p": [
+            "b_tSmnH['data']['field2']"
+          ]
+        },
+        {
+          "id": "func_jZqwa",
+          "p": [
+            "func_jZqwa['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b02dc4a158e1608a3c9cc69",
+        "parameters": {
+          "action": "{{ String(pageInputs?.['isNewTemplate']) === 'true' ? 'publish' : 'version' }}",
+          "isNewTemplate": "{{ pageInputs['isNewTemplate'] }}",
+          "messageBody": "{{ b_FvA5r['value'] }}",
+          "name": "{{ b_MgCGn['data']['field1'] }}",
+          "ownerTeam": "{{ b_MgCGn['data']['field3'] }}",
+          "publishNotes": "{{ b_tSmnH['data']['field2'] }}",
+          "snippetIds": "{{ func_jZqwa['value'] || [] }}",
+          "subjectLine": "{{ b_O5Nli['value'] }}",
+          "templateId": "{{ pageInputs['templateId'] }}",
+          "type": "{{ b_MgCGn['data']['field2'] }}",
+          "viewAs": "{{ func_Ok67S['value']?.['viewAs'] || '' }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5c0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "tdPublishActing",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 10
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b02e842a7df17570ab6426f",
+  "key": "e_data_source:e_6b02e842a7df17570ab6426f",
+  "schemaVersion": 1,
+  "version": 10
+}

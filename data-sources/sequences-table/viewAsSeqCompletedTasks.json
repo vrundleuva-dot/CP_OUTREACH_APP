@@ -1,0 +1,93 @@
+{
+  "entity": {
+    "createdTime": 1793472141891,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326135,
+      "deployedBy": 3,
+      "entityVersion": 108,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae626a2417713780e34ab83",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326141,
+    "modifiedTime": 1796129326141,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": true,
+          "type": "boolean"
+        },
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16458
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.sequenceId",
+          "properties.enrollmentId",
+          "properties.prospectId"
+        ],
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 1000,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ [] }}"
+              },
+              "property": "properties_sequenceId"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "completed"
+              },
+              "property": "properties_taskStatus"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "viewAsSeqCompletedTasks",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 108
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae626a2417713780e34ab83",
+  "key": "e_data_source:e_6ae626a2417713780e34ab83",
+  "schemaVersion": 1,
+  "version": 108
+}

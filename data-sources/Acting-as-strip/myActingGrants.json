@@ -1,0 +1,199 @@
+{
+  "entity": {
+    "createdTime": 1795376438587,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322332,
+      "deployedBy": 3,
+      "entityVersion": 13,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b016c42de3d7c5af9e8164c",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322338,
+    "modifiedTime": 1796129322338,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodInterval": 180000,
+          "runQueryPeriodically": true
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_0sN4X",
+              "payload": {
+                "functionId": "func_dZCZk"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_VQKYW"
+          },
+          {
+            "action": {
+              "actionType": "setInterfaceSessionStorage",
+              "id": "act_ktFim",
+              "onSuccessActions": [
+                {
+                  "actionType": "emitPageEvent",
+                  "id": "act_hmsob",
+                  "payload": {
+                    "eventPayload": {
+                      "reason": "grantUpdated"
+                    },
+                    "eventType": "actingChanged"
+                  }
+                }
+              ],
+              "payload": {
+                "operation": "SET_IN",
+                "path": "sdrActingAs",
+                "value": "{{func_dZCZk['value']?.['refreshedActing']}}"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{func_dZCZk['value']?.['actingNeedsRefresh'] === true && !!func_dZCZk['value']?.['refreshedActing']}}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_y0FHi"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_hv5TE",
+              "onSuccessActions": [
+                {
+                  "actionType": "setInterfaceSessionStorage",
+                  "id": "act_TPj1N",
+                  "payload": {
+                    "operation": "REMOVE",
+                    "path": "sdrActingAs"
+                  }
+                },
+                {
+                  "actionType": "emitPageEvent",
+                  "id": "act_th2cI",
+                  "payload": {
+                    "eventPayload": {
+                      "reason": "grantEnded"
+                    },
+                    "eventType": "actingChanged"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "Your access to {{ sessionStorage['sdrActingAs']?.['ownerName'] || 'your colleague' }}'s work has ended",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ !!sessionStorage['sdrActingAs']?.['grantId'] && !((e_6b016c42de3d7c5af9e8164c['data'] || {})['owners'] || []).some((o) => o && o['grantId'] === sessionStorage['sdrActingAs']['grantId'] && (!o['status'] || String(o['status']).toLowerCase() === 'active') && (o['fromDate'] === undefined || o['fromDate'] === null || o['fromDate'] === '' || Number(o['fromDate']) <= Date.now()) && (o['toDate'] === undefined || o['toDate'] === null || o['toDate'] === '' || Number(o['toDate']) > Date.now())) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_OPGuw"
+          },
+          {
+            "action": {
+              "actionType": "setInterfaceSessionStorage",
+              "id": "act_G33bT",
+              "onSuccessActions": [
+                {
+                  "actionType": "emitPageEvent",
+                  "id": "act_CORJZ",
+                  "payload": {
+                    "eventPayload": {
+                      "reason": "areaNotCovered"
+                    },
+                    "eventType": "actingChanged"
+                  }
+                }
+              ],
+              "payload": {
+                "operation": "REMOVE",
+                "path": "sdrActingAs"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ !!sessionStorage['sdrActingAs']?.['grantId'] && func_dZCZk['value']?.['actingNotCoveredHere'] === true }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_5dc7s"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3260
+      },
+      "dpOn": [],
+      "inputs": {
+        "automationId": "6b015d718d70e65485021e51",
+        "executeOnSameVM": false,
+        "inheritParentRuntimeConnections": false,
+        "parameters": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b015c904181652abad61bcd",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "myActingGrants",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 13
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b016c42de3d7c5af9e8164c",
+  "key": "e_data_source:e_6b016c42de3d7c5af9e8164c",
+  "schemaVersion": 1,
+  "version": 13
+}

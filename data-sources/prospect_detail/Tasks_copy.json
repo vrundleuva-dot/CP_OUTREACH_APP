@@ -1,0 +1,90 @@
+{
+  "entity": {
+    "createdTime": 1792148216405,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333994,
+      "deployedBy": 3,
+      "entityVersion": 184,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4fd542ac1c9e6504929d60",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333998,
+    "modifiedTime": 1796129333998,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 659
+      },
+      "dpOn": [],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 20000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Tasks_copy",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const mappedData = {};\n\ndata.objects.forEach(obj => {\n  const accountName = obj?.properties?.accountName;\n  const dateTime = obj?.properties?.dateTime;\n  const taskStatus = obj?.properties?.taskStatus;\n\n  if (accountName && dateTime) {\n    if (!mappedData[accountName]) {\n      mappedData[accountName] = {};\n    }\n\n    mappedData[accountName][dateTime] = taskStatus ?? null;\n  }\n});\n\nreturn {\n  mappedData\n};",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "properties": {
+          "mappedData": {
+            "type": "object"
+          }
+        },
+        "type": "object"
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 184
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4fd542ac1c9e6504929d60",
+  "key": "e_data_source:e_6a4fd542ac1c9e6504929d60",
+  "schemaVersion": 1,
+  "version": 184
+}

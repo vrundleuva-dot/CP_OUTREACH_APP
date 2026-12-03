@@ -1,0 +1,277 @@
+{
+  "entity": {
+    "createdTime": 1794512744591,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323911,
+      "deployedBy": 3,
+      "entityVersion": 38,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af5ed28178a66120f73542d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323917,
+    "modifiedTime": 1796129323917,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "skip"
+                },
+                "property": "{{ (function(){ var cs=b_GDuoZ['changesetList']||[]; var last=cs[cs.length-1]||{}; var id=last['id']||((b_GDuoZ['selectedRow']||{})['id']); var v; var f=(last['updateFields']||[]).find(function(x){return x && (x.fieldName==='properties.tags'||x.fieldName==='tags');}); if(f) v=f['value']; if(v===undefined){ var m=((b_GDuoZ['changesetMap']||{})[id])||{}; v=(m['properties']||{})['tags']; if(v===undefined) v=m['properties.tags']; if(v===undefined) v=m['tags']; } return (v===undefined||v===null) ? 'skip' : 'run'; })() }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_gOCd3",
+              "payload": {
+                "description": "Try again.",
+                "title": "Could not update tags",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_diucF"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_7Oj8V",
+              "payload": {
+                "blockId": "b_GDuoZ",
+                "methodName": "clearChangeset"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ (e_6af5ed28178a66120f73542d['data'] || {})['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_1cNcU"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_PAQzw",
+              "payload": {
+                "dataSourceId": "e_6ade0f185236864dd83ca99e",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ (e_6af5ed28178a66120f73542d['data'] || {})['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_nLY0s"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_jDJ9z",
+              "payload": {
+                "title": "Tags updated",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ (e_6af5ed28178a66120f73542d['data'] || {})['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_lOt8O"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_eBPSH",
+              "payload": {
+                "description": "{{ (e_6af5ed28178a66120f73542d['data'] || {})['message'] || 'Please try again.' }}",
+                "title": "Could not update tags",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ (e_6af5ed28178a66120f73542d['data'] || {})['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_WmJ6F"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_4Zk6E",
+              "onSuccessActions": [
+                {
+                  "actionType": "setInterfaceSessionStorage",
+                  "id": "act_0nMOj",
+                  "payload": {
+                    "operation": "REMOVE",
+                    "path": "sdrActingAs"
+                  }
+                },
+                {
+                  "actionType": "executeScript",
+                  "id": "act_pRQ4E",
+                  "payload": {
+                    "script": "setTimeout(function () {\n  e_6ade0f185236864dd83ca99e.trigger();\n  e_6adcba870881d2257a38a851.trigger();\n  e_6adcba58925d282255f85817.trigger();\n  e_6af4b708a6554636e77bb265.trigger();\n}, 500);"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "Your access to {{ sessionStorage['sdrActingAs']?.['ownerName'] || 'your colleague' }}'s work has ended",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((func_8eVQj['value'] || {})['isActing'] && (['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6af5ed28178a66120f73542d['data'] || {})['code']) !== -1 || ['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6af5ed28178a66120f73542d['data'] || {})['reasonCode']) !== -1)) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_SbNjg"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3233
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.parameters.prospectIds"
+        },
+        {
+          "p": "inputs.parameters.tags"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_GDuoZ",
+          "p": [
+            "b_GDuoZ['changesetList']",
+            "b_GDuoZ['selectedRow']",
+            "b_GDuoZ['changesetMap']"
+          ]
+        },
+        {
+          "id": "func_8eVQj",
+          "p": [
+            "func_8eVQj['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6ed2b8822890b99605223",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "set_tags",
+          "prospectIds": "{{ [ (function(){ var cs=b_GDuoZ['changesetList']||[]; var last=cs[cs.length-1]; return (last && last['id']) || ((b_GDuoZ['selectedRow']||{})['id']) || ''; })() ] }}",
+          "tags": "{{ (function(){ var cs=b_GDuoZ['changesetList']||[]; var last=cs[cs.length-1]||{}; var id=last['id']||((b_GDuoZ['selectedRow']||{})['id']); var v; var f=(last['updateFields']||[]).find(function(x){return x && (x.fieldName==='properties.tags'||x.fieldName==='tags');}); if(f) v=f['value']; if(v===undefined){ var m=((b_GDuoZ['changesetMap']||{})[id])||{}; v=(m['properties']||{})['tags']; if(v===undefined) v=m['properties.tags']; if(v===undefined) v=m['tags']; } return v==null ? [] : v; })() }}",
+          "viewAs": "{{ (func_8eVQj['value'] || {})['isActing'] ? ((func_8eVQj['value'] || {})['ownerEmail'] || '') : '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "inlineUpdateTagsCall",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 38
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af5ed28178a66120f73542d",
+  "key": "e_data_source:e_6af5ed28178a66120f73542d",
+  "schemaVersion": 1,
+  "version": 38
+}

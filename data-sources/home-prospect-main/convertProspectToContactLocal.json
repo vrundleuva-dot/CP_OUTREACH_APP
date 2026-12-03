@@ -1,0 +1,231 @@
+{
+  "entity": {
+    "createdTime": 1796121454222,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129319857,
+      "deployedBy": 3,
+      "entityVersion": 2,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0ea36e308c2f23b30d5de3",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129319863,
+    "modifiedTime": 1796129319863,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_8SaGk",
+              "payload": {
+                "description": "{{ (e_6b0ea36e308c2f23b30d5de3['error']||{})['message'] || 'Please try again.' }}",
+                "title": "Could not mark this prospect as a Contact",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_VGCen"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_TReXS",
+              "payload": {
+                "dataSourceId": "e_6ade0f185236864dd83ca99e",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_G13pk"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_LfGSQ",
+              "payload": {
+                "description": "Local update only \u2014 nothing was changed in Salesforce.",
+                "title": "Prospect marked as Contact",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_2mYZS"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_vY1xd",
+              "payload": {
+                "modalId": "b_JTFQM",
+                "operation": "hide"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_JwQ53"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_QvxxS",
+              "payload": {
+                "description": "Pick this prospect there to create the new opportunity.",
+                "title": "Opening Add opportunity",
+                "type": "info"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "new"
+                      },
+                      "property": "{{ b_QMnEr['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Q1rue"
+          },
+          {
+            "action": {
+              "actionType": "navigateToPage",
+              "id": "act_UQlhO",
+              "payload": {
+                "pageId": "e_6a4cca1b2dae9d196020c5d6"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "new"
+                      },
+                      "property": "{{ b_QMnEr['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Ek3YX"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_IcZhX",
+              "payload": {
+                "dataSourceId": "e_6b0eac91308c2f23b30dc55c",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "existing"
+                      },
+                      "property": "{{ b_QMnEr['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_sFvyj"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_update_record_fields_by_id",
+        "resourceVersion": 671
+      },
+      "dP": [
+        {
+          "p": "inputs.recordId"
+        },
+        {
+          "p": "inputs.updateFields[1].setValue"
+        },
+        {
+          "p": "inputs.updateFields[2].setValue"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_If6c5",
+          "p": [
+            "var_If6c5['value']",
+            "var_If6c5['value'][0]"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "charge_point_cm_prospects",
+        "recordId": "{{ (var_If6c5['value'] && var_If6c5['value'][0]) || '' }}",
+        "skipIfBlank": true,
+        "skipPermissionCheck": false,
+        "skipSchemaValidation": true,
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.salesforceObjectType",
+            "setValue": "Contact"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.isConverted",
+            "setValue": "{{ true }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.convertedAt",
+            "setValue": "{{ Date.now() }}"
+          }
+        ],
+        "writeThroughSessionVariables": false
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "convertProspectToContactLocal",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 2
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0ea36e308c2f23b30d5de3",
+  "key": "e_data_source:e_6b0ea36e308c2f23b30d5de3",
+  "schemaVersion": 1,
+  "version": 2
+}

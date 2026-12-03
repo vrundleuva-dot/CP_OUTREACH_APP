@@ -1,0 +1,160 @@
+{
+  "entity": {
+    "createdTime": 1792148216317,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333862,
+      "deployedBy": 3,
+      "entityVersion": 184,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a528f7eac1c9e6504aa06c5",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333867,
+    "modifiedTime": 1796129333867,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_nMka8",
+              "payload": {
+                "title": "{{ var_X7ZX9['value'] === 'blueprint' ? 'Sequence created from blueprint' : 'Sequence Created' }}",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_gBP8n"
+          },
+          {
+            "action": {
+              "actionType": "navigateToPage",
+              "executionType": "delay",
+              "id": "act_Ep8DC",
+              "payload": {
+                "history": "push",
+                "overridePageAnimation": false,
+                "pageId": "e_6a564c0fe37aa80dd4ab9c54",
+                "pageInputs": {
+                  "seqId": "{{ e_6a528f7eac1c9e6504aa06c5['data']['res'] }}"
+                },
+                "target": "_self"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_bBOTZ"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 377
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.id"
+        },
+        {
+          "p": "inputs.parameters.operation"
+        },
+        {
+          "p": "inputs.parameters.blueprintId"
+        },
+        {
+          "p": "inputs.parameters.owner"
+        },
+        {
+          "p": "inputs.parameters.tags"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_s3J2S",
+          "p": [
+            "var_s3J2S['value']"
+          ]
+        },
+        {
+          "id": "var_X7ZX9",
+          "p": [
+            "var_X7ZX9['value']"
+          ]
+        },
+        {
+          "id": "func_XCnl1",
+          "p": [
+            "func_XCnl1['value']['selected']"
+          ]
+        },
+        {
+          "id": "var_EbiTo",
+          "p": [
+            "var_EbiTo['value']"
+          ]
+        },
+        {
+          "id": "func_gz1k6",
+          "p": [
+            "func_gz1k6['value']",
+            "func_gz1k6['value']['ownerEmail']"
+          ]
+        },
+        {
+          "id": "var_qfX3H",
+          "p": [
+            "var_qfX3H['value']"
+          ]
+        },
+        {
+          "id": "func_0CWH2",
+          "p": [
+            "func_0CWH2['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a5289b1dbde30775456fb4d",
+        "executeOnSameVM": false,
+        "parameters": {
+          "blueprintId": "{{ var_X7ZX9['value'] === 'blueprint' ? ((func_XCnl1['value']['selected'] || {})['id'] || '') : var_EbiTo['value'] }}",
+          "id": "{{ var_s3J2S['value'] }}",
+          "operation": "{{ var_X7ZX9['value'] }}",
+          "owner": "{{ (func_gz1k6['value'] || {})['isActing'] ? func_gz1k6['value']['ownerEmail'] : var_qfX3H['value'] }}",
+          "tags": "{{ var_X7ZX9['value'] === 'blueprint' ? (((func_0CWH2['value'] || {})['blueprint']) || []) : [] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e0",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "sequenceCloning",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 184
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a528f7eac1c9e6504aa06c5",
+  "key": "e_data_source:e_6a528f7eac1c9e6504aa06c5",
+  "schemaVersion": 1,
+  "version": 184
+}

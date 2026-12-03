@@ -1,0 +1,272 @@
+{
+  "entity": {
+    "createdTime": 1796236329255,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796236580140,
+      "deployedBy": 3,
+      "entityVersion": 1,
+      "version": 133
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b106429308c2f23b31fbf6a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796236580148,
+    "modifiedTime": 1796236580148,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_DB32M",
+              "payload": {
+                "description": "{{ e_6b106429308c2f23b31fbf6a['error']['message'] }}",
+                "title": "Could not update the billing address",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_WsvfE"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_e2dYp",
+              "payload": {
+                "description": "{{ (e_6b106429308c2f23b31fbf6a['data'] || {})['sfStatus'] === 'pending' ? 'Saved; syncing to Salesforce' : ((e_6b106429308c2f23b31fbf6a['data'] || {})['sfStatus'] === 'disabled' ? 'Saved in the app (Salesforce not connected)' : '') }}",
+                "title": "Billing address updated",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6b106429308c2f23b31fbf6a['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ws3f2"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_ClpXB",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c60b",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6b106429308c2f23b31fbf6a['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_zx0sK"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_QbVWJ",
+              "payload": {
+                "modalId": "b_BxkjS",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6b106429308c2f23b31fbf6a['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_f4SJl"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_bGEAF",
+              "payload": {
+                "description": "{{ (e_6b106429308c2f23b31fbf6a['data'] || {})['message'] || '' }}",
+                "title": "Could not update the billing address",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6b106429308c2f23b31fbf6a['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_v2gCe"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_4ggBq",
+              "payload": {
+                "description": "{{ (e_6b106429308c2f23b31fbf6a['data'] || {})['sfMessage'] || '' }}",
+                "title": "Saved in the app, but Salesforce refused the change",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "refused"
+                      },
+                      "property": "{{ (e_6b106429308c2f23b31fbf6a['data'] || {})['sfStatus'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_LhtdK"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3270
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.accountRecordId"
+        },
+        {
+          "p": "inputs.parameters.fields"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a4cca1b2dae9d196020c60b",
+          "p": [
+            "e_6a4cca1b2dae9d196020c60b['data']"
+          ]
+        },
+        {
+          "id": "b_KKTuj",
+          "p": [
+            "b_KKTuj['value']"
+          ]
+        },
+        {
+          "id": "b_jehe9",
+          "p": [
+            "b_jehe9['value']"
+          ]
+        },
+        {
+          "id": "b_9OIrt",
+          "p": [
+            "b_9OIrt['value']"
+          ]
+        },
+        {
+          "id": "b_DhHft",
+          "p": [
+            "b_DhHft['value']"
+          ]
+        },
+        {
+          "id": "b_yTl8T",
+          "p": [
+            "b_yTl8T['value']"
+          ]
+        },
+        {
+          "id": "func_zQuyd",
+          "p": [
+            "func_zQuyd['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b01f6b7fb34914f419aaa37",
+        "parameters": {
+          "accountRecordId": "{{ ((e_6a4cca1b2dae9d196020c60b['data'] || {})['objects'] || [{}])[0]['id'] || '' }}",
+          "action": "update_fields",
+          "fields": "{{ { \"billingAddress\": { \"street\": (b_KKTuj['value'] || '').trim(), \"city\": (b_jehe9['value'] || '').trim(), \"state\": (b_9OIrt['value'] || '').trim(), \"postalCode\": (b_DhHft['value'] || '').trim(), \"country\": (b_yTl8T['value'] || '').trim() } } }}",
+          "viewAs": "{{ (func_zQuyd['value'] || {})['ownerEmail'] || '' }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "updateBillingAddressAO",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 1
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b106429308c2f23b31fbf6a",
+  "key": "e_data_source:e_6b106429308c2f23b31fbf6a",
+  "schemaVersion": 1,
+  "version": 1
+}

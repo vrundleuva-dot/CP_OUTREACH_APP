@@ -1,0 +1,99 @@
+{
+  "entity": {
+    "createdTime": 1793788626388,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325945,
+      "deployedBy": 3,
+      "entityVersion": 71,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6aeae4c6336f1b3fe2162928",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325950,
+    "modifiedTime": 1796129325950,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ILkY5",
+              "payload": {
+                "position": "bottom-center",
+                "title": "Couldn't load your meeting settings.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_auHwF"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16502
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "numberOfRecordsToFetch": "SINGLE",
+        "object_type": "OBJ_sdr_booking_profile",
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ userContext['id'] }}"
+              },
+              "property": "properties_owner_id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6ae2589195bd7673ce589bbf",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "bookingProfileSettings",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 71
+  },
+  "entityType": "e_data_source",
+  "id": "e_6aeae4c6336f1b3fe2162928",
+  "key": "e_data_source:e_6aeae4c6336f1b3fe2162928",
+  "schemaVersion": 1,
+  "version": 71
+}

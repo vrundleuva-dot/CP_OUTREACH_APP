@@ -1,0 +1,141 @@
+{
+  "entity": {
+    "createdTime": 1792148216755,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334558,
+      "deployedBy": 3,
+      "entityVersion": 207,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4d22f19e17db0d293467ee",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334564,
+    "modifiedTime": 1796129334564,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_yo4Sz",
+              "payload": {
+                "functionId": "func_ubODs"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_djmo4"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 2442
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_wSgBB",
+          "p": [
+            "var_wSgBB['value']"
+          ]
+        },
+        {
+          "id": "func_dWqI1",
+          "p": [
+            "func_dWqI1['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "properties.category"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_snippets_for_templates",
+        "page": {
+          "limit": 2000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ var_wSgBB['value'] }}"
+              },
+              "property": "properties_category"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ op: 'OR', values: [ { field: 'properties_isLibrary', op: 'EQUAL', values: [true] }, { field: 'properties_isLibrary', op: 'MISSING', values: [] }, { field: 'properties_ownerId', op: 'EQUAL', values: [String((func_dWqI1['value'] || {})['userId'] || '')] } ] }) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5c0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetch_snippets_with_filter",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const result = Object.entries(\n  data.objects.reduce((acc, { properties: { category } }) => {\n    acc[category] = (acc[category] || 0) + 1;\n    return acc;\n  }, {})\n).map(([category, count]) => ({\n  category,\n  count\n}));\n\nreturn result;",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "type": "array"
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 207
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4d22f19e17db0d293467ee",
+  "key": "e_data_source:e_6a4d22f19e17db0d293467ee",
+  "schemaVersion": 1,
+  "version": 207
+}

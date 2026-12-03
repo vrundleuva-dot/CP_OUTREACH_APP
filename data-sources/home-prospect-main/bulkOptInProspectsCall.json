@@ -1,0 +1,200 @@
+{
+  "entity": {
+    "createdTime": 1795890425945,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129320185,
+      "deployedBy": 3,
+      "entityVersion": 3,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0abdb5dfeb7c2b3850ec8f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129320190,
+    "modifiedTime": 1796129320190,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_s9El8",
+              "payload": {
+                "title": "Could not opt the selected prospect(s) back in. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_R1i7b"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_iaXUl",
+              "payload": {
+                "title": "{{ 'Opted back in ' + ((e_6b0abdb5dfeb7c2b3850ec8f['data']||{})['succeeded'] || 0) + ' prospect(s)' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (e_6b0abdb5dfeb7c2b3850ec8f['data']||{})['ok'] === true && ((e_6b0abdb5dfeb7c2b3850ec8f['data']||{})['succeeded'] || 0) >= (b_GDuoZ['selectedRows']||[]).length ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_3V4iu"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_40ob0",
+              "payload": {
+                "title": "{{ 'Opted back in ' + ((e_6b0abdb5dfeb7c2b3850ec8f['data']||{})['succeeded'] || 0) + ' of ' + (b_GDuoZ['selectedRows']||[]).length + ' selected \u2014 some could not be opted in.' }}",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (e_6b0abdb5dfeb7c2b3850ec8f['data']||{})['ok'] === true && ((e_6b0abdb5dfeb7c2b3850ec8f['data']||{})['succeeded'] || 0) < (b_GDuoZ['selectedRows']||[]).length ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_74XUy"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_vei0B",
+              "payload": {
+                "title": "{{ (e_6b0abdb5dfeb7c2b3850ec8f['data']||{})['message'] || 'Could not opt the selected prospect(s) back in. Try again.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ (e_6b0abdb5dfeb7c2b3850ec8f['data']||{})['ok'] === true ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_lk5f2"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_a60Sb",
+              "payload": {
+                "blockId": "b_GDuoZ",
+                "methodName": "clearRowSelection"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_nyuT7"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_cEsHJ",
+              "payload": {
+                "blockId": "b_axxtY",
+                "methodName": "hideModal"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_KvOhE"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3270
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectIds"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_If6c5",
+          "p": [
+            "var_If6c5['value']",
+            "var_If6c5['value'].length"
+          ]
+        },
+        {
+          "id": "b_GDuoZ",
+          "p": [
+            "b_GDuoZ['selectedRows']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af4a3155add295706026920",
+        "parameters": {
+          "action": "opt_in",
+          "prospectIds": "{{ (var_If6c5['value'] && var_If6c5['value'].length) ? var_If6c5['value'] : (b_GDuoZ['selectedRows'] || []).map(function (r) { return r.id; }) }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "bulkOptInProspectsCall",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 3
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0abdb5dfeb7c2b3850ec8f",
+  "key": "e_data_source:e_6b0abdb5dfeb7c2b3850ec8f",
+  "schemaVersion": 1,
+  "version": 3
+}

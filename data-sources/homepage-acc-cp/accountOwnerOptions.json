@@ -1,0 +1,77 @@
+{
+  "entity": {
+    "createdTime": 1794313613548,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325330,
+      "deployedBy": 3,
+      "entityVersion": 65,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af2d9ccdb79c463202a0d86",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325335,
+    "modifiedTime": 1796129325335,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_aggregate_records",
+        "resourceVersion": 2827
+      },
+      "dpOn": [],
+      "inputs": {
+        "object_type": "charge_point_cm_account",
+        "page": {
+          "limit": 500,
+          "offset": 0
+        },
+        "projections": [
+          {
+            "aggregationFunction": "DISTINCT",
+            "alias": "v",
+            "name": "properties_ownerEmail"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EXISTS"
+              },
+              "property": "properties_ownerEmail"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "accountOwnerOptions",
+      "options": {
+        "cacheConfig": {}
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 65
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af2d9ccdb79c463202a0d86",
+  "key": "e_data_source:e_6af2d9ccdb79c463202a0d86",
+  "schemaVersion": 1,
+  "version": 65
+}

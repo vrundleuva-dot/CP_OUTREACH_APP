@@ -1,0 +1,84 @@
+{
+  "entity": {
+    "createdTime": 1792148215944,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333134,
+      "deployedBy": 3,
+      "entityVersion": 174,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a564c0fe37aa80dd4ab9c5b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333139,
+    "modifiedTime": 1796129333139,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_Jmhh6",
+              "payload": {
+                "title": "Failed to delete record",
+                "type": "success"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_SelyN"
+          }
+        ],
+        "successEvents": []
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_delete_record_by_id",
+        "resourceVersion": 810
+      },
+      "dP": [
+        {
+          "p": "inputs.entityId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_4eWPg",
+          "p": [
+            "b_4eWPg['selectedRow']['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "entityId": "{{ b_4eWPg['selectedRow']['id'] }}",
+        "object_type": "sdr_sequence_wise_prospects",
+        "writeThroughSessionVariables": false
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a564c0fe37aa80dd4ab9c54",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "deleteRecordByIdSdrSequenceWiseProspectsLatest",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 174
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a564c0fe37aa80dd4ab9c5b",
+  "key": "e_data_source:e_6a564c0fe37aa80dd4ab9c5b",
+  "schemaVersion": 1,
+  "version": 174
+}

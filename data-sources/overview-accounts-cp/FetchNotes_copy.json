@@ -1,0 +1,174 @@
+{
+  "entity": {
+    "createdTime": 1792148215459,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332038,
+      "deployedBy": 3,
+      "entityVersion": 176,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a59d52787cd3b7aa8d92b39",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332043,
+    "modifiedTime": 1796129332043,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 827
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[2].filter.value"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_zQuyd",
+          "p": [
+            "func_zQuyd['value']"
+          ]
+        },
+        {
+          "id": "var_2l57H",
+          "p": [
+            "var_2l57H['value']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['accountNumber']"
+          ]
+        },
+        {
+          "id": "b_tyVAv",
+          "p": [
+            "b_tyVAv.currentData"
+          ]
+        },
+        {
+          "id": "var_ChgvJ",
+          "p": [
+            "var_ChgvJ['value']"
+          ]
+        },
+        {
+          "id": "b_Upiqf",
+          "p": [
+            "b_Upiqf.currentData"
+          ]
+        },
+        {
+          "id": "var_NuCKU",
+          "p": [
+            "var_NuCKU['value']"
+          ]
+        },
+        {
+          "id": "b_cRBNd",
+          "p": [
+            "b_cRBNd['value']"
+          ]
+        },
+        {
+          "id": "b_TeYKw",
+          "p": [
+            "b_TeYKw['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_notes",
+        "page": {
+          "limit": 20000000,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_TeYKw['value'] }}",
+          "fields": [
+            "properties_content"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [],
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ (func_zQuyd['value'] || {})['isActing'] ? [(func_zQuyd['value'] || {})['ownerEmail'], (func_zQuyd['value'] || {})['ownerName']].filter(Boolean) : [var_2l57H['value']] }}"
+              },
+              "property": "properties_authorName"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['accountNumber'] }}"
+              },
+              "property": "properties_accountid"
+            },
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{\n[\n  ...((b_tyVAv.currentData || [])\n    .filter((_, index) => (var_ChgvJ['value'] || [])[index])\n    .map(item => item.properties.opportunityName)),\n  ...((b_Upiqf.currentData || [])\n    .filter((_, index) => (var_NuCKU['value'] || [])[index])\n    .map(item => item.properties.prospectName)),\n  ...(b_cRBNd['value'] ? [\"General note\"] : [])\n]\n}}"
+              },
+              "property": "properties_category"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "FetchNotes_copy",
+      "options": {
+        "cacheConfig": {}
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 176
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a59d52787cd3b7aa8d92b39",
+  "key": "e_data_source:e_6a59d52787cd3b7aa8d92b39",
+  "schemaVersion": 1,
+  "version": 176
+}

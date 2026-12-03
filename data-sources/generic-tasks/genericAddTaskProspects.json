@@ -1,0 +1,81 @@
+{
+  "entity": {
+    "createdTime": 1795799594803,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321225,
+      "deployedBy": 3,
+      "entityVersion": 6,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b08a414466277122d512a14",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321230,
+    "modifiedTime": 1796129321230,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16452
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 5000
+        },
+        "sortBy": [
+          {
+            "field": "properties_prospectName",
+            "order": "ASC"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "NOT_STARTS_WITH",
+                "value": "ZZTEST"
+              },
+              "property": "properties_prospectName"
+            },
+            {
+              "filter": {
+                "operator": "EXISTS"
+              },
+              "property": "properties_prospectName"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b088409466277122d4bd59f",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "genericAddTaskProspects",
+      "parentId": "fd_g6eLM",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 6
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b08a414466277122d512a14",
+  "key": "e_data_source:e_6b08a414466277122d512a14",
+  "schemaVersion": 1,
+  "version": 6
+}

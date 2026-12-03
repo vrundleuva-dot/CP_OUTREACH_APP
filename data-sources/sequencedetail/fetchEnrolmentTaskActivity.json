@@ -1,0 +1,98 @@
+{
+  "entity": {
+    "createdTime": 1793135514864,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129329918,
+      "deployedBy": 3,
+      "entityVersion": 154,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adb45ba925d28225526a82c",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329924,
+    "modifiedTime": 1796129329923,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16454
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_4eWPg",
+          "p": [
+            "b_4eWPg['currentData']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.enrollmentId",
+          "properties.taskType",
+          "properties.taskStatus",
+          "properties.emailActivity",
+          "properties.clickCount",
+          "properties.outcome",
+          "properties.completedAt",
+          "properties.taskNumber"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 500,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ ((b_4eWPg['currentData'] || []).map((r) => r['id']).filter(Boolean).length ? (b_4eWPg['currentData'] || []).map((r) => r['id']).filter(Boolean) : ['__none__']) }}"
+              },
+              "property": "properties_enrollmentId"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchEnrolmentTaskActivity",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 154
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adb45ba925d28225526a82c",
+  "key": "e_data_source:e_6adb45ba925d28225526a82c",
+  "schemaVersion": 1,
+  "version": 154
+}

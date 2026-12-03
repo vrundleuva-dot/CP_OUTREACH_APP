@@ -1,0 +1,97 @@
+{
+  "entity": {
+    "createdTime": 1792148216041,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333319,
+      "deployedBy": 3,
+      "entityVersion": 174,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a562c696454dc4d22e86dbb",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333325,
+    "modifiedTime": 1796129333325,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 820
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[1].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequence_wise_tasks",
+        "page": {
+          "limit": 20,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": [
+                  "email",
+                  "Email"
+                ]
+              },
+              "property": "properties_taskType"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['seqId'] }}"
+              },
+              "property": "properties_seqId"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchTasksExit",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 174
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a562c696454dc4d22e86dbb",
+  "key": "e_data_source:e_6a562c696454dc4d22e86dbb",
+  "schemaVersion": 1,
+  "version": 174
+}

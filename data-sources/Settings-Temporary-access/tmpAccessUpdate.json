@@ -1,0 +1,197 @@
+{
+  "entity": {
+    "createdTime": 1793694194897,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326001,
+      "deployedBy": 3,
+      "entityVersion": 83,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae98e6690081806a689b00d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326006,
+    "modifiedTime": 1796129326006,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_VWJid",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "Couldn't update access. Check your connection and try again."
+                },
+                "variableId": "var_Zhc5t"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_56ftq"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_pMGsv",
+              "onSuccessActions": [
+                {
+                  "actionType": "showNotification",
+                  "id": "act_VCXTw",
+                  "payload": {
+                    "title": "Access updated",
+                    "type": "success"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_YEQT3",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "false"
+                    },
+                    "variableId": "var_TR3Ks"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_DrHbX",
+                  "payload": {
+                    "dataSourceId": "e_6ae05e6933138b70edce68ab",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "modalId": "b_teJVp",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (e_6ae98e6690081806a689b00d['data'] || {})['ok'] === true ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_N9BdO"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_u0gjK",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (e_6ae98e6690081806a689b00d['data'] || {})['message'] || 'Could not update access. Try again.' }}"
+                },
+                "variableId": "var_Zhc5t"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ (e_6ae98e6690081806a689b00d['data'] || {})['ok'] === true ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_j29qD"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3201
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.grantId"
+        },
+        {
+          "p": "inputs.parameters.mode"
+        },
+        {
+          "p": "inputs.parameters.scopes"
+        },
+        {
+          "p": "inputs.parameters.toDate"
+        },
+        {
+          "p": "inputs.parameters.reason"
+        },
+        {
+          "p": "inputs.parameters.scopeMode"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_Ey6XO",
+          "p": [
+            "func_Ey6XO['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae98b32542ef25d8b4b88d9",
+        "executeOnSameVM": false,
+        "parameters": {
+          "grantId": "{{ ((func_Ey6XO['value'] || {})['payload'] || {})['grantId'] }}",
+          "mode": "{{ ((func_Ey6XO['value'] || {})['payload'] || {})['mode'] }}",
+          "reason": "{{ ((func_Ey6XO['value'] || {})['payload'] || {})['reason'] }}",
+          "scopeMode": "{{ ((func_Ey6XO['value'] || {})['payload'] || {})['scopeMode'] }}",
+          "scopes": "{{ ((func_Ey6XO['value'] || {})['payload'] || {})['scopes'] }}",
+          "toDate": "{{ ((func_Ey6XO['value'] || {})['payload'] || {})['toDate'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf6441dc07493166d132b1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "tmpAccessUpdate",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 83
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae98e6690081806a689b00d",
+  "key": "e_data_source:e_6ae98e6690081806a689b00d",
+  "schemaVersion": 1,
+  "version": 83
+}

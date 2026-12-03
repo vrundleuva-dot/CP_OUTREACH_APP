@@ -1,0 +1,97 @@
+{
+  "entity": {
+    "createdTime": 1792148220858,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129337868,
+      "deployedBy": 3,
+      "entityVersion": 513,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6a4cd1f495c542323dfb9ab6",
+    "lastModifiedBy": 801,
+    "lastPlatformUpdateBy": 801,
+    "lastPlatformUpdateOn": 1796130998978,
+    "modifiedTime": 1796130998978,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6a4cd1ce95c542323dfb976a",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_AbLUT['component']['content']['value']": {
+          "value": "{{ String(var_d6YSp['value'] || '').trim().split(/\\s+/).filter(Boolean).slice(0,2).map(function(w){return w[0];}).join('').toUpperCase() }}"
+        },
+        "b_AqmBy['component']['content']['value']": {
+          "value": "{{ String(b_eRbSW['context']['item']['properties']['prospectName'] || '?').trim().split(/\\s+/).filter(Boolean).slice(0,2).map(function(w){return w[0];}).join('').toUpperCase() }}"
+        },
+        "b_CTOw1['component']['content']['placeholder']": {
+          "value": "Search"
+        },
+        "b_Ca1WK['component']['content']['value']": {
+          "value": "SUBJECT"
+        },
+        "b_EseSQ['component']['content']['value']": {
+          "value": "{{ var_s6jJb['value'] || '' }}"
+        },
+        "b_J2n2E['component']['content']['value']": {
+          "value": "SELECT PROSPECT"
+        },
+        "b_J48Jr['component']['content']['value']": {
+          "value": "To"
+        },
+        "b_KLSlQ['component']['content']['inputs']['heading']": {
+          "value": "{{ String(b_CTOw1['value'] || '').trim() ? 'No prospects match \u201c' + String(b_CTOw1['value'] || '').trim() + '\u201d' : 'No prospects found' }}"
+        },
+        "b_KLSlQ['component']['content']['inputs']['icon']": {
+          "value": "{{ String(b_CTOw1['value'] || '').trim() ? 'SvgSearchMd' : 'SvgUsers01' }}"
+        },
+        "b_KLSlQ['component']['content']['inputs']['subtext']": {
+          "value": "{{ String(b_CTOw1['value'] || '').trim() ? 'Try a different name, job title or account.' : 'There are no prospects to preview this template with yet.' }}"
+        },
+        "b_LyHld['component']['content']['value']": {
+          "value": "Add a subject and a message body, then pick a prospect to see it merged."
+        },
+        "b_MIqE2['component']['content']['placeholder']": {
+          "value": "Enter your text here"
+        },
+        "b_NA7L2['component']['content']['value']": {
+          "value": "PREVIEW"
+        },
+        "b_Rc2jI['component']['content']['placeholder']": {
+          "value": "Enter your text here"
+        },
+        "b_Thidn['component']['content']['value']": {
+          "value": "Nothing to preview yet"
+        },
+        "b_fZwX5['component']['content']['value']": {
+          "value": "{{ e_6af82f30bba6107ebbfbb1e1?.data?.updatedBody || pageInputs?.subject || '-' }}"
+        },
+        "b_gr14L['component']['content']['value']": {
+          "value": "{{ var_d6YSp['value'] || 'Select a prospect' }}"
+        },
+        "b_ovqoj['component']['content']['value']": {
+          "value": "{{ b_eRbSW['context']['item']['properties']['prospectDesignation'] || '\u2013' }}"
+        },
+        "b_p06z4['component']['content']['value']": {
+          "value": "{{ b_eRbSW['context']['item']['properties']['accountName'] || '\u2013' }}"
+        },
+        "b_shOyn['component']['content']['options']['data']['0']['label']": {
+          "value": "Preview"
+        },
+        "b_shOyn['component']['content']['options']['data']['1']['label']": {
+          "value": "Test"
+        }
+      }
+    },
+    "standard": false,
+    "version": 514
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6a4cd1f495c542323dfb9ab6",
+  "key": "e_i18n_namespace:e_6a4cd1f495c542323dfb9ab6",
+  "schemaVersion": 1,
+  "version": 514
+}

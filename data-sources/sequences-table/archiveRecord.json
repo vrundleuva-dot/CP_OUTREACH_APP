@@ -1,0 +1,145 @@
+{
+  "entity": {
+    "createdTime": 1792148216309,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333843,
+      "deployedBy": 3,
+      "entityVersion": 183,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a52933c95c542323d28386a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333849,
+    "modifiedTime": 1796129333849,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_VFoks",
+              "payload": {
+                "description": "{{ e_6a52933c95c542323d28386a['error']?.['message'] || 'Please try again.' }}",
+                "title": "Couldn't archive this sequence",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_aO3B1"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "executionType": "delay",
+              "id": "act_b2io9",
+              "payload": {
+                "blockId": "b_tii7Q",
+                "methodName": "refetchData"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6a52933c95c542323d28386a['data']['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_mqDz2"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_3HBGV",
+              "payload": {
+                "title": "{{ e_6a52933c95c542323d28386a['data']['message'] || \"Couldn't archive this sequence\" }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6a52933c95c542323d28386a['data']['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_isr7L"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3233
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.sequenceId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_oBLE6",
+          "p": [
+            "b_oBLE6['selectedRow']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6ea2e3f29a2164adbf2f6",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "archive",
+          "sequenceId": "{{ (b_oBLE6['selectedRow'] || {})['id'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "archiveRecord",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 183
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a52933c95c542323d28386a",
+  "key": "e_data_source:e_6a52933c95c542323d28386a",
+  "schemaVersion": 1,
+  "version": 183
+}

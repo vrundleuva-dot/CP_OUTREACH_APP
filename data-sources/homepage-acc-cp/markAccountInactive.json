@@ -1,0 +1,187 @@
+{
+  "entity": {
+    "createdTime": 1794313613534,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325295,
+      "deployedBy": 3,
+      "entityVersion": 63,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af2eb4658206354bd16a26d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325300,
+    "modifiedTime": 1796129325300,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_DiIu5",
+              "payload": {
+                "description": "{{ e_6af2eb4658206354bd16a26d['error']['message'] }}",
+                "title": "Could not mark the account inactive",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_xeXvI"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_aaONU",
+              "payload": {
+                "title": "Account marked inactive",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6af2eb4658206354bd16a26d['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_n26Fr"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_Kft85",
+              "payload": {
+                "dataSourceId": "e_6a4e5851ac1c9e6504841516",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6af2eb4658206354bd16a26d['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_cdZmG"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_DqeEu",
+              "payload": {
+                "description": "{{ (e_6af2eb4658206354bd16a26d['data'] || {})['message'] || '' }}",
+                "title": "Could not mark the account inactive",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6af2eb4658206354bd16a26d['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_wyLKj"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3270
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.accountRecordId"
+        },
+        {
+          "p": "inputs.parameters.fields"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_7Ix9l",
+          "p": [
+            "b_7Ix9l['selectedRow']['id']"
+          ]
+        },
+        {
+          "id": "func_mUE3B",
+          "p": [
+            "func_mUE3B['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b01f6b7fb34914f419aaa37",
+        "executeOnSameVM": false,
+        "parameters": {
+          "accountRecordId": "{{ b_7Ix9l['selectedRow']['id'] }}",
+          "action": "set_status",
+          "fields": "{{ {} }}",
+          "viewAs": "{{ (func_mUE3B['value'] || {})['ownerEmail'] || '' }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "markAccountInactive",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 63
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af2eb4658206354bd16a26d",
+  "key": "e_data_source:e_6af2eb4658206354bd16a26d",
+  "schemaVersion": 1,
+  "version": 63
+}

@@ -1,0 +1,77 @@
+{
+  "entity": {
+    "createdTime": 1795799594856,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321321,
+      "deployedBy": 3,
+      "entityVersion": 10,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b08a279466277122d5100ee",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321327,
+    "modifiedTime": 1796129321327,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_count_records",
+        "resourceVersion": 16558
+      },
+      "dpOn": [],
+      "inputs": {
+        "object_type": "cp_tasks_new_build",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "LinkedIn"
+              },
+              "property": "properties_taskType"
+            },
+            {
+              "filter": {
+                "operator": "IN",
+                "value": [
+                  "pending",
+                  "in_progress",
+                  "waiting",
+                  "deferred",
+                  "paused"
+                ]
+              },
+              "property": "properties_taskStatus"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b088473f778261c3917742f",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "linkedInOpenCount",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 10
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b08a279466277122d5100ee",
+  "key": "e_data_source:e_6b08a279466277122d5100ee",
+  "schemaVersion": 1,
+  "version": 10
+}

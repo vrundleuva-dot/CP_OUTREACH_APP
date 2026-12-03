@@ -1,0 +1,56 @@
+{
+  "entity": {
+    "createdTime": 1793135514239,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129329108,
+      "deployedBy": 3,
+      "entityVersion": 165,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adcb73d0881d2257a36cc80",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329113,
+    "modifiedTime": 1796129329113,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16458
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 500
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adcb22f5236864dd81bfaee",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Prospect_Dropdown",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 165
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adcb73d0881d2257a36cc80",
+  "key": "e_data_source:e_6adcb73d0881d2257a36cc80",
+  "schemaVersion": 1,
+  "version": 165
+}

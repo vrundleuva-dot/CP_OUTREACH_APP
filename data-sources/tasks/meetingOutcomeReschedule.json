@@ -1,0 +1,304 @@
+{
+  "entity": {
+    "createdTime": 1793461307230,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326435,
+      "deployedBy": 3,
+      "entityVersion": 111,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae5dae8b4f0d14b279ecd77",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326440,
+    "modifiedTime": 1796129326440,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_p4E5u",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "Could not reschedule the meeting. Check your connection and try again."
+                },
+                "variableId": "var_paJdy"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_ZvzeI"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_WNm2u",
+              "payload": {
+                "description": "{{ (((((((e_6b06a0b8dfeb7c2b38bdb01e['data'] || {})['objects'] || [])[0] || {})['properties'] || {})['salesforceEnabled']) === true) ? (({ 'pending': 'Saved; syncing to Salesforce', 'disabled': 'Saved in the app (Salesforce not connected)', 'refused': String((e_6ae5dae8b4f0d14b279ecd77['data'] || {})['sfMessage'] || '') })[String((e_6ae5dae8b4f0d14b279ecd77['data'] || {})['sfStatus'] || '')] || '') : 'Saved in the app (Salesforce not connected)') }}",
+                "title": "Meeting rescheduled",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae5dae8b4f0d14b279ecd77['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_JmfpI"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_Eb1f0",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": ""
+                },
+                "variableId": "var_Vy1pY"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae5dae8b4f0d14b279ecd77['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_enidi"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_jNFpQ",
+              "onSuccessActions": [
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_Xsg40",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ func_TUfdM['value']['nextId'] || var_B3SwE['value'] }}"
+                    },
+                    "variableId": "var_B3SwE"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_p41EJ",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6a509cb995c542323d18ac42['data']['index'] }}"
+                    },
+                    "variableId": "var_ZwMLC"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_WFjUP",
+                  "payload": {
+                    "dataSourceId": "e_6a509cb995c542323d18ac42",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_nXvB2",
+                  "payload": {
+                    "dataSourceId": "e_6a55263a87cd3b7aa8bf9094",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_q3xW2",
+                  "payload": {
+                    "dataSourceId": "e_6ad91c83f74f296705c5910a",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "true"
+                },
+                "variableId": "var_w9WHL"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae5dae8b4f0d14b279ecd77['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Iemyz"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_3fcSF",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6ae5dae8b4f0d14b279ecd77['data']['errorMessage'] || 'Could not reschedule the meeting. Please try again.' }}"
+                },
+                "variableId": "var_paJdy"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ e_6ae5dae8b4f0d14b279ecd77['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_QrvxR"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ZOneX",
+              "payload": {
+                "title": "{{ e_6ae5dae8b4f0d14b279ecd77['data']['errorMessage'] || 'Could not reschedule the meeting. Please try again.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ e_6ae5dae8b4f0d14b279ecd77['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_F0I85"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3195
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.meetingId"
+        },
+        {
+          "p": "inputs.parameters.newStartEpoch"
+        },
+        {
+          "p": "inputs.parameters.newEndEpoch"
+        },
+        {
+          "p": "inputs.parameters.reason"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_2PMb1",
+          "p": [
+            "func_2PMb1['value']['meetingId']"
+          ]
+        },
+        {
+          "id": "b_rXCw6",
+          "p": [
+            "b_rXCw6['data']['newStartAt']",
+            "b_rXCw6['data']['duration']",
+            "b_rXCw6['data']['reason']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae3d30b6c50a7193ce92b20",
+        "parameters": {
+          "action": "reschedule",
+          "meetingId": "{{ func_2PMb1['value']['meetingId'] }}",
+          "newEndEpoch": "{{ Math.floor(new Date(b_rXCw6['data']['newStartAt']).getTime() / 60000) * 60000 + Number(b_rXCw6['data']['duration'] || 30) * 60000 }}",
+          "newStartEpoch": "{{ Math.floor(new Date(b_rXCw6['data']['newStartAt']).getTime() / 60000) * 60000 }}",
+          "reason": "{{ b_rXCw6['data']['reason'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "meetingOutcomeReschedule",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 111
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae5dae8b4f0d14b279ecd77",
+  "key": "e_data_source:e_6ae5dae8b4f0d14b279ecd77",
+  "schemaVersion": 1,
+  "version": 111
+}

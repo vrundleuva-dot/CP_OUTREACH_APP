@@ -1,0 +1,136 @@
+{
+  "entity": {
+    "createdTime": 1794313613615,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325516,
+      "deployedBy": 3,
+      "entityVersion": 59,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af2d50bdb79c4632029cc60",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325521,
+    "modifiedTime": 1796129325521,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "0"
+                },
+                "property": "{{ (b_oBLE6['currentData'] || []).length }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_oC7Mw",
+              "payload": {
+                "functionId": "func_ODk3e"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_DKasb"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_Df2uu",
+              "payload": {
+                "functionId": "func_ODk3e"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_QQY3E"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16515
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_oBLE6",
+          "p": [
+            "b_oBLE6['currentData']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.seqId",
+          "properties.taskType",
+          "properties.execution_mode",
+          "properties.taskKind",
+          "properties.autoExecute"
+        ],
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequence_wise_tasks",
+        "page": {
+          "limit": 2000,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ (b_oBLE6['currentData'] || []).map(function (row) { return row && row['id']; }).filter(Boolean) }}"
+              },
+              "property": "properties_seqId"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "seqTableStepRows",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 59
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af2d50bdb79c4632029cc60",
+  "key": "e_data_source:e_6af2d50bdb79c4632029cc60",
+  "schemaVersion": 1,
+  "version": 59
+}

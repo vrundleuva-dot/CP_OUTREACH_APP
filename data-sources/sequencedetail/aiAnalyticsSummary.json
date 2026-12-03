@@ -1,0 +1,217 @@
+{
+  "entity": {
+    "createdTime": 1793135514838,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129329880,
+      "deployedBy": 3,
+      "entityVersion": 157,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adb6ae8925d282255603742",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329886,
+    "modifiedTime": 1796129329886,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "true"
+                },
+                "property": "{{ !(!!(e_6a4cca1b2dae9d196020c5f9['data']?.['properties']?.['lastRun']) || ['Live','Paused'].includes(e_6a4cca1b2dae9d196020c5f9['data']?.['properties']?.['status'])) }}"
+              },
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "true"
+                },
+                "property": "{{ !e_6adb44c8925d282255251268['data'] || e_6adb44c8925d282255251268['isLoading'] === true || e_6adb44c8925d282255251268['isFetching'] === true || !!e_6adb44c8925d282255251268['error'] || e_6adb44c8925d282255251268['data']?.['status'] === 'error' }}"
+              },
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "true"
+                },
+                "property": "{{ !e_6adb44c8925d282255251266['data'] || e_6adb44c8925d282255251266['isLoading'] === true || e_6adb44c8925d282255251266['isFetching'] === true || !!e_6adb44c8925d282255251266['error'] || e_6adb44c8925d282255251266['data']?.['status'] === 'error' }}"
+              },
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "true"
+                },
+                "property": "{{ !e_6adb44c85236864dd8ae251c['data'] || e_6adb44c85236864dd8ae251c['isLoading'] === true || e_6adb44c85236864dd8ae251c['isFetching'] === true || !!e_6adb44c85236864dd8ae251c['error'] || e_6adb44c85236864dd8ae251c['data']?.['status'] === 'error' }}"
+              },
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "true"
+                },
+                "property": "{{ !e_6adb44c80881d2257a7c631f['data'] || e_6adb44c80881d2257a7c631f['isLoading'] === true || e_6adb44c80881d2257a7c631f['isFetching'] === true || !!e_6adb44c80881d2257a7c631f['error'] || e_6adb44c80881d2257a7c631f['data']?.['status'] === 'error' }}"
+              },
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "true"
+                },
+                "property": "{{ var_htu7i['value'] !== (func_WLhmg['value']?.['key'] || 'ALL_TIME') }}"
+              }
+            ],
+            "operator": "OR"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3166
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[2].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[3].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[4].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[5].property"
+        },
+        {
+          "p": "inputs.parameters.sequenceId"
+        },
+        {
+          "p": "inputs.parameters.dateRange"
+        },
+        {
+          "p": "inputs.parameters.analytics"
+        },
+        {
+          "p": "inputs.parameters.fromDate"
+        },
+        {
+          "p": "inputs.parameters.toDate"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a4cca1b2dae9d196020c5f9",
+          "p": [
+            "e_6a4cca1b2dae9d196020c5f9['data']['properties']['lastRun']",
+            "e_6a4cca1b2dae9d196020c5f9['data']['properties']['status']"
+          ]
+        },
+        {
+          "id": "e_6adb44c8925d282255251268",
+          "p": [
+            "e_6adb44c8925d282255251268['data']",
+            "e_6adb44c8925d282255251268['isLoading']",
+            "e_6adb44c8925d282255251268['isFetching']",
+            "e_6adb44c8925d282255251268['error']",
+            "e_6adb44c8925d282255251268['data']['status']"
+          ]
+        },
+        {
+          "id": "e_6adb44c8925d282255251266",
+          "p": [
+            "e_6adb44c8925d282255251266['data']",
+            "e_6adb44c8925d282255251266['isLoading']",
+            "e_6adb44c8925d282255251266['isFetching']",
+            "e_6adb44c8925d282255251266['error']",
+            "e_6adb44c8925d282255251266['data']['status']"
+          ]
+        },
+        {
+          "id": "e_6adb44c85236864dd8ae251c",
+          "p": [
+            "e_6adb44c85236864dd8ae251c['data']",
+            "e_6adb44c85236864dd8ae251c['isLoading']",
+            "e_6adb44c85236864dd8ae251c['isFetching']",
+            "e_6adb44c85236864dd8ae251c['error']",
+            "e_6adb44c85236864dd8ae251c['data']['status']"
+          ]
+        },
+        {
+          "id": "e_6adb44c80881d2257a7c631f",
+          "p": [
+            "e_6adb44c80881d2257a7c631f['data']",
+            "e_6adb44c80881d2257a7c631f['isLoading']",
+            "e_6adb44c80881d2257a7c631f['isFetching']",
+            "e_6adb44c80881d2257a7c631f['error']",
+            "e_6adb44c80881d2257a7c631f['data']['status']"
+          ]
+        },
+        {
+          "id": "var_htu7i",
+          "p": [
+            "var_htu7i['value']"
+          ]
+        },
+        {
+          "id": "func_WLhmg",
+          "p": [
+            "func_WLhmg['value']['key']",
+            "func_WLhmg['value']['dateRange']",
+            "func_WLhmg['value']['fromDate']",
+            "func_WLhmg['value']['toDate']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6adb691eeb71d135d6eed6a1",
+        "executeOnSameVM": false,
+        "parameters": {
+          "analytics": "{{ { overview: e_6adb44c8925d282255251268['data'], channels: e_6adb44c8925d282255251266['data'], stepsContent: e_6adb44c85236864dd8ae251c['data'], abTest: e_6adb44c80881d2257a7c631f['data'] } }}",
+          "dateRange": "{{ func_WLhmg['value']?.['dateRange'] || 'ALL_TIME' }}",
+          "fromDate": "{{ func_WLhmg['value']?.['fromDate'] }}",
+          "sequenceId": "{{ pageInputs['seqId'] || 'e_6adb3217925d28225508ed55' }}",
+          "toDate": "{{ func_WLhmg['value']?.['toDate'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "aiAnalyticsSummary",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 157
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adb6ae8925d282255603742",
+  "key": "e_data_source:e_6adb6ae8925d282255603742",
+  "schemaVersion": 1,
+  "version": 157
+}

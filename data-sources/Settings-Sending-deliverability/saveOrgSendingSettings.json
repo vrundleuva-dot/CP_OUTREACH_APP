@@ -1,0 +1,205 @@
+{
+  "entity": {
+    "createdTime": 1793135513424,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327969,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfb1ccfe800f2db80dc5a7",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327975,
+    "modifiedTime": 1796129327975,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ccvFc",
+              "payload": {
+                "description": "{{ (e_6adfb1ccfe800f2db80dc5a7['error'] && (e_6adfb1ccfe800f2db80dc5a7['error']['message'] || String(e_6adfb1ccfe800f2db80dc5a7['error']))) || 'Please try again.' }}",
+                "title": "Couldn't save the sending settings",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_w81od"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_qYXm0",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ var_CrrjU['value'] }}"
+                },
+                "variableId": "var_KSbLC"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_31QUd"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_u3z4e",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "settings"
+                },
+                "variableId": "var_zDHhq"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_v9yo3"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_IxRY7",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": ""
+                },
+                "variableId": "var_YUl39"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_KGyZi"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_zP1bV",
+              "payload": {
+                "dataSourceId": "e_6adfb12dfe800f2db80dbfeb",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_tg0Mi"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_upsert_record",
+        "resourceVersion": 16421
+      },
+      "dP": [
+        {
+          "p": "inputs.updateFields[2].setValue"
+        },
+        {
+          "p": "inputs.updateFields[3].setValue"
+        },
+        {
+          "p": "inputs.updateFields[4].setValue"
+        },
+        {
+          "p": "inputs.updateFields[5].setValue"
+        },
+        {
+          "p": "inputs.updateFields[6].setValue"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6adfb12db373722e3c95f66c",
+          "p": [
+            "e_6adfb12db373722e3c95f66c['data']['objects'][0]['properties']['value']"
+          ]
+        },
+        {
+          "id": "func_cZXmv",
+          "p": [
+            "func_cZXmv['value']['savePayload']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "id": "org_sending",
+        "object_type": "sdr_sync_settings",
+        "skipIfBlank": false,
+        "skipSchemaValidation": true,
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.settingKey",
+            "setValue": "org_sending"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.scope",
+            "setValue": "org"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.syncContacts",
+            "setValue": "{{ false }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.syncLeads",
+            "setValue": "{{ false }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.value",
+            "setValue": "{{ Object.assign({}, ((v) => (v && typeof v === 'object' && !Array.isArray(v)) ? v : {})(e_6adfb12db373722e3c95f66c['data']?.['objects']?.[0]?.['properties']?.['value']), func_cZXmv['value']['savePayload']) }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.updatedById",
+            "setValue": "{{ String(userContext['id'] || '') }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.updatedAt",
+            "setValue": "{{ Date.now() }}"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf6441dc07493166d132aa",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "saveOrgSendingSettings",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfb1ccfe800f2db80dc5a7",
+  "key": "e_data_source:e_6adfb1ccfe800f2db80dc5a7",
+  "schemaVersion": 1,
+  "version": 155
+}

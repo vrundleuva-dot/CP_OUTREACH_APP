@@ -1,0 +1,344 @@
+{
+  "entity": {
+    "createdTime": 1795376438384,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321917,
+      "deployedBy": 3,
+      "entityVersion": 11,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b02e7b04ca0e24bf1ed98a4",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321921,
+    "modifiedTime": 1796129321921,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_qEmqS",
+              "payload": {
+                "title": "Action failed",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_HjcU8"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_vC0FU",
+              "payload": {
+                "title": "{{ e_6b02e7b04ca0e24bf1ed98a4['data']['reasonCode'] === 'VIEW_ONLY' ? 'View only access from ' + ((func_Xvw4O['value'] || {})['ownerName'] || '') : (e_6b02e7b04ca0e24bf1ed98a4['data']['reasonCode'] === 'NO_GRANT' ? 'Your access from ' + ((func_Xvw4O['value'] || {})['ownerName'] || '') + ' has ended' : (e_6b02e7b04ca0e24bf1ed98a4['data']['message'] || 'Action failed')) }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ e_6b02e7b04ca0e24bf1ed98a4['data']['allowed'] === true ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_E7JsY"
+          },
+          {
+            "action": {
+              "actionType": "navigateToPage",
+              "id": "act_QkwU3",
+              "payload": {
+                "history": "push",
+                "overridePageAnimation": false,
+                "pageId": "e_6a4cca1b2dae9d196020c5c0",
+                "pageInputs": {
+                  "isNewTemplate": true,
+                  "templateId": "{{ e_6b02e7b04ca0e24bf1ed98a4['data']['id'] }}"
+                },
+                "target": "_self"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ e_6b02e7b04ca0e24bf1ed98a4['data']['allowed'] === true ? 'yes' : 'no' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "create"
+                      },
+                      "property": "{{ (var_NjfTA['value'] || {})['action'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_2js4Z"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "delayDuration": 1200,
+              "id": "act_nhfgZ",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5f3",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ e_6b02e7b04ca0e24bf1ed98a4['data']['allowed'] === true ? 'yes' : 'no' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "create"
+                      },
+                      "property": "{{ (var_NjfTA['value'] || {})['action'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_OeQpb"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_4Bznh",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5fd",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ e_6b02e7b04ca0e24bf1ed98a4['data']['allowed'] === true ? 'yes' : 'no' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "create"
+                      },
+                      "property": "{{ (var_NjfTA['value'] || {})['action'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_pxmh5"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_TxQGt",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5ef",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ e_6b02e7b04ca0e24bf1ed98a4['data']['allowed'] === true ? 'yes' : 'no' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "create"
+                      },
+                      "property": "{{ (var_NjfTA['value'] || {})['action'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_PnEUX"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_AGpM7",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5f0",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ e_6b02e7b04ca0e24bf1ed98a4['data']['allowed'] === true ? 'yes' : 'no' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "create"
+                      },
+                      "property": "{{ (var_NjfTA['value'] || {})['action'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_bxhRI"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_vkXsJ",
+              "payload": {
+                "blockId": "b_RBFno",
+                "methodName": "refetchData"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ e_6b02e7b04ca0e24bf1ed98a4['data']['allowed'] === true ? 'yes' : 'no' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "create"
+                      },
+                      "property": "{{ (var_NjfTA['value'] || {})['action'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_MLcbC"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3270
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.action"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        },
+        {
+          "p": "inputs.parameters.templateId"
+        },
+        {
+          "p": "inputs.parameters.templateHeading"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_NjfTA",
+          "p": [
+            "var_NjfTA['value']"
+          ]
+        },
+        {
+          "id": "func_Xvw4O",
+          "p": [
+            "func_Xvw4O['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b02dc4a158e1608a3c9cc69",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "{{ (var_NjfTA['value'] || {})['action'] || '' }}",
+          "templateHeading": "{{ (var_NjfTA['value'] || {})['templateHeading'] || '' }}",
+          "templateId": "{{ (var_NjfTA['value'] || {})['templateId'] || '' }}",
+          "viewAs": "{{ (func_Xvw4O['value'] || {})['actingT'] ? ((func_Xvw4O['value'] || {})['ownerEmail'] || '') : '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5ca",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "templateActionGuarded",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 11
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b02e7b04ca0e24bf1ed98a4",
+  "key": "e_data_source:e_6b02e7b04ca0e24bf1ed98a4",
+  "schemaVersion": 1,
+  "version": 11
+}

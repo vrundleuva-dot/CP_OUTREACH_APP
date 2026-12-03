@@ -1,0 +1,86 @@
+{
+  "entity": {
+    "createdTime": 1793135515455,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330765,
+      "deployedBy": 3,
+      "entityVersion": 163,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ada3ac7ceac1b55f2e6846b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330771,
+    "modifiedTime": 1796129330771,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16453
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_wj6Li",
+          "p": [
+            "func_wj6Li['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.title",
+          "properties.noOfSteps"
+        ],
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequences",
+        "page": {
+          "limit": 100,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ func_wj6Li['value'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "sequenceLookup",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 163
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ada3ac7ceac1b55f2e6846b",
+  "key": "e_data_source:e_6ada3ac7ceac1b55f2e6846b",
+  "schemaVersion": 1,
+  "version": 163
+}

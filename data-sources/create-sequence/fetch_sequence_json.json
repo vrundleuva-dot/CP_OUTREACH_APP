@@ -1,0 +1,114 @@
+{
+  "entity": {
+    "createdTime": 1792148215963,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333170,
+      "deployedBy": 3,
+      "entityVersion": 174,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a564c0fe37aa80dd4ab9c59",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333175,
+    "modifiedTime": 1796129333175,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodInterval": 5000,
+          "runQueryPeriodically": true
+        }
+      },
+      "callbacks": {
+        "failureEvents": [],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_D96K0",
+              "payload": {
+                "dataSourceId": "e_6a564c0fe37aa80dd4ab9c62",
+                "method": "trigger"
+              }
+            },
+            "disabled": true,
+            "eventType": "onSuccess",
+            "id": "evt_M13me"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "executionType": "delay",
+              "id": "act_6Ffx8",
+              "payload": {
+                "method": "setPageVariable",
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "true"
+                },
+                "variableId": "var_KniMh"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_vf1B9"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 400
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.seqId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a55d98ae040400970ee32c9",
+        "parameters": {
+          "seqId": "{{ pageInputs['seqId'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a564c0fe37aa80dd4ab9c54",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetch_sequence_json",
+      "options": {
+        "cacheConfig": {}
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 174
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a564c0fe37aa80dd4ab9c59",
+  "key": "e_data_source:e_6a564c0fe37aa80dd4ab9c59",
+  "schemaVersion": 1,
+  "version": 174
+}

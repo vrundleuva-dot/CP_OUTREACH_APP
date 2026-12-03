@@ -1,0 +1,91 @@
+{
+  "entity": {
+    "createdTime": 1793259679582,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327027,
+      "deployedBy": 3,
+      "entityVersion": 136,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae25ab118c68d63d6ea0acb",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327032,
+    "modifiedTime": 1796129327032,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16477
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6ae25aa795bd7673ce58be37",
+          "p": [
+            "e_6ae25aa795bd7673ce58be37['data']",
+            "e_6ae25aa795bd7673ce58be37['data']['objects']",
+            "e_6ae25aa795bd7673ce58be37['data']['objects'][0]",
+            "e_6ae25aa795bd7673ce58be37['data']['objects'][0]['properties']",
+            "e_6ae25aa795bd7673ce58be37['data']['objects'][0]['properties']['owner_id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "OBJ_sdr_booking_profile",
+        "page": {
+          "limit": 1,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ (e_6ae25aa795bd7673ce58be37['data'] && e_6ae25aa795bd7673ce58be37['data']['objects'] && e_6ae25aa795bd7673ce58be37['data']['objects'][0] && e_6ae25aa795bd7673ce58be37['data']['objects'][0]['properties'] && e_6ae25aa795bd7673ce58be37['data']['objects'][0]['properties']['owner_id']) || '__none__' }}"
+              },
+              "property": "properties_owner_id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6ae2585c29ad2148060ce08b",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "bookingProfileLookup",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 136
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae25ab118c68d63d6ea0acb",
+  "key": "e_data_source:e_6ae25ab118c68d63d6ea0acb",
+  "schemaVersion": 1,
+  "version": 136
+}

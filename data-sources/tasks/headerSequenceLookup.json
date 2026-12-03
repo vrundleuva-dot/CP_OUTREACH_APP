@@ -1,0 +1,112 @@
+{
+  "entity": {
+    "createdTime": 1795079233334,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322445,
+      "deployedBy": 3,
+      "entityVersion": 14,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6afe98ed9eba0b41aa9ce447",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322450,
+    "modifiedTime": 1796129322450,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MAX_LENGTH",
+                  "value": "0"
+                },
+                "property": "{{ String((e_6a509cb995c542323d18ac42['data']?.['object']?.['properties']?.['sequenceId']) || ((e_6ad91c83f74f296705c5910a['data']?.['id'] && e_6ad91c83f74f296705c5910a['data']?.['id'] === e_6a509cb995c542323d18ac42['data']?.['object']?.['id']) ? (e_6ad91c83f74f296705c5910a['data']?.['properties']?.['sequenceId'] || '') : '')).trim() }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16526
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['sequenceId']",
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        },
+        {
+          "id": "e_6ad91c83f74f296705c5910a",
+          "p": [
+            "e_6ad91c83f74f296705c5910a['data']['id']",
+            "e_6ad91c83f74f296705c5910a['data']['properties']['sequenceId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.title"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "numberOfRecordsToFetch": "SINGLE",
+        "object_type": "sdr_sequences",
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ String((e_6a509cb995c542323d18ac42['data']?.['object']?.['properties']?.['sequenceId']) || ((e_6ad91c83f74f296705c5910a['data']?.['id'] && e_6ad91c83f74f296705c5910a['data']?.['id'] === e_6a509cb995c542323d18ac42['data']?.['object']?.['id']) ? (e_6ad91c83f74f296705c5910a['data']?.['properties']?.['sequenceId'] || '') : '')).trim() }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "headerSequenceLookup",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 14
+  },
+  "entityType": "e_data_source",
+  "id": "e_6afe98ed9eba0b41aa9ce447",
+  "key": "e_data_source:e_6afe98ed9eba0b41aa9ce447",
+  "schemaVersion": 1,
+  "version": 14
+}

@@ -1,0 +1,201 @@
+{
+  "entity": {
+    "createdTime": 1794410204899,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324649,
+      "deployedBy": 3,
+      "entityVersion": 51,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af46977a9e4d66ca4c53d5a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324655,
+    "modifiedTime": 1796129324655,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_C7jaG",
+              "payload": {
+                "description": "{{ e_6af46977a9e4d66ca4c53d5a['error']?.['message'] || 'Please try again.' }}",
+                "title": "Couldn't request sharing",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_VshRf"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_lvMhx",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5f9",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Fn6Lp"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_POgSL",
+              "payload": {
+                "description": "An admin on your team will review this before it's shared with the team.",
+                "title": "Sharing requested",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "OK"
+                      },
+                      "property": "{{ e_6af46977a9e4d66ca4c53d5a['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_nWJui"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_gcyrm",
+              "payload": {
+                "description": "A request to share this sequence is already waiting for approval.",
+                "title": "Already pending",
+                "type": "info"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ALREADY_PENDING"
+                      },
+                      "property": "{{ e_6af46977a9e4d66ca4c53d5a['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_R7cj6"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_QBNn4",
+              "payload": {
+                "description": "Please try again.",
+                "title": "Couldn't request sharing",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "OK"
+                      },
+                      "property": "{{ e_6af46977a9e4d66ca4c53d5a['data']['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ALREADY_PENDING"
+                      },
+                      "property": "{{ e_6af46977a9e4d66ca4c53d5a['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_TpwxW"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation"
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.sequenceId"
+        },
+        {
+          "p": "inputs.parameters.requesterId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af46384dd35571f7163ec67",
+        "parameters": {
+          "requestedSharing": "team",
+          "requesterId": "{{ userContext['id'] }}",
+          "sequenceId": "{{ pageInputs['seqId'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "requestSequenceSharingTeam",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 51
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af46977a9e4d66ca4c53d5a",
+  "key": "e_data_source:e_6af46977a9e4d66ca4c53d5a",
+  "schemaVersion": 1,
+  "version": 51
+}

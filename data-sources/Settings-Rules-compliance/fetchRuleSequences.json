@@ -1,0 +1,90 @@
+{
+  "entity": {
+    "createdTime": 1793135513196,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327635,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfd14f33138b70ed83375e",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327639,
+    "modifiedTime": 1796129327639,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_KgcTP",
+              "payload": {
+                "description": "{{ (e_6adfd14f33138b70ed83375e['error'] && (e_6adfd14f33138b70ed83375e['error']['message'] || String(e_6adfd14f33138b70ed83375e['error']))) || 'Please reload the page to try again.' }}",
+                "title": "Couldn't load the sequence names",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_QIA40"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_aggregate_records",
+        "resourceVersion": 2784
+      },
+      "dpOn": [],
+      "inputs": {
+        "object_type": "sdr_sequences",
+        "page": {
+          "limit": 1000,
+          "offset": 0
+        },
+        "projections": [
+          {
+            "aggregationFunction": "GROUP",
+            "alias": "id",
+            "name": "id"
+          },
+          {
+            "aggregationFunction": "GROUP",
+            "alias": "title",
+            "name": "properties_title"
+          },
+          {
+            "aggregationFunction": "GROUP",
+            "alias": "isArchive",
+            "name": "properties_isArchive"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchRuleSequences",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfd14f33138b70ed83375e",
+  "key": "e_data_source:e_6adfd14f33138b70ed83375e",
+  "schemaVersion": 1,
+  "version": 155
+}

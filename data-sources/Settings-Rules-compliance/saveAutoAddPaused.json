@@ -1,0 +1,172 @@
+{
+  "entity": {
+    "createdTime": 1793135513179,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327617,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfd14f33138b70ed833764",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327621,
+    "modifiedTime": 1796129327621,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_6NJMU",
+              "payload": {
+                "description": "{{ (e_6adfd14f33138b70ed833764['error'] && (e_6adfd14f33138b70ed833764['error']['message'] || String(e_6adfd14f33138b70ed833764['error']))) || 'Please try again.' }}",
+                "title": "Couldn't change Pause all",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Qhiz5"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_rbVKg",
+              "payload": {
+                "dataSourceId": "e_6adfd14fb373722e3cb1665e",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_FS92f"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_UTnWI",
+              "payload": {
+                "title": "{{ (var_6JLgx['value'] || {})['autoPaused'] ? 'All auto-add rules paused. No one is added automatically.' : 'Auto-add rules resumed. Matching prospects are added again.' }}",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ErEv5"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_upsert_record",
+        "resourceVersion": 16421
+      },
+      "dP": [
+        {
+          "p": "inputs.updateFields[2].setValue"
+        },
+        {
+          "p": "inputs.updateFields[3].setValue"
+        },
+        {
+          "p": "inputs.updateFields[4].setValue"
+        },
+        {
+          "p": "inputs.updateFields[5].setValue"
+        },
+        {
+          "p": "inputs.updateFields[6].setValue"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6adfd14fb373722e3cb1665e",
+          "p": [
+            "e_6adfd14fb373722e3cb1665e['data']['objects'][0]['properties']['value']"
+          ]
+        },
+        {
+          "id": "var_6JLgx",
+          "p": [
+            "var_6JLgx['value']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "id": "org_auto_add",
+        "object_type": "sdr_sync_settings",
+        "skipIfBlank": false,
+        "skipSchemaValidation": true,
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.settingKey",
+            "setValue": "org_auto_add"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.scope",
+            "setValue": "org"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.syncContacts",
+            "setValue": "{{ false }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.syncLeads",
+            "setValue": "{{ false }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.value",
+            "setValue": "{{ Object.assign({}, ((v) => (v && typeof v === 'object' && !Array.isArray(v)) ? v : {})(e_6adfd14fb373722e3cb1665e['data']?.['objects']?.[0]?.['properties']?.['value']), { \"paused\": !!(var_6JLgx['value'] || {})['autoPaused'] }) }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.updatedById",
+            "setValue": "{{ String(userContext['id'] || '') }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.updatedAt",
+            "setValue": "{{ Date.now() }}"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "saveAutoAddPaused",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfd14f33138b70ed833764",
+  "key": "e_data_source:e_6adfd14f33138b70ed833764",
+  "schemaVersion": 1,
+  "version": 155
+}

@@ -1,0 +1,454 @@
+{
+  "entity": {
+    "createdTime": 1793135522991,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335653,
+      "deployedBy": 3,
+      "entityVersion": 92,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6adf8be1b373722e3c8ad04d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335659,
+    "modifiedTime": 1796129335659,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6adf6441dc07493166d132b1",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_4wkWy['component']['content']['value']": {
+          "value": "{{ (func_sp2cj['value'] || {}).error || '' }}"
+        },
+        "b_5XXgy['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_8sqst['component']['content']['value']": {
+          "value": "Groups of reps under a manager. Decides what managers see and powers the team filter in Analytics."
+        },
+        "b_ApQpM['component']['content']['value']": {
+          "value": "Read-only"
+        },
+        "b_BvJXW['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_C72V4['component']['content']['options']['0']['label']": {
+          "value": "All roles"
+        },
+        "b_C72V4['component']['content']['options']['1']['label']": {
+          "value": "Admin"
+        },
+        "b_C72V4['component']['content']['options']['2']['label']": {
+          "value": "Manager"
+        },
+        "b_C72V4['component']['content']['options']['3']['label']": {
+          "value": "Rep"
+        },
+        "b_C72V4['component']['content']['options']['4']['label']": {
+          "value": "Read-only"
+        },
+        "b_C72V4['component']['content']['placeholder']": {
+          "value": "All roles"
+        },
+        "b_D7DSm['component']['content']['value']": {
+          "value": "Temporary access"
+        },
+        "b_FBQqI['component']['content']['value']": {
+          "value": "Accounts"
+        },
+        "b_FU4rU['component']['content']['value']": {
+          "value": "Pick a role to see what it can do, whose records it sees, and who has it."
+        },
+        "b_GgYpy['component']['content']['value']": {
+          "value": "{{ 'All \u00b7 ' + func_7KZic['value']['counts']['all'] }}"
+        },
+        "b_HL3Ln['component']['content']['label']": {
+          "value": "Time limit"
+        },
+        "b_HL3Ln['component']['content']['options']['0']['label']": {
+          "value": "15 minutes"
+        },
+        "b_HL3Ln['component']['content']['options']['1']['label']": {
+          "value": "30 minutes"
+        },
+        "b_HL3Ln['component']['content']['options']['2']['label']": {
+          "value": "1 hour"
+        },
+        "b_HL3Ln['component']['content']['placeholder']": {
+          "value": "Choose a time limit"
+        },
+        "b_HUy6q['component']['content']['options']['data']['0']['label']": {
+          "value": "View"
+        },
+        "b_HUy6q['component']['content']['options']['data']['1']['label']": {
+          "value": "Edit"
+        },
+        "b_KfZyw['component']['content']['value']": {
+          "value": "Teams"
+        },
+        "b_MbZOJ['component']['content']['value']": {
+          "value": "Lend your access for a set time, or see the app as a user to fix a problem. Both end by themselves and every one is logged here."
+        },
+        "b_Mfuwy['component']['content']['value']": {
+          "value": "View as user"
+        },
+        "b_OASND['component']['content']['addOns']['label']['value']": {
+          "value": "Reason (required)"
+        },
+        "b_OASND['component']['content']['placeholder']": {
+          "value": "e.g. Parth can't see his task"
+        },
+        "b_Oaqdt['component']['content']['avatarGroupItems']['0']['fallbackText']": {
+          "value": "Alice"
+        },
+        "b_Oaqdt['component']['content']['avatarGroupItems']['0']['label']": {
+          "value": "Avatar 1"
+        },
+        "b_Oaqdt['component']['content']['avatarGroupItems']['1']['fallbackText']": {
+          "value": "Bob"
+        },
+        "b_Oaqdt['component']['content']['avatarGroupItems']['1']['label']": {
+          "value": "Avatar 2"
+        },
+        "b_Oaqdt['component']['content']['avatarGroupItems']['2']['fallbackText']": {
+          "value": "Charlie"
+        },
+        "b_Oaqdt['component']['content']['avatarGroupItems']['2']['label']": {
+          "value": "Avatar 3"
+        },
+        "b_Oaqdt['component']['content']['avatarGroupItems']['3']['fallbackText']": {
+          "value": "David"
+        },
+        "b_Oaqdt['component']['content']['avatarGroupItems']['3']['label']": {
+          "value": "Avatar 4"
+        },
+        "b_Oaqdt['component']['content']['avatarGroupItems']['4']['fallbackText']": {
+          "value": "John"
+        },
+        "b_Oaqdt['component']['content']['avatarGroupItems']['4']['label']": {
+          "value": "Avatar 5"
+        },
+        "b_P3lnY['component']['content']['value']": {
+          "value": "Everyone using the app. Deactivating someone first asks who takes over their work."
+        },
+        "b_Pcs1v['component']['content']['avatarGroupItems']['0']['fallbackText']": {
+          "value": "Alice"
+        },
+        "b_Pcs1v['component']['content']['avatarGroupItems']['0']['label']": {
+          "value": "Avatar 1"
+        },
+        "b_Pcs1v['component']['content']['avatarGroupItems']['1']['fallbackText']": {
+          "value": "Bob"
+        },
+        "b_Pcs1v['component']['content']['avatarGroupItems']['1']['label']": {
+          "value": "Avatar 2"
+        },
+        "b_Pcs1v['component']['content']['avatarGroupItems']['2']['fallbackText']": {
+          "value": "Charlie"
+        },
+        "b_Pcs1v['component']['content']['avatarGroupItems']['2']['label']": {
+          "value": "Avatar 3"
+        },
+        "b_Pcs1v['component']['content']['avatarGroupItems']['3']['fallbackText']": {
+          "value": "David"
+        },
+        "b_Pcs1v['component']['content']['avatarGroupItems']['3']['label']": {
+          "value": "Avatar 4"
+        },
+        "b_Pcs1v['component']['content']['avatarGroupItems']['4']['fallbackText']": {
+          "value": "John"
+        },
+        "b_Pcs1v['component']['content']['avatarGroupItems']['4']['label']": {
+          "value": "Avatar 5"
+        },
+        "b_QWYTV['component']['content']['placeholder']": {
+          "value": "Search people"
+        },
+        "b_S1aw1['component']['content']['value']": {
+          "value": "{{ (((func_orkAN['value'] || {}).counts || {})['Manager']) ?? 0 }}"
+        },
+        "b_SVMlN['component']['content']['value']": {
+          "value": "Rep"
+        },
+        "b_TSNJg['component']['content']['value']": {
+          "value": "{{ 'Ended \u00b7 ' + func_7KZic['value']['counts']['ended'] }}"
+        },
+        "b_Ta2iw['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_Tm67T['component']['content']['value']": {
+          "value": "+ New team"
+        },
+        "b_Tm67T['events']['0']['action']['payload']['title']": {
+          "value": "Teams can't be changed yet \u2014 this screen is UI only for now."
+        },
+        "b_UTwRH['component']['content']['value']": {
+          "value": "Teams"
+        },
+        "b_WRH6w['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_WrPOd['component']['content']['value']": {
+          "value": "Sequences"
+        },
+        "b_Wtem2['component']['content']['value']": {
+          "value": "Give access"
+        },
+        "b_XXQwM['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_Y3XsH['component']['content']['value']": {
+          "value": "From"
+        },
+        "b_YTzHV['component']['content']['value']": {
+          "value": "Can do"
+        },
+        "b_a61oc['component']['content']['value']": {
+          "value": "What they can open"
+        },
+        "b_aP00F['component']['content']['value']": {
+          "value": "View as user"
+        },
+        "b_b0y3a['component']['content']['value']": {
+          "value": "Admin"
+        },
+        "b_bt3g5['component']['appearance']['emptyMessage']": {
+          "value": "Nothing here for this filter."
+        },
+        "b_bt3g5['component']['content']['columns']['0']['label']": {
+          "value": "Who"
+        },
+        "b_bt3g5['component']['content']['columns']['1']['label']": {
+          "value": "Access"
+        },
+        "b_bt3g5['component']['content']['columns']['2']['label']": {
+          "value": "When"
+        },
+        "b_bt3g5['component']['content']['columns']['3']['label']": {
+          "value": "Reason"
+        },
+        "b_bt3g5['component']['content']['columns']['4']['label']": {
+          "value": "Status"
+        },
+        "b_bt3g5['component']['content']['rowActions']['0']['label']": {
+          "value": "Revoke"
+        },
+        "b_bt3g5['events']['1']['action']['payload']['title']": {
+          "value": "Access revoked."
+        },
+        "b_cwCpb['component']['content']['value']": {
+          "value": "Roles & permissions"
+        },
+        "b_djsOH['component']['content']['value']": {
+          "value": "{{ (func_x3tDc['value'] || {}).error || '' }}"
+        },
+        "b_dvM64['component']['content']['value']": {
+          "value": "Give access"
+        },
+        "b_fOQ9G['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_gYZiK['component']['content']['value']": {
+          "value": "{{ 'Active \u00b7 ' + func_7KZic['value']['counts']['active'] }}"
+        },
+        "b_geU0P['component']['content']['value']": {
+          "value": "Opportunities"
+        },
+        "b_h75a2['component']['content']['value']": {
+          "value": "Mode"
+        },
+        "b_hOewF['component']['content']['label']": {
+          "value": "Transfer to"
+        },
+        "b_hOewF['component']['content']['options']['0']['label']": {
+          "value": "Chitra A."
+        },
+        "b_hOewF['component']['content']['options']['1']['label']": {
+          "value": "Vrund S."
+        },
+        "b_hOewF['component']['content']['options']['2']['label']": {
+          "value": "Parth M."
+        },
+        "b_hOewF['component']['content']['options']['3']['label']": {
+          "value": "Vaibhav R."
+        },
+        "b_hOewF['component']['content']['options']['4']['label']": {
+          "value": "Virat K."
+        },
+        "b_hOewF['component']['content']['options']['5']['label']": {
+          "value": "Preetish B."
+        },
+        "b_hOewF['component']['content']['options']['6']['label']": {
+          "value": "Aaditya R."
+        },
+        "b_hOewF['component']['content']['placeholder']": {
+          "value": "Choose a person"
+        },
+        "b_i2ksm['component']['content']['value']": {
+          "value": "Tasks"
+        },
+        "b_i4o0p['component']['content']['value']": {
+          "value": "{{ 'Managed by ' + b_VAHYr['context']['item']['manager'] + ' \u00b7 ' + (b_VAHYr['context']['item']['members'] || []).length + ' people' }}"
+        },
+        "b_irzP5['component']['content']['value']": {
+          "value": "{{ (((func_orkAN['value'] || {}).counts || {})['Rep']) ?? 0 }}"
+        },
+        "b_jUjxM['component']['content']['value']": {
+          "value": "Transfer and deactivate"
+        },
+        "b_jUjxM['events']['0']['action']['payload']['title']": {
+          "value": "{{ var_Vsceb['value'] + ' deactivated. Records moved to ' + b_hOewF['value'] + '.' }}"
+        },
+        "b_lmde5['component']['content']['value']": {
+          "value": "Roles & permissions"
+        },
+        "b_mis8V['component']['content']['value']": {
+          "value": "{{ b_LkMK7['context']['item']['no'] ? '\u2013' : '\u2713' }}"
+        },
+        "b_o5EGa['component']['content']['value']": {
+          "value": "{{ 'Users \u00b7 ' + (var_ei9bq['value'] || []).length }}"
+        },
+        "b_oYi3A['component']['content']['value']": {
+          "value": "Prospects"
+        },
+        "b_owIuK['component']['content']['value']": {
+          "value": "{{ (((func_orkAN['value'] || {}).counts || {})['Read-only']) ?? 0 }}"
+        },
+        "b_p2isG['component']['content']['value']": {
+          "value": "Edit"
+        },
+        "b_p2isG['events']['0']['action']['payload']['title']": {
+          "value": "Teams can't be changed yet \u2014 this screen is UI only for now."
+        },
+        "b_ppSvi['component']['content']['value']": {
+          "value": "To"
+        },
+        "b_q3eom['component']['content']['value']": {
+          "value": "First pick who takes over. Their prospects, accounts, opportunities, open tasks and sequences move to that person, their active enrolments pause until reviewed, and their mailbox leaves rotation."
+        },
+        "b_q7q2s['component']['content']['value']": {
+          "value": "{{ 'Deactivate ' + var_Vsceb['value'] + '?' }}"
+        },
+        "b_qSBBq['component']['content']['value']": {
+          "value": "{{ (((func_orkAN['value'] || {}).counts || {})['Admin']) ?? 0 }}"
+        },
+        "b_qwaWQ['component']['appearance']['emptyMessage']": {
+          "value": "No one matches this search. Try another name or role."
+        },
+        "b_qwaWQ['component']['content']['columns']['0']['label']": {
+          "value": "Name"
+        },
+        "b_qwaWQ['component']['content']['columns']['1']['label']": {
+          "value": "Role"
+        },
+        "b_qwaWQ['component']['content']['columns']['2']['label']": {
+          "value": "Team"
+        },
+        "b_qwaWQ['component']['content']['columns']['3']['label']": {
+          "value": "Manager"
+        },
+        "b_qwaWQ['component']['content']['columns']['4']['label']": {
+          "value": "Status"
+        },
+        "b_qwaWQ['component']['content']['rowActions']['0']['label']": {
+          "value": "Deactivate"
+        },
+        "b_s57Ce['component']['content']['value']": {
+          "value": "Temporary access"
+        },
+        "b_sxS5R['component']['content']['label']": {
+          "value": "Give my access to"
+        },
+        "b_sxS5R['component']['content']['options']['0']['label']": {
+          "value": "Chitra A."
+        },
+        "b_sxS5R['component']['content']['options']['1']['label']": {
+          "value": "Vrund S."
+        },
+        "b_sxS5R['component']['content']['options']['2']['label']": {
+          "value": "Parth M."
+        },
+        "b_sxS5R['component']['content']['options']['3']['label']": {
+          "value": "Vaibhav R."
+        },
+        "b_sxS5R['component']['content']['options']['4']['label']": {
+          "value": "Virat K."
+        },
+        "b_sxS5R['component']['content']['options']['5']['label']": {
+          "value": "Preetish B."
+        },
+        "b_sxS5R['component']['content']['options']['6']['label']": {
+          "value": "Aaditya R."
+        },
+        "b_sxS5R['component']['content']['placeholder']": {
+          "value": "Choose a person"
+        },
+        "b_sxxlZ['component']['content']['value']": {
+          "value": "Give access"
+        },
+        "b_sxxlZ['events']['1']['action']['onSuccessActions']['0']['payload']['title']": {
+          "value": "{{ func_x3tDc['value']['user'] + ' now has ' + var_Dl887['value'].toLowerCase() + ' access until ' + func_x3tDc['value']['toText'] + '.' }}"
+        },
+        "b_trU8T['component']['content']['value']": {
+          "value": "Manager"
+        },
+        "b_uWL14['component']['content']['value']": {
+          "value": "Can see"
+        },
+        "b_uZhD4['component']['content']['addOns']['label']['value']": {
+          "value": "Reason"
+        },
+        "b_uZhD4['component']['content']['placeholder']": {
+          "value": "e.g. On leave 27\u201331 Oct"
+        },
+        "b_xLs3U['component']['content']['value']": {
+          "value": "Start view-only session"
+        },
+        "b_xLs3U['events']['1']['action']['onSuccessActions']['1']['payload']['title']": {
+          "value": "{{ 'Viewing as ' + func_sp2cj['value']['user'] + ' \u00b7 view-only for ' + func_sp2cj['value']['minutes'] + ' min. Emails and calls are blocked.' }}"
+        },
+        "b_y97iU['component']['content']['label']": {
+          "value": "User"
+        },
+        "b_y97iU['component']['content']['options']['0']['label']": {
+          "value": "Chitra A."
+        },
+        "b_y97iU['component']['content']['options']['1']['label']": {
+          "value": "Vrund S."
+        },
+        "b_y97iU['component']['content']['options']['2']['label']": {
+          "value": "Parth M."
+        },
+        "b_y97iU['component']['content']['options']['3']['label']": {
+          "value": "Vaibhav R."
+        },
+        "b_y97iU['component']['content']['options']['4']['label']": {
+          "value": "Virat K."
+        },
+        "b_y97iU['component']['content']['options']['5']['label']": {
+          "value": "Preetish B."
+        },
+        "b_y97iU['component']['content']['options']['6']['label']": {
+          "value": "Aaditya R."
+        },
+        "b_y97iU['component']['content']['placeholder']": {
+          "value": "Choose a person"
+        },
+        "b_yItJQ['component']['content']['value']": {
+          "value": "Users"
+        }
+      }
+    },
+    "standard": false,
+    "version": 92
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6adf8be1b373722e3c8ad04d",
+  "key": "e_i18n_namespace:e_6adf8be1b373722e3c8ad04d",
+  "schemaVersion": 1,
+  "version": 92
+}

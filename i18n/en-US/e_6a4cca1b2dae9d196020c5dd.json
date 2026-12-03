@@ -1,0 +1,991 @@
+{
+  "entity": {
+    "createdTime": 1792148220773,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129337672,
+      "deployedBy": 3,
+      "entityVersion": 92,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6a5a72376454dc4d22ff8c41",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129337681,
+    "modifiedTime": 1796129337681,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6a4cca1b2dae9d196020c5dd",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_2QfID['component']['content']['value']": {
+          "value": "PIPELINE GENERATED"
+        },
+        "b_8fJqp['component']['content']['welcomeText']": {
+          "value": "Welcome {{ userContext['name'] }},\nHow can I help you today?"
+        },
+        "b_8fJqp['events']['2']['action']['payload']['title']": {
+          "value": "Voice Mode Connection Error"
+        },
+        "b_8teF6['component']['content']['value']": {
+          "value": "9 of 20"
+        },
+        "b_AWTdX['component']['content']['value']": {
+          "value": "38 sent this week"
+        },
+        "b_IILLI['component']['content']['value']": {
+          "value": "Meetings"
+        },
+        "b_Iz41H['component']['content']['placeholder']": {
+          "value": "{{b_8fJqp['aiAgent']['conversationPlaceholder'] || 'Ask anything...'}}"
+        },
+        "b_NTEt4['component']['content']['label']": {
+          "value": "Quota"
+        },
+        "b_PBhqa['component']['content']['value']": {
+          "value": "AI    COPILOT"
+        },
+        "b_TGHtG['component']['content']['value']": {
+          "value": "52%"
+        },
+        "b_V5ImB['component']['content']['value']": {
+          "value": "Leads"
+        },
+        "b_VafmV['component']['content']['value']": {
+          "value": "Opens"
+        },
+        "b_WwvWN['component']['content']['value']": {
+          "value": "Reply"
+        },
+        "b_YuNGB['component']['content']['value']": {
+          "value": "6.8 % \u2191"
+        },
+        "b_YxnVP['component']['content']['value']": {
+          "value": "+8% vs last month"
+        },
+        "b_aaMmc['component']['content']['value']": {
+          "value": "REPLIES RECEIVED"
+        },
+        "b_ab_active_metric['component']['content']['value']": {
+          "value": "Last active"
+        },
+        "b_ab_active_vs['component']['content']['value']": {
+          "value": "vs"
+        },
+        "b_ab_ai_metric['component']['content']['value']": {
+          "value": "AI Score"
+        },
+        "b_ab_ai_vs['component']['content']['value']": {
+          "value": "vs"
+        },
+        "b_ab_enrolled_metric['component']['content']['value']": {
+          "value": "Prospects enrolled"
+        },
+        "b_ab_enrolled_vs['component']['content']['value']": {
+          "value": "vs"
+        },
+        "b_ab_mtg_metric['component']['content']['value']": {
+          "value": "Est. meetings"
+        },
+        "b_ab_mtg_vs['component']['content']['value']": {
+          "value": "vs"
+        },
+        "b_ab_open_metric['component']['content']['value']": {
+          "value": "Open rate"
+        },
+        "b_ab_open_vs['component']['content']['value']": {
+          "value": "vs"
+        },
+        "b_ab_reply_metric['component']['content']['value']": {
+          "value": "Reply rate"
+        },
+        "b_ab_reply_vs['component']['content']['value']": {
+          "value": "vs"
+        },
+        "b_ab_seq_a_label['component']['content']['value']": {
+          "value": "SEQUENCE A"
+        },
+        "b_ab_seq_a_select['component']['content']['options']['0']['label']": {
+          "value": "Inbound Demo Request (All Segments)"
+        },
+        "b_ab_seq_a_select['component']['content']['options']['1']['label']": {
+          "value": "FY26 Enterprise Outbound \u2014 VP Sales"
+        },
+        "b_ab_seq_a_select['component']['content']['options']['2']['label']": {
+          "value": "PROS | C+C Manual Round1 (NAM)"
+        },
+        "b_ab_seq_a_select['component']['content']['options']['3']['label']": {
+          "value": "Event Follow-up \u2014 SaaStr 2026"
+        },
+        "b_ab_seq_a_select['component']['content']['options']['4']['label']": {
+          "value": "Re-engagement \u2014 Lost Deals Q2"
+        },
+        "b_ab_seq_a_select['component']['content']['placeholder']": {
+          "value": "Select sequence"
+        },
+        "b_ab_seq_b_label['component']['content']['value']": {
+          "value": "SEQUENCE B"
+        },
+        "b_ab_seq_b_select['component']['content']['options']['0']['label']": {
+          "value": "FY26 Enterprise Outbound \u2014 VP Sales"
+        },
+        "b_ab_seq_b_select['component']['content']['options']['1']['label']": {
+          "value": "Inbound Demo Request (All Segments)"
+        },
+        "b_ab_seq_b_select['component']['content']['options']['2']['label']": {
+          "value": "PROS | C+C Manual Round1 (NAM)"
+        },
+        "b_ab_seq_b_select['component']['content']['options']['3']['label']": {
+          "value": "Event Follow-up \u2014 SaaStr 2026"
+        },
+        "b_ab_seq_b_select['component']['content']['options']['4']['label']": {
+          "value": "Re-engagement \u2014 Lost Deals Q2"
+        },
+        "b_ab_seq_b_select['component']['content']['placeholder']": {
+          "value": "Select sequence"
+        },
+        "b_ab_simulate_label['component']['content']['value']": {
+          "value": "SIMULATE FUTURE OUTCOMES"
+        },
+        "b_ab_steps_metric['component']['content']['value']": {
+          "value": "Steps count"
+        },
+        "b_ab_steps_vs['component']['content']['value']": {
+          "value": "vs"
+        },
+        "b_ab_th_metric['component']['content']['value']": {
+          "value": "METRIC"
+        },
+        "b_ab_th_seqa['component']['content']['value']": {
+          "value": "{{ var_seqASelected['value'] === 'inbound_demo' ? 'Inbound Demo Request (All Segments)' : var_seqASelected['value'] === 'fy26_enterprise' ? 'FY26 Enterprise Outbound \u2014 VP Sales' : var_seqASelected['value'] === 'pros_cc' ? 'PROS | C+C Manual Round1 (NAM)' : var_seqASelected['value'] === 'event_followup' ? 'Event Follow-up \u2014 SaaStr 2026' : 'Re-engagement \u2014 Lost Deals Q2' }}"
+        },
+        "b_ab_th_seqb['component']['content']['value']": {
+          "value": "{{ var_seqBSelected['value'] === 'inbound_demo' ? 'Inbound Demo Request (All Segments)' : var_seqBSelected['value'] === 'fy26_enterprise' ? 'FY26 Enterprise Outbound \u2014 VP Sales' : var_seqBSelected['value'] === 'pros_cc' ? 'PROS | C+C Manual Round1 (NAM)' : var_seqBSelected['value'] === 'event_followup' ? 'Event Follow-up \u2014 SaaStr 2026' : 'Re-engagement \u2014 Lost Deals Q2' }}"
+        },
+        "b_ab_th_vs['component']['content']['value']": {
+          "value": "VS"
+        },
+        "b_act_a_ev['component']['content']['value']": {
+          "value": "3h ago"
+        },
+        "b_act_a_fy['component']['content']['value']": {
+          "value": "2h ago"
+        },
+        "b_act_a_id['component']['content']['value']": {
+          "value": "12m ago"
+        },
+        "b_act_a_pr['component']['content']['value']": {
+          "value": "45m ago"
+        },
+        "b_act_a_re['component']['content']['value']": {
+          "value": "1d ago"
+        },
+        "b_act_b_ev['component']['content']['value']": {
+          "value": "3h ago"
+        },
+        "b_act_b_fy['component']['content']['value']": {
+          "value": "2h ago"
+        },
+        "b_act_b_id['component']['content']['value']": {
+          "value": "12m ago"
+        },
+        "b_act_b_pr['component']['content']['value']": {
+          "value": "45m ago"
+        },
+        "b_act_b_re['component']['content']['value']": {
+          "value": "1d ago"
+        },
+        "b_analytics_subtitle['component']['content']['value']": {
+          "value": "Performance analysis across your active sequences"
+        },
+        "b_analytics_title['component']['content']['value']": {
+          "value": "Sequence analytics"
+        },
+        "b_badge_high['component']['content']['value']": {
+          "value": "\u25cf 2 high"
+        },
+        "b_badge_opp['component']['content']['value']": {
+          "value": "\u25cf 1 opp"
+        },
+        "b_badge_watch['component']['content']['value']": {
+          "value": "\u25cf 3 watch"
+        },
+        "b_c0yLz['component']['content']['value']": {
+          "value": "MEETINGS BOOKED"
+        },
+        "b_c2_leads_lbl['component']['content']['value']": {
+          "value": "Leads"
+        },
+        "b_c2_mtg_lbl['component']['content']['value']": {
+          "value": "Meetings"
+        },
+        "b_c2_opens_lbl['component']['content']['value']": {
+          "value": "Opens"
+        },
+        "b_c2_opens_val['component']['content']['value']": {
+          "value": "44%"
+        },
+        "b_c2_reply_lbl['component']['content']['value']": {
+          "value": "Reply"
+        },
+        "b_c2_reply_val['component']['content']['value']": {
+          "value": "4.2% \u2193"
+        },
+        "b_c3_leads_lbl['component']['content']['value']": {
+          "value": "Leads"
+        },
+        "b_c3_mtg_lbl['component']['content']['value']": {
+          "value": "Meetings"
+        },
+        "b_c3_opens_lbl['component']['content']['value']": {
+          "value": "Opens"
+        },
+        "b_c3_opens_val['component']['content']['value']": {
+          "value": "38%"
+        },
+        "b_c3_reply_lbl['component']['content']['value']": {
+          "value": "Reply"
+        },
+        "b_c3_reply_val['component']['content']['value']": {
+          "value": "1.1% \u2193"
+        },
+        "b_c4_leads_lbl['component']['content']['value']": {
+          "value": "Leads"
+        },
+        "b_c4_mtg_lbl['component']['content']['value']": {
+          "value": "Meetings"
+        },
+        "b_c4_opens_lbl['component']['content']['value']": {
+          "value": "Opens"
+        },
+        "b_c4_opens_val['component']['content']['value']": {
+          "value": "52%"
+        },
+        "b_c4_reply_lbl['component']['content']['value']": {
+          "value": "Reply"
+        },
+        "b_c4_reply_val['component']['content']['value']": {
+          "value": "0% \u2193"
+        },
+        "b_c5_leads_lbl['component']['content']['value']": {
+          "value": "Leads"
+        },
+        "b_c5_mtg_lbl['component']['content']['value']": {
+          "value": "Meetings"
+        },
+        "b_c5_opens_lbl['component']['content']['value']": {
+          "value": "Opens"
+        },
+        "b_c5_opens_val['component']['content']['value']": {
+          "value": "61%"
+        },
+        "b_c5_reply_lbl['component']['content']['value']": {
+          "value": "Reply"
+        },
+        "b_c5_reply_val['component']['content']['value']": {
+          "value": "8.1% \u2191"
+        },
+        "b_cfo_action_label['component']['content']['value']": {
+          "value": "RECOMMENDED ACTION"
+        },
+        "b_cfo_action_text['component']['content']['value']": {
+          "value": "Rewrite the opening line to match the subject line's promise. Test a direct ROI-focused opener vs. the current curiosity hook."
+        },
+        "b_cfo_badge['component']['content']['value']": {
+          "value": "Watch"
+        },
+        "b_cfo_close_btn['component']['content']['value']": {
+          "value": "\u2715"
+        },
+        "b_cfo_cta_btn['component']['content']['value']": {
+          "value": "Edit opening line \u2192"
+        },
+        "b_cfo_desc['component']['content']['value']": {
+          "value": "CFO Cold Outreach has 78 opens this week with zero replies \u2014 the email body isn't delivering on the subject line promise."
+        },
+        "b_cfo_title['component']['content']['value']": {
+          "value": "\u2726 CFO Cold Outreach: opens high, replies zero"
+        },
+        "b_cfo_why_label['component']['content']['value']": {
+          "value": "WHY THIS MATTERS"
+        },
+        "b_cfo_why_val['component']['content']['value']": {
+          "value": "78 opens, 0 replies \u00b7 140 leads enrolled \u00b7 0 meetings booked"
+        },
+        "b_confirm_action_label['component']['content']['value']": {
+          "value": "RECOMMENDED ACTION"
+        },
+        "b_confirm_action_text['component']['content']['value']": {
+          "value": "Send confirmation emails to all 3 meetings immediately. Include agenda, dial-in details, and a 1-click reschedule link."
+        },
+        "b_confirm_badge['component']['content']['value']": {
+          "value": "Watch"
+        },
+        "b_confirm_close_btn['component']['content']['value']": {
+          "value": "\u2715"
+        },
+        "b_confirm_cta_btn['component']['content']['value']": {
+          "value": "Send confirmations \u2192"
+        },
+        "b_confirm_desc['component']['content']['value']": {
+          "value": "3 upcoming meetings have not received confirmation emails \u2014 no-show risk is 3\u00d7 higher without confirmation."
+        },
+        "b_confirm_title['component']['content']['value']": {
+          "value": "\u2726 3 meetings missing confirmations"
+        },
+        "b_confirm_why_label['component']['content']['value']": {
+          "value": "WHY THIS MATTERS"
+        },
+        "b_confirm_why_val['component']['content']['value']": {
+          "value": "No-show risk is 3\u00d7 higher without confirmation \u00b7 3 meetings at risk this week"
+        },
+        "b_copilot_btn['component']['content']['value']": {
+          "value": "\u2726 Copilot"
+        },
+        "b_dana_action_label['component']['content']['value']": {
+          "value": "RECOMMENDED ACTION"
+        },
+        "b_dana_action_text['component']['content']['value']": {
+          "value": "Send a personalized follow-up referencing her recent activity. Strike while the intent signal is hot \u2014 timing is critical here."
+        },
+        "b_dana_badge['component']['content']['value']": {
+          "value": "Opportunity"
+        },
+        "b_dana_close_btn['component']['content']['value']": {
+          "value": "\u2715"
+        },
+        "b_dana_cta_btn['component']['content']['value']": {
+          "value": "Send follow-up \u2192"
+        },
+        "b_dana_desc['component']['content']['value']": {
+          "value": "Dana Holt is showing strong buying-intent signals \u2014 62% of prospects with 4+ email reopens convert to a meeting."
+        },
+        "b_dana_title['component']['content']['value']": {
+          "value": "\u2726 Dana Holt is heating up"
+        },
+        "b_dana_why_label['component']['content']['value']": {
+          "value": "WHY THIS MATTERS"
+        },
+        "b_dana_why_val['component']['content']['value']": {
+          "value": "Buying-intent signal \u00b7 62% of 4+ reopens convert to meeting \u00b7 Act now before signal cools"
+        },
+        "b_drisk_action_label['component']['content']['value']": {
+          "value": "RECOMMENDED ACTION"
+        },
+        "b_drisk_action_text['component']['content']['value']": {
+          "value": "{{ var_activeRiskDrawer['value'] === 'marcus' ? 'Send a short breakup email referencing his Q3 hiring announcement. Breakup emails on this persona convert at 11% historically.' : var_activeRiskDrawer['value'] === 'reply_rate' ? 'Rewrite steps 3-5 with more direct CTAs. Consider shortening email length by 40%.' : var_activeRiskDrawer['value'] === 'confirmations' ? 'Send confirmation emails now with agenda and dial-in details.' : var_activeRiskDrawer['value'] === 'email_volume' ? 'Clear the draft queue in a 45-minute focus block today. AI has pre-personalised 22 of 47.' : var_activeRiskDrawer['value'] === 'cfo_outreach' ? 'Rewrite the opening line to match the subject promise. Test a question-based opener.' : 'Send a personalized follow-up referencing her activity. Strike while intent is high.' }}"
+        },
+        "b_drisk_badge['component']['content']['value']": {
+          "value": "{{ var_activeRiskDrawer['value'] === 'marcus' ? 'High risk' : var_activeRiskDrawer['value'] === 'reply_rate' ? 'High risk' : var_activeRiskDrawer['value'] === 'confirmations' ? 'Watch' : var_activeRiskDrawer['value'] === 'email_volume' ? 'Watch' : var_activeRiskDrawer['value'] === 'cfo_outreach' ? 'Watch' : 'Opportunity' }}"
+        },
+        "b_drisk_close_btn['component']['content']['value']": {
+          "value": "\u2715"
+        },
+        "b_drisk_cta_btn['component']['content']['value']": {
+          "value": "{{ var_activeRiskDrawer['value'] === 'marcus' ? 'Open breakup task \u2192' : var_activeRiskDrawer['value'] === 'reply_rate' ? 'Rewrite follow-up \u2192' : var_activeRiskDrawer['value'] === 'confirmations' ? 'Send confirmations \u2192' : var_activeRiskDrawer['value'] === 'email_volume' ? 'Open send queue \u2192' : var_activeRiskDrawer['value'] === 'cfo_outreach' ? 'Edit opening line \u2192' : 'Send follow-up \u2192' }}"
+        },
+        "b_drisk_desc['component']['content']['value']": {
+          "value": "{{ var_activeRiskDrawer['value'] === 'marcus' ? \"Marcus Webb at Notion hasn't replied to your last 5 touches \u2014 send a breakup email\" : var_activeRiskDrawer['value'] === 'reply_rate' ? 'Enterprise IT Outbound sequence is underperforming \u2014 reply rate fell 40% week over week' : var_activeRiskDrawer['value'] === 'confirmations' ? '3 upcoming meetings have no confirmation sent' : var_activeRiskDrawer['value'] === 'email_volume' ? \"You're 24% behind your email target for this week\" : var_activeRiskDrawer['value'] === 'cfo_outreach' ? '78 opens this week with 0 replies \u2014 opening line not converting' : 'Dana Holt has reopened your email 4 times \u2014 strong buying signal' }}"
+        },
+        "b_drisk_detected['component']['content']['value']": {
+          "value": "{{ var_activeRiskDrawer['value'] === 'marcus' ? '\ud83d\udd50 Detected 2 hours ago' : var_activeRiskDrawer['value'] === 'reply_rate' ? '\ud83d\udd50 Detected 3 hours ago' : var_activeRiskDrawer['value'] === 'confirmations' ? '\ud83d\udd50 Detected 30 minutes ago' : var_activeRiskDrawer['value'] === 'email_volume' ? '\ud83d\udd50 Detected 1 hour ago' : var_activeRiskDrawer['value'] === 'cfo_outreach' ? '\ud83d\udd50 Detected 2 hours ago' : '\ud83d\udd50 Detected 45 minutes ago' }}"
+        },
+        "b_drisk_evidence_label['component']['content']['value']": {
+          "value": "EVIDENCE"
+        },
+        "b_drisk_evidence_list['component']['content']['value']": {
+          "value": "{{ var_activeRiskDrawer['value'] === 'marcus' ? '\u2022 5 emails sent over 18 days, 0 replies\\n\u2022 Last open was 9 days ago (single open, 4s read time)\\n\u2022 Removed from your sequence after auto-pause rule fired' : var_activeRiskDrawer['value'] === 'reply_rate' ? '\u2022 Reply rate: 1.1% (was 1.8% last week)\\n\u2022 Open rate stable at 38% \u2014 subject lines working\\n\u2022 Drop concentrated in steps 3-5' : var_activeRiskDrawer['value'] === 'confirmations' ? '\u2022 Mira Chen (9:30 AM today) \u2014 no confirmation sent\\n\u2022 David Okafor (1:30 PM today) \u2014 no confirmation sent\\n\u2022 Lucas Fernandez (3:00 PM today) \u2014 no confirmation sent' : var_activeRiskDrawer['value'] === 'email_volume' ? '\u2022 38 sent vs 60 weekly target\\n\u2022 2 prospecting blocks skipped Tue/Wed\\n\u2022 Queue has 47 ready-to-send drafts' : var_activeRiskDrawer['value'] === 'cfo_outreach' ? '\u2022 Average read time: 3 seconds (skimming)\\n\u2022 Most opens from mobile (68%)\\n\u2022 Subject line CTR: 52% \u2014 body not delivering' : '\u2022 4 email reopens in last 48 hours\\n\u2022 Visited pricing page twice\\n\u2022 LinkedIn profile viewed your company page' }}"
+        },
+        "b_drisk_linked_label['component']['content']['value']": {
+          "value": "LINKED TASK"
+        },
+        "b_drisk_linked_val['component']['content']['value']": {
+          "value": "{{ var_activeRiskDrawer['value'] === 'marcus' ? 'Mira Chen / Notion' : var_activeRiskDrawer['value'] === 'reply_rate' ? 'David Okafor / EVgo' : var_activeRiskDrawer['value'] === 'confirmations' ? 'Mira Chen / Volta Charging' : var_activeRiskDrawer['value'] === 'email_volume' ? 'Sasha Patel / Vercel' : var_activeRiskDrawer['value'] === 'cfo_outreach' ? 'Owen Reyes / ChargePoint' : 'Dana Holt / Stripe' }}"
+        },
+        "b_drisk_title['component']['content']['value']": {
+          "value": "{{ var_activeRiskDrawer['value'] === 'marcus' ? '\u2726 Marcus Webb has gone cold' : var_activeRiskDrawer['value'] === 'reply_rate' ? 'Reply rate dropped 40% on Enterprise IT Outbound' : var_activeRiskDrawer['value'] === 'confirmations' ? '3 meetings missing confirmations' : var_activeRiskDrawer['value'] === 'email_volume' ? 'Behind on email volume this week' : var_activeRiskDrawer['value'] === 'cfo_outreach' ? 'CFO Cold Outreach: opens high, replies zero' : 'Dana Holt is heating up' }}"
+        },
+        "b_drisk_why_label['component']['content']['value']": {
+          "value": "WHY THIS MATTERS"
+        },
+        "b_drisk_why_val['component']['content']['value']": {
+          "value": "{{ var_activeRiskDrawer['value'] === 'marcus' ? '$48K opportunity at risk \u00b7 14 days since last reply' : var_activeRiskDrawer['value'] === 'reply_rate' ? 'Sequence projected to miss target by 6 meetings' : var_activeRiskDrawer['value'] === 'confirmations' ? 'No-show risk is 3\u00d7 higher without confirmation' : var_activeRiskDrawer['value'] === 'email_volume' ? 'Pacing gap = ~3 meetings short by EOM at current reply rate' : var_activeRiskDrawer['value'] === 'cfo_outreach' ? '78 opens this week with no engagement' : 'Buying-intent signal \u2014 62% of 4+ reopens convert to meeting' }}"
+        },
+        "b_dseq_c1_badge['component']['content']['value']": {
+          "value": "\ud83d\udd25 Double down"
+        },
+        "b_dseq_c1_desc['component']['content']['value']": {
+          "value": "Top performer \u2014 ROI-focused opener is landing with finance ICs."
+        },
+        "b_dseq_c1_name['component']['content']['value']": {
+          "value": "Mid-Market CFO"
+        },
+        "b_dseq_c2_badge['component']['content']['value']": {
+          "value": "\ud83d\udd27 Needs adjustment"
+        },
+        "b_dseq_c2_desc['component']['content']['value']": {
+          "value": "Open rate healthy, day-3 follow-up dragging replies down."
+        },
+        "b_dseq_c2_name['component']['content']['value']": {
+          "value": "Q2 SaaS Founders"
+        },
+        "b_dseq_c3_badge['component']['content']['value']": {
+          "value": "\u23f8 Pause & rethink"
+        },
+        "b_dseq_c3_desc['component']['content']['value']": {
+          "value": "Reply rate dropped 40% WoW \u2014 pause enrollments while you rewrite."
+        },
+        "b_dseq_c3_name['component']['content']['value']": {
+          "value": "Enterprise IT Outbound"
+        },
+        "b_dseq_c4_badge['component']['content']['value']": {
+          "value": "\u23f8 Pause & rethink"
+        },
+        "b_dseq_c4_desc['component']['content']['value']": {
+          "value": "78 opens, 0 replies \u2014 body doesn't deliver on the subject promise."
+        },
+        "b_dseq_c4_name['component']['content']['value']": {
+          "value": "CFO Cold Outreach"
+        },
+        "b_dseq_c5_badge['component']['content']['value']": {
+          "value": "\ud83d\udd25 Double down"
+        },
+        "b_dseq_c5_desc['component']['content']['value']": {
+          "value": "Closed-lost reactivation \u2014 strong signal from Q4 deals."
+        },
+        "b_dseq_c5_name['component']['content']['value']": {
+          "value": "RevOps Re-engage"
+        },
+        "b_dseq_close_btn['component']['content']['value']": {
+          "value": "\u2715"
+        },
+        "b_dseq_manage_btn['component']['content']['value']": {
+          "value": "Manage all sequences \u2192"
+        },
+        "b_dseq_subtitle['component']['content']['value']": {
+          "value": "6 sequences \u00b7 880 leads enrolled \u00b7 32 meetings booked"
+        },
+        "b_dseq_title['component']['content']['value']": {
+          "value": "My sequences"
+        },
+        "b_email_action_label['component']['content']['value']": {
+          "value": "RECOMMENDED ACTION"
+        },
+        "b_email_action_text['component']['content']['value']": {
+          "value": "Open your send queue and schedule 25 additional emails today. Focus on warm prospects who opened but haven't replied."
+        },
+        "b_email_badge['component']['content']['value']": {
+          "value": "Watch"
+        },
+        "b_email_close_btn['component']['content']['value']": {
+          "value": "\u2715"
+        },
+        "b_email_cta_btn['component']['content']['value']": {
+          "value": "Open send queue \u2192"
+        },
+        "b_email_desc['component']['content']['value']": {
+          "value": "You're behind on email volume this week \u2014 pacing gap equals approximately 3 meetings short by end of month at current reply rate."
+        },
+        "b_email_title['component']['content']['value']": {
+          "value": "\u2726 Behind on email volume this week"
+        },
+        "b_email_why_label['component']['content']['value']": {
+          "value": "WHY THIS MATTERS"
+        },
+        "b_email_why_val['component']['content']['value']": {
+          "value": "Pacing gap = ~3 meetings short by EOM \u00b7 Current send rate is 60% of target"
+        },
+        "b_forecast_chart['component']['content']['xAxis']['label']": {
+          "value": "Week"
+        },
+        "b_forecast_chart['component']['content']['yAxis']['label']": {
+          "value": "Meetings"
+        },
+        "b_forecast_subtitle['component']['content']['value']": {
+          "value": "Last 8 weeks of actuals and next 4 weeks of AI projection"
+        },
+        "b_forecast_title['component']['content']['value']": {
+          "value": "Meeting forecast vs actuals"
+        },
+        "b_funnel_ai_text1['component']['content']['value']": {
+          "value": "\ud83d\udce7 Your breakup email (Step 7 \u00b7 Breakup email) has the highest reply rate at 44% \u2014 consider moving urgency framing earlier."
+        },
+        "b_funnel_ai_text2['component']['content']['value']": {
+          "value": "\ud83d\udce7 Biggest drop-off after Step 3 \u00b7 Value prop email \u2192 Step 4 \u00b7 Case study. The case study may need a stronger subject line or sending on a different day."
+        },
+        "b_funnel_ai_title['component']['content']['value']": {
+          "value": "\u2726 AI INSIGHT"
+        },
+        "b_funnel_chart['component']['content']['xAxis']['label']": {
+          "value": "Step"
+        },
+        "b_funnel_chart['component']['content']['yAxis']['label']": {
+          "value": "Percentage"
+        },
+        "b_funnel_legend_opened['component']['content']['value']": {
+          "value": "\u25cf Opened %"
+        },
+        "b_funnel_legend_reply['component']['content']['value']": {
+          "value": "\u25cf Reply %"
+        },
+        "b_funnel_seq_select['component']['content']['options']['0']['label']": {
+          "value": "Inbound Demo Request (All Segments)"
+        },
+        "b_funnel_seq_select['component']['content']['options']['1']['label']": {
+          "value": "FY26 Enterprise Outbound \u2014 VP Sales"
+        },
+        "b_funnel_seq_select['component']['content']['options']['2']['label']": {
+          "value": "PROS | C+C Manual Round1 (NAM)"
+        },
+        "b_funnel_seq_select['component']['content']['placeholder']": {
+          "value": "Select sequence"
+        },
+        "b_funnel_showing['component']['content']['value']": {
+          "value": "Showing 7 of 14 steps"
+        },
+        "b_hYlIW['component']['content']['value']": {
+          "value": "Forecast Copilot"
+        },
+        "b_header_title['component']['content']['value']": {
+          "value": "Forecasting"
+        },
+        "b_jKUSB['component']['content']['value']": {
+          "value": "Suggestions"
+        },
+        "b_lgMnE['component']['content']['value']": {
+          "value": "EMAILS SENT"
+        },
+        "b_marcus_action_label['component']['content']['value']": {
+          "value": "RECOMMENDED ACTION"
+        },
+        "b_marcus_action_text['component']['content']['value']": {
+          "value": "Send a short breakup email referencing his Q3 hiring announcement. Breakup emails on this persona convert at 11% historically."
+        },
+        "b_marcus_badge['component']['content']['value']": {
+          "value": "High risk"
+        },
+        "b_marcus_close_btn['component']['content']['value']": {
+          "value": "\u2715"
+        },
+        "b_marcus_cta_btn['component']['content']['value']": {
+          "value": "Open breakup task \u2192"
+        },
+        "b_marcus_desc['component']['content']['value']": {
+          "value": "Marcus Webb at Notion hasn't replied to your last 5 touches \u2014 send a breakup email"
+        },
+        "b_marcus_detected['component']['content']['value']": {
+          "value": "\ud83d\udd50 Detected 2 hours ago"
+        },
+        "b_marcus_evidence_label['component']['content']['value']": {
+          "value": "EVIDENCE"
+        },
+        "b_marcus_evidence_list['component']['content']['value']": {
+          "value": "\u2022 5 emails sent over 18 days, 0 replies\n\u2022 Last open was 9 days ago (single open, 4s read time)\n\u2022 Removed from your sequence after auto-pause rule fired"
+        },
+        "b_marcus_linked_company['component']['content']['value']": {
+          "value": "Notion"
+        },
+        "b_marcus_linked_label['component']['content']['value']": {
+          "value": "LINKED TASK"
+        },
+        "b_marcus_linked_name['component']['content']['value']": {
+          "value": "Mira Chen"
+        },
+        "b_marcus_title['component']['content']['value']": {
+          "value": "\u2726 Marcus Webb has gone cold"
+        },
+        "b_marcus_why_label['component']['content']['value']": {
+          "value": "WHY THIS MATTERS"
+        },
+        "b_marcus_why_val['component']['content']['value']": {
+          "value": "$48K opportunity at risk \u00b7 14 days since last reply"
+        },
+        "b_open_a_ev['component']['content']['value']": {
+          "value": "65%"
+        },
+        "b_open_a_fy['component']['content']['value']": {
+          "value": "77%"
+        },
+        "b_open_a_id['component']['content']['value']": {
+          "value": "88%"
+        },
+        "b_open_a_pr['component']['content']['value']": {
+          "value": "72%"
+        },
+        "b_open_a_re['component']['content']['value']": {
+          "value": "58%"
+        },
+        "b_open_b_ev['component']['content']['value']": {
+          "value": "65%"
+        },
+        "b_open_b_fy['component']['content']['value']": {
+          "value": "77%"
+        },
+        "b_open_b_id['component']['content']['value']": {
+          "value": "88%"
+        },
+        "b_open_b_pr['component']['content']['value']": {
+          "value": "72%"
+        },
+        "b_open_b_re['component']['content']['value']": {
+          "value": "58%"
+        },
+        "b_perf_subtitle['component']['content']['value']": {
+          "value": "This month \u00b7 17 of 30 days elapsed"
+        },
+        "b_perf_title['component']['content']['value']": {
+          "value": "My performance"
+        },
+        "b_qBYNm['component']['content']['value']": {
+          "value": "Projected: 16"
+        },
+        "b_reply_action_label['component']['content']['value']": {
+          "value": "RECOMMENDED ACTION"
+        },
+        "b_reply_action_text['component']['content']['value']": {
+          "value": "Rewrite the follow-up email subject line and opening sentence. A/B test a more direct value proposition against the current version."
+        },
+        "b_reply_badge['component']['content']['value']": {
+          "value": "High risk"
+        },
+        "b_reply_close_btn['component']['content']['value']": {
+          "value": "\u2715"
+        },
+        "b_reply_cta_btn['component']['content']['value']": {
+          "value": "Rewrite follow-up \u2192"
+        },
+        "b_reply_desc['component']['content']['value']": {
+          "value": "Enterprise IT Outbound sequence reply rate has dropped 40% week-over-week \u2014 sequence projected to miss target by 6 meetings."
+        },
+        "b_reply_detected['component']['content']['value']": {
+          "value": "\ud83d\udd50 Detected 4 hours ago"
+        },
+        "b_reply_title['component']['content']['value']": {
+          "value": "\u2726 Reply rate dropped 40% on Enterprise IT Outbound"
+        },
+        "b_reply_why_label['component']['content']['value']": {
+          "value": "WHY THIS MATTERS"
+        },
+        "b_reply_why_val['component']['content']['value']": {
+          "value": "Sequence projected to miss target by 6 meetings \u00b7 Reply rate fell from 1.8% to 1.1% WoW"
+        },
+        "b_risk1_action_btn['component']['content']['value']": {
+          "value": "Open breakup task \u2192"
+        },
+        "b_risk1_badge['component']['content']['value']": {
+          "value": "High risk"
+        },
+        "b_risk1_desc['component']['content']['value']": {
+          "value": "$48K opportunity at risk \u00b7 14 days since last reply"
+        },
+        "b_risk1_details_btn['component']['content']['value']": {
+          "value": "Details"
+        },
+        "b_risk1_dot['component']['content']['value']": {
+          "value": "\u25cf"
+        },
+        "b_risk1_name['component']['content']['value']": {
+          "value": "Marcus Webb has gone cold"
+        },
+        "b_risk2_action_btn['component']['content']['value']": {
+          "value": "Rewrite follow-up \u2192"
+        },
+        "b_risk2_badge['component']['content']['value']": {
+          "value": "High risk"
+        },
+        "b_risk2_desc['component']['content']['value']": {
+          "value": "Sequence projected to miss target by 6 meetings"
+        },
+        "b_risk2_details_btn['component']['content']['value']": {
+          "value": "Details"
+        },
+        "b_risk2_dot['component']['content']['value']": {
+          "value": "\u25cf"
+        },
+        "b_risk2_name['component']['content']['value']": {
+          "value": "Reply rate dropped 40% on Enterprise IT Outbound"
+        },
+        "b_risk3_action_btn['component']['content']['value']": {
+          "value": "Send confirmations \u2192"
+        },
+        "b_risk3_badge['component']['content']['value']": {
+          "value": "Watch"
+        },
+        "b_risk3_desc['component']['content']['value']": {
+          "value": "No-show risk is 3\u00d7 higher without confirmation"
+        },
+        "b_risk3_details_btn['component']['content']['value']": {
+          "value": "Details"
+        },
+        "b_risk3_dot['component']['content']['value']": {
+          "value": "\u25cf"
+        },
+        "b_risk3_name['component']['content']['value']": {
+          "value": "3 meetings missing confirmations"
+        },
+        "b_risk4_action_btn['component']['content']['value']": {
+          "value": "Open send queue \u2192"
+        },
+        "b_risk4_badge['component']['content']['value']": {
+          "value": "Watch"
+        },
+        "b_risk4_desc['component']['content']['value']": {
+          "value": "Pacing gap = ~3 meetings short by EOM at current reply rate"
+        },
+        "b_risk4_details_btn['component']['content']['value']": {
+          "value": "Details"
+        },
+        "b_risk4_dot['component']['content']['value']": {
+          "value": "\u25cf"
+        },
+        "b_risk4_name['component']['content']['value']": {
+          "value": "Behind on email volume this week"
+        },
+        "b_risk5_action_btn['component']['content']['value']": {
+          "value": "Edit opening line \u2192"
+        },
+        "b_risk5_badge['component']['content']['value']": {
+          "value": "Watch"
+        },
+        "b_risk5_desc['component']['content']['value']": {
+          "value": "78 opens this week with no engagement"
+        },
+        "b_risk5_details_btn['component']['content']['value']": {
+          "value": "Details"
+        },
+        "b_risk5_dot['component']['content']['value']": {
+          "value": "\u25cf"
+        },
+        "b_risk5_name['component']['content']['value']": {
+          "value": "CFO Cold Outreach: opens high, replies zero"
+        },
+        "b_risk6_action_btn['component']['content']['value']": {
+          "value": "Send follow-up \u2192"
+        },
+        "b_risk6_badge['component']['content']['value']": {
+          "value": "Opportunity"
+        },
+        "b_risk6_desc['component']['content']['value']": {
+          "value": "Buying-intent signal \u2014 62% of 4+ reopens convert to meeting"
+        },
+        "b_risk6_details_btn['component']['content']['value']": {
+          "value": "Details"
+        },
+        "b_risk6_dot['component']['content']['value']": {
+          "value": "\u25cf"
+        },
+        "b_risk6_name['component']['content']['value']": {
+          "value": "Dana Holt is heating up"
+        },
+        "b_risk_last24['component']['content']['value']": {
+          "value": "\u00b7 last 24h"
+        },
+        "b_risk_title['component']['content']['value']": {
+          "value": "\u2726 AI Risk Signals"
+        },
+        "b_risk_toggle_btn['component']['content']['value']": {
+          "value": "{{ var_showRiskSignals['value'] ? 'Hide \u2227' : 'View  \u25be' }}"
+        },
+        "b_rpl_a_ev['component']['content']['value']": {
+          "value": "41%"
+        },
+        "b_rpl_a_fy['component']['content']['value']": {
+          "value": "28%"
+        },
+        "b_rpl_a_id['component']['content']['value']": {
+          "value": "62%"
+        },
+        "b_rpl_a_pr['component']['content']['value']": {
+          "value": "34%"
+        },
+        "b_rpl_a_re['component']['content']['value']": {
+          "value": "19%"
+        },
+        "b_rpl_b_ev['component']['content']['value']": {
+          "value": "41%"
+        },
+        "b_rpl_b_fy['component']['content']['value']": {
+          "value": "28%"
+        },
+        "b_rpl_b_id['component']['content']['value']": {
+          "value": "62%"
+        },
+        "b_rpl_b_pr['component']['content']['value']": {
+          "value": "34%"
+        },
+        "b_rpl_b_re['component']['content']['value']": {
+          "value": "19%"
+        },
+        "b_rtias['component']['content']['value']": {
+          "value": "Suggestions"
+        },
+        "b_sc1_badge['component']['content']['value']": {
+          "value": "\ud83d\udd25 Double down"
+        },
+        "b_sc1_desc['component']['content']['value']": {
+          "value": "Top performer \u2014 ROI-focused opener is landing with finance ICs."
+        },
+        "b_sc1_stats['component']['content']['value']": {
+          "value": "Leads 180 \u00b7 Open 52% \u00b7 Reply 6.8% \u2191 \u00b7 Meetings 13"
+        },
+        "b_sc1_title['component']['content']['value']": {
+          "value": "Mid-Market CFO"
+        },
+        "b_sc2_badge['component']['content']['value']": {
+          "value": "\ud83d\udd27 Needs adjustment"
+        },
+        "b_sc2_desc['component']['content']['value']": {
+          "value": "Open rate healthy, day-3 follow-up dragging replies down."
+        },
+        "b_sc2_stats['component']['content']['value']": {
+          "value": "Leads 280 \u00b7 Open 44% \u00b7 Reply 4.2% \u2193 \u00b7 Meetings 9"
+        },
+        "b_sc2_title['component']['content']['value']": {
+          "value": "Q2 SaaS Founders"
+        },
+        "b_sc3_badge['component']['content']['value']": {
+          "value": "\u23f8 Pause & rethink"
+        },
+        "b_sc3_desc['component']['content']['value']": {
+          "value": "Reply rate dropped 40% WoW \u2014 pause enrollments while you rewrite."
+        },
+        "b_sc3_stats['component']['content']['value']": {
+          "value": "Leads 95 \u00b7 Open 38% \u00b7 Reply 1.1% \u2193 \u00b7 Meetings 1"
+        },
+        "b_sc3_title['component']['content']['value']": {
+          "value": "Enterprise IT Outbound"
+        },
+        "b_sc4_badge['component']['content']['value']": {
+          "value": "\u23f8 Pause & rethink"
+        },
+        "b_sc4_desc['component']['content']['value']": {
+          "value": "78 opens, 0 replies \u2014 body doesn't deliver on the subject promise."
+        },
+        "b_sc4_stats['component']['content']['value']": {
+          "value": "Leads 140 \u00b7 Open 52% \u00b7 Reply 0% \u2193 \u00b7 Meetings 0"
+        },
+        "b_sc4_title['component']['content']['value']": {
+          "value": "CFO Cold Outreach"
+        },
+        "b_sc5_badge['component']['content']['value']": {
+          "value": "\ud83d\udd25 Double down"
+        },
+        "b_sc5_desc['component']['content']['value']": {
+          "value": "Closed-lost reactivation \u2014 strong signal from Q4 deals."
+        },
+        "b_sc5_stats['component']['content']['value']": {
+          "value": "Leads 210 \u00b7 Open 61% \u00b7 Reply 8.1% \u2191 \u00b7 Meetings 17"
+        },
+        "b_sc5_title['component']['content']['value']": {
+          "value": "RevOps Re-engage"
+        },
+        "b_seq_drawer_close_btn['component']['content']['value']": {
+          "value": "\u2715"
+        },
+        "b_seq_drawer_subtitle['component']['content']['value']": {
+          "value": "6 sequences \u00b7 880 leads enrolled \u00b7 32 meetings booked"
+        },
+        "b_seq_drawer_title['component']['content']['value']": {
+          "value": "My sequences"
+        },
+        "b_seq_manage_btn['component']['content']['value']": {
+          "value": "Manage all sequences \u2192"
+        },
+        "b_seq_needs_badge['component']['content']['value']": {
+          "value": "\u26a0 Needs attention"
+        },
+        "b_seq_needs_desc['component']['content']['value']": {
+          "value": "78 opens, 0 replies \u2014 body doesn't deliver on the subject promise."
+        },
+        "b_seq_needs_link['component']['content']['value']": {
+          "value": "Details \u2192"
+        },
+        "b_seq_needs_stats['component']['content']['value']": {
+          "value": "0% reply \u00b7 0 meetings \u00b7 140 leads"
+        },
+        "b_seq_needs_title['component']['content']['value']": {
+          "value": "CFO Cold Outreach"
+        },
+        "b_seq_top_badge['component']['content']['value']": {
+          "value": "\ud83d\udd25 Top performer"
+        },
+        "b_seq_top_desc['component']['content']['value']": {
+          "value": "Top performer \u2014 ROI-focused opener is landing with finance ICs."
+        },
+        "b_seq_top_link['component']['content']['value']": {
+          "value": "Details \u2192"
+        },
+        "b_seq_top_stats['component']['content']['value']": {
+          "value": "6.8% reply \u00b7 13 meetings \u00b7 180 leads"
+        },
+        "b_seq_top_title['component']['content']['value']": {
+          "value": "Mid-Market CFO"
+        },
+        "b_sim_a_badge['component']['content']['value']": {
+          "value": "LEAD"
+        },
+        "b_sim_a_prospects_label['component']['content']['value']": {
+          "value": "Prospects: 154"
+        },
+        "b_sim_a_reply_label['component']['content']['value']": {
+          "value": "Reply rate: 62%"
+        },
+        "b_sim_a_title['component']['content']['value']": {
+          "value": "A \u00b7 Inbound Demo Request (All Segments)"
+        },
+        "b_sim_b_prospects_label['component']['content']['value']": {
+          "value": "Prospects: 248"
+        },
+        "b_sim_b_reply_label['component']['content']['value']": {
+          "value": "Reply rate: 28%"
+        },
+        "b_sim_b_title['component']['content']['value']": {
+          "value": "B \u00b7 FY26 Enterprise Outbound \u2014 VP Sales"
+        },
+        "b_tab_ab['component']['content']['value']": {
+          "value": "A/B Compare"
+        },
+        "b_tab_funnel['component']['content']['value']": {
+          "value": "Step Funnel"
+        },
+        "b_uCWpC['component']['content']['value']": {
+          "value": "9/20 meetings \u00b7 13d left"
+        },
+        "b_view_seq_btn['component']['content']['value']": {
+          "value": "\u2709 View sequences  5"
+        },
+        "b_wGeoG['component']['content']['value']": {
+          "value": "4.2% rate \u00b7 +0.8% vs last month"
+        },
+        "b_warning_text['component']['content']['value']": {
+          "value": "\u26a0\ufe0f You're projected to finish at 16/20 meetings. You need 11 more in 13 days to hit quota."
+        },
+        "b_winner_desc['component']['content']['value']": {
+          "value": "{{ 'Higher reply rate (' + ((var_sequenceData['value'][var_seqASelected['value']] || {}).replyRateNum >= (var_sequenceData['value'][var_seqBSelected['value']] || {}).replyRateNum ? (var_sequenceData['value'][var_seqASelected['value']] || {}).replyRate + ' vs ' + (var_sequenceData['value'][var_seqBSelected['value']] || {}).replyRate : (var_sequenceData['value'][var_seqBSelected['value']] || {}).replyRate + ' vs ' + (var_sequenceData['value'][var_seqASelected['value']] || {}).replyRate) + ') and AI score (' + ((var_sequenceData['value'][var_seqASelected['value']] || {}).replyRateNum >= (var_sequenceData['value'][var_seqBSelected['value']] || {}).replyRateNum ? (var_sequenceData['value'][var_seqASelected['value']] || {}).aiScore + ' vs ' + (var_sequenceData['value'][var_seqBSelected['value']] || {}).aiScore : (var_sequenceData['value'][var_seqBSelected['value']] || {}).aiScore + ' vs ' + (var_sequenceData['value'][var_seqASelected['value']] || {}).aiScore) + ') suggest stronger prospect fit.' }}"
+        },
+        "b_winner_header['component']['content']['value']": {
+          "value": "{{ '\u2726 WINNER: ' + ((var_sequenceData['value'][var_seqASelected['value']] || {}).replyRateNum >= (var_sequenceData['value'][var_seqBSelected['value']] || {}).replyRateNum ? (var_sequenceData['value'][var_seqASelected['value']] || {}).name : (var_sequenceData['value'][var_seqBSelected['value']] || {}).name).toUpperCase() }}"
+        },
+        "b_winner_next_text['component']['content']['value']": {
+          "value": "{{ 'Next step: Consider pausing ' + ((var_sequenceData['value'][var_seqASelected['value']] || {}).replyRateNum >= (var_sequenceData['value'][var_seqBSelected['value']] || {}).replyRateNum ? (var_sequenceData['value'][var_seqBSelected['value']] || {}).name + ' and redirecting those ' + (var_sequenceData['value'][var_seqBSelected['value']] || {}).prospects + ' prospects into ' + (var_sequenceData['value'][var_seqASelected['value']] || {}).name : (var_sequenceData['value'][var_seqASelected['value']] || {}).name + ' and redirecting those ' + (var_sequenceData['value'][var_seqASelected['value']] || {}).prospects + ' prospects into ' + (var_sequenceData['value'][var_seqBSelected['value']] || {}).name) + '.' }}"
+        },
+        "b_winner_title['component']['content']['value']": {
+          "value": "{{ 'AI recommends: ' + ((var_sequenceData['value'][var_seqASelected['value']] || {}).replyRateNum >= (var_sequenceData['value'][var_seqBSelected['value']] || {}).replyRateNum ? (var_sequenceData['value'][var_seqASelected['value']] || {}).name : (var_sequenceData['value'][var_seqBSelected['value']] || {}).name) }}"
+        },
+        "b_x7Xej['component']['content']['value']": {
+          "value": "$1.2M"
+        }
+      }
+    },
+    "standard": false,
+    "version": 92
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6a5a72376454dc4d22ff8c41",
+  "key": "e_i18n_namespace:e_6a5a72376454dc4d22ff8c41",
+  "schemaVersion": 1,
+  "version": 92
+}

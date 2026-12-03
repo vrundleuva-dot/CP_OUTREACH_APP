@@ -1,0 +1,871 @@
+{
+  "entity": {
+    "createdTime": 1792148221127,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129338320,
+      "deployedBy": 3,
+      "entityVersion": 3191,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6a4cca1b2dae9d196020c63d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129338330,
+    "modifiedTime": 1796129338330,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6a4cca1b2dae9d196020c5ca",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_0RJuD['component']['content']['value']": {
+          "value": "Apply"
+        },
+        "b_0WG8r['component']['content']['value']": {
+          "value": "Save reusable openings, value props and CTAs so your team can drop them straight into outreach."
+        },
+        "b_19GBA['component']['content']['options']['data']['0']['label']": {
+          "value": "Table"
+        },
+        "b_19GBA['component']['content']['options']['data']['1']['label']": {
+          "value": "Cards"
+        },
+        "b_1EpZA['component']['content']['value']": {
+          "value": "Value props"
+        },
+        "b_1JHzv['component']['content']['value']": {
+          "value": "{{ b_mPoHB['context']['item']['properties']['subject'] || '\u2014' }}"
+        },
+        "b_1rQOe['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Pin template"
+        },
+        "b_2D2bM['component']['content']['label']": {
+          "value": "{{ ((b_RPjTl['context']['item']['properties']['sharing']) === 'team' || (b_RPjTl['context']['item']['properties']['sharing']) === 'org') ? 'Shared' : 'Private' }}"
+        },
+        "b_2KSJp['component']['content']['value']": {
+          "value": "{{ (t => { if (!t) return ''; if (t < 1e11) t = t * 1000; const h = Math.max(0, Math.floor((Date.now() - t) / 3600000)); const d = Math.floor(h / 24); return d > 0 ? 'Last edited ' + d + (d === 1 ? ' day' : ' days') + ' ago' : 'Last edited ' + h + (h === 1 ? ' hour' : ' hours') + ' ago'; })(Number(b_mPoHB?.['context']?.['item']?.['properties']?.['lastEditedTimeEpoch'])) }}"
+        },
+        "b_2S4JQ['component']['content']['value']": {
+          "value": "({{ ((func_YMxU4['value'] || {})['CTAS_MEETING_ASKS'] || []).length }})"
+        },
+        "b_2Y9NE['component']['content']['value']": {
+          "value": "Delete snippet"
+        },
+        "b_3K8Gu['component']['content']['value']": {
+          "value": "{{ b_qMs1z['context']['item']['properties']['name'] || '\u2014' }}"
+        },
+        "b_3PjQD['component']['content']['value']": {
+          "value": "{{ (b_qMs1z['context']['item']['properties']['body'] || '').replace(/\\s+/g, ' ').trim() || '\u2014' }}"
+        },
+        "b_3rJYr['component']['content']['label']": {
+          "value": "V{{ b_hiyte['context']['item']['properties']['currentVersion'] }}"
+        },
+        "b_3weFh['component']['content']['value']": {
+          "value": "{{ ((typeof var_3D9Lp['value'] === 'number' ? var_3D9Lp['value'] : b_L7wYx['value']) === 0) ? 'All performance' : ((typeof var_3D9Lp['value'] === 'number' ? var_3D9Lp['value'] : b_L7wYx['value']) === 1) ? 'Reply Rate Under 5%' : ((typeof var_3D9Lp['value'] === 'number' ? var_3D9Lp['value'] : b_L7wYx['value']) === 2) ? 'Reply Rate 5%+' : 'Reply Rate 10%+' }}"
+        },
+        "b_3ybOr['component']['content']['value']": {
+          "value": "{{ b_hiyte['context']['item']['properties']?.['owner']?.['name'] || '\u2014' }}"
+        },
+        "b_4Y0en['component']['content']['value']": {
+          "value": "({{ ((func_YMxU4['value'] || {})['SOCIAL_PROOF'] || []).length }})"
+        },
+        "b_4YFa2['component']['content']['value']": {
+          "value": "Edit"
+        },
+        "b_4ZGgd['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_4cU5f['component']['content']['value']": {
+          "value": "Last edited"
+        },
+        "b_4ti3y['component']['content']['value']": {
+          "value": "Duplicate"
+        },
+        "b_4vgzC['component']['content']['value']": {
+          "value": "LinkedIn"
+        },
+        "b_51h75['component']['content']['value']": {
+          "value": "Apply"
+        },
+        "b_5n77r['component']['content']['value']": {
+          "value": "{{ (t => { if (!t) return ''; if (t < 1e11) t = t * 1000; const h = Math.max(0, Math.floor((Date.now() - t) / 3600000)); const d = Math.floor(h / 24); return d > 0 ? 'Last edited ' + d + (d === 1 ? ' day' : ' days') + ' ago' : 'Last edited ' + h + (h === 1 ? ' hour' : ' hours') + ' ago'; })(Number(b_AyLdg?.['context']?.['item']?.['properties']?.['lastEditedTimeEpoch'])) }}"
+        },
+        "b_66gQl['component']['content']['value']": {
+          "value": "Subject: "
+        },
+        "b_6Bhlr['component']['content']['label']": {
+          "value": "\u00b7 Live"
+        },
+        "b_6HcCJ['component']['content']['value']": {
+          "value": "All Templates"
+        },
+        "b_6Ksp4['component']['content']['value']": {
+          "value": "{{ e_6ade00b70881d2257a5aa5a7?.['isLoading'] ? 'Exporting\u2026' : 'Export CSV' }}"
+        },
+        "b_6d3PM['component']['content']['addOns']['tooltip']['content']": {
+          "value": "History"
+        },
+        "b_6n0Uc['component']['content']['value']": {
+          "value": "Clear"
+        },
+        "b_7KxMj['component']['content']['value']": {
+          "value": "Before"
+        },
+        "b_83TzP['component']['content']['value']": {
+          "value": "Subject: "
+        },
+        "b_8IaRN['component']['content']['addOns']['tooltip']['content']": {
+          "value": "More actions"
+        },
+        "b_8NzUU['component']['content']['value']": {
+          "value": "Se"
+        },
+        "b_8UrYd['component']['content']['value']": {
+          "value": "Edit"
+        },
+        "b_8YECW['component']['content']['value']": {
+          "value": "{{ (t => { if (!t) return ''; if (t < 1e11) t = t * 1000; const h = Math.max(0, Math.floor((Date.now() - t) / 3600000)); const d = Math.floor(h / 24); return d > 0 ? 'Last edited ' + d + (d === 1 ? ' day' : ' days') + ' ago' : 'Last edited ' + h + (h === 1 ? ' hour' : ' hours') + ' ago'; })(Number(b_hiyte?.['context']?.['item']?.['properties']?.['lastEditedTimeEpoch'])) }}"
+        },
+        "b_8YNsO['component']['content']['value']": {
+          "value": "No snippets yet"
+        },
+        "b_8nrrW['component']['content']['label']": {
+          "value": "Social proof"
+        },
+        "b_8xRKv['component']['content']['value']": {
+          "value": "Owner/Team"
+        },
+        "b_9Nklv['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_9htoA['component']['content']['addOns']['tooltip']['content']": {
+          "value": "More actions"
+        },
+        "b_9tpTK['component']['content']['value']": {
+          "value": "CTAs & meeting asks"
+        },
+        "b_9vc7m['component']['content']['value']": {
+          "value": "Delete"
+        },
+        "b_AF35r['component']['content']['value']": {
+          "value": "{{ (b_RavOO['context']['item']['properties']['body'] || '').replace(/\\s+/g, ' ').trim() || '\u2014' }}"
+        },
+        "b_AOJBF['component']['content']['value']": {
+          "value": "{{ b_hiyte['context']['item']['properties']['body'] || '\u2014' }}"
+        },
+        "b_AkgsT['component']['content']['value']": {
+          "value": "{{ isNaN(parseFloat(e_6a4d431fac1c9e65047e0ce8['data']?.['properties']?.['openRate'])) ? '-' : +(e_6a4d431fac1c9e65047e0ce8['data']?.['properties']?.['openRate'] * 100).toFixed(1) + '%' }}"
+        },
+        "b_Amg4t['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_B69td['component']['content']['schema']['schema']['properties']['from']['title']": {
+          "value": "From"
+        },
+        "b_B69td['component']['content']['schema']['schema']['properties']['to']['title']": {
+          "value": "To"
+        },
+        "b_BuNNm['component']['content']['label']": {
+          "value": "V{{ b_sF4XI['context']['item']['properties']['currentVersion'] }}"
+        },
+        "b_ChlQT['component']['content']['schema']['layout']['body']['ui:placeholder']": {
+          "value": "The reusable text to insert, e.g. {firstName}, {accountName}"
+        },
+        "b_ChlQT['component']['content']['schema']['layout']['category']['ui:placeholder']": {
+          "value": "Select a category"
+        },
+        "b_ChlQT['component']['content']['schema']['layout']['name']['ui:placeholder']": {
+          "value": "e.g. Pricing objection rebuttal"
+        },
+        "b_ChlQT['component']['content']['schema']['schema']['properties']['body']['title']": {
+          "value": "Snippet text"
+        },
+        "b_ChlQT['component']['content']['schema']['schema']['properties']['category']['oneOf']['0']['title']": {
+          "value": "Openings"
+        },
+        "b_ChlQT['component']['content']['schema']['schema']['properties']['category']['oneOf']['1']['title']": {
+          "value": "Value props"
+        },
+        "b_ChlQT['component']['content']['schema']['schema']['properties']['category']['oneOf']['2']['title']": {
+          "value": "CTAs & meeting asks"
+        },
+        "b_ChlQT['component']['content']['schema']['schema']['properties']['category']['oneOf']['3']['title']": {
+          "value": "Breakup / close-out"
+        },
+        "b_ChlQT['component']['content']['schema']['schema']['properties']['category']['oneOf']['4']['title']": {
+          "value": "Follow-ups"
+        },
+        "b_ChlQT['component']['content']['schema']['schema']['properties']['category']['oneOf']['5']['title']": {
+          "value": "Social proof"
+        },
+        "b_ChlQT['component']['content']['schema']['schema']['properties']['category']['title']": {
+          "value": "Category"
+        },
+        "b_ChlQT['component']['content']['schema']['schema']['properties']['name']['title']": {
+          "value": "Name"
+        },
+        "b_ChlQT['component']['content']['schema']['schema']['properties']['sharing']['oneOf']['0']['title']": {
+          "value": "Private"
+        },
+        "b_ChlQT['component']['content']['schema']['schema']['properties']['sharing']['oneOf']['1']['title']": {
+          "value": "Team"
+        },
+        "b_ChlQT['component']['content']['schema']['schema']['properties']['sharing']['oneOf']['2']['title']": {
+          "value": "Org"
+        },
+        "b_ChlQT['component']['content']['schema']['schema']['properties']['sharing']['title']": {
+          "value": "Sharing"
+        },
+        "b_ChlQT['events']['0']['action']['payload']['title']": {
+          "value": "Form submitted successfully"
+        },
+        "b_DDxs7['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Edit snippet"
+        },
+        "b_DK0lk['component']['content']['value']": {
+          "value": "View changes"
+        },
+        "b_DRPVq['component']['content']['value']": {
+          "value": "Delete"
+        },
+        "b_DWDSC['component']['content']['value']": {
+          "value": "Generate a baseline from existing agreements"
+        },
+        "b_DZ8xH['component']['content']['value']": {
+          "value": "Clear"
+        },
+        "b_DzeQA['component']['content']['value']": {
+          "value": "Set as pinned"
+        },
+        "b_EIozl['component']['content']['value']": {
+          "value": "{{ b_4BAYG['context']['item']['properties']['name'] || '\u2014' }}"
+        },
+        "b_EiQl8['component']['content']['value']": {
+          "value": "No history yet"
+        },
+        "b_Ek6vv['component']['content']['value']": {
+          "value": "A - Z"
+        },
+        "b_EkgDB['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_F2yVB['component']['content']['value']": {
+          "value": "{{ e_6a4d431fac1c9e65047e0ce8['data']?.['properties']?.['owner']?.['name'] || '\u2014' }}"
+        },
+        "b_FNJqb['component']['content']['label']": {
+          "value": "{{ ((b_uswVB['context']['item']['properties']['sharing']) === 'team' || (b_uswVB['context']['item']['properties']['sharing']) === 'org') ? 'Shared' : 'Private' }}"
+        },
+        "b_FQIuE['component']['content']['value']": {
+          "value": "View"
+        },
+        "b_FdGU8['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Delete snippet"
+        },
+        "b_FoOgN['component']['content']['label']": {
+          "value": "Value props"
+        },
+        "b_Fp7gY['component']['content']['addOns']['tooltip']['content']": {
+          "value": "History"
+        },
+        "b_G9Rn9['component']['content']['value']": {
+          "value": "Call"
+        },
+        "b_GP5ZD['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Pinned"
+        },
+        "b_HC1Bm['component']['content']['value']": {
+          "value": "{{ var_8TOOr['value'] ? 'Edit snippet' : 'New snippet' }}"
+        },
+        "b_Hj11X['component']['content']['value']": {
+          "value": "Social proof"
+        },
+        "b_HnXCZ['component']['content']['value']": {
+          "value": "Couldn't load history"
+        },
+        "b_HprQD['component']['content']['value']": {
+          "value": "Create from examples"
+        },
+        "b_I6M3z['component']['content']['value']": {
+          "value": "Changes to templates show up here as soon as someone creates, edits, pins or deletes one."
+        },
+        "b_JbZWJ['component']['content']['addOns']['tooltip']['content']": {
+          "value": "More actions"
+        },
+        "b_Jdoyh['component']['content']['value']": {
+          "value": "{{ (b_uswVB['context']['item']['properties']['body'] || '').replace(/\\s+/g, ' ').trim() || '\u2014' }}"
+        },
+        "b_K1XYw['component']['content']['value']": {
+          "value": "{{ (b_R29cw['context']['item']['properties']['body'] || '').replace(/\\s+/g, ' ').trim() || '\u2014' }}"
+        },
+        "b_KOoKt['component']['content']['value']": {
+          "value": "Edit"
+        },
+        "b_KwLR9['component']['content']['value']": {
+          "value": "Email"
+        },
+        "b_L0K98['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (var_vw3Kg['value'] || []).includes(b_ifTdc['context']['item']['dayKey']) ? 'Expand day' : 'Collapse day' }}"
+        },
+        "b_L8WxK['component']['content']['label']": {
+          "value": "V{{ b_mPoHB['context']['item']['properties']['currentVersion'] }}"
+        },
+        "b_NPHiI['component']['content']['value']": {
+          "value": "No users in this range yet."
+        },
+        "b_NQ6gN['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_OOZq5['component']['content']['value']": {
+          "value": "{{ (var_r3JaM['value']?.['field'] || 'Body') + ' changes' }}"
+        },
+        "b_OjVGx['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Delete snippet"
+        },
+        "b_POA3P['component']['content']['value']": {
+          "value": "{{ b_R29cw['context']['item']['properties']['name'] || '\u2014' }}"
+        },
+        "b_PUbvF['component']['content']['value']": {
+          "value": "{{ isNaN(parseFloat(e_6a4d431fac1c9e65047e0ce8['data']?.['properties']?.['meetingRate'])) ? '-' : +(e_6a4d431fac1c9e65047e0ce8['data']?.['properties']?.['meetingRate'] * 100).toFixed(1) + '%' }}"
+        },
+        "b_PZd5r['component']['content']['value']": {
+          "value": "{{ isNaN(parseFloat(e_6a4d431fac1c9e65047e0ce8['data']?.['properties']?.['replyRate'])) ? '-' : +(e_6a4d431fac1c9e65047e0ce8['data']?.['properties']?.['replyRate'] * 100).toFixed(1) + '%' }}"
+        },
+        "b_PntB3['component']['content']['value']": {
+          "value": "Create Template"
+        },
+        "b_QKmKx['component']['content']['value']": {
+          "value": "Done"
+        },
+        "b_RBFno['component']['appearance']['emptyMessage']": {
+          "value": "No templates match your filters."
+        },
+        "b_RBFno['component']['content']['addOns']['topToolbar']['primaryActions']['0']['label']": {
+          "value": "Filter"
+        },
+        "b_RBFno['component']['content']['addOns']['topToolbar']['primaryActions']['1']['label']": {
+          "value": "Sort"
+        },
+        "b_RBFno['component']['content']['addOns']['topToolbar']['primaryActions']['2']['label']": {
+          "value": "Keyword Search"
+        },
+        "b_RBFno['component']['content']['columns']['0']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_RBFno['component']['content']['columns']['0']['label']": {
+          "value": "Name"
+        },
+        "b_RBFno['component']['content']['columns']['1']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_RBFno['component']['content']['columns']['1']['label']": {
+          "value": "Template Type"
+        },
+        "b_RBFno['component']['content']['columns']['2']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_RBFno['component']['content']['columns']['2']['label']": {
+          "value": "Department"
+        },
+        "b_RBFno['component']['content']['columns']['3']['label']": {
+          "value": "Sharing"
+        },
+        "b_RBFno['component']['content']['columns']['3']['value']": {
+          "value": "{{ b_RBFno['context']['currentRow']['properties']['sharing'] || 'private' }}"
+        },
+        "b_RBFno['component']['content']['columns']['4']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_RBFno['component']['content']['columns']['4']['label']": {
+          "value": "Used"
+        },
+        "b_RBFno['component']['content']['columns']['5']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_RBFno['component']['content']['columns']['5']['label']": {
+          "value": "Open %"
+        },
+        "b_RBFno['component']['content']['columns']['5']['value']": {
+          "value": "{{ isNaN(parseFloat(b_RBFno['context']['currentRow']['properties']['openRate'])) ? null : +(parseFloat(b_RBFno['context']['currentRow']['properties']['openRate']) * 100).toFixed(1) }}"
+        },
+        "b_RBFno['component']['content']['columns']['6']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_RBFno['component']['content']['columns']['6']['label']": {
+          "value": "Reply %"
+        },
+        "b_RBFno['component']['content']['columns']['6']['value']": {
+          "value": "{{ isNaN(parseFloat(b_RBFno['context']['currentRow']['properties']['replyRate'])) ? null : +(parseFloat(b_RBFno['context']['currentRow']['properties']['replyRate']) * 100).toFixed(1) }}"
+        },
+        "b_RBFno['component']['content']['columns']['7']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_RBFno['component']['content']['columns']['7']['label']": {
+          "value": "Meetings"
+        },
+        "b_RBFno['component']['content']['columns']['8']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_RBFno['component']['content']['columns']['8']['label']": {
+          "value": "Creator"
+        },
+        "b_RBFno['component']['content']['columns']['9']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_RBFno['component']['content']['columns']['9']['label']": {
+          "value": "Last edited"
+        },
+        "b_SO19v['component']['content']['value']": {
+          "value": "Clear filters"
+        },
+        "b_SYEK1['component']['content']['placeholder']": {
+          "value": "Search snippets..."
+        },
+        "b_SmFl4['component']['content']['value']": {
+          "value": "Reusable email, LinkedIn, and call scripts"
+        },
+        "b_TMpHH['component']['content']['value']": {
+          "value": "Mosed used"
+        },
+        "b_Tmrr3['component']['content']['value']": {
+          "value": "Meeting rate"
+        },
+        "b_To8hc['component']['content']['label']": {
+          "value": "V{{ b_AyLdg['context']['item']['properties']['currentVersion'] }}"
+        },
+        "b_U2U8b['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Delete snippet"
+        },
+        "b_U5pat['component']['content']['label']": {
+          "value": "Breakup / close-out"
+        },
+        "b_UrtBD['component']['content']['label']": {
+          "value": "{{ (b_hiyte['context']['item']['properties']['sharing'] === 'team' || b_hiyte['context']['item']['properties']['sharing'] === 'org') ? 'Shared' : 'Private' }}"
+        },
+        "b_V2MHT['component']['content']['value']": {
+          "value": "Follow-ups"
+        },
+        "b_VSTpB['component']['content']['value']": {
+          "value": "{{ b_uswVB['context']['item']['properties']['name'] || '\u2014' }}"
+        },
+        "b_VVPur['component']['content']['value']": {
+          "value": "Duplicate"
+        },
+        "b_VceN0['component']['content']['value']": {
+          "value": "{{ b_AyLdg['context']['item']['properties']?.['owner']?.['name'] || '\u2014' }}"
+        },
+        "b_Ve368['component']['content']['value']": {
+          "value": "Save snippet"
+        },
+        "b_WEUlq['component']['content']['value']": {
+          "value": "{{ b_sF4XI['context']['item']['properties']?.['owner']?.['name'] || '\u2014' }}"
+        },
+        "b_WHiIL['component']['content']['value']": {
+          "value": "\n{{ b_mPoHB['context']['item']['properties']['body'] || '\u2014' }}"
+        },
+        "b_WhUoi['component']['content']['value']": {
+          "value": "{{ b_sF4XI['context']['item']['properties']['subject'] || '\u2014' }}"
+        },
+        "b_WrsSv['component']['content']['value']": {
+          "value": "{{ b_hiyte['context']['item']['properties']['subject'] || '\u2014' }}"
+        },
+        "b_X8nLX['component']['content']['value']": {
+          "value": "Breakup / close-out"
+        },
+        "b_XJoag['component']['content']['label']": {
+          "value": "{{ (b_AyLdg['context']['item']['properties']['sharing'] === 'team' || b_AyLdg['context']['item']['properties']['sharing'] === 'org') ? 'Shared' : 'Private' }}"
+        },
+        "b_XZEtn['component']['content']['value']": {
+          "value": "View"
+        },
+        "b_XbDYv['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_XmdXY['component']['content']['label']": {
+          "value": "Follow-ups"
+        },
+        "b_XnYxD['component']['content']['value']": {
+          "value": "Delete snippet"
+        },
+        "b_XvIgx['component']['content']['value']": {
+          "value": "{{ b_mPoHB['context']['item']['properties']?.['owner']?.['name'] || '\u2014' }}"
+        },
+        "b_YNP5C['component']['content']['label']": {
+          "value": "{{ ((b_4BAYG['context']['item']['properties']['sharing']) === 'team' || (b_4BAYG['context']['item']['properties']['sharing']) === 'org') ? 'Shared' : 'Private' }}"
+        },
+        "b_YPkn7['component']['content']['value']": {
+          "value": "{{ b_RPjTl['context']['item']['properties']['name'] || '\u2014' }}"
+        },
+        "b_YVHvi['component']['content']['value']": {
+          "value": "Create Template"
+        },
+        "b_Z7Hbw['component']['content']['value']": {
+          "value": "Body edited \u00b7"
+        },
+        "b_ZH2HL['component']['content']['value']": {
+          "value": "Drop or pick a form agreement (.docx)"
+        },
+        "b_ZlhH8['component']['content']['value']": {
+          "value": "Highest reply rate"
+        },
+        "b_aDFip['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Edit snippet"
+        },
+        "b_aPBp2['component']['content']['value']": {
+          "value": "{{ (b_4BAYG['context']['item']['properties']['body'] || '').replace(/\\s+/g, ' ').trim() || '\u2014' }}"
+        },
+        "b_aQLi5['component']['content']['inputs']['templateId']": {
+          "value": "e_6a4ca1c095c542323dfac10d"
+        },
+        "b_atFu9['component']['content']['value']": {
+          "value": "Edit"
+        },
+        "b_auA2X['component']['content']['value']": {
+          "value": "{{ b_RavOO['context']['item']['properties']['name'] || '\u2014' }}"
+        },
+        "b_bqiJr['component']['content']['placeholder']": {
+          "value": "Search templates..."
+        },
+        "b_btn_edit['component']['content']['value']": {
+          "value": "Edit"
+        },
+        "b_btn_improve['component']['content']['value']": {
+          "value": "View"
+        },
+        "b_c6i7X['component']['content']['value']": {
+          "value": "PERFORMANCE"
+        },
+        "b_cC5cT['component']['content']['inputs']['heading']": {
+          "value": "No templates match your filters."
+        },
+        "b_cC5cT['component']['content']['inputs']['icon']": {
+          "value": "SvgFilterFunnel01"
+        },
+        "b_cC5cT['component']['content']['inputs']['subtext']": {
+          "value": "Try removing a filter or changing your search."
+        },
+        "b_cGCDt['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Delete snippet"
+        },
+        "b_cJxzS['component']['content']['value']": {
+          "value": "Pinned"
+        },
+        "b_caF4p['component']['content']['value']": {
+          "value": "New snippet"
+        },
+        "b_card_title['component']['content']['value']": {
+          "value": "{{ b_sF4XI['context']['item']['properties']['templateHeading'] || '\u2014' }}"
+        },
+        "b_cxhVz['component']['content']['value']": {
+          "value": "({{ ((func_YMxU4['value'] || {})['FOLLOW_UPS'] || []).length }})"
+        },
+        "b_czNy4['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Pinned"
+        },
+        "b_dHJWV['component']['content']['label']": {
+          "value": "Openings"
+        },
+        "b_eE5xX['component']['content']['value']": {
+          "value": "\u00b7 {{ (t => { if (!t) return ''; if (t < 1e11) t = t * 1000; const h = Math.max(0, Math.floor((Date.now() - t) / 3600000)); const d = Math.floor(h / 24); return d > 0 ? 'Last edited ' + d + (d === 1 ? ' day' : ' days') + ' ago' : 'Last edited ' + h + (h === 1 ? ' hour' : ' hours') + ' ago'; })(Number(e_6a4d431fac1c9e65047e0ce8['data']?.['properties']?.['lastEditedTimeEpoch'])) }}"
+        },
+        "b_eNLrX['component']['content']['value']": {
+          "value": "({{ ((func_YMxU4['value'] || {})['VALUE_PROPS'] || []).length }})"
+        },
+        "b_fCqSb['component']['content']['schema']['layout']['field1']['ui:placeholder']": {
+          "value": "All owners"
+        },
+        "b_fCqSb['component']['content']['schema']['layout']['field2']['ui:placeholder']": {
+          "value": "All status"
+        },
+        "b_fCqSb['component']['content']['schema']['layout']['field3']['ui:placeholder']": {
+          "value": "All usages"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field1']['oneOf']['0']['title']": {
+          "value": "All owners"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field1']['oneOf']['1']['title']": {
+          "value": "Owned by me"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field1']['oneOf']['2']['title']": {
+          "value": "Shared"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field1']['oneOf']['3']['title']": {
+          "value": "Marketing"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field1']['oneOf']['4']['title']": {
+          "value": "Sales"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field1']['oneOf']['5']['title']": {
+          "value": "Sales Ops"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field1']['title']": {
+          "value": "OWNER / TEAM"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field2']['oneOf']['0']['title']": {
+          "value": "All status"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field2']['oneOf']['1']['title']": {
+          "value": "Active"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field2']['oneOf']['2']['title']": {
+          "value": "Draft"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field2']['oneOf']['3']['title']": {
+          "value": "Archived"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field2']['title']": {
+          "value": "STATUS"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field3']['oneOf']['0']['title']": {
+          "value": "All usages"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field3']['oneOf']['1']['title']": {
+          "value": "In sequences"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field3']['oneOf']['2']['title']": {
+          "value": "Not in sequences"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field3']['title']": {
+          "value": "USAGE"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field4']['title']": {
+          "value": "PERFORMANCE"
+        },
+        "b_fCqSb['events']['1']['action']['payload']['title']": {
+          "value": "Filters applied"
+        },
+        "b_fPqrY['component']['content']['value']": {
+          "value": "View"
+        },
+        "b_fhT4t['component']['content']['value']": {
+          "value": "{{ b_d931t['context']['item']['timeLabel'] }} \u00b7 {{ b_d931t['context']['item']['actorName'] }}"
+        },
+        "b_frnRo['component']['content']['value']": {
+          "value": "{{ b_hiyte['context']['item']['properties']['templateHeading'] || '\u2014' }}"
+        },
+        "b_gf19x['component']['content']['value']": {
+          "value": "Reply rate"
+        },
+        "b_heP9u['component']['content']['value']": {
+          "value": "Delete"
+        },
+        "b_hubik['component']['content']['value']": {
+          "value": "{{ b_AyLdg['context']['item']['properties']['body'] || '\u2014' }}"
+        },
+        "b_hw8kH['component']['content']['value']": {
+          "value": "Date range"
+        },
+        "b_i0tRd['component']['content']['value']": {
+          "value": "({{ ((func_YMxU4['value'] || {})['BREAKUP_CLOSE_OUT'] || []).length }})"
+        },
+        "b_i2Ni2['component']['content']['value']": {
+          "value": "Templates"
+        },
+        "b_i9SYW['component']['content']['value']": {
+          "value": "Delete template"
+        },
+        "b_iBLas['component']['content']['value']": {
+          "value": "Openings"
+        },
+        "b_iJNxO['component']['content']['value']": {
+          "value": "{{ (b_RPjTl['context']['item']['properties']['body'] || '').replace(/\\s+/g, ' ').trim() || '\u2014' }}"
+        },
+        "b_icBFM['component']['content']['value']": {
+          "value": "Showing history for"
+        },
+        "b_idxam['component']['content']['value']": {
+          "value": "No actions in this range yet."
+        },
+        "b_jja8L['component']['content']['value']": {
+          "value": "Reusable blurbs for emails, LinkedIn and calls"
+        },
+        "b_jmTj0['component']['content']['value']": {
+          "value": "Owner/Team"
+        },
+        "b_jrOj2['component']['content']['items']['0']['label']": {
+          "value": "Templates"
+        },
+        "b_jrOj2['component']['content']['items']['1']['label']": {
+          "value": "Snippets"
+        },
+        "b_krtSA['component']['content']['value']": {
+          "value": "{{ (func_TrJ0D['value'] || {})['message'] || '' }}"
+        },
+        "b_lZGBH['component']['content']['label']": {
+          "value": "{{ ((b_RavOO['context']['item']['properties']['sharing']) === 'team' || (b_RavOO['context']['item']['properties']['sharing']) === 'org') ? 'Shared' : 'Private' }}"
+        },
+        "b_ltng8['component']['content']['value']": {
+          "value": "All"
+        },
+        "b_m0Oi1['component']['content']['value']": {
+          "value": "{{ e_6a4d431fac1c9e65047e0ce8['data']['properties']['templateHeading'] || '\u2014' }}"
+        },
+        "b_m8NhF['component']['content']['value']": {
+          "value": "No events match these filters."
+        },
+        "b_mGaah['component']['content']['label']": {
+          "value": "{{ ((b_qMs1z['context']['item']['properties']['sharing']) === 'team' || (b_qMs1z['context']['item']['properties']['sharing']) === 'org') ? 'Shared' : 'Private' }}"
+        },
+        "b_mZ4cW['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_meyL2['component']['content']['value']": {
+          "value": "Apply"
+        },
+        "b_mfxIC['component']['content']['value']": {
+          "value": "{{ '\u00b7 ' + ((b_ifTdc['context']['item']['entries'] || []).length) + (((b_ifTdc['context']['item']['entries'] || []).length) === 1 ? ' change' : ' changes') }}"
+        },
+        "b_nOieM['component']['content']['value']": {
+          "value": "{{ b_mPoHB['context']['item']['properties']['templateHeading'] || '\u2014' }}"
+        },
+        "b_nRvVT['component']['content']['value']": {
+          "value": "Close"
+        },
+        "b_npFhI['component']['content']['value']": {
+          "value": "{{ b_RBFno['context']['currentRow']['properties']['templateHeading'] || '\u2014' }}"
+        },
+        "b_o7xaJ['component']['content']['value']": {
+          "value": "{{ b_AyLdg['context']['item']['properties']['templateHeading'] || '\u2014' }}"
+        },
+        "b_oLUgF['component']['content']['value']": {
+          "value": "{{ b_AyLdg['context']['item']['properties']['subject'] || '\u2014' }}"
+        },
+        "b_oRSoN['component']['content']['value']": {
+          "value": "Clear"
+        },
+        "b_otfYr['component']['content']['label']": {
+          "value": "{{ ((b_R29cw['context']['item']['properties']['sharing']) === 'team' || (b_R29cw['context']['item']['properties']['sharing']) === 'org') ? 'Shared' : 'Private' }}"
+        },
+        "b_p8cgl['component']['content']['value']": {
+          "value": "{{ var_r3JaM['value']?.['before'] || '(empty)' }}"
+        },
+        "b_pCUPx['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Delete snippet"
+        },
+        "b_pF0zF['component']['content']['primaryActions']['0']['label']": {
+          "value": "Filter"
+        },
+        "b_pIH1I['component']['content']['value']": {
+          "value": "{{ (t => { if (!t) return ''; if (t < 1e11) t = t * 1000; const h = Math.max(0, Math.floor((Date.now() - t) / 3600000)); const d = Math.floor(h / 24); return d > 0 ? 'Last edited ' + d + (d === 1 ? ' day' : ' days') + ' ago' : 'Last edited ' + h + (h === 1 ? ' hour' : ' hours') + ' ago'; })(Number(b_sF4XI?.['context']?.['item']?.['properties']?.['lastEditedTimeEpoch'])) }}"
+        },
+        "b_pZh4s['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Edit snippet"
+        },
+        "b_pmFET['component']['content']['value']": {
+          "value": "({{ ((func_YMxU4['value'] || {})['OPENINGS'] || []).length }})"
+        },
+        "b_preview_body['component']['content']['value']": {
+          "value": "\n{{ b_sF4XI['context']['item']['properties']['body'] || '\u2014' }}"
+        },
+        "b_preview_subject_row['component']['content']['value']": {
+          "value": "Subject: "
+        },
+        "b_q3qX8['component']['content']['label']": {
+          "value": "Drop or click to upload .docx"
+        },
+        "b_q6QsN['component']['content']['addOns']['tooltip']['content']": {
+          "value": "More actions"
+        },
+        "b_q7tnM['component']['content']['value']": {
+          "value": "After"
+        },
+        "b_qCM1I['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Delete snippet"
+        },
+        "b_qCjrQ['component']['content']['value']": {
+          "value": "Clear goes back to the last 30 days."
+        },
+        "b_qMvaQ['component']['content']['addOns']['tooltip']['content']": {
+          "value": "More actions"
+        },
+        "b_qR8T0['component']['content']['value']": {
+          "value": "No matches"
+        },
+        "b_rHvEv['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Edit snippet"
+        },
+        "b_rOmYr['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Edit snippet"
+        },
+        "b_s7nXj['component']['content']['placeholder']": {
+          "value": "Search template by name"
+        },
+        "b_s9C4n['component']['content']['value']": {
+          "value": "Retry"
+        },
+        "b_sRTqK['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Date range"
+        },
+        "b_swmJY['component']['content']['value']": {
+          "value": "Unpin"
+        },
+        "b_tNfZR['component']['content']['value']": {
+          "value": "Open rate"
+        },
+        "b_tfVMG['component']['content']['value']": {
+          "value": "{{ (var_r3JaM['value']?.['entityName'] || '') + (var_r3JaM['value']?.['actorName'] ? ' \u00b7 ' + var_r3JaM['value']['actorName'] : '') + (var_r3JaM['value']?.['timeLabel'] ? ' \u00b7 ' + var_r3JaM['value']['timeLabel'] : '') }}"
+        },
+        "b_tpIqc['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Pin template"
+        },
+        "b_tztQu['component']['content']['value']": {
+          "value": "Subject: "
+        },
+        "b_uGer2['component']['content']['value']": {
+          "value": "{{ (func_TrJ0D['value'] || {})['title'] || 'No templates yet' }}"
+        },
+        "b_uV4lS['component']['content']['value']": {
+          "value": "\u2192"
+        },
+        "b_usPEU['component']['content']['value']": {
+          "value": "Show last 30 days"
+        },
+        "b_w8OFX['component']['content']['value']": {
+          "value": "{{ ((e_6af2c8b58650c21ecc17cc2a['data']['objects'] || []).find(r => r && String(r.id) === String(var_D5faA['value'] || '')) || {})['properties']?.['isPinned'] === true ? 'Unpin' : 'Set as pinned' }}"
+        },
+        "b_wFvIc['component']['content']['value']": {
+          "value": "Template history"
+        },
+        "b_wKYt6['component']['content']['value']": {
+          "value": "Recentyl used"
+        },
+        "b_wOKqP['component']['content']['value']": {
+          "value": "{{ var_r3JaM['value']?.['after'] || '(empty)' }}"
+        },
+        "b_x7mp2['component']['content']['value']": {
+          "value": "Upload template"
+        },
+        "b_y0ZIH['component']['content']['value']": {
+          "value": "Delete template"
+        },
+        "b_yXF0p['component']['content']['value']": {
+          "value": "Snippets"
+        },
+        "b_ygGtj['component']['content']['value']": {
+          "value": "Duplicate"
+        },
+        "b_zLq4F['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Edit snippet"
+        },
+        "b_zWKhb['component']['content']['label']": {
+          "value": "CTAs & meeting asks"
+        },
+        "b_zZrFB['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_ztaW5['component']['content']['label']": {
+          "value": "V{{ e_6a4d431fac1c9e65047e0ce8['data']['properties']['currentVersion'] }}"
+        }
+      }
+    },
+    "standard": false,
+    "version": 3191
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6a4cca1b2dae9d196020c63d",
+  "key": "e_i18n_namespace:e_6a4cca1b2dae9d196020c63d",
+  "schemaVersion": 1,
+  "version": 3191
+}

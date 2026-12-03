@@ -1,0 +1,105 @@
+{
+  "entity": {
+    "createdTime": 1792148215855,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332913,
+      "deployedBy": 3,
+      "entityVersion": 176,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a569618e37aa80dd4af640f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332919,
+    "modifiedTime": 1796129332919,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_V4fFW",
+              "payload": {
+                "title": "Can you please retry again",
+                "type": "success"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_wa4MP"
+          }
+        ],
+        "successEvents": []
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_update_records",
+        "resourceVersion": 824
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_oo0Un",
+          "p": [
+            "var_oo0Un['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToUpdate": "SINGLE",
+        "object_type": "sdr_sequence_wise_prospects",
+        "page": {
+          "limit": 20,
+          "offset": 0
+        },
+        "skipIfBlank": false,
+        "skipSchemaValidation": true,
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ var_oo0Un['value'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        },
+        "unsetIfNull": false,
+        "updateFields": [
+          {}
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "update_status_pending",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 176
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a569618e37aa80dd4af640f",
+  "key": "e_data_source:e_6a569618e37aa80dd4af640f",
+  "schemaVersion": 1,
+  "version": 176
+}

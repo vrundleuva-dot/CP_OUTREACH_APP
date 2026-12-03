@@ -1,0 +1,80 @@
+{
+  "entity": {
+    "createdTime": 1792148215485,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332092,
+      "deployedBy": 3,
+      "entityVersion": 179,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a590ff46454dc4d22f7c6b5",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332097,
+    "modifiedTime": 1796129332097,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 417
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.content"
+        },
+        {
+          "p": "inputs.parameters.category"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_rKe6s",
+          "p": [
+            "b_rKe6s['value']"
+          ]
+        },
+        {
+          "id": "b_o3aUP",
+          "p": [
+            "b_o3aUP['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "parameters": {
+          "category": "{{ b_o3aUP['value'] }}",
+          "content": "{{ b_rKe6s['value'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a5280c1ac1c9e6504a937d4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Fetch_Notes_copy",
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 179
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a590ff46454dc4d22f7c6b5",
+  "key": "e_data_source:e_6a590ff46454dc4d22f7c6b5",
+  "schemaVersion": 1,
+  "version": 179
+}

@@ -1,0 +1,118 @@
+{
+  "entity": {
+    "createdTime": 1792148215285,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796214010945,
+      "deployedBy": 3,
+      "entityVersion": 182,
+      "version": 132
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a6a650698cb7c7677f3a413",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796214010950,
+    "modifiedTime": 1796214010950,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 657
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['opportunityId']"
+          ]
+        },
+        {
+          "id": "e_6a4e4b7af0fc262d964318e9",
+          "p": [
+            "e_6a4e4b7af0fc262d964318e9['data']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 2000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ op: 'OR', values: [ { field: 'properties_effectsOpportunity', op: 'IN', values: [pageInputs['opportunityId']] }, { field: 'properties_salesforceContactId', op: 'IN', values: (((e_6a4e4b7af0fc262d964318e9['data'] || {})['properties'] || {})['prospect_ids'] || []).length ? ((e_6a4e4b7af0fc262d964318e9['data'] || {})['properties'] || {})['prospect_ids'] : ['__none__'] } ] }) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d4",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "fetchRecordsSdrProspects1",
+      "options": {
+        "cacheConfig": {},
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "// Query response is available as the `data` variable\nreturn data.objects.map(item => item.id);",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "type": "array"
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 182
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a6a650698cb7c7677f3a413",
+  "key": "e_data_source:e_6a6a650698cb7c7677f3a413",
+  "schemaVersion": 1,
+  "version": 182
+}

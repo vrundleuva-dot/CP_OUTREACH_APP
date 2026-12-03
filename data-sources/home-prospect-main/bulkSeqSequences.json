@@ -1,0 +1,203 @@
+{
+  "entity": {
+    "createdTime": 1794432604906,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324313,
+      "deployedBy": 3,
+      "entityVersion": 52,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af4b3f1a9e4d66ca4da0e1b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324319,
+    "modifiedTime": 1796129324319,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_C5jdO",
+              "payload": {
+                "description": "{{ e_6af4b3f1a9e4d66ca4da0e1b['error']['message'] || 'Please try again.' }}",
+                "title": "Couldn't load sequences",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_5m5oh"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_tdYw7",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (function(){var rows=(e_6af4b3f1a9e4d66ca4da0e1b['data']||{})['objects']||[];var enr=(e_6afcc06d2aca7d6fd9562443['data']||{})['objects']||[];var counts={};enr.forEach(function(r){var sid=r&&r.properties?r.properties.sequenceId:null;if(sid){counts[sid]=(counts[sid]||0)+1;} });var isTest=function(t){var tl=String(t||'').trim().toLowerCase();return tl.indexOf('qa')===0||tl.indexOf('zz')===0||tl.indexOf('copy of')===0||tl.indexOf('a/b test')!==-1;};return rows.filter(function(row){var p=(row&&row.properties)?row.properties:{};return !isTest(p.title);}).map(function(row){return Object.assign({},row,{enrolled:counts[row.id]||0});}).sort(function(a,b){return (b.enrolled||0)-(a.enrolled||0);});})()[0]['id'] }}"
+                },
+                "variableId": "var_t5Wt7"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": ""
+                      },
+                      "property": "{{ var_t5Wt7['value'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EXISTS"
+                      },
+                      "property": "{{ e_6af4b3f1a9e4d66ca4da0e1b['data'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EXISTS"
+                      },
+                      "property": "{{ e_6afcc06d2aca7d6fd9562443['data'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "GT",
+                        "value": "0"
+                      },
+                      "property": "{{ (function(){var rows=(e_6af4b3f1a9e4d66ca4da0e1b['data']||{})['objects']||[];var enr=(e_6afcc06d2aca7d6fd9562443['data']||{})['objects']||[];var counts={};enr.forEach(function(r){var sid=r&&r.properties?r.properties.sequenceId:null;if(sid){counts[sid]=(counts[sid]||0)+1;} });var isTest=function(t){var tl=String(t||'').trim().toLowerCase();return tl.indexOf('qa')===0||tl.indexOf('zz')===0||tl.indexOf('copy of')===0||tl.indexOf('a/b test')!==-1;};return rows.filter(function(row){var p=(row&&row.properties)?row.properties:{};return !isTest(p.title);}).map(function(row){return Object.assign({},row,{enrolled:counts[row.id]||0});}).sort(function(a,b){return (b.enrolled||0)-(a.enrolled||0);});})().length }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ZAcyU"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16517
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[2].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[3].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[4].filter.value"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_8eVQj",
+          "p": [
+            "func_8eVQj['value']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['email']"
+          ]
+        },
+        {
+          "id": "b_74UbG",
+          "p": [
+            "b_74UbG['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequences",
+        "page": {
+          "limit": 2000,
+          "paginateBy": "OFFSET"
+        },
+        "searchField": {
+          "expression": "{{ b_74UbG['value'] || '' }}",
+          "fields": [
+            "properties_title"
+          ]
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "NOT_EQUAL",
+                "value": "Archived"
+              },
+              "property": "properties_status"
+            },
+            {
+              "filter": {
+                "operator": "EXISTS"
+              },
+              "property": "properties_currentVersionId"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ String(((func_8eVQj['value'] || {})['isActing'] && (func_8eVQj['value'] || {})['ownerEmail']) ? (func_8eVQj['value'] || {})['ownerEmail'] : (userContext['email'] || '')).toLowerCase() }}"
+              },
+              "property": "properties_owner"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ String(((func_8eVQj['value'] || {})['isActing'] && (func_8eVQj['value'] || {})['ownerEmail']) ? (func_8eVQj['value'] || {})['ownerEmail'] : (userContext['email'] || '')).toLowerCase() }}"
+              },
+              "property": "properties_owner"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ String(((func_8eVQj['value'] || {})['isActing'] && (func_8eVQj['value'] || {})['ownerEmail']) ? (func_8eVQj['value'] || {})['ownerEmail'] : (userContext['email'] || '')).toLowerCase() }}"
+              },
+              "property": "properties_owner"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "bulkSeqSequences",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 52
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af4b3f1a9e4d66ca4da0e1b",
+  "key": "e_data_source:e_6af4b3f1a9e4d66ca4da0e1b",
+  "schemaVersion": 1,
+  "version": 52
+}

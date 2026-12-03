@@ -1,0 +1,90 @@
+{
+  "entity": {
+    "createdTime": 1793135513730,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328482,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ade01095236864dd83bd304",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328487,
+    "modifiedTime": 1796129328487,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3171
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.entityId"
+        },
+        {
+          "p": "inputs.parameters.entityName"
+        },
+        {
+          "p": "inputs.parameters.changeRows"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_oBLE6",
+          "p": [
+            "b_oBLE6['selectedRow']['id']",
+            "b_oBLE6['selectedRow']['properties']['title']"
+          ]
+        },
+        {
+          "id": "var_0nlR9",
+          "p": [
+            "var_0nlR9['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6addfdad6112da3e23a51041",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "sequence_archived",
+          "actionText": "Archived",
+          "category": "config",
+          "changeRows": "{{ [{ \"field\": \"Status\", \"before\": String(var_0nlR9['value'] || ''), \"after\": \"Archive\", \"isLongText\": false }] }}",
+          "entityId": "{{ b_oBLE6['selectedRow']['id'] }}",
+          "entityName": "{{ b_oBLE6['selectedRow']['properties']['title'] }}",
+          "entityType": "sequence",
+          "source": "app"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "logSequenceArchived",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ade01095236864dd83bd304",
+  "key": "e_data_source:e_6ade01095236864dd83bd304",
+  "schemaVersion": 1,
+  "version": 155
+}

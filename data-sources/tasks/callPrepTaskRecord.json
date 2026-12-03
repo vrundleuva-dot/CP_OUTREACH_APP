@@ -1,0 +1,128 @@
+{
+  "entity": {
+    "createdTime": 1793135514628,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129329582,
+      "deployedBy": 3,
+      "entityVersion": 157,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adc5b1a925d282255e5be6d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329590,
+    "modifiedTime": 1796129329590,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ (function (v, s, p) { function ok(x) { x = String(x == null ? '' : x).trim(); return (x === '' || x === 'undefined' || x === 'null') ? '' : x; } return ok(v) || ok(s) || ok(p); })(var_B3SwE['value'], ((e_6a509cb995c542323d18ac42['data'] || {})['object'] || {})['id'], pageInputs['taskId']) }}"
+              },
+              {
+                "filter": {
+                  "operator": "MAX_LENGTH",
+                  "value": "0"
+                },
+                "property": "{{ (function (v, s, p) { function ok(x) { x = String(x == null ? '' : x).trim(); return (x === '' || x === 'undefined' || x === 'null') ? '' : x; } return ok(v) || ok(s) || ok(p); })(var_B3SwE['value'], ((e_6a509cb995c542323d18ac42['data'] || {})['object'] || {})['id'], pageInputs['taskId']) }}"
+              }
+            ],
+            "operator": "OR"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16457
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_B3SwE",
+          "p": [
+            "var_B3SwE['value']"
+          ]
+        },
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['taskId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToFetch": "SINGLE",
+        "object_type": "cp_tasks_new_build",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ (function (v, s, p) { function ok(x) { x = String(x == null ? '' : x).trim(); return (x === '' || x === 'undefined' || x === 'null') ? '' : x; } return ok(v) || ok(s) || ok(p); })(var_B3SwE['value'], ((e_6a509cb995c542323d18ac42['data'] || {})['object'] || {})['id'], pageInputs['taskId']) }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "callPrepTaskRecord",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 157
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adc5b1a925d282255e5be6d",
+  "key": "e_data_source:e_6adc5b1a925d282255e5be6d",
+  "schemaVersion": 1,
+  "version": 157
+}

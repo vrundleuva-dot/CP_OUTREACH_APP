@@ -1,0 +1,189 @@
+{
+  "entity": {
+    "createdTime": 1793135514253,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129329128,
+      "deployedBy": 3,
+      "entityVersion": 167,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adcb7395236864dd81c69f9",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329133,
+    "modifiedTime": 1796129329133,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "executeScript",
+              "id": "act_Xhkqw",
+              "payload": {
+                "script": "actions.showNotification({ title: \"Couldn't create the Teams meeting. Check your Microsoft connection and try again.\", type: 'error' });"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Lbqlt"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "executeScript",
+              "id": "act_XvEX6",
+              "payload": {
+                "script": "var dateVal = String(b_bSwPK['data']['date'] || '').slice(0,10);\nvar startVal = b_bSwPK['data']['startTime'];\nvar startEpoch = new Date(dateVal + 'T' + startVal).getTime();\nvar now = new Date();\nvar day = now.getDay();\nvar diffToMonday = day === 0 ? -6 : 1 - day;\nvar thisMonday = new Date(now.getFullYear(), now.getMonth(), now.getDate() + diffToMonday);\nthisMonday.setHours(0,0,0,0);\nvar meetingDate = new Date(startEpoch);\nvar meetingDay = meetingDate.getDay();\nvar diffToMeetingMonday = meetingDay === 0 ? -6 : 1 - meetingDay;\nvar meetingMonday = new Date(meetingDate.getFullYear(), meetingDate.getMonth(), meetingDate.getDate() + diffToMeetingMonday);\nmeetingMonday.setHours(0,0,0,0);\nvar weeksDiff = Math.round((meetingMonday.getTime() - thisMonday.getTime()) / (7*24*60*60*1000));\nvar_PQxHS.setValue(weeksDiff);\nvar_LjojU.setValue('');\nb_HZCDC.hideModal();\nvar sfRes = e_6adcb7395236864dd81c69f9['data'] || {};\nvar sfSet = ((e_6b06a0d4466277122d06f19e['data'] || {})['properties']) || {};\nvar sfStatus = String(sfRes['sfStatus'] || '');\nvar sfLine = '';\nvar sfWarn = '';\nif (sfSet['salesforceEnabled'] !== true || sfStatus === 'disabled') {\n  sfLine = 'Saved in the app (Salesforce not connected)';\n} else if (sfStatus === 'pending') {\n  sfLine = 'Saved; syncing to Salesforce';\n} else if (sfStatus === 'refused') {\n  sfWarn = sfRes['sfMessage'] || 'Salesforce did not accept this change.';\n}\nvar sfToast = { title: 'Meeting scheduled', type: 'success' };\nif (sfLine) {\n  sfToast.description = sfLine;\n}\nactions.showNotification(sfToast);\nif (sfWarn) {\n  actions.showNotification({ title: sfWarn, type: 'warning' });\n}\ne_6adcb7330881d2257a36cb5e.trigger();\ne_6af2ce2c50d3391987096c90.trigger();\ne_6adcb7355236864dd81c6963.trigger();\ne_6adcb737925d282255f5bef2.trigger();\nsetTimeout(function(){ func_Gsb7S.trigger(); }, 900);"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6adcb7395236864dd81c69f9['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ieFpj"
+          },
+          {
+            "action": {
+              "actionType": "executeScript",
+              "id": "act_6Laxc",
+              "payload": {
+                "script": "var res = e_6adcb7395236864dd81c69f9['data'] || {};\nvar code = res['code'] || '';\nvar msg = res['errorMessage'] || res['message'] || '';\nif (!msg && code === 'ACCESS_DENIED') {\n  msg = \"You don't have edit access to this rep's calendar.\";\n}\nif (!msg && code === 'REP_NOT_FOUND') {\n  msg = \"We couldn't find that rep. Switch back to your own calendar and try again.\";\n}\nif (!msg) {\n  msg = \"Couldn't create the Teams meeting. Check your Microsoft connection and try again.\";\n}\nactions.showNotification({ title: msg, type: 'error' });"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ e_6adcb7395236864dd81c69f9['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Mkdhf"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3170
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectId"
+        },
+        {
+          "p": "inputs.parameters.title"
+        },
+        {
+          "p": "inputs.parameters.agenda"
+        },
+        {
+          "p": "inputs.parameters.startEpochOfCall"
+        },
+        {
+          "p": "inputs.parameters.endEpochOfCall"
+        },
+        {
+          "p": "inputs.parameters.repEmail"
+        },
+        {
+          "p": "inputs.parameters.videoEnabled"
+        },
+        {
+          "p": "inputs.parameters.repTimeZone"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_bSwPK",
+          "p": [
+            "b_bSwPK['data']['prospect']",
+            "b_bSwPK['data']['title']",
+            "b_bSwPK['data']['agenda']",
+            "b_bSwPK['data']['date']",
+            "b_bSwPK['data']['startTime']",
+            "b_bSwPK['data']['endTime']"
+          ]
+        },
+        {
+          "id": "b_C92ra",
+          "p": [
+            "b_C92ra['value']"
+          ]
+        },
+        {
+          "id": "b_fpD59",
+          "p": [
+            "b_fpD59['value']"
+          ]
+        },
+        {
+          "id": "func_84K63",
+          "p": [
+            "func_84K63['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6adcb0cbf3cd5f19ed4467bc",
+        "parameters": {
+          "agenda": "{{ (b_C92ra['value'] === false) ? (b_fpD59['value'] || 'I will call you.') : b_bSwPK['data']['agenda'] }}",
+          "endEpochOfCall": "{{ new Date(b_bSwPK['data']['date'].slice(0,10) + 'T' + b_bSwPK['data']['endTime']).getTime() }}",
+          "prospectId": "{{ b_bSwPK['data']['prospect'] }}",
+          "repEmail": "{{ (func_84K63['value'] || {})['isActing'] ? ((func_84K63['value'] || {})['ownerEmail'] || '') : '' }}",
+          "repTimeZone": "{{ (func_84K63['value'] || {})['isActing'] ? Intl.DateTimeFormat().resolvedOptions().timeZone : undefined }}",
+          "startEpochOfCall": "{{ new Date(b_bSwPK['data']['date'].slice(0,10) + 'T' + b_bSwPK['data']['startTime']).getTime() }}",
+          "title": "{{ (b_bSwPK['data']['title'] || '').trim() || 'Meeting' }}",
+          "videoEnabled": "{{ b_C92ra['value'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adcb22f5236864dd81bfaee",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Create_Teams_Meeting",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 167
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adcb7395236864dd81c69f9",
+  "key": "e_data_source:e_6adcb7395236864dd81c69f9",
+  "schemaVersion": 1,
+  "version": 167
+}

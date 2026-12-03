@@ -1,0 +1,79 @@
+{
+  "entity": {
+    "createdTime": 1794432604899,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324294,
+      "deployedBy": 3,
+      "entityVersion": 50,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af4b6fda9e4d66ca4da6db8",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324299,
+    "modifiedTime": 1796129324299,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Yexnb",
+              "payload": {
+                "title": "Could not load the stage list. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_MDsx9"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_aggregate_records",
+        "resourceVersion": 2766
+      },
+      "dpOn": [],
+      "inputs": {
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 5000,
+          "offset": 0
+        },
+        "projections": [
+          {
+            "aggregationFunction": "DISTINCT",
+            "alias": "v",
+            "name": "properties_prospectRelationStage"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "bulkStageOptions",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 50
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af4b6fda9e4d66ca4da6db8",
+  "key": "e_data_source:e_6af4b6fda9e4d66ca4da6db8",
+  "schemaVersion": 1,
+  "version": 50
+}

@@ -1,0 +1,158 @@
+{
+  "entity": {
+    "createdTime": 1794512744600,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323930,
+      "deployedBy": 3,
+      "entityVersion": 38,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af5ed13bba6107ebbd4c6f7",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323936,
+    "modifiedTime": 1796129323936,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "skip"
+                },
+                "property": "{{ (function(){ var cs=b_k61KY['changesetList']||[]; var last=cs[cs.length-1]||{}; var id=last['id']||((b_k61KY['selectedRow']||{})['id']); var v; var f=(last['updateFields']||[]).find(function(x){return x && (x.fieldName==='properties.owner_name'||x.fieldName==='owner_name');}); if(f) v=f['value']; if(v===undefined){ var m=((b_k61KY['changesetMap']||{})[id])||{}; v=(m['properties']||{})['owner_name']; if(v===undefined) v=m['properties.owner_name']; if(v===undefined) v=m['owner_name']; } return (v===undefined||v===null||v==='') ? 'skip' : 'run'; })() }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_BWdG7",
+              "payload": {
+                "title": "Could not update the owner. Please try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_uuuGE"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ycIbH",
+              "payload": {
+                "title": "Owner updated",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Ubgds"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_bdURH",
+              "payload": {
+                "dataSourceId": "e_6a4cfcab9e17db0d2934165e",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_yB8DU"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_update_record_fields_by_id",
+        "resourceVersion": 16487,
+        "type": "APPLICATION"
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.recordId"
+        },
+        {
+          "p": "inputs.updateFields[0].setValue"
+        },
+        {
+          "p": "inputs.updateFields[1].setValue"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_k61KY",
+          "p": [
+            "b_k61KY['changesetList']",
+            "b_k61KY['selectedRow']",
+            "b_k61KY['changesetMap']",
+            "b_k61KY['currentData']"
+          ]
+        },
+        {
+          "id": "func_2SKy6",
+          "p": [
+            "func_2SKy6['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "OBJ_cm_opportunity",
+        "recordId": "{{ (function(){ var cs=b_k61KY['changesetList']||[]; var last=cs[cs.length-1]; return (last && last['id']) || ((b_k61KY['selectedRow']||{})['id']) || ''; })() }}",
+        "skipIfBlank": false,
+        "skipPermissionCheck": false,
+        "skipSchemaValidation": true,
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.owner_name",
+            "setValue": "{{ (function(){ var cs=b_k61KY['changesetList']||[]; var last=cs[cs.length-1]||{}; var id=last['id']||((b_k61KY['selectedRow']||{})['id']); var v; var f=(last['updateFields']||[]).find(function(x){return x && (x.fieldName==='properties.owner_name'||x.fieldName==='owner_name');}); if(f) v=f['value']; if(v===undefined){ var m=((b_k61KY['changesetMap']||{})[id])||{}; v=(m['properties']||{})['owner_name']; if(v===undefined) v=m['properties.owner_name']; if(v===undefined) v=m['owner_name']; } if(v===undefined){ var rows=b_k61KY['currentData']||[]; var r=rows.find(function(x){return x && x['id']===id;}) || ((((b_k61KY['selectedRow']||{})['id'])===id) ? b_k61KY['selectedRow'] : null); var cur=r ? ((r['properties']||{})['owner_name']) : undefined; v=cur; } return v; })() }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.owner_id",
+            "setValue": "{{ (function(){ var cs=b_k61KY['changesetList']||[]; var last=cs[cs.length-1]||{}; var id=last['id']||((b_k61KY['selectedRow']||{})['id']); var v; var f=(last['updateFields']||[]).find(function(x){return x && (x.fieldName==='properties.owner_name'||x.fieldName==='owner_name');}); if(f) v=f['value']; if(v===undefined){ var m=((b_k61KY['changesetMap']||{})[id])||{}; v=(m['properties']||{})['owner_name']; if(v===undefined) v=m['properties.owner_name']; if(v===undefined) v=m['owner_name']; } if(v!==undefined){ var match=(func_2SKy6['value']||[]).find(function(o){ return o.label===v; }); return match ? match.value : ''; } var rows=b_k61KY['currentData']||[]; var r=rows.find(function(x){return x && x['id']===id;}) || ((((b_k61KY['selectedRow']||{})['id'])===id) ? b_k61KY['selectedRow'] : null); var cur=r ? ((r['properties']||{})['owner_id']) : undefined; return r ? ((r['properties']||{})['owner_id']) : undefined; })() }}"
+          }
+        ],
+        "writeThroughSessionVariables": false
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d6",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "updateOpportunityOwnerInline",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 38
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af5ed13bba6107ebbd4c6f7",
+  "key": "e_data_source:e_6af5ed13bba6107ebbd4c6f7",
+  "schemaVersion": 1,
+  "version": 38
+}

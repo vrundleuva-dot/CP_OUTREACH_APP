@@ -1,0 +1,192 @@
+{
+  "entity": {
+    "createdTime": 1794512744550,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323844,
+      "deployedBy": 3,
+      "entityVersion": 38,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af5ed92178a66120f735a55",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323850,
+    "modifiedTime": 1796129323850,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "skip"
+                },
+                "property": "{{ (function(){ var cs=b_7Ix9l['changesetList']||[]; var last=cs[cs.length-1]||{}; var id=last['id']||((b_7Ix9l['selectedRow']||{})['id']); var v; var f=(last['updateFields']||[]).find(function(x){return x && (x.fieldName==='properties.tags'||x.fieldName==='tags');}); if(f) v=f['value']; if(v===undefined){ var m=((b_7Ix9l['changesetMap']||{})[id])||{}; v=(m['properties']||{})['tags']; if(v===undefined) v=m['properties.tags']; if(v===undefined) v=m['tags']; } return (v===undefined||v===null) ? 'skip' : 'run'; })() }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Zgg2Y",
+              "payload": {
+                "title": "Couldn't update tags",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_KlSb6"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_CFFt0",
+              "payload": {
+                "title": "Tags updated",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6af5ed92178a66120f735a55['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_d95an"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_55eS0",
+              "payload": {
+                "dataSourceId": "e_6a4e5851ac1c9e6504841516",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_9praj"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_prAyR",
+              "payload": {
+                "description": "{{ (e_6af5ed92178a66120f735a55['data'] || {})['message'] || '' }}",
+                "title": "Couldn't update tags",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6af5ed92178a66120f735a55['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_dvaqx"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3270
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.parameters.accountRecordId"
+        },
+        {
+          "p": "inputs.parameters.fields"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_7Ix9l",
+          "p": [
+            "b_7Ix9l['changesetList']",
+            "b_7Ix9l['selectedRow']",
+            "b_7Ix9l['changesetMap']",
+            "b_7Ix9l['currentData']"
+          ]
+        },
+        {
+          "id": "func_mUE3B",
+          "p": [
+            "func_mUE3B['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b01f6b7fb34914f419aaa37",
+        "executeOnSameVM": false,
+        "parameters": {
+          "accountRecordId": "{{ (function(){ var cs=b_7Ix9l['changesetList']||[]; var last=cs[cs.length-1]; return (last && last['id']) || ((b_7Ix9l['selectedRow']||{})['id']) || ''; })() }}",
+          "action": "update_fields",
+          "fields": "{{ { \"tags\": (function(){ var cs=b_7Ix9l['changesetList']||[]; var last=cs[cs.length-1]||{}; var id=last['id']||((b_7Ix9l['selectedRow']||{})['id']); var v; var f=(last['updateFields']||[]).find(function(x){return x && (x.fieldName==='properties.tags'||x.fieldName==='tags');}); if(f) v=f['value']; if(v===undefined){ var m=((b_7Ix9l['changesetMap']||{})[id])||{}; v=(m['properties']||{})['tags']; if(v===undefined) v=m['properties.tags']; if(v===undefined) v=m['tags']; } if(v===undefined){ var rows=b_7Ix9l['currentData']||[]; var r=rows.find(function(x){return x && x['id']===id;}) || ((((b_7Ix9l['selectedRow']||{})['id'])===id) ? b_7Ix9l['selectedRow'] : null); var cur=r ? ((r['properties']||{})['tags']) : undefined; v=cur; } return v; })() } }}",
+          "viewAs": "{{ (func_mUE3B['value'] || {})['ownerEmail'] || '' }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "updateAccountTagsInline",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 38
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af5ed92178a66120f735a55",
+  "key": "e_data_source:e_6af5ed92178a66120f735a55",
+  "schemaVersion": 1,
+  "version": 38
+}

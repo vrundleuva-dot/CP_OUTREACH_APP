@@ -1,0 +1,144 @@
+{
+  "entity": {
+    "createdTime": 1793461307248,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326489,
+      "deployedBy": 3,
+      "entityVersion": 110,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae5d9d6b4f0d14b279e9a04",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326496,
+    "modifiedTime": 1796129326496,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "LT",
+                  "value": "1"
+                },
+                "property": "{{ [String((((e_6ad91c83f74f296705c5910a['data'] || {})['properties'] || {})['accountId'] || '')).trim(), String((((e_6ae5f627b4f0d14b27a4ef58['data'] || {})['id'] && (e_6ae5f627b4f0d14b27a4ef58['data'] || {})['id'] === String(((((e_6a509cb995c542323d18ac42['data'] || {})['object'] || {})['properties'] || {})['prospectId'] || '')).trim()) ? (((e_6ae5f627b4f0d14b27a4ef58['data'] || {})['properties'] || {})['accountNumber'] || '') : '') || ((((e_6a560a386454dc4d22e7b04a['data'] || {})['recordId'] || (e_6a560a386454dc4d22e7b04a['data'] || {})['prospectId']) && String((e_6a560a386454dc4d22e7b04a['data'] || {})['recordId'] || (e_6a560a386454dc4d22e7b04a['data'] || {})['prospectId']) === String(((((e_6a509cb995c542323d18ac42['data'] || {})['object'] || {})['properties'] || {})['prospectId'] || '')).trim()) ? ((e_6a560a386454dc4d22e7b04a['data'] || {})['accountNumber'] || '') : '')).trim()].filter(Boolean).length }}"
+              }
+            ],
+            "operator": "OR"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_TlJIi",
+              "payload": {
+                "description": "Close the window and open it again to retry.",
+                "title": "Could not load the account for this prospect",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_t2vhj"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16453
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6ad91c83f74f296705c5910a",
+          "p": [
+            "e_6ad91c83f74f296705c5910a['data']"
+          ]
+        },
+        {
+          "id": "e_6ae5f627b4f0d14b27a4ef58",
+          "p": [
+            "e_6ae5f627b4f0d14b27a4ef58['data']"
+          ]
+        },
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']"
+          ]
+        },
+        {
+          "id": "e_6a560a386454dc4d22e7b04a",
+          "p": [
+            "e_6a560a386454dc4d22e7b04a['data']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.accountName",
+          "properties.accountNumber"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_account",
+        "page": {
+          "limit": 5,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ [String((((e_6ad91c83f74f296705c5910a['data'] || {})['properties'] || {})['accountId'] || '')).trim(), String((((e_6ae5f627b4f0d14b27a4ef58['data'] || {})['id'] && (e_6ae5f627b4f0d14b27a4ef58['data'] || {})['id'] === String(((((e_6a509cb995c542323d18ac42['data'] || {})['object'] || {})['properties'] || {})['prospectId'] || '')).trim()) ? (((e_6ae5f627b4f0d14b27a4ef58['data'] || {})['properties'] || {})['accountNumber'] || '') : '') || ((((e_6a560a386454dc4d22e7b04a['data'] || {})['recordId'] || (e_6a560a386454dc4d22e7b04a['data'] || {})['prospectId']) && String((e_6a560a386454dc4d22e7b04a['data'] || {})['recordId'] || (e_6a560a386454dc4d22e7b04a['data'] || {})['prospectId']) === String(((((e_6a509cb995c542323d18ac42['data'] || {})['object'] || {})['properties'] || {})['prospectId'] || '')).trim()) ? ((e_6a560a386454dc4d22e7b04a['data'] || {})['accountNumber'] || '') : '')).trim()].filter(Boolean) }}"
+              },
+              "property": "properties_accountNumber"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "meetingOutcomeAccountRecord",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 110
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae5d9d6b4f0d14b279e9a04",
+  "key": "e_data_source:e_6ae5d9d6b4f0d14b279e9a04",
+  "schemaVersion": 1,
+  "version": 110
+}

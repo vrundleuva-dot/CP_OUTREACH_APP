@@ -1,0 +1,208 @@
+{
+  "entity": {
+    "createdTime": 1794578849277,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323082,
+      "deployedBy": 3,
+      "entityVersion": 30,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af6f81e746b8e003d11d5a9",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323087,
+    "modifiedTime": 1796129323087,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_bJvMn",
+              "payload": {
+                "description": "{{ e_6af6f81e746b8e003d11d5a9['error']['message'] || e_6af6f81e746b8e003d11d5a9['data']['error'] || 'The call could not be started. Please try again.' }}",
+                "title": "Couldn't place the call",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Pa8aW"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_YecA7",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6af6f81e746b8e003d11d5a9['data']['conversationId'] }}"
+                },
+                "variableId": "var_8pxPx"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_F0hZk"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_BjtmV",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6af6f81e746b8e003d11d5a9['data']['userParticipantId'] }}"
+                },
+                "variableId": "var_dm4iB"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_uMyeQ"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_6DCeG",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6af6f81e746b8e003d11d5a9['data']['externalParticipantId'] }}"
+                },
+                "variableId": "var_GjyUP"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_uC6wZ"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_zvpko",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ new Date().toISOString() }}"
+                },
+                "variableId": "var_VskIx"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_xOql8"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_vbZMD",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['phoneNum'] }}"
+                },
+                "variableId": "var_8C2nC"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_zJhr8"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_gE9VT",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "1"
+                },
+                "variableId": "var_ygOhL"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_RzvgQ"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "delayDuration": 50,
+              "executionType": "debounce",
+              "id": "act_yXRpQ",
+              "payload": {
+                "blockId": "b_Iqnpb",
+                "methodName": "start"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_iqUiQ"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3233
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.phoneNumber"
+        },
+        {
+          "p": "inputs.parameters.prospectId"
+        },
+        {
+          "p": "inputs.parameters.taskId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a560a386454dc4d22e7b04a",
+          "p": [
+            "e_6a560a386454dc4d22e7b04a['data']['prospectPhone']"
+          ]
+        },
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId']",
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6f4611f80814e6f3d847f",
+        "executeOnSameVM": false,
+        "parameters": {
+          "phoneNumber": "{{ e_6a560a386454dc4d22e7b04a['data']['prospectPhone'] }}",
+          "prospectId": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}",
+          "taskId": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "genesysPlaceCall",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 30
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af6f81e746b8e003d11d5a9",
+  "key": "e_data_source:e_6af6f81e746b8e003d11d5a9",
+  "schemaVersion": 1,
+  "version": 30
+}

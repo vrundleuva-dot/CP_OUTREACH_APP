@@ -1,0 +1,119 @@
+{
+  "entity": {
+    "createdTime": 1793135513293,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327765,
+      "deployedBy": 3,
+      "entityVersion": 157,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfc80bb373722e3cb04618",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327771,
+    "modifiedTime": 1796129327771,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_8pVF2",
+              "payload": {
+                "description": "{{ (e_6adfc80bb373722e3cb04618['error'] && (e_6adfc80bb373722e3cb04618['error']['message'] || String(e_6adfc80bb373722e3cb04618['error']))) || 'Please reload the page to try again.' }}",
+                "title": "Couldn't load the saved enrolment checks",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_OdxYD"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_Y5BWR",
+              "payload": {
+                "operationDetails": {
+                  "operation": "MERGE",
+                  "value": "{{ { \"chkOtherSeq\": e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['activeSequence'] === 'block' ? 'block' : 'decide', \"chkOtherRep\": e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['otherOwner'] === 'block' ? 'block' : 'decide', \"chkOpenOpp\": e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['openOpportunity'] === 'block' ? 'block' : 'decide', \"maxSeq\": (Number.isInteger(e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['maxActiveSequences']) && e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['maxActiveSequences'] >= 1) ? e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['maxActiveSequences'] : '', \"allowReenrolment\": e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['allowReenrolment'] !== false, \"cooldown\": (Number.isInteger(e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['reenrolCooldownDays']) && e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['reenrolCooldownDays'] >= 1) ? e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['reenrolCooldownDays'] : '' } }}"
+                },
+                "variableId": "var_6JLgx"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ckWhS"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_z6TDN",
+              "payload": {
+                "operationDetails": {
+                  "operation": "MERGE",
+                  "value": "{{ { \"chkOtherSeq\": e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['activeSequence'] === 'block' ? 'block' : 'decide', \"chkOtherRep\": e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['otherOwner'] === 'block' ? 'block' : 'decide', \"chkOpenOpp\": e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['openOpportunity'] === 'block' ? 'block' : 'decide', \"maxSeq\": (Number.isInteger(e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['maxActiveSequences']) && e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['maxActiveSequences'] >= 1) ? e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['maxActiveSequences'] : '', \"allowReenrolment\": e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['allowReenrolment'] !== false, \"cooldown\": (Number.isInteger(e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['reenrolCooldownDays']) && e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['reenrolCooldownDays'] >= 1) ? e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']?.['reenrolCooldownDays'] : '' } }}"
+                },
+                "variableId": "var_MQ8vj"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_K8BCD"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16472
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sync_settings",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "org_enrolment"
+              },
+              "property": "properties_settingKey"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchEnrolmentChecks",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 157
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfc80bb373722e3cb04618",
+  "key": "e_data_source:e_6adfc80bb373722e3cb04618",
+  "schemaVersion": 1,
+  "version": 157
+}

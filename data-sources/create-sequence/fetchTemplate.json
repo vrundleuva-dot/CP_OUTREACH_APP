@@ -1,0 +1,136 @@
+{
+  "entity": {
+    "createdTime": 1792148215971,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333187,
+      "deployedBy": 3,
+      "entityVersion": 185,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a564c0fe37aa80dd4ab9c58",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333192,
+    "modifiedTime": 1796129333192,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ b_Uj8wV['data']['field5'] }}"
+              },
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ b_sqpNo['data']['field5'] }}"
+              },
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ b_EAFLO['data']['field5'] }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 407
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[2].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[3].property"
+        },
+        {
+          "p": "inputs.parameters.taskType"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_Uj8wV",
+          "p": [
+            "b_Uj8wV['data']['field5']",
+            "b_Uj8wV.data.field5"
+          ]
+        },
+        {
+          "id": "b_sqpNo",
+          "p": [
+            "b_sqpNo['data']['field5']",
+            "b_sqpNo.data.field5"
+          ]
+        },
+        {
+          "id": "b_9X3D5",
+          "p": [
+            "b_9X3D5['data']['field5']"
+          ]
+        },
+        {
+          "id": "b_EAFLO",
+          "p": [
+            "b_EAFLO['data']['field5']",
+            "b_EAFLO.data.field5"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a55fbe75ace31237e967e37",
+        "parameters": {
+          "taskType": "{{ b_EAFLO?.data?.field5 || b_Uj8wV?.data?.field5 || b_sqpNo?.data?.field5 || '' }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a564c0fe37aa80dd4ab9c54",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchTemplate",
+      "options": {
+        "cacheConfig": {}
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 185
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a564c0fe37aa80dd4ab9c58",
+  "key": "e_data_source:e_6a564c0fe37aa80dd4ab9c58",
+  "schemaVersion": 1,
+  "version": 185
+}

@@ -1,0 +1,108 @@
+{
+  "entity": {
+    "createdTime": 1792148215543,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332220,
+      "deployedBy": 3,
+      "entityVersion": 184,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a58d9b66454dc4d22f4a79a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332225,
+    "modifiedTime": 1796129332225,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 827
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['opportunityId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 2000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['opportunityId'] }}"
+              },
+              "property": "properties_opportunityId"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "future_task_prospect",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const result = {};\nconst now = new Date();\n\ndata.objects.forEach(obj => {\n  const prospectId = obj?.properties?.prospectId;\n  const taskType = obj?.properties?.taskType;\n  const activityDate = obj?.properties?.activityDate;\n\n  if (!prospectId || !taskType || !activityDate) return;\n\n  const parsedDate = new Date(activityDate);\n  if (isNaN(parsedDate.getTime())) return;\n\n  // Only include tasks whose activityDate is in the future\n  if (parsedDate > now) {\n    if (!result[prospectId]) {\n      result[prospectId] = [];\n    }\n    result[prospectId].push(taskType);\n  }\n});\n\nreturn result;",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "type": "object"
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 184
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a58d9b66454dc4d22f4a79a",
+  "key": "e_data_source:e_6a58d9b66454dc4d22f4a79a",
+  "schemaVersion": 1,
+  "version": 184
+}

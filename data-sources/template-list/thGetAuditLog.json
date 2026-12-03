@@ -1,0 +1,205 @@
+{
+  "entity": {
+    "createdTime": 1793135513812,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328602,
+      "deployedBy": 3,
+      "entityVersion": 156,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ade00b7925d2822552c9fc1",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328607,
+    "modifiedTime": 1796129328607,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_E266Y",
+              "payload": {
+                "functionId": "func_gFrCe"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_4ajdu"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "delayDuration": 200,
+              "id": "act_ujDNs",
+              "payload": {
+                "functionId": "func_gFrCe"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_zPbVa"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_yQKQm",
+              "payload": {
+                "functionId": "func_gFrCe"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_QObCw"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_Hk9UF",
+              "payload": {
+                "functionId": "func_yd56K"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_PZriM"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "delayDuration": 200,
+              "id": "act_l26WD",
+              "payload": {
+                "functionId": "func_gFrCe"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_LHEHD"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_XiR9r",
+              "payload": {
+                "functionId": "func_yd56K"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ehd6L"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3171
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.entityId"
+        },
+        {
+          "p": "inputs.parameters.datePreset"
+        },
+        {
+          "p": "inputs.parameters.fromDate"
+        },
+        {
+          "p": "inputs.parameters.toDate"
+        },
+        {
+          "p": "inputs.parameters.search"
+        },
+        {
+          "p": "inputs.parameters.timeZone"
+        },
+        {
+          "p": "inputs.parameters.userIds"
+        },
+        {
+          "p": "inputs.parameters.actions"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_JpKNs",
+          "p": [
+            "var_JpKNs['value']"
+          ]
+        },
+        {
+          "id": "var_MEvIM",
+          "p": [
+            "var_MEvIM['value']"
+          ]
+        },
+        {
+          "id": "var_RIWF0",
+          "p": [
+            "var_RIWF0['value']"
+          ]
+        },
+        {
+          "id": "var_Gp8IO",
+          "p": [
+            "var_Gp8IO['value']"
+          ]
+        },
+        {
+          "id": "var_SDJx1",
+          "p": [
+            "var_SDJx1['value']"
+          ]
+        },
+        {
+          "id": "var_z8tJ7",
+          "p": [
+            "var_z8tJ7['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6addfe82f3cd5f19ed8e7be8",
+        "executeOnSameVM": false,
+        "parameters": {
+          "actions": "{{ var_z8tJ7['value'] || [] }}",
+          "datePreset": "{{ String(var_RIWF0['value'] || '').indexOf('|') > 0 ? 'CUSTOM' : 'LAST_30' }}",
+          "entityId": "{{ var_JpKNs['value'] === 'modal' ? (var_MEvIM['value'] || '') : '' }}",
+          "entityType": "template",
+          "fromDate": "{{ String(var_RIWF0['value'] || '').indexOf('|') > 0 ? new Date(String(var_RIWF0['value']).split('|')[0] + 'T00:00:00').getTime() : null }}",
+          "page": 0,
+          "pageSize": 50,
+          "search": "{{ var_JpKNs['value'] === 'modal' ? '' : (var_Gp8IO['value'] || '') }}",
+          "timeZone": "{{ Intl.DateTimeFormat().resolvedOptions().timeZone || 'America/New_York' }}",
+          "toDate": "{{ String(var_RIWF0['value'] || '').indexOf('|') > 0 ? new Date(String(var_RIWF0['value']).split('|')[1] + 'T23:59:59.999').getTime() : null }}",
+          "userIds": "{{ var_SDJx1['value'] || [] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5ca",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "thGetAuditLog",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 156
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ade00b7925d2822552c9fc1",
+  "key": "e_data_source:e_6ade00b7925d2822552c9fc1",
+  "schemaVersion": 1,
+  "version": 156
+}

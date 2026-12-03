@@ -1,0 +1,115 @@
+{
+  "entity": {
+    "createdTime": 1793135514652,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129329626,
+      "deployedBy": 3,
+      "entityVersion": 154,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adbd57c925d282255d5062f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329632,
+    "modifiedTime": 1796129329632,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 659
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['email']"
+          ]
+        },
+        {
+          "id": "func_wKvR5",
+          "p": [
+            "func_wKvR5['value']"
+          ]
+        },
+        {
+          "id": "b_iMha7",
+          "p": [
+            "b_iMha7['state']['search']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 200,
+          "paginateBy": "OFFSET"
+        },
+        "searchField": {
+          "expression": "{{ b_iMha7['state']['search'] }}",
+          "fields": [
+            "properties_subject",
+            "properties_stepTitle",
+            "properties_generic_taskName",
+            "properties_sequenceName",
+            "properties_prospectName"
+          ]
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ userContext['email'] }}"
+              },
+              "property": "properties_userEmail"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ func_wKvR5['value'] }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchAccountTasks",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 154
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adbd57c925d282255d5062f",
+  "key": "e_data_source:e_6adbd57c925d282255d5062f",
+  "schemaVersion": 1,
+  "version": 154
+}

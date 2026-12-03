@@ -1,0 +1,120 @@
+{
+  "entity": {
+    "createdTime": 1795376438376,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321899,
+      "deployedBy": 3,
+      "entityVersion": 10,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b02e8421f109f760896d36f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321904,
+    "modifiedTime": 1796129321904,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_NoXPE",
+              "payload": {
+                "title": "The edit could not be recorded in history",
+                "type": "warning"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_r6cnm"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 334
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.viewAs"
+        },
+        {
+          "p": "inputs.parameters.templateId"
+        },
+        {
+          "p": "inputs.parameters.name"
+        },
+        {
+          "p": "inputs.parameters.before"
+        },
+        {
+          "p": "inputs.parameters.after"
+        },
+        {
+          "p": "inputs.parameters.fieldLabels"
+        },
+        {
+          "p": "inputs.parameters.longTextFields"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_Ok67S",
+          "p": [
+            "func_Ok67S['value']['viewAs']"
+          ]
+        },
+        {
+          "id": "func_UHPmI",
+          "p": [
+            "func_UHPmI['value']['entityId']",
+            "func_UHPmI['value']['entityName']",
+            "func_UHPmI['value']['before']",
+            "func_UHPmI['value']['after']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b02dc4a158e1608a3c9cc69",
+        "parameters": {
+          "action": "edit",
+          "after": "{{ func_UHPmI['value']?.['after'] }}",
+          "before": "{{ func_UHPmI['value']?.['before'] }}",
+          "fieldLabels": "{{ { \"name\": \"Name\", \"subject\": \"Subject\", \"body\": \"Body\" } }}",
+          "longTextFields": "{{ ['body'] }}",
+          "name": "{{ func_UHPmI['value']?.['entityName'] || '' }}",
+          "templateId": "{{ String(func_UHPmI['value']?.['entityId'] ?? '') }}",
+          "viewAs": "{{ func_Ok67S['value']?.['viewAs'] || '' }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5c0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "tdEditAuditActing",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 10
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b02e8421f109f760896d36f",
+  "key": "e_data_source:e_6b02e8421f109f760896d36f",
+  "schemaVersion": 1,
+  "version": 10
+}

@@ -1,0 +1,458 @@
+{
+  "entity": {
+    "createdTime": 1792148216014,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333280,
+      "deployedBy": 3,
+      "entityVersion": 176,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a563b40271a1b5f9e2ffa78",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333286,
+    "modifiedTime": 1796129333286,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "executionType": "delay",
+              "id": "act_De78U",
+              "payload": {
+                "method": "setPageVariable"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_rke41"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_pxIGX",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": false
+                },
+                "variableId": "var_1UPFr"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_TUU8f"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_s8KbN",
+              "payload": {
+                "description": "{{ (String(e_6a563b40271a1b5f9e2ffa78['data']?.['code'] ?? '').toUpperCase() === 'NO_MAILBOX') ? 'Connect it in Settings \u00b7 Sending & deliverability, then send again.' : ((String(e_6a563b40271a1b5f9e2ffa78['data']?.['message'] ?? '').trim() !== '') ? String(e_6a563b40271a1b5f9e2ffa78['data']['message']).trim() : (((String(e_6a563b40271a1b5f9e2ffa78['data']?.['code'] ?? '').toUpperCase() === 'SEQUENCE_PAUSED' || String(e_6a563b40271a1b5f9e2ffa78['data']?.['result'] ?? '').trim().toUpperCase() === 'SEQUENCE_PAUSED') && e_6a563b40271a1b5f9e2ffa78['data']?.['message']) ? e_6a563b40271a1b5f9e2ffa78['data']['message'] : (e_6a563b40271a1b5f9e2ffa78['error'] ? (e_6a563b40271a1b5f9e2ffa78['error']?.['message'] || 'The email was not sent. The task is still open, please try again.') : (({ 'blocked: empty_subject': 'Subject is empty. Add a subject and send again.', 'blocked: empty_body': 'Body is empty. Write the email and send again.', 'blocked: no_recipient': 'No recipient. Add an address in To and send again.' })[String(e_6a563b40271a1b5f9e2ffa78['data']?.['result'] ?? '').trim().toLowerCase()] || ('The email was not sent: ' + (String(e_6a563b40271a1b5f9e2ffa78['data']?.['result'] ?? '').trim() || 'no result came back') + '. The task is still open.'))))) }}",
+                "title": "{{ (String(e_6a563b40271a1b5f9e2ffa78['data']?.['code'] ?? '').toUpperCase() === 'NO_MAILBOX') ? 'Connect your Outlook mailbox to send' : ((String(e_6a563b40271a1b5f9e2ffa78['data']?.['code'] ?? '').toUpperCase() === 'SEQUENCE_PAUSED' || String(e_6a563b40271a1b5f9e2ffa78['data']?.['result'] ?? '').trim().toUpperCase() === 'SEQUENCE_PAUSED') ? 'Sequence paused' : \"Couldn't send the email\") }}",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_xnfMV"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_3uK4Y",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": false
+                },
+                "variableId": "var_1UPFr"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "200 ok"
+                      },
+                      "property": "{{ String(e_6a563b40271a1b5f9e2ffa78['data']?.['result'] ?? '').trim().toLowerCase() }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_HJNoe"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_TyWZG",
+              "payload": {
+                "description": "{{ (String(e_6a563b40271a1b5f9e2ffa78['data']?.['code'] ?? '').toUpperCase() === 'NO_MAILBOX') ? 'Connect it in Settings \u00b7 Sending & deliverability, then send again.' : ((String(e_6a563b40271a1b5f9e2ffa78['data']?.['message'] ?? '').trim() !== '') ? String(e_6a563b40271a1b5f9e2ffa78['data']['message']).trim() : (((String(e_6a563b40271a1b5f9e2ffa78['data']?.['code'] ?? '').toUpperCase() === 'SEQUENCE_PAUSED' || String(e_6a563b40271a1b5f9e2ffa78['data']?.['result'] ?? '').trim().toUpperCase() === 'SEQUENCE_PAUSED') && e_6a563b40271a1b5f9e2ffa78['data']?.['message']) ? e_6a563b40271a1b5f9e2ffa78['data']['message'] : (e_6a563b40271a1b5f9e2ffa78['error'] ? (e_6a563b40271a1b5f9e2ffa78['error']?.['message'] || 'The email was not sent. The task is still open, please try again.') : (({ 'blocked: empty_subject': 'Subject is empty. Add a subject and send again.', 'blocked: empty_body': 'Body is empty. Write the email and send again.', 'blocked: no_recipient': 'No recipient. Add an address in To and send again.' })[String(e_6a563b40271a1b5f9e2ffa78['data']?.['result'] ?? '').trim().toLowerCase()] || ('The email was not sent: ' + (String(e_6a563b40271a1b5f9e2ffa78['data']?.['result'] ?? '').trim() || 'no result came back') + '. The task is still open.'))))) }}",
+                "title": "{{ (String(e_6a563b40271a1b5f9e2ffa78['data']?.['code'] ?? '').toUpperCase() === 'NO_MAILBOX') ? 'Connect your Outlook mailbox to send' : ((String(e_6a563b40271a1b5f9e2ffa78['data']?.['code'] ?? '').toUpperCase() === 'SEQUENCE_PAUSED' || String(e_6a563b40271a1b5f9e2ffa78['data']?.['result'] ?? '').trim().toUpperCase() === 'SEQUENCE_PAUSED') ? 'Sequence paused' : \"Couldn't send the email\") }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "200 ok"
+                      },
+                      "property": "{{ String(e_6a563b40271a1b5f9e2ffa78['data']?.['result'] ?? '').trim().toLowerCase() }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_j30Nf"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_K62YQ",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": false
+                },
+                "variableId": "var_1UPFr"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "200 ok"
+                      },
+                      "property": "{{ String(e_6a563b40271a1b5f9e2ffa78['data']?.['result'] ?? '').trim().toLowerCase() }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_OrUaf"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "executionType": "delay",
+              "id": "act_FyUcR",
+              "onSuccessActions": [
+                {
+                  "actionType": "setPageVariable",
+                  "executionType": "delay",
+                  "id": "act_iHr9F",
+                  "payload": {
+                    "method": "setPageVariable",
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6a509cb995c542323d18ac42['data']['index'] }}"
+                    },
+                    "variableId": "var_ZwMLC"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "executionType": "delay",
+                  "id": "act_QGVQR",
+                  "payload": {
+                    "dataSourceId": "e_6a55d93d271a1b5f9e2ded21",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "executionType": "delay",
+                  "id": "act_PHPiU",
+                  "payload": {
+                    "method": "setPageVariable",
+                    "operationDetails": {
+                      "operation": "SET"
+                    },
+                    "variableId": "var_o3BLs"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "executionType": "delay",
+                  "id": "act_twLam",
+                  "payload": {
+                    "method": "setPageVariable",
+                    "operationDetails": {
+                      "operation": "SET"
+                    },
+                    "variableId": "var_sQ7OT"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "executionType": "delay",
+                  "id": "act_QHM8y",
+                  "payload": {
+                    "method": "setPageVariable",
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": ""
+                    },
+                    "variableId": "var_oLTMc"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "executionType": "delay",
+                  "id": "act_bYJIF",
+                  "payload": {
+                    "method": "setPageVariable",
+                    "operationDetails": {
+                      "operation": "SET"
+                    },
+                    "variableId": "var_LXunk"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "executionType": "delay",
+                  "id": "act_UCRSs",
+                  "payload": {
+                    "method": "setPageVariable",
+                    "operationDetails": {
+                      "operation": "SET"
+                    },
+                    "variableId": "var_mYygZ"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "executionType": "delay",
+                  "id": "act_HzWqJ",
+                  "payload": {
+                    "method": "setPageVariable",
+                    "operationDetails": {
+                      "operation": "SET"
+                    },
+                    "variableId": "var_mVJa2"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "executionType": "delay",
+                  "id": "act_VAtsQ",
+                  "payload": {
+                    "method": "setPageVariable",
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "0"
+                    },
+                    "variableId": "var_KIyoP"
+                  }
+                },
+                {
+                  "actionType": "showNotification",
+                  "executionType": "delay",
+                  "id": "act_IqESJ",
+                  "payload": {
+                    "title": "Email sent!",
+                    "type": "success"
+                  }
+                }
+              ],
+              "payload": {
+                "method": "setPageVariable",
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "true"
+                },
+                "variableId": "var_w9WHL"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "200 ok"
+                      },
+                      "property": "{{ String(e_6a563b40271a1b5f9e2ffa78['data']?.['result'] ?? '').trim().toLowerCase() }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_PLP5L"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_npLBM",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_hPNpk",
+                  "payload": {
+                    "dataSourceId": "e_6ae32b8f18c68d63d61db2c8",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "dataSourceId": "e_6a572d7987cd3b7aa8cbd183",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "200 ok"
+                      },
+                      "property": "{{ String(e_6a563b40271a1b5f9e2ffa78['data']?.['result'] ?? '').trim().toLowerCase() }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_doCCt"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 412
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.id"
+        },
+        {
+          "p": "inputs.parameters.subject"
+        },
+        {
+          "p": "inputs.parameters.body"
+        },
+        {
+          "p": "inputs.parameters.ccList"
+        },
+        {
+          "p": "inputs.parameters.bccList"
+        },
+        {
+          "p": "inputs.parameters.toList"
+        },
+        {
+          "p": "inputs.parameters.enableOpenTracking"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['emails']['subject']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['emails']['emailContent']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['emails']['cc']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['emails']['bcc']"
+          ]
+        },
+        {
+          "id": "b_wJKRK",
+          "p": [
+            "b_wJKRK['value']"
+          ]
+        },
+        {
+          "id": "b_uFHEg",
+          "p": [
+            "b_uFHEg['plainText']"
+          ]
+        },
+        {
+          "id": "e_6ad91c83f74f296705c5910a",
+          "p": [
+            "e_6ad91c83f74f296705c5910a['data']['properties']['emails']['cc']",
+            "e_6ad91c83f74f296705c5910a['data']['properties']['emails']['bcc']"
+          ]
+        },
+        {
+          "id": "func_qTjfc",
+          "p": [
+            "func_qTjfc['value']",
+            "func_qTjfc['value']['list']"
+          ]
+        },
+        {
+          "id": "b_PXBVM",
+          "p": [
+            "b_PXBVM['value']"
+          ]
+        },
+        {
+          "id": "b_cMUC2",
+          "p": [
+            "b_cMUC2['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a55f11778da0d1982ef8dba",
+        "parameters": {
+          "bccList": "{{ (e_6ad91c83f74f296705c5910a['data']?.['properties']?.['emails']?.['bcc'] || e_6a509cb995c542323d18ac42['data']['object']['properties']['emails']?.['bcc'] || []).join(',') }}",
+          "body": "{{ (typeof b_uFHEg['plainText'] === 'string' && b_uFHEg['plainText'].trim() !== '') ? b_uFHEg['plainText'] : (e_6a509cb995c542323d18ac42['data']['object']['properties']['emails']?.['emailContent'] || '') }}",
+          "ccList": "{{ (e_6ad91c83f74f296705c5910a['data']?.['properties']?.['emails']?.['cc'] || e_6a509cb995c542323d18ac42['data']['object']['properties']['emails']?.['cc'] || []).join(',') }}",
+          "enableOpenTracking": "{{ b_cMUC2['value'] !== false }}",
+          "id": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}",
+          "subject": "{{ (typeof b_wJKRK['value'] === 'string' && b_wJKRK['value'].trim() !== '') ? b_wJKRK['value'] : (e_6a509cb995c542323d18ac42['data']['object']['properties']['emails']?.['subject'] || '') }}",
+          "toList": "{{ Array.from(new Set([...((func_qTjfc['value'] && func_qTjfc['value']['list']) || []).map(function (x) { return String(x).trim().toLowerCase(); }), ...String(b_PXBVM['value'] || '').split(/[,;\\s]+/).map(function (s) { return s.trim().toLowerCase(); }).filter(function (s) { return s && /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(s); })].filter(Boolean))).join(',') }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "sdrSendEmail",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 176
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a563b40271a1b5f9e2ffa78",
+  "key": "e_data_source:e_6a563b40271a1b5f9e2ffa78",
+  "schemaVersion": 1,
+  "version": 176
+}

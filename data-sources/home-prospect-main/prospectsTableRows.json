@@ -1,0 +1,254 @@
+{
+  "entity": {
+    "createdTime": 1793135513690,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328407,
+      "deployedBy": 3,
+      "entityVersion": 163,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ade0f185236864dd83ca99e",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328415,
+    "modifiedTime": 1796129328415,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_UgIpe",
+              "payload": {
+                "functionId": "func_alryl"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_9MEmB"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_ulOXZ",
+              "payload": {
+                "dataSourceId": "e_6af3215b49de75340f39b4a0",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_OL0u2"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_nYLb9",
+              "payload": {
+                "dataSourceId": "e_6af32d7349de75340f3a7f62",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_NGLcU"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16459
+      },
+      "dP": [
+        {
+          "p": "inputs.searchField.expression"
+        },
+        {
+          "p": "inputs.sortBy"
+        },
+        {
+          "p": "inputs.page.limit"
+        },
+        {
+          "p": "inputs.page.offset"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_fytKF",
+          "p": [
+            "b_fytKF['state']",
+            "b_fytKF['state']['search']"
+          ]
+        },
+        {
+          "id": "b_VVGqT",
+          "p": [
+            "b_VVGqT['state']",
+            "b_VVGqT['state']['sort']",
+            "b_VVGqT['state']['sort'].length"
+          ]
+        },
+        {
+          "id": "b_GDuoZ",
+          "p": [
+            "b_GDuoZ['content']['page']['size']",
+            "b_GDuoZ['content']['page']['offset']"
+          ]
+        },
+        {
+          "id": "func_CMMdk",
+          "p": [
+            "func_CMMdk['value']"
+          ]
+        },
+        {
+          "id": "b_OACCw",
+          "p": [
+            "b_OACCw['state']"
+          ]
+        },
+        {
+          "id": "var_Flt97",
+          "p": [
+            "var_Flt97['value']"
+          ]
+        },
+        {
+          "id": "var_mssKZ",
+          "p": [
+            "var_mssKZ['value']"
+          ]
+        },
+        {
+          "id": "func_8eVQj",
+          "p": [
+            "func_8eVQj['value']"
+          ]
+        },
+        {
+          "id": "var_Ubwj1",
+          "p": [
+            "var_Ubwj1['value']"
+          ]
+        },
+        {
+          "id": "var_2HpcJ",
+          "p": [
+            "var_2HpcJ['value']"
+          ]
+        },
+        {
+          "id": "var_UGl9Q",
+          "p": [
+            "var_UGl9Q['value']"
+          ]
+        },
+        {
+          "id": "e_6adcba870881d2257a38a851",
+          "p": [
+            "e_6adcba870881d2257a38a851['data']",
+            "e_6adcba870881d2257a38a851['data']['objects']"
+          ]
+        },
+        {
+          "id": "var_XLPje",
+          "p": [
+            "var_XLPje['value']"
+          ]
+        },
+        {
+          "id": "var_2ZGDq",
+          "p": [
+            "var_2ZGDq['value']"
+          ]
+        },
+        {
+          "id": "e_6af4b708a6554636e77bb265",
+          "p": [
+            "e_6af4b708a6554636e77bb265['data']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['email']"
+          ]
+        },
+        {
+          "id": "e_6af4b70ba9e4d66ca4da6e8c",
+          "p": [
+            "e_6af4b70ba9e4d66ca4da6e8c['data']"
+          ]
+        },
+        {
+          "id": "var_74LfS",
+          "p": [
+            "var_74LfS['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": "{{ b_GDuoZ['content']['page']['size'] }}",
+          "offset": "{{ b_GDuoZ['content']['page']['offset'] }}",
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ (b_fytKF['state'] && b_fytKF['state']['search']) || '' }}",
+          "fields": [
+            "properties_prospectName",
+            "properties_prospectEmail",
+            "properties_accountName",
+            "properties_prospectDesignation"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": "{{ (b_VVGqT['state'] && b_VVGqT['state']['sort'] && b_VVGqT['state']['sort'].length) ? b_VVGqT['state']['sort'] : [{ field: 'properties_lastContactedAt', order: 'DESC' }] }}",
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ (function () { var base = func_CMMdk['value']; var st = b_OACCw['state'] || {}; var preset = st['dateRangePreset']; var dt = st['dateTimeFilter']; var ep = dt && (dt['epoch'] || dt); var s = ep && ep['startTime']; var e = ep && ep['endTime']; var hasDate = preset !== 'lifetime' && !(s === undefined || s === null || s === '' || e === undefined || e === null || e === ''); var stat = var_Flt97['value']; var statLeaf = null; if (stat === 'contactedWeek') { statLeaf = { field: 'properties_lastContactedAt', op: 'GTE', values: [ var_mssKZ['value'] ] }; } else if (stat === 'atRisk') { statLeaf = { field: 'properties_healthLabel', op: 'EQUAL', values: ['at_risk'] }; } var vals = []; if (base) { vals.push(base); } var actCtx = func_8eVQj['value'] || {}; var actOwner = actCtx['isActing'] ? String(actCtx['ownerEmail'] || '') : ''; if (actOwner) { vals.push({ field: 'properties_prospectOwnerEmail', op: 'EQUAL', values: [actOwner] }); } if (hasDate) { var toMs = function (v) { var n = Number(v); if (isNaN(n)) { return new Date(v).getTime(); } return Math.abs(n) < 100000000000 ? n * 1000 : n; }; var ds = new Date(toMs(s) + 43200000); var de = new Date(toMs(e) - 43200000); var startMs = new Date(ds.getFullYear(), ds.getMonth(), ds.getDate(), 0, 0, 0, 0).getTime(); var endMs = new Date(de.getFullYear(), de.getMonth(), de.getDate(), 23, 59, 59, 999).getTime(); vals.push({ field: 'cTm', op: 'GTE', values: [startMs] }); vals.push({ field: 'cTm', op: 'LTE', values: [endMs] }); } if (statLeaf) { vals.push(statLeaf); } var owners = var_Ubwj1['value'] || []; if (owners.length) { vals.push({ field: 'properties_prospectOwnerEmail', op: 'IN', values: owners }); } var stages = var_2HpcJ['value'] || []; if (stages.length) { vals.push({ field: 'properties_prospectRelationStage', op: 'IN', values: stages }); } var tags = var_UGl9Q['value'] || []; if (tags.length) { vals.push({ field: 'properties_tags', op: 'IN', values: tags }); } var enrolled = ((e_6adcba870881d2257a38a851['data'] && e_6adcba870881d2257a38a851['data']['objects']) || []).map(function (row) { return row && row['columns'] && row['columns']['prospectId']; }).filter(function (v) { return v !== undefined && v !== null && v !== ''; }); var seqSelected = var_XLPje['value'] || []; var wantSequenced = seqSelected.indexOf('SEQUENCED') !== -1; var wantNotSequenced = seqSelected.indexOf('NOT_SEQUENCED') !== -1; if (wantSequenced && !wantNotSequenced) { vals.push({ field: 'id', op: 'IN', values: enrolled.length ? enrolled : ['__no_enrolled_prospect__'] }); } else if (wantNotSequenced && !wantSequenced) { if (enrolled.length) { vals.push({ field: 'id', op: 'NOT_IN', values: enrolled }); } } var activeViewId = var_2ZGDq['value']; var viewRows = ((e_6af4b708a6554636e77bb265['data'] || {})['objects']) || []; var activeViewRow = null; for (var vi = 0; vi < viewRows.length; vi++) { if (viewRows[vi] && viewRows[vi]['id'] === activeViewId) { activeViewRow = viewRows[vi]; break; } } var viewCode = activeViewRow && activeViewRow['properties'] && activeViewRow['properties']['viewCode']; if (viewCode === 'my_prospects') { var meEmail = actOwner || String((userContext && userContext['email']) || ''); if (meEmail) { vals.push({ field: 'properties_prospectOwnerEmail', op: 'EQUAL', values: [meEmail] }); } } else if (viewCode === 'unsequenced') { if (enrolled.length) { vals.push({ field: 'id', op: 'NOT_IN', values: enrolled }); } } else if (viewCode === 'overdue_tasks') { var overdueRows = ((e_6af4b70ba9e4d66ca4da6e8c['data'] || {})['objects']) || []; var overdueIds = overdueRows.map(function (r) { return r && r['columns'] && r['columns']['prospectId']; }).filter(function (v) { return v !== undefined && v !== null && v !== ''; }); vals.push({ field: 'id', op: 'IN', values: overdueIds.length ? overdueIds : ['__no_overdue_prospect__'] }); } else if (viewCode === 'custom') { var fj = activeViewRow && activeViewRow['properties'] && activeViewRow['properties']['filterJson']; if (fj) { try { var parsed = JSON.parse(fj); if (parsed) { vals.push(parsed); } } catch (e) {} } var ssf = activeViewRow && activeViewRow['properties'] && activeViewRow['properties']['seqStatusFilter']; if (ssf) { try { var ssParsed = JSON.parse(ssf); if (ssParsed) { var ssWantSequenced = ssParsed.indexOf('SEQUENCED') !== -1; var ssWantNotSequenced = ssParsed.indexOf('NOT_SEQUENCED') !== -1; if (ssWantSequenced && !ssWantNotSequenced) { vals.push({ field: 'id', op: 'IN', values: enrolled.length ? enrolled : ['__no_enrolled_prospect__'] }); } else if (ssWantNotSequenced && !ssWantSequenced) { if (enrolled.length) { vals.push({ field: 'id', op: 'NOT_IN', values: enrolled }); } } } } catch (e) {} } } var STAGE_MAP = { 'Not Started': { field: 'properties_prospectRelationStage', op: 'IN', values: ['New', 'Open'] }, 'In Progress with Rep': { field: 'properties_prospectRelationStage', op: 'IN', values: ['Contacted', 'Attempted'] }, 'Meeting Booked': { field: 'properties_prospectRelationStage', op: 'EQUAL', values: ['Meeting Set'] }, 'Prospect Nurture': { field: 'properties_prospectRelationStage', op: 'EQUAL', values: ['Nurture'] } }; var cardStage = var_74LfS['value'] || ''; if (cardStage === '__none__') { vals.push({ field: 'properties_prospectRelationStage', op: 'MISSING', values: [] }); vals.push({ field: 'properties_emailStatus', op: 'NOT_EQUAL', values: ['bounced'] }); } else if (cardStage === 'Bounce') { vals.push({ field: 'properties_emailStatus', op: 'EQUAL', values: ['bounced'] }); } else if (cardStage && STAGE_MAP[cardStage]) { vals.push(STAGE_MAP[cardStage]); vals.push({ field: 'properties_emailStatus', op: 'NOT_EQUAL', values: ['bounced'] }); } else if (cardStage) { vals.push({ field: 'properties_prospectRelationStage', op: 'EQUAL', values: [cardStage] }); vals.push({ field: 'properties_emailStatus', op: 'NOT_EQUAL', values: ['bounced'] }); } if (!vals.length) { return base; } if (vals.length === 1 && vals[0] === base) { return base; } return { op: 'AND', values: vals }; })() }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "prospectsTableRows",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 163
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ade0f185236864dd83ca99e",
+  "key": "e_data_source:e_6ade0f185236864dd83ca99e",
+  "schemaVersion": 1,
+  "version": 163
+}

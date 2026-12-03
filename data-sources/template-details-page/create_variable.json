@@ -1,0 +1,354 @@
+{
+  "entity": {
+    "createdTime": 1792148216517,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334182,
+      "deployedBy": 3,
+      "entityVersion": 188,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4e6045f0fc262d96439916",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334187,
+    "modifiedTime": 1796129334187,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ObJLq",
+              "payload": {
+                "description": "{{ e_6a4e6045f0fc262d96439916['error']['message'] }}",
+                "title": "The variable could not be added",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_ZviHM"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_OMujk",
+              "payload": {
+                "title": "{{ 'Variable {' + (func_uoB35?.value?.selected?.uniqueId ?? '') + '} added' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6a4e6045f0fc262d96439916['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ljZv7"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_SJzd4",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5eb",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6a4e6045f0fc262d96439916['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_lDJXY"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_RY0DR",
+              "payload": {
+                "blockId": "b_3G6Cc",
+                "methodName": "resetForm",
+                "methodPayload": {
+                  "resetToDefault": true
+                }
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6a4e6045f0fc262d96439916['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_azLW5"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_R9tuY",
+              "payload": {
+                "blockId": "b_sh35P",
+                "methodName": "resetTextInput",
+                "methodPayload": {
+                  "resetToDefault": true
+                }
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6a4e6045f0fc262d96439916['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_zsB3P"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_dIfGd",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "optional"
+                },
+                "variableId": "var_xz57L"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6a4e6045f0fc262d96439916['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_vH4oS"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_uxnYO",
+              "payload": {
+                "modalId": "b_twe9j",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6a4e6045f0fc262d96439916['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_bxoLc"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_uwP8u",
+              "payload": {
+                "title": "This variable already exists",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "duplicate"
+                      },
+                      "property": "{{ e_6a4e6045f0fc262d96439916['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_t2Vkn"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Qm8H0",
+              "payload": {
+                "title": "{{ e_6a4e6045f0fc262d96439916['data']['message'] || 'The variable could not be added' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "invalid"
+                      },
+                      "property": "{{ e_6a4e6045f0fc262d96439916['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_25DnQ"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 334
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.isRequired"
+        },
+        {
+          "p": "inputs.parameters.name"
+        },
+        {
+          "p": "inputs.parameters.fallbackValue"
+        },
+        {
+          "p": "inputs.parameters.uniqueId"
+        },
+        {
+          "p": "inputs.parameters.salesforceObject"
+        },
+        {
+          "p": "inputs.parameters.sourceField"
+        },
+        {
+          "p": "inputs.parameters.salesforceKey"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_xz57L",
+          "p": [
+            "var_xz57L['value']"
+          ]
+        },
+        {
+          "id": "func_uoB35",
+          "p": [
+            "func_uoB35.value.selected.label",
+            "func_uoB35.value.selected.uniqueId",
+            "func_uoB35.value.selected.salesforceObject",
+            "func_uoB35.value.selected.sourceField",
+            "func_uoB35.value.selected.salesforceKey"
+          ]
+        },
+        {
+          "id": "b_sh35P",
+          "p": [
+            "b_sh35P.value"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a4e5c702fc16c1d83ff7b86",
+        "parameters": {
+          "fallbackValue": "{{ var_xz57L['value'] === 'required' ? '' : (b_sh35P?.value ?? '') }}",
+          "isRequired": "{{ var_xz57L['value'] === 'required' }}",
+          "name": "{{ func_uoB35?.value?.selected?.label }}",
+          "salesforceKey": "{{ func_uoB35?.value?.selected?.salesforceKey }}",
+          "salesforceObject": "{{ func_uoB35?.value?.selected?.salesforceObject }}",
+          "sourceField": "{{ func_uoB35?.value?.selected?.sourceField }}",
+          "uniqueId": "{{ func_uoB35?.value?.selected?.uniqueId }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5c0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "create_variable",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 188
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4e6045f0fc262d96439916",
+  "key": "e_data_source:e_6a4e6045f0fc262d96439916",
+  "schemaVersion": 1,
+  "version": 188
+}

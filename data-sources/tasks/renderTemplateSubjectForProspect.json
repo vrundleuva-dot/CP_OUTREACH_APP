@@ -1,0 +1,114 @@
+{
+  "entity": {
+    "createdTime": 1794512744531,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323803,
+      "deployedBy": 3,
+      "entityVersion": 39,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af5edfd178a66120f736164",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323809,
+    "modifiedTime": 1796129323809,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_7Ify2",
+              "payload": {
+                "description": "Inserted the template subject as written, without token values.",
+                "title": "Couldn't personalize the subject",
+                "type": "error"
+              }
+            },
+            "disabled": true,
+            "eventType": "onFailure",
+            "id": "evt_j86gD"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3232
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectId"
+        },
+        {
+          "p": "inputs.parameters.body"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId']"
+          ]
+        },
+        {
+          "id": "var_ZSNkT",
+          "p": [
+            "var_ZSNkT['value']"
+          ]
+        },
+        {
+          "id": "func_G21AM",
+          "p": [
+            "func_G21AM['value']",
+            "func_G21AM['value']['ownerEmail']"
+          ]
+        },
+        {
+          "id": "sessionStorage",
+          "p": [
+            "sessionStorage['sdrActingAs']['ownerEmail']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a4d577b2fc16c1d83dd47dd",
+        "parameters": {
+          "body": "{{ var_ZSNkT['value'] }}",
+          "prospectId": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}",
+          "viewAs": "{{ (func_G21AM['value'] ? func_G21AM['value']['ownerEmail'] : sessionStorage['sdrActingAs']?.['ownerEmail']) || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "renderTemplateSubjectForProspect",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 39
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af5edfd178a66120f736164",
+  "key": "e_data_source:e_6af5edfd178a66120f736164",
+  "schemaVersion": 1,
+  "version": 39
+}

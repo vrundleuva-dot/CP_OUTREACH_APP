@@ -1,0 +1,811 @@
+{
+  "entity": {
+    "createdTime": 1793135523037,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335743,
+      "deployedBy": 3,
+      "entityVersion": 93,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6adb6f905236864dd8d1680a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335750,
+    "modifiedTime": 1796129335750,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6adb6509925d2822554dc61c",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_037PC['component']['content']['value']": {
+          "value": "Funnel & attribution"
+        },
+        "b_070Sd['component']['content']['value']": {
+          "value": "Rep activity"
+        },
+        "b_0Eubb['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Previous page"
+        },
+        "b_0xcOv['component']['content']['value']": {
+          "value": "Every prospect is in a sequence"
+        },
+        "b_1BItG['component']['content']['value']": {
+          "value": "Try a wider date range or another rep."
+        },
+        "b_1Sc3P['component']['content']['primaryActions']['0']['label']": {
+          "value": "Custom"
+        },
+        "b_1bAz1['component']['content']['value']": {
+          "value": "Calls, emails and LinkedIn touches in this range appear here."
+        },
+        "b_2lKqS['component']['content']['options']['0']['label']": {
+          "value": "Option 1"
+        },
+        "b_2lKqS['component']['content']['options']['1']['label']": {
+          "value": "Option 2"
+        },
+        "b_2lKqS['component']['content']['options']['2']['label']": {
+          "value": "Option 3"
+        },
+        "b_2lKqS['component']['content']['placeholder']": {
+          "value": "All reps"
+        },
+        "b_2nqeH['component']['content']['value']": {
+          "value": "{{ (func_8Itww['value'] || {})['headline'] }}"
+        },
+        "b_3J6NO['component']['content']['value']": {
+          "value": "Page {{ var_KnDpt['value'] }} of {{ Math.max(1, Math.ceil((var_766Mv['value'] || []).length / 20)) }}"
+        },
+        "b_4I0Je['component']['content']['value']": {
+          "value": "Which emails, LinkedIn messages and call scripts book meetings"
+        },
+        "b_4KUlF['component']['content']['value']": {
+          "value": "No replies to classify yet"
+        },
+        "b_6F8rK['component']['content']['value']": {
+          "value": "{{ (func_8Itww['value'] || {})['rate'] }}"
+        },
+        "b_7P9xV['component']['content']['value']": {
+          "value": "{{ (var_LOVry['value'] || {})['title'] || 'Activity' }}"
+        },
+        "b_8OeUb['component']['content']['value']": {
+          "value": "Page {{ var_vpNcx['value'] }} of {{ Math.max(1, Math.ceil((var_VRUcC['value'] || []).length / 20)) }}"
+        },
+        "b_9ZgE7['component']['content']['value']": {
+          "value": "Reply sentiment"
+        },
+        "b_9gWjU['component']['content']['value']": {
+          "value": "The seniority mix appears once reps reach out."
+        },
+        "b_9sZVP['component']['content']['value']": {
+          "value": "Attribution"
+        },
+        "b_A2v3I['component']['content']['value']": {
+          "value": "{{ var_upMJM['value'] ? 'Filters (1)' : 'Filters' }}"
+        },
+        "b_AK4c6['component']['content']['value']": {
+          "value": "Call outcomes appear once reps log their calls."
+        },
+        "b_BDldw['component']['content']['value']": {
+          "value": "Each booked meeting and the touch that booked it appear here."
+        },
+        "b_BF7Dn['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Next page"
+        },
+        "b_CQtx6['component']['content']['value']": {
+          "value": "Weekly"
+        },
+        "b_CRd5N['component']['content']['value']": {
+          "value": "{{ (b_UgJ5G['context']['item'] || {})['key'] === 'time_to_first_reply' ? 'Avg time to first reply' : b_UgJ5G['context']['item']['label'] }}"
+        },
+        "b_Ctcjz['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Next page"
+        },
+        "b_Dv6rO['component']['content']['value']": {
+          "value": "Prospects with no active sequence"
+        },
+        "b_E4VVO['component']['content']['value']": {
+          "value": "Nothing on this channel in this period. Try another channel, period or rep."
+        },
+        "b_FFjpa['component']['appearance']['emptyMessage']": {
+          "value": "No data for this range"
+        },
+        "b_FFjpa['component']['content']['columns']['0']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_FFjpa['component']['content']['columns']['0']['label']": {
+          "value": "Rep"
+        },
+        "b_FFjpa['component']['content']['columns']['0']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_FFjpa['context']['currentRow']['rep']) ? '\u2014' : b_FFjpa['context']['currentRow']['rep'] }}"
+        },
+        "b_FFjpa['component']['content']['columns']['1']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_FFjpa['component']['content']['columns']['1']['label']": {
+          "value": "Activities"
+        },
+        "b_FFjpa['component']['content']['columns']['1']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_FFjpa['context']['currentRow']['activities']) ? '\u2014' : b_FFjpa['context']['currentRow']['activities'] }}"
+        },
+        "b_FFjpa['component']['content']['columns']['2']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_FFjpa['component']['content']['columns']['2']['label']": {
+          "value": "Connect %"
+        },
+        "b_FFjpa['component']['content']['columns']['2']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_FFjpa['context']['currentRow']['connectPct']) ? '\u2014' : b_FFjpa['context']['currentRow']['connectPct'] }}"
+        },
+        "b_FFjpa['component']['content']['columns']['3']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_FFjpa['component']['content']['columns']['3']['label']": {
+          "value": "Reply %"
+        },
+        "b_FFjpa['component']['content']['columns']['3']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_FFjpa['context']['currentRow']['replyPct']) ? '\u2014' : b_FFjpa['context']['currentRow']['replyPct'] }}"
+        },
+        "b_FFjpa['component']['content']['columns']['4']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_FFjpa['component']['content']['columns']['4']['label']": {
+          "value": "Meetings"
+        },
+        "b_FFjpa['component']['content']['columns']['4']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_FFjpa['context']['currentRow']['meetings']) ? '\u2014' : b_FFjpa['context']['currentRow']['meetings'] }}"
+        },
+        "b_FFjpa['component']['content']['columns']['5']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_FFjpa['component']['content']['columns']['5']['label']": {
+          "value": "Meetings held"
+        },
+        "b_FFjpa['component']['content']['columns']['5']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_FFjpa['context']['currentRow']['meetingsHeld']) ? '\u2014' : b_FFjpa['context']['currentRow']['meetingsHeld'] }}"
+        },
+        "b_FFjpa['component']['content']['columns']['6']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_FFjpa['component']['content']['columns']['6']['label']": {
+          "value": "Prospects added"
+        },
+        "b_FFjpa['component']['content']['columns']['6']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_FFjpa['context']['currentRow']['prospectsAdded']) ? '\u2014' : b_FFjpa['context']['currentRow']['prospectsAdded'] }}"
+        },
+        "b_FFjpa['component']['content']['columns']['7']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_FFjpa['component']['content']['columns']['7']['label']": {
+          "value": "Pipeline"
+        },
+        "b_FFjpa['component']['content']['columns']['7']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_FFjpa['context']['currentRow']['pipeline']) ? '\u2014' : b_FFjpa['context']['currentRow']['pipeline'] }}"
+        },
+        "b_FFjpa['component']['content']['columns']['8']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_FFjpa['component']['content']['columns']['8']['label']": {
+          "value": "vs prev"
+        },
+        "b_FFjpa['component']['content']['columns']['8']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_FFjpa['context']['currentRow']['vsPrev']) ? '\u2014' : b_FFjpa['context']['currentRow']['vsPrev'] }}"
+        },
+        "b_FXZ2Z['component']['content']['value']": {
+          "value": "Page {{ var_PXc5A['value'] }} of {{ Math.max(1, Math.ceil((var_d8KzT['value'] || []).length / 20)) }}"
+        },
+        "b_FtrPv['component']['content']['value']": {
+          "value": "Where meetings and pipeline came from"
+        },
+        "b_G90Ia['component']['content']['value']": {
+          "value": "{{ (b_UgJ5G['context']['item'] || {})['deltaLabel'] || '' }}"
+        },
+        "b_GQtSb['component']['content']['value']": {
+          "value": "Click a sequence for its own analytics"
+        },
+        "b_GoufC['component']['content']['menuItems']['0']['label']": {
+          "value": "Export as PDF"
+        },
+        "b_GoufC['component']['content']['menuItems']['0']['type']": {
+          "value": "label"
+        },
+        "b_GoufC['component']['content']['menuItems']['1']['label']": {
+          "value": "Export as CSV"
+        },
+        "b_GoufC['component']['content']['menuItems']['1']['type']": {
+          "value": "label"
+        },
+        "b_GoufC['events']['0']['action']['payload']['description']": {
+          "value": "This tab has no rows for the current filters."
+        },
+        "b_GoufC['events']['0']['action']['payload']['title']": {
+          "value": "Nothing to export yet"
+        },
+        "b_HF6xN['component']['appearance']['emptyMessage']": {
+          "value": "No data for this range"
+        },
+        "b_HF6xN['component']['content']['columns']['0']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_HF6xN['component']['content']['columns']['0']['label']": {
+          "value": "Account"
+        },
+        "b_HF6xN['component']['content']['columns']['0']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_HF6xN['context']['currentRow']['accountName']) ? '\u2014' : b_HF6xN['context']['currentRow']['accountName'] }}"
+        },
+        "b_HF6xN['component']['content']['columns']['1']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_HF6xN['component']['content']['columns']['1']['label']": {
+          "value": "Owner"
+        },
+        "b_HF6xN['component']['content']['columns']['1']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_HF6xN['context']['currentRow']['owner']) ? '\u2014' : b_HF6xN['context']['currentRow']['owner'] }}"
+        },
+        "b_HF6xN['component']['content']['columns']['2']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_HF6xN['component']['content']['columns']['2']['label']": {
+          "value": "Last touch"
+        },
+        "b_HF6xN['component']['content']['columns']['2']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_HF6xN['context']['currentRow']['lastTouch']) ? '\u2014' : b_HF6xN['context']['currentRow']['lastTouch'] }}"
+        },
+        "b_HF6xN['component']['content']['columns']['3']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_HF6xN['component']['content']['columns']['3']['label']": {
+          "value": "Open opps"
+        },
+        "b_HF6xN['component']['content']['columns']['3']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_HF6xN['context']['currentRow']['openOpps']) ? '\u2014' : b_HF6xN['context']['currentRow']['openOpps'] }}"
+        },
+        "b_HfTAi['component']['content']['value']": {
+          "value": "No emails sent in this range"
+        },
+        "b_I0GXy['component']['content']['value']": {
+          "value": "{{ 'No outcome logged: ' + (var_xSlaF['value'] || 0) + ' calls' }}"
+        },
+        "b_IYdDC['component']['content']['placeholder']": {
+          "value": "Days"
+        },
+        "b_Iu3ZV['component']['content']['value']": {
+          "value": "No activity to chart"
+        },
+        "b_IwSa2['component']['content']['value']": {
+          "value": "Page {{ var_lIILk['value'] }} of {{ Math.max(1, Math.ceil((var_9COW2['value'] || []).length / 20)) }}"
+        },
+        "b_IyggJ['component']['content']['value']": {
+          "value": "Activity over time"
+        },
+        "b_JZiCs['component']['content']['value']": {
+          "value": "No activity logged"
+        },
+        "b_KQZhz['component']['content']['value']": {
+          "value": "Page {{ var_DQrrN['value'] }} of {{ Math.max(1, Math.ceil((var_6Ezzt['value'] || []).length / 20)) }}"
+        },
+        "b_KfXqX['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Next page"
+        },
+        "b_LAX0S['component']['content']['value']": {
+          "value": "Meetings and the touch that booked them"
+        },
+        "b_LB4Lu['component']['content']['value']": {
+          "value": "{{ b_nWeGR['context']['item']['count'] + ' \u00b7 ' + b_nWeGR['context']['item']['pct'] + '%' }}"
+        },
+        "b_LQYI2['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Previous page"
+        },
+        "b_NARxN['component']['content']['value']": {
+          "value": "{{ 'Accounts with no touch in ' + (var_Os4FP['value'] || '14') + ' days' }}"
+        },
+        "b_NHArO['component']['content']['value']": {
+          "value": "Activity to revenue, with drop-off between stages"
+        },
+        "b_NHc5a['component']['appearance']['emptyMessage']": {
+          "value": "No data for this range"
+        },
+        "b_NHc5a['component']['content']['columns']['0']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_NHc5a['component']['content']['columns']['0']['label']": {
+          "value": "Sequence"
+        },
+        "b_NHc5a['component']['content']['columns']['0']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_NHc5a['context']['currentRow']['name']) ? '\u2014' : b_NHc5a['context']['currentRow']['name'] }}"
+        },
+        "b_NHc5a['component']['content']['columns']['1']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_NHc5a['component']['content']['columns']['1']['label']": {
+          "value": "Owner"
+        },
+        "b_NHc5a['component']['content']['columns']['1']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_NHc5a['context']['currentRow']['owner']) ? '\u2014' : b_NHc5a['context']['currentRow']['owner'] }}"
+        },
+        "b_NHc5a['component']['content']['columns']['2']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_NHc5a['component']['content']['columns']['2']['label']": {
+          "value": "Active prospects"
+        },
+        "b_NHc5a['component']['content']['columns']['2']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_NHc5a['context']['currentRow']['activeProspects']) ? '\u2014' : b_NHc5a['context']['currentRow']['activeProspects'] }}"
+        },
+        "b_NHc5a['component']['content']['columns']['3']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_NHc5a['component']['content']['columns']['3']['label']": {
+          "value": "Reply %"
+        },
+        "b_NHc5a['component']['content']['columns']['3']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_NHc5a['context']['currentRow']['replyPct']) ? '\u2014' : b_NHc5a['context']['currentRow']['replyPct'] }}"
+        },
+        "b_NHc5a['component']['content']['columns']['4']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_NHc5a['component']['content']['columns']['4']['label']": {
+          "value": "Meetings"
+        },
+        "b_NHc5a['component']['content']['columns']['4']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_NHc5a['context']['currentRow']['meetings']) ? '\u2014' : b_NHc5a['context']['currentRow']['meetings'] }}"
+        },
+        "b_NHc5a['component']['content']['columns']['5']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_NHc5a['component']['content']['columns']['5']['label']": {
+          "value": "Pipeline"
+        },
+        "b_NHc5a['component']['content']['columns']['5']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_NHc5a['context']['currentRow']['pipeline']) ? '\u2014' : b_NHc5a['context']['currentRow']['pipeline'] }}"
+        },
+        "b_NHc5a['component']['content']['columns']['6']['value']": {
+          "value": "Open sequence analytics"
+        },
+        "b_NbuSL['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Previous page"
+        },
+        "b_NpyvA['component']['content']['value']": {
+          "value": "{{ 'No account has gone ' + (var_Os4FP['value'] || '14') + ' days without activity.' }}"
+        },
+        "b_OO9lP['component']['content']['value']": {
+          "value": "{{ 'Showing the most recent ' + ((var_6YHjU['value'] || []).length) + (((var_6YHjU['value'] || []).length) === 1 ? ' touch' : ' touches') }}"
+        },
+        "b_OeFOK['component']['content']['value']": {
+          "value": "Try a wider date range or another rep."
+        },
+        "b_OqmLU['component']['content']['value']": {
+          "value": "Try a wider date range or another rep."
+        },
+        "b_P7mSv['component']['appearance']['emptyMessage']": {
+          "value": "No data for this range"
+        },
+        "b_P7mSv['component']['content']['columns']['0']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_P7mSv['component']['content']['columns']['0']['label']": {
+          "value": "Prospect"
+        },
+        "b_P7mSv['component']['content']['columns']['0']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_P7mSv['context']['currentRow']['prospectName']) ? '\u2014' : b_P7mSv['context']['currentRow']['prospectName'] }}"
+        },
+        "b_P7mSv['component']['content']['columns']['1']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_P7mSv['component']['content']['columns']['1']['label']": {
+          "value": "Meeting date"
+        },
+        "b_P7mSv['component']['content']['columns']['1']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_P7mSv['context']['currentRow']['meetingDate']) ? '\u2014' : b_P7mSv['context']['currentRow']['meetingDate'] }}"
+        },
+        "b_P7mSv['component']['content']['columns']['2']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_P7mSv['component']['content']['columns']['2']['label']": {
+          "value": "Booked by (exact touch)"
+        },
+        "b_P7mSv['component']['content']['columns']['2']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_P7mSv['context']['currentRow']['bookedBy']) ? '\u2014' : b_P7mSv['context']['currentRow']['bookedBy'] }}"
+        },
+        "b_P7mSv['component']['content']['columns']['3']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_P7mSv['component']['content']['columns']['3']['label']": {
+          "value": "Sequence"
+        },
+        "b_P7mSv['component']['content']['columns']['3']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_P7mSv['context']['currentRow']['sequenceName']) ? '\u2014' : b_P7mSv['context']['currentRow']['sequenceName'] }}"
+        },
+        "b_PFUeo['component']['content']['value']": {
+          "value": "Opens, clicks and replies show once emails go out."
+        },
+        "b_PGBJb['component']['content']['value']": {
+          "value": "Monthly"
+        },
+        "b_PaxzO['component']['content']['value']": {
+          "value": "Email engagement"
+        },
+        "b_PusQt['component']['content']['value']": {
+          "value": "Task completion"
+        },
+        "b_Q77I7['component']['content']['value']": {
+          "value": "Seniority of prospects contacted"
+        },
+        "b_QTkgF['component']['content']['value']": {
+          "value": "Pick a wider date range or another rep to see your totals."
+        },
+        "b_Qhmbz['component']['content']['value']": {
+          "value": "Sequences & templates"
+        },
+        "b_Ql2hH['component']['content']['value']": {
+          "value": "Sequence performance"
+        },
+        "b_RrvZD['component']['content']['value']": {
+          "value": "Team leaderboard"
+        },
+        "b_Rx833['component']['content']['value']": {
+          "value": "{{ (func_8Itww['value'] || {})['detail'] }}"
+        },
+        "b_SI0jN['component']['content']['value']": {
+          "value": "Prospects without an active sequence will show here."
+        },
+        "b_SLzXD['component']['content']['value']": {
+          "value": "No rep activity in this range"
+        },
+        "b_SlIoi['component']['content']['value']": {
+          "value": "Conversion funnel"
+        },
+        "b_TkLgy['component']['content']['value']": {
+          "value": "Export"
+        },
+        "b_UGEiM['component']['content']['value']": {
+          "value": "No meetings booked in this range"
+        },
+        "b_UbxVm['component']['content']['value']": {
+          "value": "{{ b_6JeUG['context']['item']['pct'] + '%' }}"
+        },
+        "b_Unj1S['component']['appearance']['emptyMessage']": {
+          "value": "No data for this range"
+        },
+        "b_Unj1S['component']['content']['columns']['0']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Unj1S['component']['content']['columns']['0']['label']": {
+          "value": "{{ var_NjwmP['value'] === 'channel' ? 'Channel' : (var_NjwmP['value'] === 'rep' ? 'Rep' : 'Sequence') }}"
+        },
+        "b_Unj1S['component']['content']['columns']['0']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_Unj1S['context']['currentRow']['name']) ? '\u2014' : b_Unj1S['context']['currentRow']['name'] }}"
+        },
+        "b_Unj1S['component']['content']['columns']['1']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Unj1S['component']['content']['columns']['1']['label']": {
+          "value": "Meetings"
+        },
+        "b_Unj1S['component']['content']['columns']['1']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_Unj1S['context']['currentRow']['meetings']) ? '\u2014' : b_Unj1S['context']['currentRow']['meetings'] }}"
+        },
+        "b_Unj1S['component']['content']['columns']['2']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Unj1S['component']['content']['columns']['2']['label']": {
+          "value": "Pipeline"
+        },
+        "b_Unj1S['component']['content']['columns']['2']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_Unj1S['context']['currentRow']['pipeline']) ? '\u2014' : b_Unj1S['context']['currentRow']['pipeline'] }}"
+        },
+        "b_Unj1S['component']['content']['columns']['3']['label']": {
+          "value": "Share of meetings"
+        },
+        "b_W4YP8['component']['content']['value']": {
+          "value": "No tasks in this range"
+        },
+        "b_W7did['component']['content']['value']": {
+          "value": "Daily"
+        },
+        "b_X4CKR['component']['content']['value']": {
+          "value": "Team activity, pipeline and sequence performance"
+        },
+        "b_Y5JvV['component']['content']['options']['0']['label']": {
+          "value": "Calls"
+        },
+        "b_Y5JvV['component']['content']['options']['1']['label']": {
+          "value": "Emails"
+        },
+        "b_Y5JvV['component']['content']['options']['2']['label']": {
+          "value": "LinkedIn"
+        },
+        "b_Y5JvV['component']['content']['options']['3']['label']": {
+          "value": "Meetings"
+        },
+        "b_Y5JvV['component']['content']['options']['4']['label']": {
+          "value": "Tasks"
+        },
+        "b_Y5JvV['component']['content']['placeholder']": {
+          "value": "Channel"
+        },
+        "b_Y7nWK['component']['content']['value']": {
+          "value": "Templates"
+        },
+        "b_YrOLl['component']['content']['value']": {
+          "value": "By sequence"
+        },
+        "b_ZHSnL['component']['appearance']['emptyMessage']": {
+          "value": "No data for this range"
+        },
+        "b_ZHSnL['component']['content']['columns']['0']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_ZHSnL['component']['content']['columns']['0']['label']": {
+          "value": "Prospect"
+        },
+        "b_ZHSnL['component']['content']['columns']['0']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_ZHSnL['context']['currentRow']['name']) ? '\u2014' : b_ZHSnL['context']['currentRow']['name'] }}"
+        },
+        "b_ZHSnL['component']['content']['columns']['1']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_ZHSnL['component']['content']['columns']['1']['label']": {
+          "value": "Account"
+        },
+        "b_ZHSnL['component']['content']['columns']['1']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_ZHSnL['context']['currentRow']['accountName']) ? '\u2014' : b_ZHSnL['context']['currentRow']['accountName'] }}"
+        },
+        "b_ZHSnL['component']['content']['columns']['2']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_ZHSnL['component']['content']['columns']['2']['label']": {
+          "value": "Stage"
+        },
+        "b_ZHSnL['component']['content']['columns']['2']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_ZHSnL['context']['currentRow']['stage']) ? '\u2014' : b_ZHSnL['context']['currentRow']['stage'] }}"
+        },
+        "b_ZHSnL['component']['content']['columns']['3']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_ZHSnL['component']['content']['columns']['3']['label']": {
+          "value": "Last touch"
+        },
+        "b_ZHSnL['component']['content']['columns']['3']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_ZHSnL['context']['currentRow']['lastTouch']) ? '\u2014' : b_ZHSnL['context']['currentRow']['lastTouch'] }}"
+        },
+        "b_ZHSnL['component']['content']['rowActions']['0']['label']": {
+          "value": "Add to sequence"
+        },
+        "b_ZLNKe['component']['content']['value']": {
+          "value": "Monthly"
+        },
+        "b_ZaOxu['component']['content']['value']": {
+          "value": "Channel"
+        },
+        "b_ZzTqC['component']['content']['value']": {
+          "value": "{{ func_j7Obr['value'][b_UgJ5G['context']['index']] }}"
+        },
+        "b_b9jrb['component']['content']['value']": {
+          "value": "No attributed meetings or pipeline"
+        },
+        "b_bGxRq['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_btYX2['component']['content']['value']": {
+          "value": "Every account has a recent touch"
+        },
+        "b_c1097['component']['content']['value']": {
+          "value": "Daily"
+        },
+        "b_c2ZYK['component']['content']['value']": {
+          "value": "Rep"
+        },
+        "b_cVgQy['component']['content']['value']": {
+          "value": "Daily trend \u2014 compare shape, not the exact number, to the 7-day rate above."
+        },
+        "b_ckYaI['component']['content']['value']": {
+          "value": "Auto-replies and out-of-office are never counted as replies"
+        },
+        "b_crTgI['component']['content']['value']": {
+          "value": "Try a wider date range or another rep."
+        },
+        "b_dPgp2['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Next page"
+        },
+        "b_dSsbO['component']['content']['value']": {
+          "value": "Call outcomes"
+        },
+        "b_dghjJ['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_wfgiz['value'] || {})['viewTooltip'] || '' }}"
+        },
+        "b_dghjJ['component']['content']['value']": {
+          "value": "Add to sequence"
+        },
+        "b_dghjJ['events']['2']['action']['payload']['description']": {
+          "value": "This prospect record could not be found. Refresh the list and try again."
+        },
+        "b_dghjJ['events']['2']['action']['payload']['title']": {
+          "value": "Couldn't add to sequence"
+        },
+        "b_e7mjV['component']['content']['value']": {
+          "value": "No funnel activity in this range"
+        },
+        "b_e8eDV['component']['content']['value']": {
+          "value": "No activity in this date range"
+        },
+        "b_eWrD0['component']['content']['label']": {
+          "value": "Sequence"
+        },
+        "b_eWrD0['component']['content']['options']['0']['label']": {
+          "value": "Option 1"
+        },
+        "b_eWrD0['component']['content']['options']['1']['label']": {
+          "value": "Option 2"
+        },
+        "b_eWrD0['component']['content']['options']['2']['label']": {
+          "value": "Option 3"
+        },
+        "b_eWrD0['component']['content']['placeholder']": {
+          "value": "{{ (e_6adb6ce95236864dd8cd4451['isLoading'] === true || !e_6adb6ce95236864dd8cd4451['data']) ? 'Loading sequences\u2026' : 'Search sequences' }}"
+        },
+        "b_ervx0['component']['content']['value']": {
+          "value": "{{ 'Choose a published sequence for ' + ((var_r9bjb['value'] || {})['name'] || 'this prospect') + '.' }}"
+        },
+        "b_gaPd2['component']['appearance']['emptyMessage']": {
+          "value": "No data for this range"
+        },
+        "b_gaPd2['component']['content']['columns']['0']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_gaPd2['component']['content']['columns']['0']['label']": {
+          "value": "Template"
+        },
+        "b_gaPd2['component']['content']['columns']['0']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_gaPd2['context']['currentRow']['name']) ? '\u2014' : b_gaPd2['context']['currentRow']['name'] }}"
+        },
+        "b_gaPd2['component']['content']['columns']['1']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_gaPd2['component']['content']['columns']['1']['label']": {
+          "value": "Type"
+        },
+        "b_gaPd2['component']['content']['columns']['1']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_gaPd2['context']['currentRow']['type']) ? '\u2014' : b_gaPd2['context']['currentRow']['type'] }}"
+        },
+        "b_gaPd2['component']['content']['columns']['2']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_gaPd2['component']['content']['columns']['2']['label']": {
+          "value": "Used"
+        },
+        "b_gaPd2['component']['content']['columns']['2']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_gaPd2['context']['currentRow']['used']) ? '\u2014' : b_gaPd2['context']['currentRow']['used'] }}"
+        },
+        "b_gaPd2['component']['content']['columns']['3']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_gaPd2['component']['content']['columns']['3']['label']": {
+          "value": "Reply %"
+        },
+        "b_gaPd2['component']['content']['columns']['3']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_gaPd2['context']['currentRow']['replyPct']) ? '\u2014' : b_gaPd2['context']['currentRow']['replyPct'] }}"
+        },
+        "b_gaPd2['component']['content']['columns']['4']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_gaPd2['component']['content']['columns']['4']['label']": {
+          "value": "Meetings booked"
+        },
+        "b_gaPd2['component']['content']['columns']['4']['value']": {
+          "value": "{{ [null, undefined, ''].includes(b_gaPd2['context']['currentRow']['meetingsBooked']) ? '\u2014' : b_gaPd2['context']['currentRow']['meetingsBooked'] }}"
+        },
+        "b_iRhCz['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Previous page"
+        },
+        "b_j8S2J['component']['content']['value']": {
+          "value": "Completed and open tasks will chart here."
+        },
+        "b_jVQWc['component']['content']['value']": {
+          "value": "No calls logged in this range"
+        },
+        "b_jzLpF['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_lfq4u['component']['content']['value']": {
+          "value": "{{ b_AzQbe['context']['index'] === 0 ? 'baseline' : ((Math.round(Number(b_AzQbe['context']['item']['widthPct']) || 0)) + '% of sent') }}"
+        },
+        "b_llGMQ['component']['content']['value']": {
+          "value": "No sequence activity in this range"
+        },
+        "b_oaBKw['component']['content']['value']": {
+          "value": "By rep"
+        },
+        "b_ofNlw['component']['content']['value']": {
+          "value": "Opens are tracked by a pixel and can under-count \u2014 a reply does not require a registered open."
+        },
+        "b_ofrpP['component']['content']['value']": {
+          "value": "Try a wider date range, or pick all reps."
+        },
+        "b_ovrLm['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Previous page"
+        },
+        "b_q3Uuo['component']['content']['value']": {
+          "value": "Analytics"
+        },
+        "b_s3mYM['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Next page"
+        },
+        "b_sVxor['component']['content']['value']": {
+          "value": "Page {{ var_dWmTf['value'] }} of {{ Math.max(1, Math.ceil((var_BtynD['value'] || []).length / 20)) }}"
+        },
+        "b_sco8S['component']['content']['value']": {
+          "value": "Days"
+        },
+        "b_t1h3g['component']['content']['value']": {
+          "value": "Weekly"
+        },
+        "b_txH7U['component']['content']['value']": {
+          "value": "Reply sentiment appears once prospects reply in this range."
+        },
+        "b_uY8HO['component']['content']['value']": {
+          "value": "Team & coaching"
+        },
+        "b_ux31O['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Previous page"
+        },
+        "b_x5gj6['component']['content']['options']['0']['label']": {
+          "value": "Last 7 days"
+        },
+        "b_x5gj6['component']['content']['options']['1']['label']": {
+          "value": "Today"
+        },
+        "b_x5gj6['component']['content']['options']['2']['label']": {
+          "value": "This month"
+        },
+        "b_x5gj6['component']['content']['options']['3']['label']": {
+          "value": "This quarter"
+        },
+        "b_x5gj6['component']['content']['options']['4']['label']": {
+          "value": "Last 12 Months"
+        },
+        "b_x5gj6['component']['content']['options']['5']['label']": {
+          "value": "All Time"
+        },
+        "b_x5gj6['component']['content']['options']['6']['label']": {
+          "value": "Custom"
+        },
+        "b_x5gj6['component']['content']['placeholder']": {
+          "value": "Select a range"
+        },
+        "b_xMVke['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Next page"
+        },
+        "b_yR82u['component']['content']['value']": {
+          "value": "No template sends in this range"
+        },
+        "b_yWEty['component']['content']['value']": {
+          "value": "Add to sequence"
+        },
+        "b_zOlVI['component']['content']['value']": {
+          "value": "No prospects contacted in this range"
+        },
+        "b_zio5Z['component']['content']['value']": {
+          "value": "{{ var_NjwmP['value'] === 'channel' ? 'Meetings and pipeline by channel' : (var_NjwmP['value'] === 'rep' ? 'Meetings and pipeline by rep' : 'Meetings and pipeline by sequence') }}"
+        },
+        "b_zlkyz['component']['content']['value']": {
+          "value": "{{ (func_8Itww['value'] || {})['label'] }}"
+        },
+        "b_zrtR1['component']['content']['value']": {
+          "value": "By channel"
+        }
+      }
+    },
+    "standard": false,
+    "version": 93
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6adb6f905236864dd8d1680a",
+  "key": "e_i18n_namespace:e_6adb6f905236864dd8d1680a",
+  "schemaVersion": 1,
+  "version": 93
+}

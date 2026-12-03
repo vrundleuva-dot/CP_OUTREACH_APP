@@ -1,0 +1,117 @@
+{
+  "entity": {
+    "createdTime": 1793135514642,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129329606,
+      "deployedBy": 3,
+      "entityVersion": 154,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adbd6995236864dd8f19efb",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329611,
+    "modifiedTime": 1796129329611,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 659
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].filter.value"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['opportunityId']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['email']"
+          ]
+        },
+        {
+          "id": "b_V7iCE",
+          "p": [
+            "b_V7iCE['state']['search']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 200,
+          "paginateBy": "OFFSET"
+        },
+        "searchField": {
+          "expression": "{{ b_V7iCE['state']['search'] }}",
+          "fields": [
+            "properties_subject",
+            "properties_stepTitle",
+            "properties_generic_taskName",
+            "properties_sequenceName",
+            "properties_prospectName"
+          ]
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['opportunityId'] }}"
+              },
+              "property": "properties_opportunityId"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ userContext['email'] }}"
+              },
+              "property": "properties_userEmail"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchOpportunityTasks",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 154
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adbd6995236864dd8f19efb",
+  "key": "e_data_source:e_6adbd6995236864dd8f19efb",
+  "schemaVersion": 1,
+  "version": 154
+}

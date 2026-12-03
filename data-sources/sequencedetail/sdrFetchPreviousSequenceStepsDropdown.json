@@ -1,0 +1,121 @@
+{
+  "entity": {
+    "createdTime": 1792148216067,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333377,
+      "deployedBy": 3,
+      "entityVersion": 176,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a561e9d87cd3b7aa8c4777d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333382,
+    "modifiedTime": 1796129333382,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_Ct6mn",
+              "payload": {
+                "title": "Can you please retry again",
+                "type": "warning"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_CGCeq"
+          }
+        ],
+        "successEvents": []
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 409
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.inputJson"
+        },
+        {
+          "p": "inputs.parameters.current_day"
+        },
+        {
+          "p": "inputs.parameters.current_time"
+        },
+        {
+          "p": "inputs.parameters.exclude_step_id"
+        },
+        {
+          "p": "inputs.parameters.exclude_block_id"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a55dd9de37aa80dd4a95737",
+          "p": [
+            "e_6a55dd9de37aa80dd4a95737['data']['res']"
+          ]
+        },
+        {
+          "id": "b_simvY",
+          "p": [
+            "b_simvY['data']['field1']",
+            "b_simvY['data']['field2']"
+          ]
+        },
+        {
+          "id": "var_CtMEb",
+          "p": [
+            "var_CtMEb['value']['day']",
+            "var_CtMEb['value']['operation']",
+            "var_CtMEb['value']['stepId']",
+            "var_CtMEb['value']['branch']",
+            "var_CtMEb['value']['blockId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a5617eae040400970f72566",
+        "parameters": {
+          "current_day": "{{ b_simvY['data']?.['field1'] || var_CtMEb['value']?.['day'] || '' }}",
+          "current_time": "{{ String(b_simvY['data']?.['field2'] || '').substring(0, 5) }}",
+          "exclude_block_id": "{{ var_CtMEb['value']?.['operation'] === 'edit_step' && var_CtMEb['value']?.['branch'] ? (var_CtMEb['value']?.['blockId'] || '') : '' }}",
+          "exclude_step_id": "{{ var_CtMEb['value']?.['operation'] === 'edit_step' ? (var_CtMEb['value']?.['stepId'] || '') : '' }}",
+          "inputJson": "{{ e_6a55dd9de37aa80dd4a95737['data']?.['res'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "sdrFetchPreviousSequenceStepsDropdown",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 176
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a561e9d87cd3b7aa8c4777d",
+  "key": "e_data_source:e_6a561e9d87cd3b7aa8c4777d",
+  "schemaVersion": 1,
+  "version": 176
+}

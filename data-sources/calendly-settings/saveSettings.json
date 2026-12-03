@@ -1,0 +1,416 @@
+{
+  "entity": {
+    "createdTime": 1793259679552,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326934,
+      "deployedBy": 3,
+      "entityVersion": 136,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae25ce518c68d63d6ea397a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326940,
+    "modifiedTime": 1796129326940,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_lYOnd",
+              "payload": {
+                "position": "bottom-center",
+                "title": "Could not reach the server. Please try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_bi2Mh"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_dnnzC",
+              "payload": {
+                "position": "bottom-center",
+                "title": "Settings saved and published",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae25ce518c68d63d6ea397a['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_kPTqy"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_JbABO",
+              "payload": {
+                "position": "bottom-center",
+                "title": "{{ e_6ae25ce518c68d63d6ea397a['data']['errorMessage'] || 'Could not save settings.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ e_6ae25ce518c68d63d6ea397a['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_v3FOY"
+          },
+          {
+            "action": {
+              "actionType": "setInterfaceSessionStorage",
+              "id": "act_qn7t8",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_YKATg",
+                  "payload": {
+                    "dataSourceId": "e_6b01a307227d6877f31243d9",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "operation": "REMOVE",
+                "path": "sdrActingAs"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6ae25ce518c68d63d6ea397a['data']?.['result'] === 'error' && ['NO_GRANT', 'AREA_NOT_GRANTED'].includes(e_6ae25ce518c68d63d6ea397a['data']?.['code']) && !!sessionStorage['sdrActingAs']?.['ownerEmail'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_g1BfZ"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3189
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.displayName"
+        },
+        {
+          "p": "inputs.parameters.roleTitle"
+        },
+        {
+          "p": "inputs.parameters.welcomeMessage"
+        },
+        {
+          "p": "inputs.parameters.companyName"
+        },
+        {
+          "p": "inputs.parameters.logoAssetUrl"
+        },
+        {
+          "p": "inputs.parameters.accentColor"
+        },
+        {
+          "p": "inputs.parameters.hostPanelColor"
+        },
+        {
+          "p": "inputs.parameters.bookingUrl"
+        },
+        {
+          "p": "inputs.parameters.timeZone"
+        },
+        {
+          "p": "inputs.parameters.workingHours"
+        },
+        {
+          "p": "inputs.parameters.videoEnabled"
+        },
+        {
+          "p": "inputs.parameters.phoneCallNote"
+        },
+        {
+          "p": "inputs.parameters.durationMinutes"
+        },
+        {
+          "p": "inputs.parameters.meetingHours"
+        },
+        {
+          "p": "inputs.parameters.minNoticeHours"
+        },
+        {
+          "p": "inputs.parameters.bufferMinutes"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        },
+        {
+          "p": "inputs.parameters.commsSendWindowStart"
+        },
+        {
+          "p": "inputs.parameters.commsSendWindowEnd"
+        },
+        {
+          "p": "inputs.parameters.commsActiveDays"
+        },
+        {
+          "p": "inputs.parameters.reminderEnabled"
+        },
+        {
+          "p": "inputs.parameters.reminderMinutesBefore"
+        },
+        {
+          "p": "inputs.parameters.defaultAgenda"
+        },
+        {
+          "p": "inputs.parameters.defaultMeetingText"
+        },
+        {
+          "p": "inputs.parameters.meetingReminderMinutesBefore"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_uadwI",
+          "p": [
+            "b_uadwI['value']"
+          ]
+        },
+        {
+          "id": "b_mAKBr",
+          "p": [
+            "b_mAKBr['value']"
+          ]
+        },
+        {
+          "id": "b_AHCYh",
+          "p": [
+            "b_AHCYh['value']"
+          ]
+        },
+        {
+          "id": "e_6b01a307227d6877f31243d9",
+          "p": [
+            "e_6b01a307227d6877f31243d9['data']['bookingProfile']['properties']['isPublished']",
+            "e_6b01a307227d6877f31243d9['data']['repSetting']['properties']['bookingUrl']",
+            "e_6b01a307227d6877f31243d9['data']['pageData']",
+            "e_6b01a307227d6877f31243d9['data']['mode']",
+            "e_6b01a307227d6877f31243d9['data']['targetEmail']"
+          ]
+        },
+        {
+          "id": "var_kZU3i",
+          "p": [
+            "var_kZU3i['value']"
+          ]
+        },
+        {
+          "id": "var_xPdlE",
+          "p": [
+            "var_xPdlE['value']"
+          ]
+        },
+        {
+          "id": "var_q6L8q",
+          "p": [
+            "var_q6L8q['value']"
+          ]
+        },
+        {
+          "id": "var_bIJ9J",
+          "p": [
+            "var_bIJ9J['value']"
+          ]
+        },
+        {
+          "id": "func_vCY1b",
+          "p": [
+            "func_vCY1b['value']"
+          ]
+        },
+        {
+          "id": "b_jehqg",
+          "p": [
+            "b_jehqg['value']"
+          ]
+        },
+        {
+          "id": "b_y3jnO",
+          "p": [
+            "b_y3jnO['value']"
+          ]
+        },
+        {
+          "id": "b_3FKIZ",
+          "p": [
+            "b_3FKIZ['value']"
+          ]
+        },
+        {
+          "id": "func_sv1E9",
+          "p": [
+            "func_sv1E9['value']"
+          ]
+        },
+        {
+          "id": "b_gCNbR",
+          "p": [
+            "b_gCNbR['value']"
+          ]
+        },
+        {
+          "id": "b_K1rP0",
+          "p": [
+            "b_K1rP0['value']"
+          ]
+        },
+        {
+          "id": "b_Q5066",
+          "p": [
+            "b_Q5066['value']"
+          ]
+        },
+        {
+          "id": "b_4M57S",
+          "p": [
+            "b_4M57S['value']"
+          ]
+        },
+        {
+          "id": "func_gNWlE",
+          "p": [
+            "func_gNWlE['value']"
+          ]
+        },
+        {
+          "id": "b_fGMzR",
+          "p": [
+            "b_fGMzR['value']"
+          ]
+        },
+        {
+          "id": "b_t3b1T",
+          "p": [
+            "b_t3b1T['value']"
+          ]
+        },
+        {
+          "id": "b_MpLT2",
+          "p": [
+            "b_MpLT2['value']"
+          ]
+        },
+        {
+          "id": "b_UExFS",
+          "p": [
+            "b_UExFS['value']"
+          ]
+        },
+        {
+          "id": "b_WxA7q",
+          "p": [
+            "b_WxA7q['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae25816272f45409e33541c",
+        "parameters": {
+          "accentColor": "{{ var_xPdlE['value'] }}",
+          "bookingUrl": "{{ e_6b01a307227d6877f31243d9['data']?.['repSetting']?.['properties']?.['bookingUrl'] }}",
+          "bufferMinutes": "{{ Number(b_K1rP0['value']) }}",
+          "commsActiveDays": "{{ func_gNWlE['value'] }}",
+          "commsSendWindowEnd": "{{ b_4M57S['value'] }}",
+          "commsSendWindowStart": "{{ b_Q5066['value'] }}",
+          "companyName": "{{ (e_6b01a307227d6877f31243d9['data']?.['bookingProfile']?.['properties']?.['isPublished'] === true && !!e_6b01a307227d6877f31243d9['data']?.['repSetting']?.['properties']?.['bookingUrl']) ? ((e_6b01a307227d6877f31243d9['data']?.['pageData'] || {})['companyName'] || '') : '' }}",
+          "cornerStyle": "rounded",
+          "defaultAgenda": "{{ b_MpLT2['value'] }}",
+          "defaultMeetingText": "{{ b_UExFS['value'] || '' }}",
+          "displayName": "{{ b_uadwI['value'] }}",
+          "durationMinutes": "{{ Number(b_3FKIZ['value']) }}",
+          "hostPanelColor": "{{ var_q6L8q['value'] }}",
+          "logoAssetUrl": "{{ var_kZU3i['value'] }}",
+          "meetingHours": "{{ func_sv1E9['value'] }}",
+          "meetingReminderMinutesBefore": "{{ b_WxA7q['value'] ? Number(b_WxA7q['value']) : undefined }}",
+          "minNoticeHours": "{{ Number(b_gCNbR['value']) }}",
+          "phoneCallNote": "{{ b_y3jnO['value'] || 'I will call you.' }}",
+          "publish": true,
+          "reminderEnabled": "{{ b_fGMzR['value'] }}",
+          "reminderMinutesBefore": "{{ b_t3b1T['value'] ? Number(b_t3b1T['value']) : undefined }}",
+          "roleTitle": "{{ b_mAKBr['value'] }}",
+          "timeZone": "{{ var_bIJ9J['value'] || 'UTC' }}",
+          "typography": "sans",
+          "videoEnabled": "{{ b_jehqg['value'] }}",
+          "viewAs": "{{ (e_6b01a307227d6877f31243d9['data']?.['mode'] && e_6b01a307227d6877f31243d9['data']?.['mode'] !== 'owner') ? (e_6b01a307227d6877f31243d9['data']?.['targetEmail'] || '') : '' }}",
+          "welcomeMessage": "{{ b_AHCYh['value'] }}",
+          "workingHours": "{{ func_vCY1b['value'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6ae2589195bd7673ce589bbf",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "saveSettings",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 136
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae25ce518c68d63d6ea397a",
+  "key": "e_data_source:e_6ae25ce518c68d63d6ea397a",
+  "schemaVersion": 1,
+  "version": 136
+}

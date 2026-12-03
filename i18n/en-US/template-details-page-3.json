@@ -1,0 +1,580 @@
+{
+  "entity": {
+    "createdTime": 1792148221263,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129338605,
+      "deployedBy": 3,
+      "entityVersion": 1897,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6a4cca1b2dae9d196020c62e",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129338612,
+    "modifiedTime": 1796129338612,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6a4cca1b2dae9d196020c5c0",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_0AYHZ['component']['content']['value']": {
+          "value": "Preview "
+        },
+        "b_140Fr['component']['content']['value']": {
+          "value": "{{ e_6a4cca1b2dae9d196020c5ec['data']['properties']['templateHeading'] || 'Untitled template' }}"
+        },
+        "b_1M1x6['component']['content']['value']": {
+          "value": "Done"
+        },
+        "b_25Eqm['component']['content']['value']": {
+          "value": "Add a variable with Add new, or try a different search."
+        },
+        "b_3G6Cc['component']['content']['schema']['layout']['field1']['ui:placeholder']": {
+          "value": "Select an object"
+        },
+        "b_3G6Cc['component']['content']['schema']['layout']['field2']['ui:placeholder']": {
+          "value": "Pick a Salesforce field"
+        },
+        "b_3G6Cc['component']['content']['schema']['schema']['properties']['field1']['oneOf']['0']['title']": {
+          "value": "Contact"
+        },
+        "b_3G6Cc['component']['content']['schema']['schema']['properties']['field1']['oneOf']['1']['title']": {
+          "value": "Lead"
+        },
+        "b_3G6Cc['component']['content']['schema']['schema']['properties']['field1']['oneOf']['2']['title']": {
+          "value": "Account"
+        },
+        "b_3G6Cc['component']['content']['schema']['schema']['properties']['field1']['oneOf']['3']['title']": {
+          "value": "User"
+        },
+        "b_3G6Cc['component']['content']['schema']['schema']['properties']['field1']['oneOf']['4']['title']": {
+          "value": "Opportunity"
+        },
+        "b_3G6Cc['component']['content']['schema']['schema']['properties']['field1']['title']": {
+          "value": "Object"
+        },
+        "b_3G6Cc['component']['content']['schema']['schema']['properties']['field2']['title']": {
+          "value": "Field"
+        },
+        "b_3G6Cc['events']['0']['action']['payload']['title']": {
+          "value": "Form submitted successfully"
+        },
+        "b_4Ib9V['component']['content']['value']": {
+          "value": "Live preview"
+        },
+        "b_4M3M9['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_4rpAO['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_Ok67S['value'] || {})['viewTooltip'] || 'Edit variable' }}"
+        },
+        "b_4tKVT['component']['content']['value']": {
+          "value": "Saved snippets appear here, grouped by category."
+        },
+        "b_59GfZ['component']['content']['fallbackText']": {
+          "value": "{{ b_HJxVf['context']['item']['properties']['ownerName'] || '' }}"
+        },
+        "b_5CGsa['component']['content']['value']": {
+          "value": "Don't send if the value is missing."
+        },
+        "b_5FYOQ['component']['content']['placeholder']": {
+          "value": "Search variables"
+        },
+        "b_6T202['component']['content']['value']": {
+          "value": "Restore"
+        },
+        "b_6gIwo['component']['content']['value']": {
+          "value": "Reset"
+        },
+        "b_6hlja['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Back"
+        },
+        "b_8HAb7['component']['content']['value']": {
+          "value": "Template Copilot"
+        },
+        "b_9I25l['component']['content']['value']": {
+          "value": "New Template"
+        },
+        "b_9XNcD['component']['content']['value']": {
+          "value": "If value exists"
+        },
+        "b_B2qZm['component']['content']['value']": {
+          "value": "Duplicate"
+        },
+        "b_BEKB3['component']['content']['value']": {
+          "value": "{{ 'No snippets match \"' + String(b_Vj6eK['value'] || '').trim().slice(0, 40) + '\"' }}"
+        },
+        "b_CiZ5b['component']['content']['value']": {
+          "value": "Required variable \u2014 prevent send if missing"
+        },
+        "b_Fmp2E['component']['content']['value']": {
+          "value": "{{ e_6a4cca1b2dae9d196020c5eb['data']['objects'][var_WxGSp['value']]['properties']['dataAvailablePercentage'] }}% available \u00b7 Fallback: '{{ e_6a4cca1b2dae9d196020c5eb['data']['objects'][var_WxGSp['value']]['properties']['fallbackValue'] }}'"
+        },
+        "b_FrUHu['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Snippet actions"
+        },
+        "b_FvA5r['component']['content']['placeholder']": {
+          "value": "Enter your text here"
+        },
+        "b_GXRv7['component']['content']['value']": {
+          "value": "Quick starts"
+        },
+        "b_HBEGv['component']['content']['value']": {
+          "value": "Clear"
+        },
+        "b_HHlu5['component']['content']['value']": {
+          "value": "Use the fallback if the value is missing."
+        },
+        "b_HMXR1['component']['content']['label']": {
+          "value": "Current"
+        },
+        "b_HWZJb['component']['content']['value']": {
+          "value": "{{ b_k5RzJ['context']['item']['category'].toLowerCase().replace(/_/g, ' ').replace(/\\b\\w/g, c => c.toUpperCase()) }}"
+        },
+        "b_HhGYZ['component']['content']['value']": {
+          "value": "Categories"
+        },
+        "b_JApQW['component']['content']['options']['data']['0']['label']": {
+          "value": "Copilot"
+        },
+        "b_JApQW['component']['content']['options']['data']['1']['label']": {
+          "value": "Snippet"
+        },
+        "b_JKAsB['component']['content']['value']": {
+          "value": "{{ b_coJ6C['context']['item']['category'].toLowerCase().replace(/_/g, ' ').replace(/\\b\\w/g, c => c.toUpperCase()) }}"
+        },
+        "b_K4qMU['component']['content']['value']": {
+          "value": "Map a Salesforce field to a token you can use in templates."
+        },
+        "b_LQaZx['component']['content']['value']": {
+          "value": "Describe your audience, angle, or tone-I'll "
+        },
+        "b_LcnIs['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_Lz5SR['component']['content']['value']": {
+          "value": "Changes apply only to you"
+        },
+        "b_M2E2a['component']['content']['value']": {
+          "value": "{{ var_cI4DJ['value'] === 'update' ? 'Edit snippet' : 'New snippet' }}"
+        },
+        "b_MgCGn['component']['content']['schema']['layout']['field1']['ui:placeholder']": {
+          "value": "e.g Follow Up"
+        },
+        "b_MgCGn['component']['content']['schema']['layout']['field2']['ui:placeholder']": {
+          "value": "Select Activity Type"
+        },
+        "b_MgCGn['component']['content']['schema']['layout']['field3']['ui:placeholder']": {
+          "value": "Enter team"
+        },
+        "b_MgCGn['component']['content']['schema']['schema']['properties']['field1']['title']": {
+          "value": "Template Name"
+        },
+        "b_MgCGn['component']['content']['schema']['schema']['properties']['field2']['oneOf']['0']['title']": {
+          "value": "Email"
+        },
+        "b_MgCGn['component']['content']['schema']['schema']['properties']['field2']['oneOf']['1']['title']": {
+          "value": "LinkedIn"
+        },
+        "b_MgCGn['component']['content']['schema']['schema']['properties']['field2']['oneOf']['2']['title']": {
+          "value": "Phone Call"
+        },
+        "b_MgCGn['component']['content']['schema']['schema']['properties']['field2']['title']": {
+          "value": "Activity Type"
+        },
+        "b_MgCGn['component']['content']['schema']['schema']['properties']['field3']['title']": {
+          "value": "Team"
+        },
+        "b_MgCGn['component']['content']['schema']['schema']['properties']['field4']['title']": {
+          "value": "Component 1"
+        },
+        "b_MgCGn['events']['0']['action']['payload']['title']": {
+          "value": "Form submitted successfully"
+        },
+        "b_N8erG['component']['content']['value']": {
+          "value": "{{ e_6a4cca1b2dae9d196020c5eb['data']['objects'][var_WxGSp['value']]['properties']['name'] }}"
+        },
+        "b_NJ8fP['component']['content']['value']": {
+          "value": "Remove"
+        },
+        "b_NnV7o['component']['content']['label']": {
+          "value": "Edited"
+        },
+        "b_NnV7o['component']['content']['tooltip']": {
+          "value": "Your personal version. Others still see the shared snippet."
+        },
+        "b_O5Nli['component']['content']['defaultValue']": {
+          "value": "{{ e_6a4cca1b2dae9d196020c5ec['data']['properties']['beforeSave']['subjectLine'] || '' }}"
+        },
+        "b_O5Nli['component']['content']['placeholder']": {
+          "value": "{{ b_MgCGn?.['data']?.['field2'] === 'call' ? 'Enter call objective' : 'Enter Subject' }}"
+        },
+        "b_OSqtN['component']['content']['label']": {
+          "value": "{{ String(e_6a4cca1b2dae9d196020c5ec['data']['properties']['type'] || '').charAt(0).toUpperCase() + String(e_6a4cca1b2dae9d196020c5ec['data']['properties']['type'] || '').slice(1).toLowerCase() }}"
+        },
+        "b_On4FA['component']['content']['label']": {
+          "value": "Required"
+        },
+        "b_PtMZC['component']['content']['addOns']['tooltip']['content']": {
+          "value": "View-only access: you can duplicate this snippet."
+        },
+        "b_PtMZC['component']['content']['value']": {
+          "value": "Edit"
+        },
+        "b_R0ZCL['component']['content']['addOns']['tooltip']['content']": {
+          "value": "View-only access: you can duplicate this snippet."
+        },
+        "b_R0ZCL['component']['content']['value']": {
+          "value": "Delete"
+        },
+        "b_R8KSp['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_Ok67S['value'] || {})['viewTooltip'] || '' }}"
+        },
+        "b_R8KSp['component']['content']['value']": {
+          "value": "{{ var_cI4DJ['value'] === 'update' ? 'Save changes' : 'Save snippet' }}"
+        },
+        "b_RWXRC['component']['content']['value']": {
+          "value": "Filter by category"
+        },
+        "b_RfYny['component']['content']['value']": {
+          "value": "If missing"
+        },
+        "b_Ri1pt['component']['content']['value']": {
+          "value": "{{ b_MgCGn?.['data']?.['field2'] === 'call' ? 'Call script*' : 'Message Body*' }}"
+        },
+        "b_S2xTJ['component']['content']['value']": {
+          "value": "Optional"
+        },
+        "b_S4xQ9['component']['content']['schema']['layout']['body']['ui:placeholder']": {
+          "value": "The reusable text to insert, e.g. {firstName}, {accountName}"
+        },
+        "b_S4xQ9['component']['content']['schema']['layout']['category']['ui:placeholder']": {
+          "value": "Select a category"
+        },
+        "b_S4xQ9['component']['content']['schema']['layout']['name']['ui:placeholder']": {
+          "value": "e.g. Pricing objection rebuttal"
+        },
+        "b_S4xQ9['component']['content']['schema']['schema']['properties']['body']['title']": {
+          "value": "Snippet text"
+        },
+        "b_S4xQ9['component']['content']['schema']['schema']['properties']['category']['oneOf']['0']['title']": {
+          "value": "Openings"
+        },
+        "b_S4xQ9['component']['content']['schema']['schema']['properties']['category']['oneOf']['1']['title']": {
+          "value": "Value props"
+        },
+        "b_S4xQ9['component']['content']['schema']['schema']['properties']['category']['oneOf']['2']['title']": {
+          "value": "CTAs & meeting asks"
+        },
+        "b_S4xQ9['component']['content']['schema']['schema']['properties']['category']['oneOf']['3']['title']": {
+          "value": "Breakup / close-out"
+        },
+        "b_S4xQ9['component']['content']['schema']['schema']['properties']['category']['oneOf']['4']['title']": {
+          "value": "Follow-ups"
+        },
+        "b_S4xQ9['component']['content']['schema']['schema']['properties']['category']['oneOf']['5']['title']": {
+          "value": "Social proof"
+        },
+        "b_S4xQ9['component']['content']['schema']['schema']['properties']['category']['title']": {
+          "value": "Category"
+        },
+        "b_S4xQ9['component']['content']['schema']['schema']['properties']['fieldInsertVariable']['title']": {
+          "value": "Insert variable"
+        },
+        "b_S4xQ9['component']['content']['schema']['schema']['properties']['name']['title']": {
+          "value": "Name"
+        },
+        "b_S4xQ9['component']['content']['schema']['schema']['properties']['snippetVisibility']['oneOf']['0']['title']": {
+          "value": "Public"
+        },
+        "b_S4xQ9['component']['content']['schema']['schema']['properties']['snippetVisibility']['oneOf']['1']['title']": {
+          "value": "Private"
+        },
+        "b_S4xQ9['component']['content']['schema']['schema']['properties']['snippetVisibility']['title']": {
+          "value": "Visibility"
+        },
+        "b_S4xQ9['events']['2']['action']['payload']['title']": {
+          "value": "{{ (func_m5YmF['value'] || {})['message'] || 'Fix the variables in the snippet text, then save.' }}"
+        },
+        "b_Sr8LC['component']['content']['value']": {
+          "value": "No field selected"
+        },
+        "b_TsD00['component']['content']['placeholder']": {
+          "value": "{{b_vDL3m['aiAgent']['conversationPlaceholder'] || 'Ask anything...'}}"
+        },
+        "b_UKftt['component']['content']['value']": {
+          "value": "Required"
+        },
+        "b_UXucJ['component']['content']['value']": {
+          "value": "Draft \u00b7 not yet published"
+        },
+        "b_UbNJX['component']['content']['value']": {
+          "value": "V{{ b_POLUE['context']['item']['properties']['version'] }}"
+        },
+        "b_UdY5V['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_VeWyu['component']['content']['value']": {
+          "value": "{{ var_xz57L['value'] === 'required' ? 'Not needed: required variables never use a fallback.' : 'Used when this field is empty for a prospect.' }}"
+        },
+        "b_Vj6eK['component']['content']['placeholder']": {
+          "value": "Search Snippets"
+        },
+        "b_W6kKc['component']['content']['value']": {
+          "value": "{{ b_POLUE?.context?.item?.properties?.publishNotes || 'No publish notes provided.' }}"
+        },
+        "b_Wys75['component']['content']['value']": {
+          "value": "{{ b_MgCGn?.['data']?.['field2'] === 'call' ? 'Call objective' : 'Subject line' }}"
+        },
+        "b_YJxw8['component']['content']['value']": {
+          "value": "No variables match your search."
+        },
+        "b_ZScCe['component']['content']['items']['0']['label']": {
+          "value": "Copilot"
+        },
+        "b_ZScCe['component']['content']['items']['1']['label']": {
+          "value": "Snippet"
+        },
+        "b_acKLf['component']['content']['value']": {
+          "value": "No published versions yet"
+        },
+        "b_acY4L['component']['content']['value']": {
+          "value": "No variables found"
+        },
+        "b_bsZyY['component']['content']['value']": {
+          "value": "Suggestions"
+        },
+        "b_btn_draft['component']['content']['value']": {
+          "value": "Save as Draft"
+        },
+        "b_btn_preview['component']['content']['value']": {
+          "value": "Preview"
+        },
+        "b_btn_publish['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_Ok67S['value'] || {})['viewTooltip'] || '' }}"
+        },
+        "b_btn_publish['component']['content']['value']": {
+          "value": "Publish"
+        },
+        "b_byCRD['component']['content']['addOns']['tooltip']['content']": {
+          "value": "View-only access: you can duplicate this snippet."
+        },
+        "b_byCRD['component']['content']['value']": {
+          "value": "Reset to shared"
+        },
+        "b_cOvN5['component']['content']['value']": {
+          "value": "Select Salesforce field"
+        },
+        "b_copilot_pill_btn['component']['content']['value']": {
+          "value": "\u229f Copilot"
+        },
+        "b_d1iMx['component']['content']['value']": {
+          "value": "by {{ b_POLUE['context']['item']['properties']['publishedBy'] }}"
+        },
+        "b_dY0o8['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_eI1sA['component']['content']['value']": {
+          "value": "Choose behavior"
+        },
+        "b_eQVvZ['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_Ok67S['value'] || {})['viewTooltip'] || '' }}"
+        },
+        "b_eQVvZ['component']['content']['value']": {
+          "value": "Add variable"
+        },
+        "b_ec1CV['component']['content']['value']": {
+          "value": "{{ b_FTj1C['context']['item']['category'].toLowerCase().replace(/_/g, ' ').replace(/\\b\\w/g, c => c.toUpperCase()) }}"
+        },
+        "b_edgXw['component']['content']['value']": {
+          "value": "Hidden by me"
+        },
+        "b_f0rpi['component']['content']['value']": {
+          "value": "Example uses sample data. Real values come from each prospect's Salesforce record."
+        },
+        "b_fn_in_use['component']['content']['value']": {
+          "value": "In use"
+        },
+        "b_fn_meta['component']['content']['value']": {
+          "value": "{{ ((b_lnBWh['context']['item']['properties']['dataAvailablePercentage'] !== null && b_lnBWh['context']['item']['properties']['dataAvailablePercentage'] !== undefined && b_lnBWh['context']['item']['properties']['dataAvailablePercentage'] !== '') ? b_lnBWh['context']['item']['properties']['dataAvailablePercentage'] + '% available \u00b7 ' : '') + \"Fallback: '\" + (b_lnBWh['context']['item']['properties']['fallbackValue'] ?? '') + \"'\" }}"
+        },
+        "b_fn_token['component']['content']['value']": {
+          "value": "{{ '{' + b_lnBWh['context']['item']['properties']['uniqueId'] + '}' }}"
+        },
+        "b_frnEq['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_Ok67S['value'] || {})['viewTooltip'] || '' }}"
+        },
+        "b_frnEq['component']['content']['value']": {
+          "value": "Add snippet"
+        },
+        "b_gckqG['component']['content']['value']": {
+          "value": "Try a different word, or clear the search to browse categories."
+        },
+        "b_hUaJG['component']['content']['value']": {
+          "value": "V{{ e_6a4cca1b2dae9d196020c5ec['data']['properties']['currentVersion'] }}"
+        },
+        "b_hxHnX['component']['content']['value']": {
+          "value": "\u25cf in use"
+        },
+        "b_iZPKN['component']['content']['value']": {
+          "value": "Suggestions"
+        },
+        "b_ic6W3['component']['content']['inputs']['accessMode']": {
+          "value": "{{ (func_dWqI1['value'] || {})['accessMode'] || 'owner' }}"
+        },
+        "b_ic6W3['component']['content']['inputs']['effectiveUserId']": {
+          "value": "{{ (func_dWqI1['value'] || {})['userId'] || '' }}"
+        },
+        "b_ic6W3['component']['content']['inputs']['effectiveUserName']": {
+          "value": "{{ (func_dWqI1['value'] || {})['userName'] || '' }}"
+        },
+        "b_jlZJA['component']['content']['value']": {
+          "value": "{{ func_WoHLk['value']['hasUnknown'] === 'yes' ? func_WoHLk['value']['message'] : 'Editing body \u2014 click a variable or snippet to insert' }}"
+        },
+        "b_kRnfA['component']['content']['value']": {
+          "value": "It will be removed only from your snippets. Others keep it."
+        },
+        "b_kq5mX['component']['content']['value']": {
+          "value": "Token"
+        },
+        "b_m8JwN['component']['content']['value']": {
+          "value": "Form"
+        },
+        "b_mDeIs['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_nsekw['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_Ok67S['value'] || {})['viewTooltip'] || '' }}"
+        },
+        "b_nsekw['component']['content']['value']": {
+          "value": "Submit"
+        },
+        "b_nuAWl['component']['content']['value']": {
+          "value": "Remove snippet?"
+        },
+        "b_pCGi0['component']['content']['value']": {
+          "value": "Set fallback value"
+        },
+        "b_pEAbr['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_pHwND['component']['content']['value']": {
+          "value": "Publish this template to start its version history."
+        },
+        "b_pSnNS['component']['content']['value']": {
+          "value": "{{ e_6a4cca1b2dae9d196020c5eb['data']['objects'][var_WxGSp['value']]['properties']['uniqueId'] }}"
+        },
+        "b_pYoqx['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_Ok67S['value'] || {})['viewTooltip'] || '' }}"
+        },
+        "b_pYoqx['component']['content']['value']": {
+          "value": "Save"
+        },
+        "b_qE0kG['component']['content']['value']": {
+          "value": "Nothing hidden. Snippets you remove show up here."
+        },
+        "b_rFPo6['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_sWXey['component']['content']['value']": {
+          "value": "{{ (var_gLqjF['value'] || {})['name'] || 'This snippet' }}"
+        },
+        "b_sh35P['component']['content']['addOns']['label']['value']": {
+          "value": "Fallback value"
+        },
+        "b_sh35P['component']['content']['placeholder']": {
+          "value": "e.g. there"
+        },
+        "b_tSmnH['component']['content']['schema']['layout']['field2']['ui:placeholder']": {
+          "value": "Describe the changes in this version"
+        },
+        "b_tSmnH['component']['content']['schema']['schema']['properties']['field1']['title']": {
+          "value": "Version"
+        },
+        "b_tSmnH['component']['content']['schema']['schema']['properties']['field2']['title']": {
+          "value": "Version Notes"
+        },
+        "b_tSmnH['component']['content']['schema']['schema']['properties']['field3']['title']": {
+          "value": "Published By"
+        },
+        "b_tSmnH['events']['2']['action']['payload']['description']": {
+          "value": "This template has no subject line. Add one and publish again."
+        },
+        "b_tSmnH['events']['2']['action']['payload']['title']": {
+          "value": "Add a subject before publishing"
+        },
+        "b_unpublished_tag['component']['content']['value']": {
+          "value": "\u26a0 Unpublished changes"
+        },
+        "b_usuVW['component']['content']['value']": {
+          "value": "Insert variable"
+        },
+        "b_vDL3m['component']['content']['welcomeText']": {
+          "value": "Welcome {{ userContext['name'] }},\nHow can I help you today?"
+        },
+        "b_vDL3m['events']['2']['action']['payload']['title']": {
+          "value": "Voice Mode Connection Error"
+        },
+        "b_vN1Ar['component']['content']['value']": {
+          "value": "Publish template"
+        },
+        "b_vars_add_new['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_Ok67S['value'] || {})['viewTooltip'] || '' }}"
+        },
+        "b_vars_add_new['component']['content']['value']": {
+          "value": "Add new"
+        },
+        "b_vars_search['component']['content']['placeholder']": {
+          "value": "Search variables..."
+        },
+        "b_vars_title['component']['content']['value']": {
+          "value": "Insert Variables"
+        },
+        "b_wliqL['component']['content']['value']": {
+          "value": "Send test to myself"
+        },
+        "b_yCSpw['component']['content']['value']": {
+          "value": "{{ e_6a4e5596ac1c9e650483fb85['data']['properties']['publishedBy'] }} . "
+        },
+        "b_yTHa4['component']['content']['inputs']['accessMode']": {
+          "value": "{{ (func_dWqI1['value'] || {})['accessMode'] || 'owner' }}"
+        },
+        "b_yTHa4['component']['content']['inputs']['effectiveUserId']": {
+          "value": "{{ (func_dWqI1['value'] || {})['userId'] || '' }}"
+        },
+        "b_yTHa4['component']['content']['inputs']['effectiveUserName']": {
+          "value": "{{ (func_dWqI1['value'] || {})['userName'] || '' }}"
+        },
+        "b_yUcDt['component']['content']['value']": {
+          "value": "and refine content in the editor as we go."
+        },
+        "b_yYrsZ['component']['content']['addOns']['label']['value']": {
+          "value": "Fallback Value"
+        },
+        "b_yYrsZ['component']['content']['defaultValue']": {
+          "value": "{{ e_6a4cca1b2dae9d196020c5eb['data']['objects'][var_WxGSp['value']]['properties']['fallbackValue'] }}"
+        },
+        "b_yYrsZ['component']['content']['placeholder']": {
+          "value": "Enter Value"
+        },
+        "b_z6Cen['component']['content']['value']": {
+          "value": "No snippets yet"
+        },
+        "b_zSOvp['component']['content']['value']": {
+          "value": "Add variable"
+        }
+      }
+    },
+    "standard": false,
+    "version": 1897
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6a4cca1b2dae9d196020c62e",
+  "key": "e_i18n_namespace:e_6a4cca1b2dae9d196020c62e",
+  "schemaVersion": 1,
+  "version": 1897
+}

@@ -1,0 +1,249 @@
+{
+  "entity": {
+    "createdTime": 1793135514978,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330040,
+      "deployedBy": 3,
+      "entityVersion": 156,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adb2bfa925d282255fcf784",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330046,
+    "modifiedTime": 1796129330046,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "true"
+                },
+                "property": "{{ !pageInputs['seqId'] }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_K2tjS",
+              "payload": {
+                "title": "Couldn't load exit conditions",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_BD2yt"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_O29Nd",
+              "onSuccessActions": [
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_76hwL",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb2bfa925d282255fcf784['data']['steps'] || [] }}"
+                    },
+                    "variableId": "var_zoee2"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_9oqjS",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb2bfa925d282255fcf784['data']['reheatSequenceOptions'] || [] }}"
+                    },
+                    "variableId": "var_T7Xtq"
+                  }
+                }
+              ],
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ ((cur, rr) => ((base) => Object.assign(base, { \"health_threshold\": Object.assign({}, base['health_threshold'] || {}, { \"value\": (rr['health_threshold'] || {})['value'] == null ? '' : String(rr['health_threshold']['value']) }), \"natural_finish\": Object.assign({}, base['natural_finish'] || {}, { \"reheatAfterDays\": (rr['natural_finish'] || {})['reheatAfterDays'] == null ? ((base['natural_finish'] || {})['reheatAfterDays'] == null ? '' : String(base['natural_finish']['reheatAfterDays'])) : String(rr['natural_finish']['reheatAfterDays']), \"reheatSequenceId\": (rr['natural_finish'] || {})['reheatSequenceId'] == null ? '' : String(rr['natural_finish']['reheatSequenceId']) }) }))(Object.keys(cur).reduce((acc, k) => Object.assign(acc, { [k]: Object.assign({}, cur[k], rr[k] || {}) }), {})))(var_DhnLW['value'] || {}, e_6adb2bfa925d282255fcf784['data']['exitRules'] || {}) }}"
+                },
+                "variableId": "var_DhnLW"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6adb2bfa925d282255fcf784['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_A8lCN"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_46Iz2",
+              "payload": {
+                "description": "{{ e_6adb2bfa925d282255fcf784['data']['message'] }}",
+                "title": "Couldn't load exit conditions",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ e_6adb2bfa925d282255fcf784['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_bBvxR"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_2o9bA",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ ((u) => ({ \"enabled\": u['lockedByOrg'] === true ? true : u['enabled'] !== false, \"lockedByOrg\": u['lockedByOrg'] === true }))(e_6adb2bfa925d282255fcf784['data']['unsubscribeFooter'] || {}) }}"
+                },
+                "variableId": "var_mZ8x7"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6adb2bfa925d282255fcf784['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_CPFJm"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_2DJZb",
+              "payload": {
+                "operationDetails": {
+                  "operation": "MERGE",
+                  "value": "{{ { \"exit\": String(pageInputs['seqId'] || '') } }}"
+                },
+                "variableId": "var_ccgxa"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6adb2bfa925d282255fcf784['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_rophg"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3166
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.parameters.sequenceId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6adb29a7a570c02c3d254869",
+        "executeOnSameVM": false,
+        "parameters": {
+          "sequenceId": "{{ pageInputs['seqId'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "loadExitConditions",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 156
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adb2bfa925d282255fcf784",
+  "key": "e_data_source:e_6adb2bfa925d282255fcf784",
+  "schemaVersion": 1,
+  "version": 156
+}

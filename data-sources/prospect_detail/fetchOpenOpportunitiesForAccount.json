@@ -1,0 +1,94 @@
+{
+  "entity": {
+    "createdTime": 1796121998111,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129319836,
+      "deployedBy": 3,
+      "entityVersion": 2,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0ea58e308c2f23b30d6dfa",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129319840,
+    "modifiedTime": 1796129319840,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 672
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a4e49aaf0fc262d964315e9",
+          "p": [
+            "e_6a4e49aaf0fc262d964315e9['data']['properties']['accountNumber']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "OBJ_cm_opportunity",
+        "page": {
+          "limit": 50,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ e_6a4e49aaf0fc262d964315e9['data']?.['properties']?.['accountNumber'] || '' }}"
+              },
+              "property": "properties_account_id"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": false
+              },
+              "property": "properties_is_closed"
+            },
+            {
+              "filter": {
+                "operator": "EXISTS"
+              },
+              "property": "properties_source_opportunity_id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchOpenOpportunitiesForAccount",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 2
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0ea58e308c2f23b30d6dfa",
+  "key": "e_data_source:e_6b0ea58e308c2f23b30d6dfa",
+  "schemaVersion": 1,
+  "version": 2
+}

@@ -1,0 +1,85 @@
+{
+  "entity": {
+    "createdTime": 1792148215177,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331402,
+      "deployedBy": 3,
+      "entityVersion": 160,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6acdf24970b66f5702ed4133",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331408,
+    "modifiedTime": 1796129331408,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16442
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a56294e6454dc4d22e864b5",
+          "p": [
+            "e_6a56294e6454dc4d22e864b5['data']['objects']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.title",
+          "properties.noOfSteps"
+        ],
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequences",
+        "page": {
+          "limit": 200,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ { op: 'OR', values: [ { field: 'id', op: 'IN', values: (e_6a56294e6454dc4d22e864b5['data']?.['objects'] || []).map(r => r['properties']['sequenceId']).filter(Boolean).concat(['__none__']) }, { field: 'properties_title', op: 'IN', values: (e_6a56294e6454dc4d22e864b5['data']?.['objects'] || []).map(r => r['properties']['sequenceName']).filter(Boolean).concat(['__none__']) } ] } }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchSequenceDefsForProspect",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 160
+  },
+  "entityType": "e_data_source",
+  "id": "e_6acdf24970b66f5702ed4133",
+  "key": "e_data_source:e_6acdf24970b66f5702ed4133",
+  "schemaVersion": 1,
+  "version": 160
+}

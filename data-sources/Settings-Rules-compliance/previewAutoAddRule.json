@@ -1,0 +1,98 @@
+{
+  "entity": {
+    "createdTime": 1793461307195,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326342,
+      "deployedBy": 3,
+      "entityVersion": 111,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae5e3e4417713780e170bb5",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326346,
+    "modifiedTime": 1796129326346,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_14Tp8",
+              "payload": {
+                "description": "Try the preview again in a moment.",
+                "title": "Couldn't count matches",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_jLe7e"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3197
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.conditionJson"
+        },
+        {
+          "p": "inputs.parameters.sequenceId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_7V6sK",
+          "p": [
+            "func_7V6sK['value']['record']['conditionJson']"
+          ]
+        },
+        {
+          "id": "b_snyvy",
+          "p": [
+            "b_snyvy['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae5e2162d67f044db1fa6b8",
+        "executeOnSameVM": false,
+        "parameters": {
+          "conditionJson": "{{ func_7V6sK['value']['record']['conditionJson'] }}",
+          "sequenceId": "{{ b_snyvy['value'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "previewAutoAddRule",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 111
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae5e3e4417713780e170bb5",
+  "key": "e_data_source:e_6ae5e3e4417713780e170bb5",
+  "schemaVersion": 1,
+  "version": 111
+}

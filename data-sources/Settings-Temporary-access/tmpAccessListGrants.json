@@ -1,0 +1,72 @@
+{
+  "entity": {
+    "createdTime": 1793135513007,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327419,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae05e6933138b70edce68ab",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327424,
+    "modifiedTime": 1796129327424,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_eOse8",
+              "payload": {
+                "description": "{{ (e_6ae05e6933138b70edce68ab['error'] || {})['message'] || 'Please reload to try again.' }}",
+                "title": "Couldn't load temporary access",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_56wt3"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3184
+      },
+      "dpOn": [],
+      "inputs": {
+        "automationId": "6ae05c51b72f9a5df2adf168",
+        "parameters": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf6441dc07493166d132b1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "tmpAccessListGrants",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae05e6933138b70edce68ab",
+  "key": "e_data_source:e_6ae05e6933138b70edce68ab",
+  "schemaVersion": 1,
+  "version": 155
+}

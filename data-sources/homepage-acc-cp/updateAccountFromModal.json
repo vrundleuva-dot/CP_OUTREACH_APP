@@ -1,0 +1,252 @@
+{
+  "entity": {
+    "createdTime": 1794410204914,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324697,
+      "deployedBy": 3,
+      "entityVersion": 51,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af4614fb3157039e41f5da0",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324703,
+    "modifiedTime": 1796129324703,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_4EfLi",
+              "payload": {
+                "description": "{{ e_6af4614fb3157039e41f5da0['error']['message'] }}",
+                "title": "Could not update the account",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_vdaRM"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_azgmQ",
+              "payload": {
+                "description": "{{ ((((e_6b06a340466277122d073bc3['data'] || {})['properties'] || {})['salesforceEnabled']) !== true) ? 'Saved in the app (Salesforce not connected)' : ((((e_6af4614fb3157039e41f5da0['data'] || {})['sfStatus']) || '') === 'pending' ? 'Saved; syncing to Salesforce' : ((((e_6af4614fb3157039e41f5da0['data'] || {})['sfStatus']) || '') === 'disabled' ? 'Saved in the app (Salesforce not connected)' : '')) }}",
+                "title": "Account updated",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6af4614fb3157039e41f5da0['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_pLOab"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_Mbmqm",
+              "payload": {
+                "dataSourceId": "e_6a4e5851ac1c9e6504841516",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6af4614fb3157039e41f5da0['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_6Pvib"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_4P7TP",
+              "payload": {
+                "modalId": "b_GX7ry",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6af4614fb3157039e41f5da0['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_33eV7"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_go9AK",
+              "payload": {
+                "description": "{{ (e_6af4614fb3157039e41f5da0['data'] || {})['message'] || '' }}",
+                "title": "Could not update the account",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6af4614fb3157039e41f5da0['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_bVl9T"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_En6vl",
+              "payload": {
+                "description": "{{ (e_6af4614fb3157039e41f5da0['data'] || {})['sfMessage'] || '' }}",
+                "title": "Saved in the app, but Salesforce refused the change",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "refused"
+                      },
+                      "property": "{{ (e_6af4614fb3157039e41f5da0['data'] || {})['sfStatus'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_15TEM"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3270
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.accountRecordId"
+        },
+        {
+          "p": "inputs.parameters.fields"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_7Ix9l",
+          "p": [
+            "b_7Ix9l['selectedRow']['id']"
+          ]
+        },
+        {
+          "id": "b_znyaT",
+          "p": [
+            "b_znyaT['data']['accountName']",
+            "b_znyaT['data']['tier']",
+            "b_znyaT['data']['accountStatus']",
+            "b_znyaT['data']['owner']"
+          ]
+        },
+        {
+          "id": "func_mUE3B",
+          "p": [
+            "func_mUE3B['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b01f6b7fb34914f419aaa37",
+        "executeOnSameVM": false,
+        "parameters": {
+          "accountRecordId": "{{ b_7Ix9l['selectedRow']['id'] }}",
+          "action": "update_fields",
+          "fields": "{{ { \"accountName\": b_znyaT['data']['accountName'], \"tier\": b_znyaT['data']['tier'], \"accountStatus\": b_znyaT['data']['accountStatus'], \"ownerEmail\": b_znyaT['data']['owner'] } }}",
+          "viewAs": "{{ (func_mUE3B['value'] || {})['ownerEmail'] || '' }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "updateAccountFromModal",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 51
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af4614fb3157039e41f5da0",
+  "key": "e_data_source:e_6af4614fb3157039e41f5da0",
+  "schemaVersion": 1,
+  "version": 51
+}

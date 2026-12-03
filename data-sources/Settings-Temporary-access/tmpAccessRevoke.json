@@ -1,0 +1,191 @@
+{
+  "entity": {
+    "createdTime": 1793135512973,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327382,
+      "deployedBy": 3,
+      "entityVersion": 156,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae05edf33138b70edce7fab",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327389,
+    "modifiedTime": 1796129327389,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_KPCyL",
+              "payload": {
+                "description": "Check your connection and try again.",
+                "title": "Couldn't revoke access",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_MG52J"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_RQJGn",
+              "payload": {
+                "modalId": "b_OtNWe",
+                "operation": "hide"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_yWKc6"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_jkKhR",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlModal",
+                  "id": "act_cYI5G",
+                  "payload": {
+                    "modalId": "b_OtNWe",
+                    "operation": "hide"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_3RALM",
+                  "payload": {
+                    "dataSourceId": "e_6ae05e6933138b70edce68ab",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "{{ 'Access revoked for ' + ((var_JY09J['value'] || {})['name'] || 'them') }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (e_6ae05edf33138b70edce7fab['data'] || {})['ok'] === true ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_W2X5c"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_s1Hxp",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlModal",
+                  "id": "act_vzn2J",
+                  "payload": {
+                    "modalId": "b_OtNWe",
+                    "operation": "hide"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_sozV7",
+                  "payload": {
+                    "dataSourceId": "e_6ae05e6933138b70edce68ab",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "description": "{{ (e_6ae05edf33138b70edce7fab['data'] || {})['message'] || 'Please try again.' }}",
+                "title": "Couldn't revoke access",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ (e_6ae05edf33138b70edce7fab['data'] || {})['ok'] === true ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_uXPM9"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3184
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.grantId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_JY09J",
+          "p": [
+            "var_JY09J['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae05c7b51bd784a8ddd3e8a",
+        "parameters": {
+          "grantId": "{{ (var_JY09J['value'] || {})['id'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf6441dc07493166d132b1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "tmpAccessRevoke",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 156
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae05edf33138b70edce7fab",
+  "key": "e_data_source:e_6ae05edf33138b70edce7fab",
+  "schemaVersion": 1,
+  "version": 156
+}

@@ -1,0 +1,466 @@
+{
+  "entity": {
+    "createdTime": 1792148221291,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129338659,
+      "deployedBy": 3,
+      "entityVersion": 97,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6a4cc5e6d97cb61ead55cc7d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129338666,
+    "modifiedTime": 1796129338666,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6a4cc5e6d97cb61ead55cc13",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_07a1h['component']['content']['placeholder']": {
+          "value": "{{b_dJ2SX['aiAgent']['conversationPlaceholder'] || 'Ask anything...'}}"
+        },
+        "b_46QhD['component']['content']['value']": {
+          "value": "Score"
+        },
+        "b_69mOy['component']['content']['value']": {
+          "value": "Join"
+        },
+        "b_F5JZF['component']['content']['value']": {
+          "value": "**Meeting Last Activity** \u00b7 {{ e_6a4cc5e6d97cb61ead55cc4e['data']['properties']['last_reply_days_ago'] }} day ago"
+        },
+        "b_Gu4NM['component']['content']['value']": {
+          "value": "{{ b_hpc_sched_repeater['context']['item']['timeHour'] }}\n{{ b_hpc_sched_repeater['context']['item']['timeAmPm'] }}"
+        },
+        "b_M194j['component']['content']['value']": {
+          "value": "{{ e_6a4cc5e6d97cb61ead55cc4e['data']['properties']['prospect_company'] }} \u00b7 {{ e_6a4cc5e6d97cb61ead55cc4e['data']['properties']['opportunity_name'] }}"
+        },
+        "b_RHOo8['component']['content']['value']": {
+          "value": "{{ e_6a4cc5e6d97cb61ead55cc4c['data']['properties']['prospect_company'] }} \u00b7 {{ e_6a4cc5e6d97cb61ead55cc4c['data']['properties']['opportunity_name'] }}"
+        },
+        "b_TXXxB['component']['content']['value']": {
+          "value": "Score"
+        },
+        "b_TmfQG['component']['content']['value']": {
+          "value": "Working on: Home \u00b7 Your AI-prioritized day"
+        },
+        "b_WHa3M['component']['content']['value']": {
+          "value": "Score"
+        },
+        "b_aVlqx['component']['content']['value']": {
+          "value": "**LinkedIn Last Activity** \u00b7 {{ e_6a4cc5e6d97cb61ead55cc4c['data']['properties']['last_reply_days_ago'] }} days ago "
+        },
+        "b_b3vPN['component']['content']['value']": {
+          "value": "50%"
+        },
+        "b_c2toQ['component']['content']['value']": {
+          "value": "View"
+        },
+        "b_ccwTF['component']['content']['value']": {
+          "value": "NOW      "
+        },
+        "b_copilot_icon_txt['component']['content']['value']": {
+          "value": "\u2726"
+        },
+        "b_copilot_label['component']['content']['value']": {
+          "value": "Copilot"
+        },
+        "b_dJ2SX['component']['content']['welcomeText']": {
+          "value": "Welcome {{ userContext['name'] }},\nHow can I help you today?"
+        },
+        "b_dJ2SX['events']['2']['action']['payload']['title']": {
+          "value": "Voice Mode Connection Error"
+        },
+        "b_data_ref_hidden['component']['content']['value']": {
+          "value": "{{ var_gainers_list['value'].length + var_decliners_list['value'].length + var_engagement_list['value'].length }}"
+        },
+        "b_dr1_close_txt['component']['content']['value']": {
+          "value": "\u2715"
+        },
+        "b_dr1_icon_txt['component']['content']['value']": {
+          "value": "\u2661"
+        },
+        "b_dr1_p1_ai_btn_txt['component']['content']['value']": {
+          "value": "\ud83d\udcde Call now"
+        },
+        "b_dr1_p1_ai_label['component']['content']['value']": {
+          "value": "\u2726 SUGGESTED AI TASK"
+        },
+        "b_dr1_p1_ai_text['component']['content']['value']": {
+          "value": "Owen replied on LinkedIn \u2014 best time to call is within 24 hours. His score jumped 14 pts today."
+        },
+        "b_dr1_p1_av_txt['component']['content']['value']": {
+          "value": "OR"
+        },
+        "b_dr1_p1_company['component']['content']['value']": {
+          "value": "ChargePoint \u00b7 Normal Illinois Yard Deployment"
+        },
+        "b_dr1_p1_delta['component']['content']['value']": {
+          "value": "\u2191 +14 pts"
+        },
+        "b_dr1_p1_movement['component']['content']['value']": {
+          "value": "\u25cf Key movement \u00b7 LinkedIn reply"
+        },
+        "b_dr1_p1_name['component']['content']['value']": {
+          "value": "Owen Reyes"
+        },
+        "b_dr1_p2_ai_btn_txt['component']['content']['value']": {
+          "value": "\u2709 Email now"
+        },
+        "b_dr1_p2_ai_label['component']['content']['value']": {
+          "value": "\u2726 SUGGESTED AI TASK"
+        },
+        "b_dr1_p2_ai_text['component']['content']['value']": {
+          "value": "Mira opened your deck twice this week. Send a one-line follow-up referencing Q3 fleet expansion within 24 hours."
+        },
+        "b_dr1_p2_av_txt['component']['content']['value']": {
+          "value": "MC"
+        },
+        "b_dr1_p2_company['component']['content']['value']": {
+          "value": "Volta Charging \u00b7 Bay Area Fleet Charging Rollout"
+        },
+        "b_dr1_p2_delta['component']['content']['value']": {
+          "value": "\u2191 +8 pts"
+        },
+        "b_dr1_p2_movement['component']['content']['value']": {
+          "value": "\u25cf Key movement \u00b7 Email opened"
+        },
+        "b_dr1_p2_name['component']['content']['value']": {
+          "value": "Mira Chen"
+        },
+        "b_dr1_p3_ai_btn_txt['component']['content']['value']": {
+          "value": "\ud83d\udc41 View now"
+        },
+        "b_dr1_p3_ai_label['component']['content']['value']": {
+          "value": "\u2726 SUGGESTED AI TASK"
+        },
+        "b_dr1_p3_ai_text['component']['content']['value']": {
+          "value": "Sasha just connected. Send a value-first message referencing the mutual intro within 24 hours."
+        },
+        "b_dr1_p3_av_txt['component']['content']['value']": {
+          "value": "SP"
+        },
+        "b_dr1_p3_company['component']['content']['value']": {
+          "value": "Blink Charging \u00b7 Commercial Sales Enablement"
+        },
+        "b_dr1_p3_delta['component']['content']['value']": {
+          "value": "\u2191 +3 pts"
+        },
+        "b_dr1_p3_movement['component']['content']['value']": {
+          "value": "\u25cf Key movement \u00b7 LinkedIn connection accepted"
+        },
+        "b_dr1_p3_name['component']['content']['value']": {
+          "value": "Sasha Patel"
+        },
+        "b_dr1_subtitle['component']['content']['value']": {
+          "value": "Owen Reyes (+29), Mira Chen (+12), and Sasha Patel (+24) gained ground this week \u2014 strike while engagement is hot."
+        },
+        "b_dr1_title['component']['content']['value']": {
+          "value": "High relationship score activity"
+        },
+        "b_dr2_close_txt['component']['content']['value']": {
+          "value": "\u2715"
+        },
+        "b_dr2_icon_txt['component']['content']['value']": {
+          "value": "\u26a1"
+        },
+        "b_dr2_p1_ai_btn_txt['component']['content']['value']": {
+          "value": "\u2709  Email now"
+        },
+        "b_dr2_p1_ai_label['component']['content']['value']": {
+          "value": "\u2726 SUGGESTED AI TASK"
+        },
+        "b_dr2_p1_ai_text['component']['content']['value']": {
+          "value": "Owen clicked the campaign email 3 times. Strike while hot \u2014 send a personalized follow-up referencing the West Coast Freight campaign."
+        },
+        "b_dr2_p1_av_txt['component']['content']['value']": {
+          "value": "OR"
+        },
+        "b_dr2_p1_company['component']['content']['value']": {
+          "value": "ChargePoint \u00b7 West Coast Freight Campaign"
+        },
+        "b_dr2_p1_delta['component']['content']['value']": {
+          "value": "\u2191 +11 pts"
+        },
+        "b_dr2_p1_movement['component']['content']['value']": {
+          "value": "\u25cf Key movement \u00b7 Campaign email clicked 3x"
+        },
+        "b_dr2_p1_name['component']['content']['value']": {
+          "value": "Owen Reyes"
+        },
+        "b_dr2_p2_ai_btn_txt['component']['content']['value']": {
+          "value": "\ud83d\udc41 View now"
+        },
+        "b_dr2_p2_ai_label['component']['content']['value']": {
+          "value": "\u2726 SUGGESTED AI TASK"
+        },
+        "b_dr2_p2_ai_text['component']['content']['value']": {
+          "value": "Lucas reviewed the deck 3x in 3 days. Send a one-page implementation timeline to reduce rollout friction."
+        },
+        "b_dr2_p2_av_txt['component']['content']['value']": {
+          "value": "LF"
+        },
+        "b_dr2_p2_company['component']['content']['value']": {
+          "value": "Electrify America \u00b7 West Coast Freight Corridor D..."
+        },
+        "b_dr2_p2_delta['component']['content']['value']": {
+          "value": "\u2191 +5 pts"
+        },
+        "b_dr2_p2_movement['component']['content']['value']": {
+          "value": "\u25cf Key movement \u00b7 Proposal deck viewed"
+        },
+        "b_dr2_p2_name['component']['content']['value']": {
+          "value": "Lucas Fernandez"
+        },
+        "b_dr2_subtitle['component']['content']['value']": {
+          "value": "Owen Reyes (ChargePoint) and Lucas Fernandez (Electrify America) engaged with the campaign in the last 48h."
+        },
+        "b_dr2_title['component']['content']['value']": {
+          "value": "Campaign engagement spike \u00b7 West Coast Freight"
+        },
+        "b_dr3_close_txt['component']['content']['value']": {
+          "value": "\u2715"
+        },
+        "b_dr3_icon_txt['component']['content']['value']": {
+          "value": "\u26a0"
+        },
+        "b_dr3_p1_ai_btn_txt['component']['content']['value']": {
+          "value": "\u2709 Email now"
+        },
+        "b_dr3_p1_ai_label['component']['content']['value']": {
+          "value": "\u2726 SUGGESTED AI TASK"
+        },
+        "b_dr3_p1_ai_text['component']['content']['value']": {
+          "value": "Priya\u2019s trial usage dropped 60% and she\u2019s silent on your last 2 emails. Send a value recap before the trial ends."
+        },
+        "b_dr3_p1_av_txt['component']['content']['value']": {
+          "value": "PA"
+        },
+        "b_dr3_p1_company['component']['content']['value']": {
+          "value": "Rivian"
+        },
+        "b_dr3_p1_delta['component']['content']['value']": {
+          "value": "\u2193 \u221211 pts"
+        },
+        "b_dr3_p1_movement['component']['content']['value']": {
+          "value": "\u25cf Key movement \u00b7 Trial usage dropped"
+        },
+        "b_dr3_p1_name['component']['content']['value']": {
+          "value": "Priya Anand"
+        },
+        "b_dr3_p2_ai_btn_txt['component']['content']['value']": {
+          "value": "\ud83d\udcde Call now"
+        },
+        "b_dr3_p2_ai_label['component']['content']['value']": {
+          "value": "\u2726 SUGGESTED AI TASK"
+        },
+        "b_dr3_p2_ai_text['component']['content']['value']": {
+          "value": "David no-showed yesterday. Score dropped 6 pts. Re-engage with a low-friction touchpoint \u2014 a Loom or short async note."
+        },
+        "b_dr3_p2_av_txt['component']['content']['value']": {
+          "value": "DO"
+        },
+        "b_dr3_p2_company['component']['content']['value']": {
+          "value": "EVgo \u00b7 Fleet Integration & SSO Pilot"
+        },
+        "b_dr3_p2_delta['component']['content']['value']": {
+          "value": "\u2193 -6 pts"
+        },
+        "b_dr3_p2_movement['component']['content']['value']": {
+          "value": "\u25cf Key movement \u00b7 No-showed call"
+        },
+        "b_dr3_p2_name['component']['content']['value']": {
+          "value": "David Okafor"
+        },
+        "b_dr3_subtitle['component']['content']['value']": {
+          "value": "Priya Anand (\u221219) and David Okafor (\u22127) cooled this week \u2014 re-engage before they drop further."
+        },
+        "b_dr3_title['component']['content']['value']": {
+          "value": "Relationship score drops \u00b7 needs attention"
+        },
+        "b_efKsI['component']['content']['value']": {
+          "value": "View"
+        },
+        "b_elBfE['component']['content']['value']": {
+          "value": "**{{ e_6a4cc5e6d97cb61ead55cc4e['data']['properties']['prospect_name'] }}**"
+        },
+        "b_hpc_ag_label['component']['content']['value']": {
+          "value": "Where to focus today"
+        },
+        "b_hpc_r1_arr_txt['component']['content']['value']": {
+          "value": "\u203a"
+        },
+        "b_hpc_r1_badge['component']['content']['value']": {
+          "value": "3 tasks"
+        },
+        "b_hpc_r1_desc['component']['content']['value']": {
+          "value": "Kapil Vasudevan (+11), Gautam Anand (+9), and Andreas Baschir (+8) showed increased engagement this week through email responses, proposal reviews, and executive meetings. Prioritize outreach while momentum is high."
+        },
+        "b_hpc_r1_title['component']['content']['value']": {
+          "value": "High relationship score activity"
+        },
+        "b_hpc_r1_x_txt['component']['content']['value']": {
+          "value": "\u2715"
+        },
+        "b_hpc_r2_arr_txt['component']['content']['value']": {
+          "value": "\u203a"
+        },
+        "b_hpc_r2_badge['component']['content']['value']": {
+          "value": "2 tasks"
+        },
+        "b_hpc_r2_desc['component']['content']['value']": {
+          "value": "HDFC Life DPDP, PMI - Global Workflow Automation, and Wasl - Hospitality Digital Platform RFP recorded strong commercial momentum with procurement discussions and executive approvals progressing this week."
+        },
+        "b_hpc_r2_title['component']['content']['value']": {
+          "value": "Campaign engagement spike \u00b7 West Coast Freight"
+        },
+        "b_hpc_r2_x_txt['component']['content']['value']": {
+          "value": "\u2715"
+        },
+        "b_hpc_r3_arr_txt['component']['content']['value']": {
+          "value": "\u203a"
+        },
+        "b_hpc_r3_badge['component']['content']['value']": {
+          "value": "2 tasks"
+        },
+        "b_hpc_r3_desc['component']['content']['value']": {
+          "value": "Nitzan (-8), Michael Rawashdeh (-6), and Deutsche Telekom Services Europe stakeholders (-5) have reduced engagement due to delayed executive reviews and slower follow-ups. Re-engage before forecast confidence declines further."
+        },
+        "b_hpc_r3_title['component']['content']['value']": {
+          "value": "Relationship score drops \u00b7 needs attention"
+        },
+        "b_hpc_r3_x_txt['component']['content']['value']": {
+          "value": "\u2715"
+        },
+        "b_hpc_sched_badge['component']['content']['value']": {
+          "value": "6 meetings"
+        },
+        "b_hpc_sched_date['component']['content']['value']": {
+          "value": "Tuesday, Jun 30"
+        },
+        "b_hpc_sched_title['component']['content']['value']": {
+          "value": "Schedule"
+        },
+        "b_hpc_srt_email['component']['content']['value']": {
+          "value": "{{ b_hpc_sched_repeater['context']['item']['secondaryAction'] === 'linkedin' ? 'LinkedIn' : 'Email' }}"
+        },
+        "b_hpc_srt_join['component']['content']['value']": {
+          "value": "Join"
+        },
+        "b_hpc_start_btn['component']['content']['value']": {
+          "value": "Start Tasks"
+        },
+        "b_hpc_subtitle['component']['content']['value']": {
+          "value": "Here's what needs your attention today."
+        },
+        "b_hpc_tab_all_lbl['component']['content']['value']": {
+          "value": "All"
+        },
+        "b_hpc_tab_calls_lbl['component']['content']['value']": {
+          "value": "Calls"
+        },
+        "b_hpc_tab_email_lbl['component']['content']['value']": {
+          "value": "Email"
+        },
+        "b_hpc_tab_li_lbl['component']['content']['value']": {
+          "value": "LinkedIn"
+        },
+        "b_hpc_tab_mtg_lbl['component']['content']['value']": {
+          "value": "Meetings"
+        },
+        "b_hpc_tasks_title['component']['content']['value']": {
+          "value": "AI-prioritized tasks \u00b7 6 today"
+        },
+        "b_hpc_th_due['component']['content']['value']": {
+          "value": "DUE"
+        },
+        "b_hpc_th_est['component']['content']['value']": {
+          "value": "EST."
+        },
+        "b_hpc_th_num['component']['content']['value']": {
+          "value": "#"
+        },
+        "b_hpc_th_pri['component']['content']['value']": {
+          "value": "PRIORITY"
+        },
+        "b_hpc_th_prospect['component']['content']['value']": {
+          "value": "PROSPECT"
+        },
+        "b_hpc_th_type['component']['content']['value']": {
+          "value": "TYPE"
+        },
+        "b_hpc_th_why['component']['content']['value']": {
+          "value": "WHY NOW"
+        },
+        "b_hpc_title['component']['content']['value']": {
+          "value": "Good morning, Jordan!"
+        },
+        "b_hpc_trt_arr['component']['content']['value']": {
+          "value": "\u203a"
+        },
+        "b_hpc_trt_num['component']['content']['value']": {
+          "value": "{{ String(b_hpc_tasks_repeater['context']['index'] + 1).padStart(2, '0') }}"
+        },
+        "b_hpc_trt_sub['component']['content']['value']": {
+          "value": "{{ b_hpc_tasks_repeater['context']['item']['title'] + ' / ' + b_hpc_tasks_repeater['context']['item']['company'] }}"
+        },
+        "b_hpc_trt_type['component']['content']['value']": {
+          "value": "{{ b_hpc_tasks_repeater['context']['item']['type'] === 'Call' ? '\ud83d\udcde Call' : b_hpc_tasks_repeater['context']['item']['type'] === 'Email' ? '\u2709\ufe0f Email' : b_hpc_tasks_repeater['context']['item']['type'] === 'LinkedIn' ? '\ud83d\udcbc LinkedIn' : '\ud83d\udcc5 ' + b_hpc_tasks_repeater['context']['item']['type'] }}"
+        },
+        "b_iUe2c['component']['content']['value']": {
+          "value": "SDR Copilot"
+        },
+        "b_kQQfY['component']['content']['value']": {
+          "value": "**{{ e_6a4cc5e6d97cb61ead55cc4c['data']['properties']['prospect_name'] }}**"
+        },
+        "b_lTr0O['component']['content']['value']": {
+          "value": "AI COPILOT"
+        },
+        "b_nFQTs['component']['content']['value']": {
+          "value": "{{ var_4q6Z6['value'] }} Tasks in queue"
+        },
+        "b_qfZif['component']['content']['value']": {
+          "value": "{{ e_6a4cc5e6d97cb61ead55cc4d['data']['properties']['prospect_company'] }} \u00b7 {{ e_6a4cc5e6d97cb61ead55cc4d['data']['properties']['opportunity_name'] }}"
+        },
+        "b_stat_comp_delta['component']['content']['value']": {
+          "value": "+8%"
+        },
+        "b_stat_comp_label['component']['content']['value']": {
+          "value": "COMPLETION RATE"
+        },
+        "b_stat_comp_val['component']['content']['value']": {
+          "value": "50%"
+        },
+        "b_stat_ot_label['component']['content']['value']": {
+          "value": "ON TRACK"
+        },
+        "b_stat_tasks_label['component']['content']['value']": {
+          "value": "TODAY'S TASKS"
+        },
+        "b_wGuuf['component']['content']['value']": {
+          "value": "**{{ e_6a4cc5e6d97cb61ead55cc4d['data']['properties']['prospect_name'] }}**"
+        },
+        "b_xvXuQ['component']['content']['value']": {
+          "value": "Suggestions"
+        },
+        "b_xzCTm['component']['content']['value']": {
+          "value": "Email"
+        },
+        "b_zulJT['component']['content']['value']": {
+          "value": "Suggestions"
+        }
+      }
+    },
+    "standard": false,
+    "version": 97
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6a4cc5e6d97cb61ead55cc7d",
+  "key": "e_i18n_namespace:e_6a4cc5e6d97cb61ead55cc7d",
+  "schemaVersion": 1,
+  "version": 97
+}

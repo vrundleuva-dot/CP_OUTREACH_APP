@@ -1,0 +1,430 @@
+{
+  "entity": {
+    "createdTime": 1794313613621,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325535,
+      "deployedBy": 3,
+      "entityVersion": 59,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af2d50b8650c21ecc18820d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325541,
+    "modifiedTime": 1796129325541,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_H4oPd",
+              "payload": {
+                "title": "Failed to enroll prospects. Please retry.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_imhTE"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_C4LjU",
+              "payload": {
+                "blockId": "b_PkFhA",
+                "methodName": "refetchData"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_HbBUk"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_kPiD0",
+              "payload": {
+                "modalId": "b_0gogf",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ ((e_6af2d50b8650c21ecc18820d['data'] || {})['status'] === 'ok' || (!(e_6af2d50b8650c21ecc18820d['data'] || {})['status'] && !/^(ACCESS_DENIED|NO_PUBLISHED|ARCHIVED)/.test(String((e_6af2d50b8650c21ecc18820d['data'] || {})['message'] || '')) && (Number((e_6af2d50b8650c21ecc18820d['data'] || {})['enrolledCount']) > 0 || (e_6af2d50b8650c21ecc18820d['data'] || {})['skipped'] != null || (e_6af2d50b8650c21ecc18820d['data'] || {})['skippedCount'] != null))) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_1bwin"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_5rXIh",
+              "payload": {
+                "title": "{{ (e_6af2d50b8650c21ecc18820d['data'] || {})['keepAdding'] === true ? ('Rule saved \u00b7 ' + (Number((e_6af2d50b8650c21ecc18820d['data'] || {})['enrolledCount']) || 0) + ' prospects added') : 'Prospects enrolled successfully' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ ((e_6af2d50b8650c21ecc18820d['data'] || {})['status'] === 'ok' || (!(e_6af2d50b8650c21ecc18820d['data'] || {})['status'] && !/^(ACCESS_DENIED|NO_PUBLISHED|ARCHIVED)/.test(String((e_6af2d50b8650c21ecc18820d['data'] || {})['message'] || '')) && (Number((e_6af2d50b8650c21ecc18820d['data'] || {})['enrolledCount']) > 0 || (e_6af2d50b8650c21ecc18820d['data'] || {})['skipped'] != null || (e_6af2d50b8650c21ecc18820d['data'] || {})['skippedCount'] != null))) }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "false"
+                      },
+                      "property": "{{ (((e_6af2d50b8650c21ecc18820d['data'] || {})['skipped'] || []).length > 0 || Number((e_6af2d50b8650c21ecc18820d['data'] || {})['skippedCount']) > 0) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_x6XlP"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_Z46cP",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "define"
+                },
+                "variableId": "var_17TUl"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ ((e_6af2d50b8650c21ecc18820d['data'] || {})['status'] === 'ok' || (!(e_6af2d50b8650c21ecc18820d['data'] || {})['status'] && !/^(ACCESS_DENIED|NO_PUBLISHED|ARCHIVED)/.test(String((e_6af2d50b8650c21ecc18820d['data'] || {})['message'] || '')) && (Number((e_6af2d50b8650c21ecc18820d['data'] || {})['enrolledCount']) > 0 || (e_6af2d50b8650c21ecc18820d['data'] || {})['skipped'] != null || (e_6af2d50b8650c21ecc18820d['data'] || {})['skippedCount'] != null))) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_MZuMR"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_8ve9F",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ [] }}"
+                },
+                "variableId": "var_6mRl2"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ ((e_6af2d50b8650c21ecc18820d['data'] || {})['status'] === 'ok' || (!(e_6af2d50b8650c21ecc18820d['data'] || {})['status'] && !/^(ACCESS_DENIED|NO_PUBLISHED|ARCHIVED)/.test(String((e_6af2d50b8650c21ecc18820d['data'] || {})['message'] || '')) && (Number((e_6af2d50b8650c21ecc18820d['data'] || {})['enrolledCount']) > 0 || (e_6af2d50b8650c21ecc18820d['data'] || {})['skipped'] != null || (e_6af2d50b8650c21ecc18820d['data'] || {})['skippedCount'] != null))) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_QZOqF"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_YpKUP",
+              "onSuccessActions": [
+                {
+                  "actionType": "triggerFunction",
+                  "id": "act_xbejv",
+                  "payload": {
+                    "functionId": "func_S75PL"
+                  }
+                },
+                {
+                  "actionType": "controlModal",
+                  "id": "act_yPS7E",
+                  "payload": {
+                    "modalId": "b_rIcU7",
+                    "operation": "show"
+                  }
+                }
+              ],
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "aiSelected"
+                },
+                "variableId": "var_rKM2V"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ ((e_6af2d50b8650c21ecc18820d['data'] || {})['status'] === 'ok' || (!(e_6af2d50b8650c21ecc18820d['data'] || {})['status'] && !/^(ACCESS_DENIED|NO_PUBLISHED|ARCHIVED)/.test(String((e_6af2d50b8650c21ecc18820d['data'] || {})['message'] || '')) && (Number((e_6af2d50b8650c21ecc18820d['data'] || {})['enrolledCount']) > 0 || (e_6af2d50b8650c21ecc18820d['data'] || {})['skipped'] != null || (e_6af2d50b8650c21ecc18820d['data'] || {})['skippedCount'] != null))) }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ (((e_6af2d50b8650c21ecc18820d['data'] || {})['skipped'] || []).length > 0 || Number((e_6af2d50b8650c21ecc18820d['data'] || {})['skippedCount']) > 0) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_pevY2"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_L4f38",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ String((e_6af2d50b8650c21ecc18820d['data'] || {})['message'] || '').replace(/^(ACCESS_DENIED|NO_PUBLISHED_VERSION|ARCHIVED)\\s*:\\s*/, '') || 'Could not link prospects. Please try again.' }}"
+                },
+                "variableId": "var_CP9bR"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "false"
+                      },
+                      "property": "{{ ((e_6af2d50b8650c21ecc18820d['data'] || {})['status'] === 'ok' || (!(e_6af2d50b8650c21ecc18820d['data'] || {})['status'] && !/^(ACCESS_DENIED|NO_PUBLISHED|ARCHIVED)/.test(String((e_6af2d50b8650c21ecc18820d['data'] || {})['message'] || '')) && (Number((e_6af2d50b8650c21ecc18820d['data'] || {})['enrolledCount']) > 0 || (e_6af2d50b8650c21ecc18820d['data'] || {})['skipped'] != null || (e_6af2d50b8650c21ecc18820d['data'] || {})['skippedCount'] != null))) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_f4Igc"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_vi7HR",
+              "payload": {
+                "blockId": "b_oBLE6",
+                "methodName": "refetchData"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ ((e_6af2d50b8650c21ecc18820d['data'] || {})['status'] === 'ok' || (!(e_6af2d50b8650c21ecc18820d['data'] || {})['status'] && !/^(ACCESS_DENIED|NO_PUBLISHED|ARCHIVED)/.test(String((e_6af2d50b8650c21ecc18820d['data'] || {})['message'] || '')) && (Number((e_6af2d50b8650c21ecc18820d['data'] || {})['enrolledCount']) > 0 || (e_6af2d50b8650c21ecc18820d['data'] || {})['skipped'] != null || (e_6af2d50b8650c21ecc18820d['data'] || {})['skippedCount'] != null))) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_I4YDm"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_wzxdy",
+              "payload": {
+                "dataSourceId": "e_6adc9aaa925d282255f1adf0",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ ((e_6af2d50b8650c21ecc18820d['data'] || {})['status'] === 'ok' || (!(e_6af2d50b8650c21ecc18820d['data'] || {})['status'] && !/^(ACCESS_DENIED|NO_PUBLISHED|ARCHIVED)/.test(String((e_6af2d50b8650c21ecc18820d['data'] || {})['message'] || '')) && (Number((e_6af2d50b8650c21ecc18820d['data'] || {})['enrolledCount']) > 0 || (e_6af2d50b8650c21ecc18820d['data'] || {})['skipped'] != null || (e_6af2d50b8650c21ecc18820d['data'] || {})['skippedCount'] != null))) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_sMFag"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_miPsO",
+              "payload": {
+                "dataSourceId": "e_6adc9aaa0881d2257a2923d7",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ ((e_6af2d50b8650c21ecc18820d['data'] || {})['status'] === 'ok' || (!(e_6af2d50b8650c21ecc18820d['data'] || {})['status'] && !/^(ACCESS_DENIED|NO_PUBLISHED|ARCHIVED)/.test(String((e_6af2d50b8650c21ecc18820d['data'] || {})['message'] || '')) && (Number((e_6af2d50b8650c21ecc18820d['data'] || {})['enrolledCount']) > 0 || (e_6af2d50b8650c21ecc18820d['data'] || {})['skipped'] != null || (e_6af2d50b8650c21ecc18820d['data'] || {})['skippedCount'] != null))) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_0uJ8V"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3165
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectIds"
+        },
+        {
+          "p": "inputs.parameters.seqId"
+        },
+        {
+          "p": "inputs.parameters.seqName"
+        },
+        {
+          "p": "inputs.parameters.conditions"
+        },
+        {
+          "p": "inputs.parameters.matchMode"
+        },
+        {
+          "p": "inputs.parameters.keepAdding"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_6mRl2",
+          "p": [
+            "var_6mRl2['value']"
+          ]
+        },
+        {
+          "id": "var_gVIhL",
+          "p": [
+            "var_gVIhL['value']"
+          ]
+        },
+        {
+          "id": "var_IrVQN",
+          "p": [
+            "var_IrVQN['value']"
+          ]
+        },
+        {
+          "id": "var_Raxay",
+          "p": [
+            "var_Raxay['value']"
+          ]
+        },
+        {
+          "id": "b_yhbLF",
+          "p": [
+            "b_yhbLF['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ada2817b4bca45ceaf0f674",
+        "executeOnSameVM": false,
+        "parameters": {
+          "conditions": "{{ (var_IrVQN['value'] || []).map((r) => ({ field: r['field'], operator: r['operator'], value: r['value'] })) }}",
+          "keepAdding": "{{ b_yhbLF['value'] !== false }}",
+          "matchMode": "{{ var_Raxay['value'] }}",
+          "prospectIds": "{{ var_6mRl2['value'] }}",
+          "seqId": "{{ (var_gVIhL['value'] || {})['id'] }}",
+          "seqName": "{{ (var_gVIhL['value'] || {})['title'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "apAiEnrollSelected",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 59
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af2d50b8650c21ecc18820d",
+  "key": "e_data_source:e_6af2d50b8650c21ecc18820d",
+  "schemaVersion": 1,
+  "version": 59
+}

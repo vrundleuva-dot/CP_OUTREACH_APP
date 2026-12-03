@@ -1,0 +1,132 @@
+{
+  "entity": {
+    "createdTime": 1794512744486,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323509,
+      "deployedBy": 3,
+      "entityVersion": 37,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af5efaebba6107ebbd4fbad",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323513,
+    "modifiedTime": 1796129323513,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_80ISw",
+              "payload": {
+                "title": "Could not delete the snippet",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_aoeDD"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_kKl1V",
+              "payload": {
+                "modalId": "b_Y0M6p",
+                "operation": "hide"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Qf78B"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_jogHj",
+              "payload": {
+                "dataSourceId": "e_6af5ef9a178a66120f738410",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_CgT7M"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_DOBIt",
+              "payload": {
+                "autoHideDuration": 2500,
+                "title": "Snippet deleted",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_XwMJe"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_delete_records",
+        "resourceVersion": 16518
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_JSBwc",
+          "p": [
+            "var_JSBwc['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToDelete": "SINGLE",
+        "object_type": "cp_snippets_for_templates",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ var_JSBwc['value'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5ca",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "deleteSnippetTab",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 37
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af5efaebba6107ebbd4fbad",
+  "key": "e_data_source:e_6af5efaebba6107ebbd4fbad",
+  "schemaVersion": 1,
+  "version": 37
+}

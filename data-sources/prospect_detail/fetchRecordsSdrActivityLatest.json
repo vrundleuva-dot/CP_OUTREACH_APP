@@ -1,0 +1,160 @@
+{
+  "entity": {
+    "createdTime": 1792148215449,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332019,
+      "deployedBy": 3,
+      "entityVersion": 190,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a59d8a1e37aa80dd4c08970",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332024,
+    "modifiedTime": 1796129332024,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 827
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[2].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        },
+        {
+          "p": "inputs.page.limit"
+        },
+        {
+          "p": "inputs.page.offset"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['prospectId']"
+          ]
+        },
+        {
+          "id": "var_GiovT",
+          "p": [
+            "var_GiovT['value']"
+          ]
+        },
+        {
+          "id": "b_0AdGV",
+          "p": [
+            "b_0AdGV['state']",
+            "b_0AdGV['state']['dateTimeFilter']",
+            "b_0AdGV['state']['dateTimeFilter']['epoch']",
+            "b_0AdGV['state']['dateTimeFilter']['epoch']['startTime']",
+            "b_0AdGV['state']['dateTimeFilter']['epoch']['endTime']",
+            "b_0AdGV['state']['search']"
+          ]
+        },
+        {
+          "id": "b_2cFvq",
+          "p": [
+            "b_2cFvq['pagination']['pageSize']",
+            "b_2cFvq['pagination']['offset']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_activity_latest",
+        "page": {
+          "limit": "{{ b_2cFvq['pagination']['pageSize'] }}",
+          "offset": "{{ b_2cFvq['pagination']['offset'] }}",
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_0AdGV['state']['search'] }}",
+          "fields": [
+            "properties_taskName",
+            "properties_taskType",
+            "properties_description",
+            "properties_ownerName"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [
+          {
+            "field": "properties_activityDateEpoch",
+            "order": "DESC"
+          },
+          {
+            "field": "properties_activityDate",
+            "order": "DESC"
+          },
+          {
+            "field": "id",
+            "order": "DESC"
+          }
+        ],
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "CONTAINS",
+                "value": "{{ pageInputs['prospectId'] }}"
+              },
+              "property": "properties_prospectId"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ var_GiovT['value'] === 'Other' ? { field: 'properties_channel', op: 'NOT_IN', values: ['call','meeting','email','linkedin'] } : (var_GiovT['value'] && var_GiovT['value'] !== 'All' ? { op: 'OR', values: [ { field: 'properties_channel', op: 'EQUAL', values: [String(var_GiovT['value']).toLowerCase()] }, { field: 'properties_taskType', op: 'IN', values: [var_GiovT['value'], String(var_GiovT['value']).toLowerCase(), String(var_GiovT['value']).toLowerCase().charAt(0).toUpperCase() + String(var_GiovT['value']).toLowerCase().slice(1), String(var_GiovT['value']).toLowerCase() === 'linkedin' ? 'LinkedIn' : String(var_GiovT['value']).toLowerCase().charAt(0).toUpperCase() + String(var_GiovT['value']).toLowerCase().slice(1)] } ] } : undefined) }}"
+              }
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ (b_0AdGV['state'] && b_0AdGV['state']['dateTimeFilter'] && b_0AdGV['state']['dateTimeFilter']['epoch'] && b_0AdGV['state']['dateTimeFilter']['epoch']['startTime']) ? { op: 'AND', values: [ { field: 'properties_activityDateEpoch', op: 'GTE', values: [b_0AdGV['state']['dateTimeFilter']['epoch']['startTime']] }, { field: 'properties_activityDateEpoch', op: 'LTE', values: [b_0AdGV['state']['dateTimeFilter']['epoch']['endTime']] } ] } : undefined }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "fetchRecordsSdrActivityLatest",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 190
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a59d8a1e37aa80dd4c08970",
+  "key": "e_data_source:e_6a59d8a1e37aa80dd4c08970",
+  "schemaVersion": 1,
+  "version": 190
+}

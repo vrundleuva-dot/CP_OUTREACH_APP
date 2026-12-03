@@ -1,0 +1,191 @@
+{
+  "entity": {
+    "createdTime": 1793259679567,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326979,
+      "deployedBy": 3,
+      "entityVersion": 141,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae25ce018c68d63d6ea3948",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326984,
+    "modifiedTime": 1796129326984,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ ((e_6ae25cdd18c68d63d6ea391b['data'] || {})['properties'] || {})['bookingUrl'] }}"
+              },
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": ""
+                },
+                "property": "{{ ((e_6ae25cdd18c68d63d6ea391b['data'] || {})['properties'] || {})['bookingUrl'] }}"
+              }
+            ],
+            "operator": "OR"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_vJtJ7",
+              "payload": {
+                "position": "bottom-center",
+                "title": "This booking page isn't available yet.",
+                "type": "info"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_o3S69"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_inPDW",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6ae25ce018c68d63d6ea3948['data']['accentColor'] || '#2563EB' }}"
+                },
+                "variableId": "var_xPdlE"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_o6MYL"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_iKHLi",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6ae25ce018c68d63d6ea3948['data']['hostPanelColor'] || '#111827' }}"
+                },
+                "variableId": "var_q6L8q"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_moVMS"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_vFbDn",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6ae25ce018c68d63d6ea3948['data']['logoAssetUrl'] || '' }}"
+                },
+                "variableId": "var_kZU3i"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_LGUVb"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_t2y6n",
+              "payload": {
+                "dataSourceId": "e_6ae25ce229ad2148060d5a7b",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_rZyGq"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_Xa1hn",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6ae25ce018c68d63d6ea3948['data']['repTimeZone'] || (Intl.DateTimeFormat().resolvedOptions().timeZone) || 'UTC' }}"
+                },
+                "variableId": "var_bIJ9J"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_4FhS5"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3189
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].property"
+        },
+        {
+          "p": "inputs.parameters.slug"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6ae25cdd18c68d63d6ea391b",
+          "p": [
+            "e_6ae25cdd18c68d63d6ea391b['data']",
+            "e_6ae25cdd18c68d63d6ea391b['data']['properties']['bookingUrl']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae258219564b77e5f25a726",
+        "parameters": {
+          "slug": "{{ e_6ae25cdd18c68d63d6ea391b['data']['properties']['bookingUrl'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6ae2589195bd7673ce589bbf",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "getPageDataInit",
+      "options": {
+        "cacheConfig": {}
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 141
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae25ce018c68d63d6ea3948",
+  "key": "e_data_source:e_6ae25ce018c68d63d6ea3948",
+  "schemaVersion": 1,
+  "version": 141
+}

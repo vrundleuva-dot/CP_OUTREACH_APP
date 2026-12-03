@@ -1,0 +1,427 @@
+{
+  "entity": {
+    "createdTime": 1792148215136,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796214010606,
+      "deployedBy": 3,
+      "entityVersion": 161,
+      "version": 132
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ace35198abd0f27850e0474",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796234615331,
+    "modifiedTime": 1796234615331,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_0psWn",
+              "payload": {
+                "description": "{{ e_6ace35198abd0f27850e0474['error']['message'] }}",
+                "title": "Could not add the account",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_PDsZA"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_60oVO",
+              "payload": {
+                "modalId": "b_AAV7D",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6ace35198abd0f27850e0474['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ylb3s"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_Qd0Nk",
+              "payload": {
+                "dataSourceId": "e_6a4e5851ac1c9e6504841516",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6ace35198abd0f27850e0474['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_wunZj"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_7nEyY",
+              "payload": {
+                "dataSourceId": "e_6aca3b6a7164fd5ad7d2396a",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6ace35198abd0f27850e0474['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_82Umn"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_PBqMF",
+              "payload": {
+                "description": "{{ ((((e_6b06a340466277122d073bc3['data'] || {})['properties'] || {})['salesforceEnabled']) !== true) ? 'Saved in the app (Salesforce not connected)' : ((((e_6ace35198abd0f27850e0474['data'] || {})['sfStatus']) || '') === 'pending' ? 'Saved; syncing to Salesforce' : ((((e_6ace35198abd0f27850e0474['data'] || {})['sfStatus']) || '') === 'disabled' ? 'Saved in the app (Salesforce not connected)' : '')) }}",
+                "title": "Account created",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6ace35198abd0f27850e0474['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_UWBfk"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_b2J23",
+              "payload": {
+                "title": "{{ e_6ace35198abd0f27850e0474['data']['message'] || 'This account could not be added' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "IN",
+                        "value": "{{ ['duplicate', 'invalid', 'refused'] }}"
+                      },
+                      "property": "{{ e_6ace35198abd0f27850e0474['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_udE7X"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_BD540",
+              "payload": {
+                "title": "{{ 'Account saved, but Salesforce rejected it: ' + (e_6ace35198abd0f27850e0474['data']['message'] || '') }}",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "sf_error"
+                      },
+                      "property": "{{ e_6ace35198abd0f27850e0474['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_p6pYx"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_9xBJq",
+              "payload": {
+                "dataSourceId": "e_6a4e5851ac1c9e6504841516",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "sf_error"
+                      },
+                      "property": "{{ e_6ace35198abd0f27850e0474['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_uGFFu"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_nE3M9",
+              "payload": {
+                "description": "{{ (e_6ace35198abd0f27850e0474['data'] || {})['sfMessage'] || '' }}",
+                "title": "Saved in the app, but Salesforce refused the change",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "refused"
+                      },
+                      "property": "{{ (e_6ace35198abd0f27850e0474['data'] || {})['sfStatus'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_GrOx5"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3154
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.accountName"
+        },
+        {
+          "p": "inputs.parameters.industry"
+        },
+        {
+          "p": "inputs.parameters.healthScore"
+        },
+        {
+          "p": "inputs.parameters.prospects"
+        },
+        {
+          "p": "inputs.parameters.opportunities"
+        },
+        {
+          "p": "inputs.parameters.opportunityAmount"
+        },
+        {
+          "p": "inputs.parameters.status"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        },
+        {
+          "p": "inputs.parameters.billingStreet"
+        },
+        {
+          "p": "inputs.parameters.billingCity"
+        },
+        {
+          "p": "inputs.parameters.billingState"
+        },
+        {
+          "p": "inputs.parameters.billingPostalCode"
+        },
+        {
+          "p": "inputs.parameters.billingCountry"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_S2F9B",
+          "p": [
+            "b_S2F9B['value']"
+          ]
+        },
+        {
+          "id": "b_45nhJ",
+          "p": [
+            "b_45nhJ['value']"
+          ]
+        },
+        {
+          "id": "b_wd4CF",
+          "p": [
+            "b_wd4CF['value']"
+          ]
+        },
+        {
+          "id": "b_N88Wd",
+          "p": [
+            "b_N88Wd['value']"
+          ]
+        },
+        {
+          "id": "b_LToRD",
+          "p": [
+            "b_LToRD['value']"
+          ]
+        },
+        {
+          "id": "b_OvMmN",
+          "p": [
+            "b_OvMmN['value']"
+          ]
+        },
+        {
+          "id": "b_NK9DB",
+          "p": [
+            "b_NK9DB['value']"
+          ]
+        },
+        {
+          "id": "func_mUE3B",
+          "p": [
+            "func_mUE3B['value']"
+          ]
+        },
+        {
+          "id": "b_WY3lv",
+          "p": [
+            "b_WY3lv['value']"
+          ]
+        },
+        {
+          "id": "b_jYSpu",
+          "p": [
+            "b_jYSpu['value']"
+          ]
+        },
+        {
+          "id": "b_u6mFM",
+          "p": [
+            "b_u6mFM['value']"
+          ]
+        },
+        {
+          "id": "b_Hftuj",
+          "p": [
+            "b_Hftuj['value']"
+          ]
+        },
+        {
+          "id": "b_xHs97",
+          "p": [
+            "b_xHs97['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ace2e82cac97b0432bda8ac",
+        "executeOnSameVM": false,
+        "parameters": {
+          "accountName": "{{ b_S2F9B['value'] }}",
+          "billingCity": "{{ b_jYSpu['value'] }}",
+          "billingCountry": "{{ b_xHs97['value'] }}",
+          "billingPostalCode": "{{ b_Hftuj['value'] }}",
+          "billingState": "{{ b_u6mFM['value'] }}",
+          "billingStreet": "{{ b_WY3lv['value'] }}",
+          "healthScore": "{{ b_wd4CF['value'] ? Number(b_wd4CF['value']) : null }}",
+          "industry": "{{ b_45nhJ['value'] }}",
+          "opportunities": "{{ b_LToRD['value'] ? Number(b_LToRD['value']) : null }}",
+          "opportunityAmount": "{{ b_OvMmN['value'] ? Number(b_OvMmN['value']) : null }}",
+          "prospects": "{{ b_N88Wd['value'] ? Number(b_N88Wd['value']) : null }}",
+          "status": "{{ b_NK9DB['value'] }}",
+          "viewAs": "{{ (func_mUE3B['value'] || {})['ownerEmail'] || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "createAccountFromApp",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 162
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ace35198abd0f27850e0474",
+  "key": "e_data_source:e_6ace35198abd0f27850e0474",
+  "schemaVersion": 1,
+  "version": 162
+}

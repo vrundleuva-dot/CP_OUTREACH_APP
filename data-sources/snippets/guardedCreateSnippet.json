@@ -1,0 +1,224 @@
+{
+  "entity": {
+    "createdTime": 1795376438394,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321935,
+      "deployedBy": 3,
+      "entityVersion": 10,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b02e7574ca0e24bf1ed9757",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321939,
+    "modifiedTime": 1796129321939,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ACcLe",
+              "payload": {
+                "title": "Could not create the snippet",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_9pvZM"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_ElzzR",
+              "payload": {
+                "dataSourceId": "e_6af5cdb3746b8e003dfddfdc",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((e_6b02e7574ca0e24bf1ed9757['data'] || {})['allowed'] === true) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_31v21"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_BzqOm",
+              "payload": {
+                "modalId": "b_r8Irb",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((e_6b02e7574ca0e24bf1ed9757['data'] || {})['allowed'] === true) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_DXDuo"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_5a3hc",
+              "payload": {
+                "autoHideDuration": 2500,
+                "title": "Snippet created",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((e_6b02e7574ca0e24bf1ed9757['data'] || {})['allowed'] === true) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_H7Wnr"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_1gooI",
+              "payload": {
+                "title": "{{ (e_6b02e7574ca0e24bf1ed9757['data'] || {})['reasonCode'] === 'VIEW_ONLY' ? 'View only access from ' + ((func_0eqJH['value'] || {})['ownerName'] || '') : ((e_6b02e7574ca0e24bf1ed9757['data'] || {})['reasonCode'] === 'NO_GRANT' ? 'Your access from ' + ((func_0eqJH['value'] || {})['ownerName'] || '') + ' has ended' : ((e_6b02e7574ca0e24bf1ed9757['data'] || {})['message'] || 'Could not create the snippet')) }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ ((e_6b02e7574ca0e24bf1ed9757['data'] || {})['allowed'] === true) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_vRmz4"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3270
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.viewAs"
+        },
+        {
+          "p": "inputs.parameters.name"
+        },
+        {
+          "p": "inputs.parameters.category"
+        },
+        {
+          "p": "inputs.parameters.body"
+        },
+        {
+          "p": "inputs.parameters.sharing"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_0eqJH",
+          "p": [
+            "func_0eqJH['value']"
+          ]
+        },
+        {
+          "id": "b_jDY4J",
+          "p": [
+            "b_jDY4J['data']['name']",
+            "b_jDY4J['data']['category']",
+            "b_jDY4J['data']['body']",
+            "b_jDY4J['data']['sharing']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b02dd3d8287ce3c2fa7e327",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "create",
+          "body": "{{ b_jDY4J['data']['body'] }}",
+          "category": "{{ b_jDY4J['data']['category'] }}",
+          "name": "{{ b_jDY4J['data']['name'] }}",
+          "sharing": "{{ b_jDY4J['data']['sharing'] }}",
+          "viewAs": "{{ (func_0eqJH['value'] || {})['ownerEmail'] || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6af5c987bba6107ebbd347eb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "guardedCreateSnippet",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 10
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b02e7574ca0e24bf1ed9757",
+  "key": "e_data_source:e_6b02e7574ca0e24bf1ed9757",
+  "schemaVersion": 1,
+  "version": 10
+}

@@ -1,0 +1,127 @@
+{
+  "entity": {
+    "createdTime": 1793461307257,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326510,
+      "deployedBy": 3,
+      "entityVersion": 110,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae5d9d67a5baa53a9a0ab74",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326516,
+    "modifiedTime": 1796129326516,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MAX_LENGTH",
+                  "value": "0"
+                },
+                "property": "{{ func_zX42l['value'] || '' }}"
+              },
+              {
+                "filter": {
+                  "operator": "NOT_EQUAL",
+                  "value": "meeting_outcome"
+                },
+                "property": "{{ e_6ad91c83f74f296705c5910a['data']['properties']['taskSubtype'] }}"
+              }
+            ],
+            "operator": "OR"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16453
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_zX42l",
+          "p": [
+            "func_zX42l['value']"
+          ]
+        },
+        {
+          "id": "e_6ad91c83f74f296705c5910a",
+          "p": [
+            "e_6ad91c83f74f296705c5910a['data']['properties']['taskSubtype']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.title",
+          "properties.startEpochOfCall",
+          "properties.endEpochOfCall",
+          "properties.timezone",
+          "properties.status",
+          "properties.outcome",
+          "properties.prospectName",
+          "properties.accountName"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "numberOfRecordsToFetch": "SINGLE",
+        "object_type": "sdr_calendar",
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ func_zX42l['value'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "meetingOutcomeCalendarRow",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 110
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae5d9d67a5baa53a9a0ab74",
+  "key": "e_data_source:e_6ae5d9d67a5baa53a9a0ab74",
+  "schemaVersion": 1,
+  "version": 110
+}

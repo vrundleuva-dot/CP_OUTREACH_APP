@@ -1,0 +1,272 @@
+{
+  "entity": {
+    "createdTime": 1793135515421,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330708,
+      "deployedBy": 3,
+      "entityVersion": 163,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ada47e3ceac1b55f2e7f6eb",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330714,
+    "modifiedTime": 1796129330714,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_a1IBi",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "error"
+                },
+                "variableId": "var_K8g4o"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_z0mpS"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_BYZUX",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "saved"
+                },
+                "variableId": "var_K8g4o"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ada47e3ceac1b55f2e7f6eb['data']?.['ok'] === true || e_6ada47e3ceac1b55f2e7f6eb['data']?.['code'] === 'INVALID_INPUT') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_1ni7d"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_MAsny",
+              "payload": {
+                "title": "{{ e_6ada47e3ceac1b55f2e7f6eb['data']?.['message'] || 'You do not have access to change this task.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ada47e3ceac1b55f2e7f6eb['data']?.['ok'] !== true && e_6ada47e3ceac1b55f2e7f6eb['data']?.['code'] !== 'INVALID_INPUT') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_pttpO"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_Cy0Aj",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "error"
+                },
+                "variableId": "var_K8g4o"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ada47e3ceac1b55f2e7f6eb['data']?.['ok'] !== true && e_6ada47e3ceac1b55f2e7f6eb['data']?.['code'] !== 'INVALID_INPUT') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_XmwSk"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_bU3pK",
+              "payload": {
+                "blockId": "b_dFbHR",
+                "methodName": "resetTextArea",
+                "methodPayload": {
+                  "resetToDefault": true
+                }
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ada47e3ceac1b55f2e7f6eb['data']?.['ok'] !== true && e_6ada47e3ceac1b55f2e7f6eb['data']?.['code'] !== 'INVALID_INPUT') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_aSi7j"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_8VfTQ",
+              "payload": {
+                "dataSourceId": "e_6adc5b1a925d282255e5be6d",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ada47e3ceac1b55f2e7f6eb['data']?.['ok'] === true) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_x2CgI"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_mPbmy",
+              "payload": {
+                "dataSourceId": "e_6ad91c83f74f296705c5910a",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ada47e3ceac1b55f2e7f6eb['data']?.['ok'] === true) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_gKu8l"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 413
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskId"
+        },
+        {
+          "p": "inputs.parameters.patch"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        },
+        {
+          "id": "var_t8WW7",
+          "p": [
+            "var_t8WW7['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6eaf3f3af8b4e47544e99",
+        "parameters": {
+          "patch": "{{ { callScript: (var_t8WW7['value']) } }}",
+          "taskId": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "updateCallScript",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 163
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ada47e3ceac1b55f2e7f6eb",
+  "key": "e_data_source:e_6ada47e3ceac1b55f2e7f6eb",
+  "schemaVersion": 1,
+  "version": 163
+}

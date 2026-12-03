@@ -1,0 +1,119 @@
+{
+  "entity": {
+    "createdTime": 1793135513829,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328621,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ade00b70881d2257a5aa5a9",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328626,
+    "modifiedTime": 1796129328626,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3171
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.action"
+        },
+        {
+          "p": "inputs.parameters.actionText"
+        },
+        {
+          "p": "inputs.parameters.entityId"
+        },
+        {
+          "p": "inputs.parameters.entityName"
+        },
+        {
+          "p": "inputs.parameters.actorName"
+        },
+        {
+          "p": "inputs.parameters.actorId"
+        },
+        {
+          "p": "inputs.parameters.note"
+        },
+        {
+          "p": "inputs.parameters.versionTo"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_TK4SP",
+          "p": [
+            "var_TK4SP['value']['action']",
+            "var_TK4SP['value']['actionText']",
+            "var_TK4SP['value']['entityId']",
+            "var_TK4SP['value']['entityName']",
+            "var_TK4SP['value']['note']",
+            "var_TK4SP['value']['versionTo']"
+          ]
+        },
+        {
+          "id": "func_rSz9h",
+          "p": [
+            "func_rSz9h['value']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6addfdad6112da3e23a51041",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "{{ var_TK4SP['value']?.['action'] || '' }}",
+          "actionText": "{{ var_TK4SP['value']?.['actionText'] || '' }}",
+          "actorId": "{{ String(userContext?.['id'] ?? '') }}",
+          "actorName": "{{ func_rSz9h['value'] || '' }}",
+          "category": "config",
+          "entityId": "{{ var_TK4SP['value']?.['entityId'] || '' }}",
+          "entityName": "{{ var_TK4SP['value']?.['entityName'] || '' }}",
+          "entityType": "template",
+          "note": "{{ var_TK4SP['value']?.['note'] || '' }}",
+          "source": "app",
+          "versionTo": "{{ var_TK4SP['value']?.['versionTo'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5ca",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "thLogAuditEvent",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ade00b70881d2257a5aa5a9",
+  "key": "e_data_source:e_6ade00b70881d2257a5aa5a9",
+  "schemaVersion": 1,
+  "version": 155
+}

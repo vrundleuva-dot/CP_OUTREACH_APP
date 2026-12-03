@@ -1,0 +1,92 @@
+{
+  "entity": {
+    "createdTime": 1795799594882,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321379,
+      "deployedBy": 3,
+      "entityVersion": 8,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b08898ddfeb7c2b38fd991a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321384,
+    "modifiedTime": 1796129321384,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_count_records"
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[3].filter.value"
+        }
+      ],
+      "dpOn": [],
+      "inputs": {
+        "object_type": "cp_tasks_new_build",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "GT",
+                "value": 0
+              },
+              "property": "properties_dueTime"
+            },
+            {
+              "filter": {
+                "operator": "IN",
+                "value": [
+                  "Generic",
+                  "LinkedIn"
+                ]
+              },
+              "property": "properties_taskType"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "completed"
+              },
+              "property": "properties_taskStatus"
+            },
+            {
+              "filter": {
+                "operator": "GTE",
+                "value": "{{ String((function(){ var d = new Date(); d.setHours(0,0,0,0); return d.getTime() - 7 * 24 * 60 * 60 * 1000; })()) }}"
+              },
+              "property": "properties_completedAt"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b088409466277122d4bd59f",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "genericCompletedWeekCount",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 8
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b08898ddfeb7c2b38fd991a",
+  "key": "e_data_source:e_6b08898ddfeb7c2b38fd991a",
+  "schemaVersion": 1,
+  "version": 8
+}

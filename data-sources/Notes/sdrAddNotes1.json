@@ -1,0 +1,109 @@
+{
+  "entity": {
+    "createdTime": 1792148215476,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332075,
+      "deployedBy": 3,
+      "entityVersion": 178,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a5912d387cd3b7aa8d6647a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332080,
+    "modifiedTime": 1796129332080,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [],
+        "successEvents": []
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 417
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.content"
+        },
+        {
+          "p": "inputs.parameters.timestamp"
+        },
+        {
+          "p": "inputs.parameters.user"
+        },
+        {
+          "p": "inputs.parameters.email"
+        },
+        {
+          "p": "inputs.parameters.category"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_rouTy",
+          "p": [
+            "b_rouTy['value']"
+          ]
+        },
+        {
+          "id": "func_qOdjB",
+          "p": [
+            "func_qOdjB['value']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['name']",
+            "userContext['contactDetails']['email']"
+          ]
+        },
+        {
+          "id": "b_REoua",
+          "p": [
+            "b_REoua['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "parameters": {
+          "category": "{{ b_REoua['value'] }}",
+          "content": "{{ b_rouTy['value'] }}",
+          "email": "{{ userContext['contactDetails']['email'] }}",
+          "timestamp": "{{ func_qOdjB['value'] }}",
+          "user": "{{ userContext['name'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a5280c1ac1c9e6504a937d4",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "sdrAddNotes1",
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 178
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a5912d387cd3b7aa8d6647a",
+  "key": "e_data_source:e_6a5912d387cd3b7aa8d6647a",
+  "schemaVersion": 1,
+  "version": 178
+}

@@ -1,0 +1,85 @@
+{
+  "entity": {
+    "createdTime": 1794410204892,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324629,
+      "deployedBy": 3,
+      "entityVersion": 51,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af46977b3157039e4203b22",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324636,
+    "modifiedTime": 1796129324636,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_8Tn8F",
+              "payload": {
+                "description": "{{ e_6af46977b3157039e4203b22['error']?.['message'] || 'Please try again.' }}",
+                "title": "Could not load pending sharing requests",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_hqRqy"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation"
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.adminId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af4639ee94b3123649dc5c5",
+        "parameters": {
+          "adminId": "{{ userContext['id'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "listPendingSequenceSharingRequests",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 51
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af46977b3157039e4203b22",
+  "key": "e_data_source:e_6af46977b3157039e4203b22",
+  "schemaVersion": 1,
+  "version": 51
+}

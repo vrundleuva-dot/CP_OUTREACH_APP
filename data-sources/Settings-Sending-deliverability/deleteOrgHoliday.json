@@ -1,0 +1,150 @@
+{
+  "entity": {
+    "createdTime": 1793135513469,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328049,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfb1cc33138b70ed647744",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328054,
+    "modifiedTime": 1796129328054,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_JkC8c",
+              "payload": {
+                "description": "{{ (e_6adfb1cc33138b70ed647744['error'] && (e_6adfb1cc33138b70ed647744['error']['message'] || String(e_6adfb1cc33138b70ed647744['error']))) || 'Please try again.' }}",
+                "title": "Couldn't remove the holiday",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_iPV9N"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Dh3xz",
+              "payload": {
+                "title": "{{ (b_Hcujv['selectedRow'] || {})['name'] + ' removed. Sequences can run on that day again.' }}",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_kuwIs"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_gZL4i",
+              "payload": {
+                "dataSourceId": "e_6adfb12d33138b70ed6472ca",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_tQp0R"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_RrmxG",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "holidays"
+                },
+                "variableId": "var_zDHhq"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_YH0ee"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_rJE4j",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": ""
+                },
+                "variableId": "var_YUl39"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_lak18"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_sga2H",
+              "payload": {
+                "dataSourceId": "e_6adfb12dfe800f2db80dbfeb",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_alaUw"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_delete_record_by_id",
+        "resourceVersion": 16395
+      },
+      "dP": [
+        {
+          "p": "inputs.entityId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_Hcujv",
+          "p": [
+            "b_Hcujv['selectedRow']['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "entityId": "{{ b_Hcujv['selectedRow']['id'] }}",
+        "object_type": "OBJ_sdr_org_holiday"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf6441dc07493166d132aa",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "deleteOrgHoliday",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfb1cc33138b70ed647744",
+  "key": "e_data_source:e_6adfb1cc33138b70ed647744",
+  "schemaVersion": 1,
+  "version": 155
+}

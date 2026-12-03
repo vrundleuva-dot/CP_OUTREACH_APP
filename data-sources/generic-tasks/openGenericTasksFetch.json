@@ -1,0 +1,129 @@
+{
+  "entity": {
+    "createdTime": 1795799594924,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321479,
+      "deployedBy": 3,
+      "entityVersion": 8,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0885d4dfeb7c2b38fd059b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321484,
+    "modifiedTime": 1796129321484,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_knFaE",
+              "payload": {
+                "functionId": "func_xpUEi"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Em8WM"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records"
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        },
+        {
+          "p": "inputs.page.limit"
+        },
+        {
+          "p": "inputs.page.offset"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_nEKcV",
+          "p": [
+            "func_nEKcV['value']"
+          ]
+        },
+        {
+          "id": "var_rxd3P",
+          "p": [
+            "var_rxd3P['value']"
+          ]
+        },
+        {
+          "id": "b_Rs3le",
+          "p": [
+            "b_Rs3le['content']['page']['size']",
+            "b_Rs3le['content']['page']['offset']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": "{{ b_Rs3le['content']['page']['size'] }}",
+          "offset": "{{ b_Rs3le['content']['page']['offset'] }}"
+        },
+        "searchField": {
+          "expression": "{{ var_rxd3P['value'] }}",
+          "fields": [
+            "properties_prospectName",
+            "properties_stepTitle"
+          ]
+        },
+        "sortBy": [
+          {
+            "field": "properties_dueTime",
+            "order": "ASC"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ func_nEKcV['value'] }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b088409466277122d4bd59f",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "openGenericTasksFetch",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 8
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0885d4dfeb7c2b38fd059b",
+  "key": "e_data_source:e_6b0885d4dfeb7c2b38fd059b",
+  "schemaVersion": 1,
+  "version": 8
+}

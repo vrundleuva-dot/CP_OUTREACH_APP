@@ -1,0 +1,359 @@
+{
+  "entity": {
+    "createdTime": 1794432604957,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324455,
+      "deployedBy": 3,
+      "entityVersion": 50,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af4a519a9e4d66ca4d3b08a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324461,
+    "modifiedTime": 1796129324461,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_9dki9",
+              "payload": {
+                "title": "Could not add the tag. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_G1peB"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ZD9RU",
+              "payload": {
+                "title": "{{ 'Tag added to ' + ((b_GDuoZ['selectedRows'] || []).length) + ' prospect(s)' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ (e_6af4a519a9e4d66ca4d3b08a['data'] || {})['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_EnIki"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_jFWjU",
+              "payload": {
+                "dataSourceId": "e_6ade0f185236864dd83ca99e",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ (e_6af4a519a9e4d66ca4d3b08a['data'] || {})['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_QnvBx"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_JWEhd",
+              "payload": {
+                "blockId": "b_GDuoZ",
+                "methodName": "clearRowSelection"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ (e_6af4a519a9e4d66ca4d3b08a['data'] || {})['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_e4B0A"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_il7Uh",
+              "payload": {
+                "blockId": "b_fApOy",
+                "methodName": "hideContextualDialog"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ (e_6af4a519a9e4d66ca4d3b08a['data'] || {})['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_YFYfD"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_cREuZ",
+              "payload": {
+                "description": "{{ (e_6af4a519a9e4d66ca4d3b08a['data'] || {})['message'] || 'Please try again.' }}",
+                "title": "Could not add the tag",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ (e_6af4a519a9e4d66ca4d3b08a['data'] || {})['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_NWt8F"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_4espr",
+              "onSuccessActions": [
+                {
+                  "actionType": "setInterfaceSessionStorage",
+                  "id": "act_AkNXT",
+                  "payload": {
+                    "operation": "REMOVE",
+                    "path": "sdrActingAs"
+                  }
+                },
+                {
+                  "actionType": "executeScript",
+                  "id": "act_Bv8vd",
+                  "payload": {
+                    "script": "setTimeout(function () {\n  e_6ade0f185236864dd83ca99e.trigger();\n  e_6adcba870881d2257a38a851.trigger();\n  e_6adcba58925d282255f85817.trigger();\n  e_6af4b708a6554636e77bb265.trigger();\n}, 500);"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "Your access to {{ sessionStorage['sdrActingAs']?.['ownerName'] || 'your colleague' }}'s work has ended",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((func_8eVQj['value'] || {})['isActing'] && (['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6af4a519a9e4d66ca4d3b08a['data'] || {})['code']) !== -1 || ['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6af4a519a9e4d66ca4d3b08a['data'] || {})['reasonCode']) !== -1)) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_PMotg"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_biemh",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": false
+                },
+                "variableId": "var_T6nlL"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ (e_6af4a519a9e4d66ca4d3b08a['data'] || {})['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_sY8uM"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_OTDyv",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": false
+                },
+                "variableId": "var_Qir9Z"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_xOt82"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_zle2s",
+              "payload": {
+                "blockId": "b_yFZU6",
+                "methodName": "hideContextualDialog"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_JJG6f"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3233
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectIds"
+        },
+        {
+          "p": "inputs.parameters.tag"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_If6c5",
+          "p": [
+            "var_If6c5['value']",
+            "var_If6c5['value'].length"
+          ]
+        },
+        {
+          "id": "b_GDuoZ",
+          "p": [
+            "b_GDuoZ['selectedRows']"
+          ]
+        },
+        {
+          "id": "b_lKRji",
+          "p": [
+            "b_lKRji['data']['tag']"
+          ]
+        },
+        {
+          "id": "b_2ICcz",
+          "p": [
+            "b_2ICcz['data']['tag']"
+          ]
+        },
+        {
+          "id": "func_8eVQj",
+          "p": [
+            "func_8eVQj['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6ed2b8822890b99605223",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "add_tag",
+          "prospectIds": "{{ (var_If6c5['value'] && var_If6c5['value'].length) ? var_If6c5['value'] : (b_GDuoZ['selectedRows'] || []).map(function (r) { return r.id; }) }}",
+          "tag": "{{ (var_If6c5['value'] && var_If6c5['value'].length) ? (b_lKRji['data']['tag']) : b_2ICcz['data']['tag'] }}",
+          "viewAs": "{{ (func_8eVQj['value'] || {})['isActing'] ? ((func_8eVQj['value'] || {})['ownerEmail'] || '') : '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "bulkAddTagUpdate",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 50
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af4a519a9e4d66ca4d3b08a",
+  "key": "e_data_source:e_6af4a519a9e4d66ca4d3b08a",
+  "schemaVersion": 1,
+  "version": 50
+}

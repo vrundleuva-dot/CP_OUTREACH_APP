@@ -1,0 +1,87 @@
+{
+  "entity": {
+    "createdTime": 1792148215701,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332578,
+      "deployedBy": 3,
+      "entityVersion": 175,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a587caf87cd3b7aa8d14c7f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332584,
+    "modifiedTime": 1796129332584,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 826
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['accountNumber']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 2000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['accountNumber'] }}"
+              },
+              "property": "properties_accountNumber"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "prospectForDigit",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 175
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a587caf87cd3b7aa8d14c7f",
+  "key": "e_data_source:e_6a587caf87cd3b7aa8d14c7f",
+  "schemaVersion": 1,
+  "version": 175
+}

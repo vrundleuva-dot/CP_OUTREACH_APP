@@ -1,0 +1,2868 @@
+{
+  "entity": {
+    "createdTime": 1792148213701,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129305270,
+      "deployedBy": 3,
+      "entityVersion": 489,
+      "version": 122
+    },
+    "entityType": "e_component",
+    "id": "e_6a4cd1ce95c542323dfb976a",
+    "lastModifiedBy": 801,
+    "lastPlatformUpdateBy": 801,
+    "lastPlatformUpdateOn": 1796130999002,
+    "modifiedTime": 1796130999002,
+    "ownerUserId": 3,
+    "properties": {
+      "blocks": {
+        "b_1sKRP": {
+          "additional": {
+            "customCSS": "[data-block-id='b_1sKRP'] {\n  /* Add your custom styles here */\n}"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-0"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_J2n2E",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stack7",
+          "dpOn": [],
+          "id": "b_1sKRP",
+          "parentId": "b_COJc3",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_52Ufu": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "borderRadius": {
+                  "all": "rounded-5xl"
+                },
+                "gap": {
+                  "all": "gap-md"
+                },
+                "overflow": {
+                  "all": "overflow-visible"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_COJc3",
+                "b_c2mnO",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stack3",
+          "dpOn": [],
+          "id": "b_52Ufu",
+          "parentId": "b_BwVDP",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_5adCz": {
+          "additional": {
+            "customCSS": "/* A soft fade over the last few pixels of the scrolling list, so a row cut by\n   the panel edge reads as 'more below' rather than as the list breaking off.\n   It sits on the panel, not the scroller, so it stays put while the list moves. */\n\n[data-block-id='b_5adCz'] {\n  position: relative;\n}\n\n[data-block-id='b_5adCz']::after {\n  content: '';\n  position: absolute;\n  left: 1px;\n  right: 1px;\n  bottom: 1px;\n  height: 28px;\n  border-radius: 0 0 14px 14px;\n  background: linear-gradient(to bottom, rgba(255, 255, 255, 0), #FFFFFF);\n  pointer-events: none;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#FFFFFFFF"
+                },
+                "borderColor": {
+                  "all": {
+                    "custom": "#E7E5E4FF"
+                  }
+                },
+                "borderRadius": {
+                  "all": "rounded-3xl"
+                },
+                "borderStyle": {
+                  "all": "border-solid"
+                },
+                "borderWidth": {
+                  "all": "1px"
+                },
+                "gap": {
+                  "all": "gap-0"
+                },
+                "height": {
+                  "custom": "420px"
+                },
+                "overflow": {
+                  "all": "overflow-hidden"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_9UCOP",
+                "b_JGxfC",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "prospectPanel",
+          "dpOn": [],
+          "id": "b_5adCz",
+          "parentId": "b_COJc3",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_5urtw": {
+          "additional": {
+            "customCSS": "/* Each prospect reads as its own card: a light outline on three sides, a\n   thicker left edge that turns terracotta for the selected one (that colour\n   is the conditional borderColor style key), and room to breathe between. */\n\n[data-block-id='b_5urtw'] {\n  border-radius: 10px !important;\n  margin-bottom: 8px !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "appearance.styles.backgroundColor.conditionalValueFilters[0].conditions"
+            },
+            {
+              "p": "appearance.styles.borderColor.all.conditionalValueFilters[0].conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "showDivider": false,
+              "styles": {
+                "backgroundColor": {
+                  "conditionalValueFilters": [
+                    {
+                      "conditions": {
+                        "payload": {
+                          "filters": [
+                            {
+                              "filter": {
+                                "operator": "MIN_LENGTH",
+                                "value": "1"
+                              },
+                              "property": "{{ var_MdKtO['value'] }}"
+                            },
+                            {
+                              "filter": {
+                                "operator": "EQUAL",
+                                "value": "{{ var_MdKtO['value'] }}"
+                              },
+                              "property": "{{ b_eRbSW['context']['item']['id'] }}"
+                            }
+                          ],
+                          "operator": "AND"
+                        },
+                        "type": "filter"
+                      },
+                      "propertyValue": {
+                        "custom": "#FBF8F6FF"
+                      }
+                    }
+                  ],
+                  "defaultValue": "bg-primary"
+                },
+                "borderColor": {
+                  "all": {
+                    "conditionalValueFilters": [
+                      {
+                        "conditions": {
+                          "payload": {
+                            "filters": [
+                              {
+                                "filter": {
+                                  "operator": "MIN_LENGTH",
+                                  "value": "1"
+                                },
+                                "property": "{{ var_MdKtO['value'] }}"
+                              },
+                              {
+                                "filter": {
+                                  "operator": "EQUAL",
+                                  "value": "{{ var_MdKtO['value'] }}"
+                                },
+                                "property": "{{ b_eRbSW['context']['item']['id'] }}"
+                              }
+                            ],
+                            "operator": "AND"
+                          },
+                          "type": "filter"
+                        },
+                        "propertyValue": {
+                          "custom": "#D97757FF"
+                        }
+                      }
+                    ],
+                    "defaultValue": "border-secondary"
+                  }
+                },
+                "borderStyle": {
+                  "all": "border-solid"
+                },
+                "borderWidth": {
+                  "custom": {
+                    "b": "1px",
+                    "l": "3px",
+                    "r": "1px",
+                    "t": "1px"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Card",
+            "content": {
+              "collapsible": {
+                "enabled": false,
+                "isInitiallyExpanded": true
+              }
+            },
+            "slots": {
+              "body": {
+                "blockId": "b_KDuTS",
+                "wrappedInLayout": true
+              }
+            }
+          },
+          "dP": [
+            {
+              "p": "appearance.styles.backgroundColor.conditionalValueFilters[0].conditions.payload.filters[0].property"
+            },
+            {
+              "p": "appearance.styles.backgroundColor.conditionalValueFilters[0].conditions.payload.filters[1].property"
+            },
+            {
+              "p": "appearance.styles.backgroundColor.conditionalValueFilters[0].conditions.payload.filters[1].filter.value"
+            },
+            {
+              "p": "appearance.styles.borderColor.all.conditionalValueFilters[0].conditions.payload.filters[0].property"
+            },
+            {
+              "p": "appearance.styles.borderColor.all.conditionalValueFilters[0].conditions.payload.filters[1].property"
+            },
+            {
+              "p": "appearance.styles.borderColor.all.conditionalValueFilters[0].conditions.payload.filters[1].filter.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "card1",
+          "dpOn": [
+            {
+              "id": "var_MdKtO",
+              "p": [
+                "var_MdKtO['value']"
+              ]
+            },
+            {
+              "id": "b_eRbSW",
+              "p": [
+                "b_eRbSW['context']['item']['id']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "executionType": "delay",
+                "id": "act_3VmWY",
+                "payload": {
+                  "method": "setPageVariable",
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "{{ b_eRbSW['context']['item']['id'] }}"
+                  },
+                  "variableId": "var_MdKtO"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_cR4F6"
+            },
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "executionType": "delay",
+                "id": "act_iR4pr",
+                "payload": {
+                  "dataSourceId": "e_6a4de9e195c542323d02e736",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_kTNib"
+            },
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_FW7gF",
+                "payload": {
+                  "method": "setPageVariable",
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "{{ b_eRbSW['context']['item']['properties']['prospectName'] }}"
+                  },
+                  "variableId": "var_d6YSp"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_2fL0G"
+            },
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "id": "act_xHgIQ",
+                "payload": {
+                  "dataSourceId": "e_6af82f30bba6107ebbfbb1e1",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_WdJAQ"
+            },
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_GkMaQ",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "{{ b_eRbSW['context']['item']['properties']['prospectEmail'] || '\u2013' }}"
+                  },
+                  "variableId": "var_s6jJb"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_vo0oN"
+            }
+          ],
+          "id": "b_5urtw",
+          "parentId": "b_eRbSW",
+          "v": 0
+        },
+        "b_7jTp3": {
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-xxs"
+                },
+                "minWidth": {
+                  "custom": "0px"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_gr14L",
+                "b_EseSQ",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "previewWhoCol",
+          "dpOn": [],
+          "id": "b_7jTp3",
+          "parentId": "b_eUsNz",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_9UCOP": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "borderColor": {
+                  "all": "border-secondary"
+                },
+                "borderStyle": {
+                  "all": "border-solid"
+                },
+                "borderWidth": {
+                  "custom": {
+                    "b": "1px",
+                    "l": "0px",
+                    "r": "0px",
+                    "t": "0px"
+                  }
+                },
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "layout": "flex-shrink-0",
+                "padding": {
+                  "all": "p-md"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_CTOw1",
+                "b_VGroR",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "prospectPanelHead",
+          "dpOn": [],
+          "id": "b_9UCOP",
+          "parentId": "b_5adCz",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_AbLUT": {
+          "additional": {
+            "customCSS": "[data-block-id='b_AbLUT'] {\n  width: 34px;\n  height: 34px;\n  min-width: 34px;\n  border-radius: 50%;\n  display: flex !important;\n  align-items: center;\n  justify-content: center;\n  background: #FAEDE8;\n  color: #C4553A;\n  font-size: 12px;\n  font-weight: 700;\n  flex: 0 0 auto;\n}",
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": "text-primary",
+              "variant": "text-sm",
+              "weight": "bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ String(var_d6YSp['value'] || '').trim().split(/\\s+/).filter(Boolean).slice(0,2).map(function(w){return w[0];}).join('').toUpperCase() }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "previewAvatar",
+          "dpOn": [
+            {
+              "id": "var_d6YSp",
+              "p": [
+                "var_d6YSp['value']"
+              ]
+            }
+          ],
+          "id": "b_AbLUT",
+          "parentId": "b_eUsNz",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "MIN_LENGTH",
+                      "value": "1"
+                    },
+                    "property": "{{ var_d6YSp['value'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_AqmBy": {
+          "additional": {
+            "customCSS": "[data-block-id='b_AqmBy'] {\n  width: 28px;\n  height: 28px;\n  min-width: 28px;\n  border-radius: 50%;\n  display: flex !important;\n  align-items: center;\n  justify-content: center;\n  background: #FAEDE8;\n  color: #C4553A;\n  font-size: 10.5px;\n  font-weight: 700;\n  letter-spacing: .02em;\n  flex: 0 0 auto;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": "text-primary",
+              "variant": "text-xs",
+              "weight": "bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ String(b_eRbSW['context']['item']['properties']['prospectName'] || '?').trim().split(/\\s+/).filter(Boolean).slice(0,2).map(function(w){return w[0];}).join('').toUpperCase() }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "cardAvatar",
+          "dpOn": [
+            {
+              "id": "b_eRbSW",
+              "p": [
+                "b_eRbSW['context']['item']['properties']['prospectName']"
+              ]
+            }
+          ],
+          "id": "b_AqmBy",
+          "parentId": "b_KDuTS",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_BwVDP": {
+          "additional": {
+            "customCSS": "[data-block-id='b_BwVDP'] {\n  /* Add your custom styles here */\n}"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#FFFFFFFF"
+                },
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "height": "h-full",
+                "overflow": {
+                  "all": "overflow-auto"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_shOyn",
+                "b_jgBYe",
+                "b_52Ufu",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body15",
+          "dpOn": [],
+          "id": "b_BwVDP",
+          "parentId": "root_id",
+          "v": 0
+        },
+        "b_COJc3": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "width": {
+                  "custom": "35%"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_1sKRP",
+                "b_5adCz",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stack4",
+          "dpOn": [],
+          "id": "b_COJc3",
+          "parentId": "b_52Ufu",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_CTOw1": {
+          "additional": {
+            "customCSS": "[data-block-id='b_CTOw1'] .MuiInput-root {\n  min-height: 32px !important;\n  height: 32px;\n  border-radius: 8px !important;\n  border-color: #E8E4DE !important;\n  box-shadow: none !important;\n}\n\n[data-block-id='b_CTOw1'] input {\n  font-size: 13px !important;\n}\n\n[data-block-id='b_CTOw1'] input::placeholder {\n  color: #8A857E !important;\n  opacity: 1 !important;\n}\n\n[data-block-id='b_CTOw1'] .MuiInput-root:focus-within {\n  border-color: #D97757 !important;\n  outline: 2px solid #D97757;\n  outline-offset: 1px;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "size": "sm",
+              "styles": {
+                "width": "w-full"
+              },
+              "variant": "outlined"
+            },
+            "componentType": "TextInput",
+            "content": {
+              "addOns": {
+                "prefixIcon": {
+                  "name": "SvgSearchMd",
+                  "visibility": {
+                    "value": true
+                  }
+                }
+              },
+              "placeholder": "Search"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "prospectSearch",
+          "dpOn": [],
+          "id": "b_CTOw1",
+          "parentId": "b_9UCOP",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_Ca1WK": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#8A8578FF"
+              },
+              "styles": {},
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "SUBJECT"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "previewSubjectLabel",
+          "dpOn": [],
+          "id": "b_Ca1WK",
+          "parentId": "b_hD3FC",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_EWlhT": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "column",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-xs"
+                },
+                "layout": "flex-grow",
+                "padding": {
+                  "all": "p-xl"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_Thidn",
+                "b_LyHld",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "previewEmptyState",
+          "dpOn": [
+            {
+              "id": "pageInputs",
+              "p": [
+                "pageInputs['subject']",
+                "pageInputs['body']"
+              ]
+            }
+          ],
+          "id": "b_EWlhT",
+          "parentId": "b_zCkYH",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "MAX_LENGTH",
+                      "value": "0"
+                    },
+                    "property": "{{ String(pageInputs['subject'] || '').trim() }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "MAX_LENGTH",
+                      "value": "0"
+                    },
+                    "property": "{{ String(pageInputs['body'] || '').trim() }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_EseSQ": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-tertiary",
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ var_s6jJb['value'] || '' }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "previewToEmail",
+          "dpOn": [
+            {
+              "id": "var_s6jJb",
+              "p": [
+                "var_s6jJb['value']"
+              ]
+            }
+          ],
+          "id": "b_EseSQ",
+          "parentId": "b_7jTp3",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_HwQXS": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-xxs"
+                },
+                "minWidth": {
+                  "custom": "0px"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_OzC2N",
+                "b_ovqoj",
+                "b_p06z4",
+                "b_x7WBv",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "cardTextCol",
+          "dpOn": [],
+          "id": "b_HwQXS",
+          "parentId": "b_KDuTS",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_J2n2E": {
+          "additional": {
+            "customCSS": "[data-block-id='b_J2n2E'] {\n  /* Add your custom styles here */\n}"
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#8A8578FF"
+              },
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "SELECT PROSPECT"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "text1",
+          "dpOn": [],
+          "id": "b_J2n2E",
+          "parentId": "b_1sKRP",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_J48Jr": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-tertiary",
+              "styles": {
+                "width": {
+                  "custom": "64px"
+                }
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "To"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "previewToLabel",
+          "dpOn": [],
+          "id": "b_J48Jr",
+          "parentId": "b_eUsNz",
+          "v": 0,
+          "visibility": {
+            "value": false
+          }
+        },
+        "b_JGxfC": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-0"
+                },
+                "layout": "flex-grow",
+                "minHeight": {
+                  "custom": "0px"
+                },
+                "overflow": {
+                  "all": "overflow-scroll"
+                },
+                "padding": {
+                  "all": "p-sm"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_e0O5E",
+                "b_eRbSW",
+                "b_KLSlQ",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "prospectPanelBody",
+          "dpOn": [],
+          "id": "b_JGxfC",
+          "parentId": "b_5adCz",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_KDuTS": {
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "borderColor": "border-transparent",
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "padding": {
+                  "all": "p-md"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_AqmBy",
+                "b_HwQXS",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body1",
+          "dpOn": [],
+          "id": "b_KDuTS",
+          "parentId": "b_5urtw",
+          "v": 0
+        },
+        "b_KLSlQ": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "styles": {}
+            },
+            "componentType": "Module",
+            "content": {
+              "inputs": {
+                "heading": "{{ String(b_CTOw1['value'] || '').trim() ? 'No prospects match \u201c' + String(b_CTOw1['value'] || '').trim() + '\u201d' : 'No prospects found' }}",
+                "icon": "{{ String(b_CTOw1['value'] || '').trim() ? 'SvgSearchMd' : 'SvgUsers01' }}",
+                "showAction": false,
+                "subtext": "{{ String(b_CTOw1['value'] || '').trim() ? 'Try a different name, job title or account.' : 'There are no prospects to preview this template with yet.' }}"
+              },
+              "moduleId": "e_6ae198aba6043b291a0e2ed3",
+              "moduleInterfaceRecordId": "ai-sdr"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.inputs.icon"
+            },
+            {
+              "p": "content.inputs.heading"
+            },
+            {
+              "p": "content.inputs.subtext"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[2].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6a4d6b6495c542323d0157f8"
+          ],
+          "displayName": "prospectsEmptyState",
+          "dpOn": [
+            {
+              "id": "b_CTOw1",
+              "p": [
+                "b_CTOw1['value']"
+              ]
+            },
+            {
+              "id": "e_6a4d6b6495c542323d0157f8",
+              "p": [
+                "e_6a4d6b6495c542323d0157f8['error']",
+                "e_6a4d6b6495c542323d0157f8['data']",
+                "e_6a4d6b6495c542323d0157f8['data']['objects']"
+              ]
+            }
+          ],
+          "id": "b_KLSlQ",
+          "parentId": "b_JGxfC",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "MISSING"
+                    },
+                    "property": "{{ e_6a4d6b6495c542323d0157f8['error'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "EXISTS"
+                    },
+                    "property": "{{ e_6a4d6b6495c542323d0157f8['data'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "0"
+                    },
+                    "property": "{{ (e_6a4d6b6495c542323d0157f8['data']['objects'] || [])['length'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_LyHld": {
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": "text-tertiary",
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Add a subject and a message body, then pick a prospect to see it merged."
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "previewEmptySubtext",
+          "dpOn": [],
+          "id": "b_LyHld",
+          "parentId": "b_EWlhT",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_MIqE2": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_MIqE2\"] .ProseMirror {\n  min-height: 500px !important;\n}\n",
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "appearance.disabled"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "autofocus": false,
+              "disabled": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "1"
+                      },
+                      "property": "1"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "styles": {
+                "padding": {
+                  "all": "p-lg"
+                },
+                "width": "w-full"
+              },
+              "toolbarVariant": "slash",
+              "variant": "outlined"
+            },
+            "componentType": "RichText",
+            "content": {
+              "defaultValue": "<p>Subject: {{ pageInputs?.subject ?? \" \" }}<br><br>{{ func_zp4xi?.value ?? \"-\" }}<br></p>",
+              "extensionConfigFeatures": {
+                "alignment": true,
+                "bold": true,
+                "bulletList": true,
+                "color": true,
+                "fontFamily": true,
+                "fontSize": true,
+                "highlight": true,
+                "history": true,
+                "image": true,
+                "italic": true,
+                "link": true,
+                "numberedList": true,
+                "strikethrough": true,
+                "table": true,
+                "underline": true
+              },
+              "maxNumberOfLines": 100,
+              "minNumberOfLines": 3,
+              "placeholder": "Enter your text here"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.defaultValue"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "richText1",
+          "dpOn": [
+            {
+              "id": "pageInputs",
+              "p": [
+                "pageInputs.subject"
+              ]
+            },
+            {
+              "id": "func_zp4xi",
+              "p": [
+                "func_zp4xi.value"
+              ]
+            }
+          ],
+          "id": "b_MIqE2",
+          "parentId": "b_jgBYe",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_NA7L2": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#8A8578FF"
+              },
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "PREVIEW"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "previewEyebrow",
+          "dpOn": [],
+          "id": "b_NA7L2",
+          "parentId": "b_c2mnO",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_OzC2N": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-gray-darkest",
+              "variant": "text-xsm",
+              "weight": "medium"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_eRbSW['context']['item']['properties']['prospectName'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "text2",
+          "dpOn": [
+            {
+              "id": "b_eRbSW",
+              "p": [
+                "b_eRbSW['context']['item']['properties']['prospectName']"
+              ]
+            }
+          ],
+          "id": "b_OzC2N",
+          "parentId": "b_HwQXS",
+          "v": 0
+        },
+        "b_QFMXT": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "borderColor": {
+                  "all": "border-secondary"
+                },
+                "borderStyle": {
+                  "all": "border-solid"
+                },
+                "borderWidth": {
+                  "custom": {
+                    "b": "1px",
+                    "l": "0px",
+                    "r": "0px",
+                    "t": "0px"
+                  }
+                },
+                "gap": {
+                  "all": "13px"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "14px",
+                    "l": "16px",
+                    "r": "16px",
+                    "t": "16px"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_eUsNz",
+                "b_hD3FC",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "previewMetaRows",
+          "dpOn": [
+            {
+              "id": "pageInputs",
+              "p": [
+                "pageInputs['subject']",
+                "pageInputs['body']"
+              ]
+            }
+          ],
+          "id": "b_QFMXT",
+          "parentId": "b_zCkYH",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "MIN_LENGTH",
+                      "value": "1"
+                    },
+                    "property": "{{ String(pageInputs['subject'] || '').trim() }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "MIN_LENGTH",
+                      "value": "1"
+                    },
+                    "property": "{{ String(pageInputs['body'] || '').trim() }}"
+                  }
+                ],
+                "operator": "OR"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_Rc2jI": {
+          "additional": {
+            "customCSS": "/* The message fills whatever the panel has left. The editor itself owns the\n   scrolling \u2014 its own max-height comes from content.maxNumberOfLines \u2014 so this\n   block must NOT scroll too, or the two fight and the frame spills past the\n   panel's bottom edge. */\n\n[data-block-id='b_Rc2jI'] {\n  flex: 1 1 auto !important;\n  min-height: 0 !important;\n  overflow: hidden !important;\n}\n\n/* Read-only preview: drop the editor's field background, and inset the text so\n   it starts on the same line as the avatar and SUBJECT label above it. The\n   editor box already sits 3px inside this block, so 13px here lands on the\n   header's 16px \u2014 left and right both. */\n\n[data-block-id='b_Rc2jI'] .richtext-editor-content {\n  background: transparent !important;\n  border: 0 !important;\n  box-shadow: none !important;\n  padding: 14px 13px 16px 13px !important;\n  min-height: 0 !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "appearance.disabled"
+            },
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "autofocus": false,
+              "disabled": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "1"
+                      },
+                      "property": "1"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "styles": {
+                "padding": {
+                  "custom": {
+                    "b": "16px",
+                    "l": "16px",
+                    "r": "16px",
+                    "t": "14px"
+                  }
+                }
+              },
+              "toolbarVariant": "slash",
+              "variant": "ghost"
+            },
+            "componentType": "RichText",
+            "content": {
+              "defaultValue": "{{ var_MdKtO['value'] ? (func_zp4xi?.value || func_Dd7JU?.value || '') : (func_Dd7JU?.value || '') }}",
+              "extensionConfigFeatures": {
+                "alignment": true,
+                "bold": true,
+                "bulletList": true,
+                "color": true,
+                "fontFamily": true,
+                "fontSize": true,
+                "highlight": true,
+                "history": true,
+                "image": true,
+                "italic": true,
+                "link": true,
+                "numberedList": true,
+                "strikethrough": true,
+                "table": true,
+                "underline": true
+              },
+              "maxNumberOfLines": 13,
+              "minNumberOfLines": 3,
+              "placeholder": "Enter your text here"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.defaultValue"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "richText2",
+          "dpOn": [
+            {
+              "id": "var_MdKtO",
+              "p": [
+                "var_MdKtO['value']"
+              ]
+            },
+            {
+              "id": "func_zp4xi",
+              "p": [
+                "func_zp4xi.value"
+              ]
+            },
+            {
+              "id": "func_Dd7JU",
+              "p": [
+                "func_Dd7JU.value"
+              ]
+            },
+            {
+              "id": "pageInputs",
+              "p": [
+                "pageInputs['subject']",
+                "pageInputs['body']"
+              ]
+            }
+          ],
+          "id": "b_Rc2jI",
+          "parentId": "b_zCkYH",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "MIN_LENGTH",
+                      "value": "1"
+                    },
+                    "property": "{{ String(pageInputs['subject'] || '').trim() }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "MIN_LENGTH",
+                      "value": "1"
+                    },
+                    "property": "{{ String(pageInputs['body'] || '').trim() }}"
+                  }
+                ],
+                "operator": "OR"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_SuDoq": {
+          "cP": [
+            {
+              "p": "appearance.color.conditionalValueFilters[0].conditions"
+            },
+            {
+              "p": "appearance.color.conditionalValueFilters[1].conditions"
+            },
+            {
+              "p": "appearance.color.conditionalValueFilters[2].conditions"
+            },
+            {
+              "p": "appearance.color.conditionalValueFilters[3].conditions"
+            },
+            {
+              "p": "appearance.color.conditionalValueFilters[4].conditions"
+            },
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": {
+                "conditionalValueFilters": [
+                  {
+                    "conditions": {
+                      "payload": {
+                        "filters": [
+                          {
+                            "filter": {
+                              "operator": "EQUAL",
+                              "value": "Meeting Set"
+                            },
+                            "property": "{{ b_eRbSW['context']['item']['properties']['prospectRelationStage'] }}"
+                          }
+                        ],
+                        "operator": "AND"
+                      },
+                      "type": "filter"
+                    },
+                    "propertyValue": "success"
+                  },
+                  {
+                    "conditions": {
+                      "payload": {
+                        "filters": [
+                          {
+                            "filter": {
+                              "operator": "EQUAL",
+                              "value": "Open"
+                            },
+                            "property": "{{ b_eRbSW['context']['item']['properties']['prospectRelationStage'] }}"
+                          }
+                        ],
+                        "operator": "AND"
+                      },
+                      "type": "filter"
+                    },
+                    "propertyValue": "brand"
+                  },
+                  {
+                    "conditions": {
+                      "payload": {
+                        "filters": [
+                          {
+                            "filter": {
+                              "operator": "EQUAL",
+                              "value": "Contacted"
+                            },
+                            "property": "{{ b_eRbSW['context']['item']['properties']['prospectRelationStage'] }}"
+                          }
+                        ],
+                        "operator": "AND"
+                      },
+                      "type": "filter"
+                    },
+                    "propertyValue": "warning"
+                  },
+                  {
+                    "conditions": {
+                      "payload": {
+                        "filters": [
+                          {
+                            "filter": {
+                              "operator": "EQUAL",
+                              "value": "Attempted"
+                            },
+                            "property": "{{ b_eRbSW['context']['item']['properties']['prospectRelationStage'] }}"
+                          }
+                        ],
+                        "operator": "AND"
+                      },
+                      "type": "filter"
+                    },
+                    "propertyValue": "warning"
+                  },
+                  {
+                    "conditions": {
+                      "payload": {
+                        "filters": [
+                          {
+                            "filter": {
+                              "operator": "EQUAL",
+                              "value": "New"
+                            },
+                            "property": "{{ b_eRbSW['context']['item']['properties']['prospectRelationStage'] }}"
+                          }
+                        ],
+                        "operator": "AND"
+                      },
+                      "type": "filter"
+                    },
+                    "propertyValue": "blue"
+                  }
+                ],
+                "defaultValue": "gray"
+              },
+              "shape": "rounded",
+              "size": "xs",
+              "variant": "subtle"
+            },
+            "componentType": "Tag",
+            "content": {
+              "label": "{{ b_eRbSW['context']['item']['properties']['prospectRelationStage'] }}"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.label"
+            },
+            {
+              "p": "appearance.color.conditionalValueFilters[0].conditions.payload.filters[0].property"
+            },
+            {
+              "p": "appearance.color.conditionalValueFilters[1].conditions.payload.filters[0].property"
+            },
+            {
+              "p": "appearance.color.conditionalValueFilters[2].conditions.payload.filters[0].property"
+            },
+            {
+              "p": "appearance.color.conditionalValueFilters[3].conditions.payload.filters[0].property"
+            },
+            {
+              "p": "appearance.color.conditionalValueFilters[4].conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "cardStageTag",
+          "dpOn": [
+            {
+              "id": "b_eRbSW",
+              "p": [
+                "b_eRbSW['context']['item']['properties']['prospectRelationStage']"
+              ]
+            }
+          ],
+          "id": "b_SuDoq",
+          "parentId": "b_x7WBv",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "MIN_LENGTH",
+                      "value": "1"
+                    },
+                    "property": "{{ b_eRbSW['context']['item']['properties']['prospectRelationStage'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_Thidn": {
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": "text-primary",
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Nothing to preview yet"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "previewEmptyHeading",
+          "dpOn": [],
+          "id": "b_Thidn",
+          "parentId": "b_EWlhT",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_TtNjr": {
+          "component": {
+            "appearance": {
+              "size": "md",
+              "styles": {
+                "width": "w-fit"
+              },
+              "type": "DEFAULT"
+            },
+            "componentType": "Loader",
+            "content": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "prospectsLoaderSpinner",
+          "dpOn": [],
+          "id": "b_TtNjr",
+          "parentId": "b_e0O5E",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_VGroR": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-tertiary",
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ func_NlT4k['value'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "prospectCount",
+          "dpOn": [
+            {
+              "id": "func_NlT4k",
+              "p": [
+                "func_NlT4k['value']"
+              ]
+            }
+          ],
+          "id": "b_VGroR",
+          "parentId": "b_9UCOP",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_XFGn2": {
+          "component": {
+            "appearance": {
+              "contentStyle": "dashed",
+              "size": "md",
+              "styles": {
+                "width": "w-fit"
+              },
+              "type": "DEFAULT"
+            },
+            "componentType": "Loader",
+            "content": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "previewBodyLoader",
+          "dpOn": [],
+          "id": "b_XFGn2",
+          "parentId": "b_zOSr4",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_c2mnO": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "overflow": {
+                  "all": "overflow-visible"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": {
+                  "custom": "65%"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_NA7L2",
+                "b_zCkYH",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stack5",
+          "dpOn": [],
+          "id": "b_c2mnO",
+          "parentId": "b_52Ufu",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_e0O5E": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "column",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-md"
+                },
+                "minHeight": {
+                  "custom": "200px"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_TtNjr",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6a4d6b6495c542323d0157f8"
+          ],
+          "displayName": "prospectsLoader",
+          "dpOn": [
+            {
+              "id": "e_6a4d6b6495c542323d0157f8",
+              "p": [
+                "e_6a4d6b6495c542323d0157f8['error']",
+                "e_6a4d6b6495c542323d0157f8['data']"
+              ]
+            }
+          ],
+          "id": "b_e0O5E",
+          "parentId": "b_JGxfC",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "MISSING"
+                    },
+                    "property": "{{ e_6a4d6b6495c542323d0157f8['error'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "MISSING"
+                    },
+                    "property": "{{ e_6a4d6b6495c542323d0157f8['data'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_eRbSW": {
+          "additional": {
+            "customCSS": "[data-block-id='b_eRbSW'] {\n  /* Add your custom styles here */\n}"
+          },
+          "component": {
+            "appearance": {
+              "direction": "vertical",
+              "layout": "list",
+              "separator": {
+                "appearance": {
+                  "styles": {
+                    "backgroundColor": "bg-softer"
+                  }
+                },
+                "enabled": false
+              },
+              "styles": {
+                "overflow": {
+                  "all": "overflow-visible"
+                }
+              }
+            },
+            "componentType": "Repeatable",
+            "content": {
+              "autoSelect": "none",
+              "blockId": "b_5urtw",
+              "data": "{{ e_6a4d6b6495c542323d0157f8['data']['objects'] }}",
+              "primaryKey": {
+                "key": "id",
+                "path": "id"
+              },
+              "scrollable": false
+            }
+          },
+          "dP": [
+            {
+              "p": "content.data"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6a4d6b6495c542323d0157f8"
+          ],
+          "displayName": "repeatable1",
+          "dpOn": [
+            {
+              "id": "e_6a4d6b6495c542323d0157f8",
+              "p": [
+                "e_6a4d6b6495c542323d0157f8['data']['objects']"
+              ]
+            }
+          ],
+          "id": "b_eRbSW",
+          "parentId": "b_JGxfC",
+          "v": 0
+        },
+        "b_eUsNz": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_AbLUT",
+                "b_J48Jr",
+                "b_7jTp3",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "previewToRow",
+          "dpOn": [],
+          "id": "b_eUsNz",
+          "parentId": "b_QFMXT",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_fZwX5": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-primary",
+              "styles": {
+                "width": "w-full"
+              },
+              "variant": "text-sm",
+              "weight": "medium"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ e_6af82f30bba6107ebbfbb1e1?.data?.updatedBody || pageInputs?.subject || '-' }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6af82f30bba6107ebbfbb1e1"
+          ],
+          "displayName": "previewSubjectValue",
+          "dpOn": [
+            {
+              "id": "e_6af82f30bba6107ebbfbb1e1",
+              "p": [
+                "e_6af82f30bba6107ebbfbb1e1.data.updatedBody"
+              ]
+            },
+            {
+              "id": "pageInputs",
+              "p": [
+                "pageInputs.subject"
+              ]
+            }
+          ],
+          "id": "b_fZwX5",
+          "parentId": "b_hD3FC",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_gr14L": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-primary",
+              "styles": {
+                "width": "w-full"
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ var_d6YSp['value'] || 'Select a prospect' }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "previewToValue",
+          "dpOn": [
+            {
+              "id": "var_d6YSp",
+              "p": [
+                "var_d6YSp['value']"
+              ]
+            }
+          ],
+          "id": "b_gr14L",
+          "parentId": "b_7jTp3",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_hD3FC": {
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-xxs"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_Ca1WK",
+                "b_fZwX5",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "previewSubjectRow",
+          "dpOn": [],
+          "id": "b_hD3FC",
+          "parentId": "b_QFMXT",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_jgBYe": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-md"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_MIqE2",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "stack2",
+          "dpOn": [
+            {
+              "id": "b_shOyn",
+              "p": [
+                "b_shOyn['selectedOption']['id']"
+              ]
+            }
+          ],
+          "id": "b_jgBYe",
+          "parentId": "b_BwVDP",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "button1"
+                    },
+                    "property": "{{ b_shOyn['selectedOption']['id'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_ovqoj": {
+          "additional": {
+            "customCSS": "[data-block-id='b_ovqoj'] {\n  white-space: nowrap;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  display: block;\n  max-width: 100%;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-gray-mild",
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_eRbSW['context']['item']['properties']['prospectDesignation'] || '\u2013' }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "text3",
+          "dpOn": [
+            {
+              "id": "b_eRbSW",
+              "p": [
+                "b_eRbSW['context']['item']['properties']['prospectDesignation']"
+              ]
+            }
+          ],
+          "id": "b_ovqoj",
+          "parentId": "b_HwQXS",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_p06z4": {
+          "additional": {
+            "customCSS": "[data-block-id='b_p06z4'] {\n  white-space: nowrap;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  display: block;\n  max-width: 100%;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-tertiary",
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_eRbSW['context']['item']['properties']['accountName'] || '\u2013' }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "cardAccount",
+          "dpOn": [
+            {
+              "id": "b_eRbSW",
+              "p": [
+                "b_eRbSW['context']['item']['properties']['accountName']"
+              ]
+            }
+          ],
+          "id": "b_p06z4",
+          "parentId": "b_HwQXS",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_shOyn": {
+          "additional": {
+            "customCSS": "",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "popup": {
+                "styles": {
+                  "maxHeight": "max-h-[400px]",
+                  "overflow": {
+                    "y": "overflow-y-auto"
+                  }
+                }
+              },
+              "size": "md",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "solid"
+            },
+            "componentType": "ButtonGroup",
+            "content": {
+              "initialSelectedItemId": "button2",
+              "mode": "manual",
+              "options": {
+                "data": [
+                  {
+                    "__id": "item_uid_j3144",
+                    "id": "button1",
+                    "label": "Preview"
+                  },
+                  {
+                    "__id": "item_uid_hrrc1",
+                    "id": "button2",
+                    "label": "Test"
+                  }
+                ]
+              },
+              "type": "toggle"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "buttonGroup1",
+          "dpOn": [],
+          "id": "b_shOyn",
+          "parentId": "b_BwVDP",
+          "v": 0,
+          "visibility": {
+            "value": false
+          }
+        },
+        "b_x7WBv": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-xs"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "0px",
+                    "l": "0px",
+                    "r": "0px",
+                    "t": "4px"
+                  }
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_SuDoq",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "cardStageRow",
+          "dpOn": [],
+          "id": "b_x7WBv",
+          "parentId": "b_HwQXS",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_zCkYH": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#FFFFFFFF"
+                },
+                "borderColor": {
+                  "custom": "#E7E5E4FF"
+                },
+                "borderRadius": {
+                  "all": "rounded-3xl"
+                },
+                "borderStyle": "border-solid",
+                "borderWidth": {
+                  "all": "1px"
+                },
+                "gap": {
+                  "all": "gap-0"
+                },
+                "height": {
+                  "custom": "420px"
+                },
+                "overflow": {
+                  "all": "overflow-hidden"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_EWlhT",
+                "b_QFMXT",
+                "b_zOSr4",
+                "b_Rc2jI",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "previewCard",
+          "dpOn": [],
+          "id": "b_zCkYH",
+          "parentId": "b_c2mnO",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_zOSr4": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-0"
+                },
+                "minHeight": {
+                  "custom": "380px"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_XFGn2",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6a4de9e195c542323d02e736"
+          ],
+          "displayName": "previewLoaderBox",
+          "dpOn": [
+            {
+              "id": "e_6a4de9e195c542323d02e736",
+              "p": [
+                "e_6a4de9e195c542323d02e736['isLoading']"
+              ]
+            },
+            {
+              "id": "func_Dd7JU",
+              "p": [
+                "func_Dd7JU['value']"
+              ]
+            }
+          ],
+          "id": "b_zOSr4",
+          "parentId": "b_zCkYH",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "true"
+                    },
+                    "property": "{{ e_6a4de9e195c542323d02e736['isLoading'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "MISSING"
+                    },
+                    "property": "{{ func_Dd7JU['value'] }}"
+                  }
+                ],
+                "operator": "OR"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "footer_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "footer",
+          "dpOn": [],
+          "id": "footer_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "header_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "header",
+          "dpOn": [],
+          "id": "header_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "root_id": {
+          "additional": {
+            "customCSS": "[data-block-id='root_id'] {\n  /* Add your custom styles here */\n}",
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-workspace",
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "height": "h-full",
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_BwVDP",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body",
+          "dpOn": [],
+          "id": "root_id",
+          "visibility": {
+            "value": true
+          }
+        }
+      },
+      "componentType": "MODULE",
+      "dataSources": {},
+      "documentTitle": "",
+      "eligibleOverrides": [],
+      "flags": {
+        "shouldUseBuiltDependencies": true
+      },
+      "inputSchema": {
+        "dynamic": false,
+        "layout": {
+          "ua:valueSemanticsVersion": 2,
+          "ui:order": [
+            "templateId",
+            "body",
+            "subject"
+          ]
+        },
+        "schema": {
+          "additionalProperties": false,
+          "properties": {
+            "body": {
+              "title": "body",
+              "type": "string"
+            },
+            "subject": {
+              "title": "subject",
+              "type": "string"
+            },
+            "templateId": {
+              "default": "e_6a4ca1c095c542323dfac10d",
+              "title": "templateId",
+              "type": "string",
+              "ua:builderValue": "e_6a4ca1c095c542323dfac10d"
+            }
+          },
+          "required": [],
+          "type": "object"
+        },
+        "type": "SCHEMA_AND_LAYOUT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfaceType": "application",
+      "layout": {
+        "body": "root_id",
+        "footer": "footer_id",
+        "header": "header_id"
+      },
+      "metadata": {
+        "_blockCounter": {
+          "ButtonGroup": 1,
+          "Card": 1,
+          "Loader": 2,
+          "Module": 1,
+          "Repeatable": 1,
+          "RichText": 3,
+          "Stack": 20,
+          "Tag": 1,
+          "TextInput": 1,
+          "Typography": 16
+        },
+        "_version": 2
+      },
+      "name": "template | test & preview module",
+      "outputSchema": {
+        "dynamic": false,
+        "type": "SCHEMA_AND_LAYOUT"
+      },
+      "pageFunctions": {
+        "func_Dd7JU": {
+          "createdTime": 1784285678983,
+          "dataSourceIds": [],
+          "dpOn": [
+            {
+              "id": "pageInputs",
+              "p": [
+                "pageInputs['body']"
+              ]
+            }
+          ],
+          "functionBody": "// Access user information\nconst name = {{ pageInputs['body'] }} || ' '\n\n// Replace newline characters with <br>\nconst output = name.replace(/\\r\\n|\\r|\\n/g, '<br>');\n\nreturn output;",
+          "id": "func_Dd7JU",
+          "isGlobalPageEntity": false,
+          "name": "function14",
+          "runBehaviour": "automatic"
+        },
+        "func_NlT4k": {
+          "createdTime": 1794653195905,
+          "dataSourceIds": [
+            "e_6a4d6b6495c542323d0157f8"
+          ],
+          "dpOn": [
+            {
+              "id": "e_6a4d6b6495c542323d0157f8",
+              "p": [
+                "e_6a4d6b6495c542323d0157f8['data']['objects']"
+              ]
+            },
+            {
+              "id": "var_9zHbl",
+              "p": [
+                "var_9zHbl['value']"
+              ]
+            },
+            {
+              "id": "b_CTOw1",
+              "p": [
+                "b_CTOw1['value']"
+              ]
+            }
+          ],
+          "functionBody": "const shown = ({{ e_6a4d6b6495c542323d0157f8['data']['objects'] }} || []).length;\nconst allRaw = Number({{ var_9zHbl['value'] }} || 0);\nconst all = allRaw > shown ? allRaw : shown;\nconst q = String({{ b_CTOw1['value'] }} || '').trim();\n\n// No paging here by design: the total is stated and search is the way to narrow.\nif (!q) { return 'Showing ' + all.toLocaleString() + ' prospects'; }\nif (shown === 0) { return 'No matches in ' + all.toLocaleString() + ' prospects'; }\nreturn shown.toLocaleString() + ' of ' + all.toLocaleString() + ' prospects';",
+          "id": "func_NlT4k",
+          "name": "prospectCountLabel",
+          "runBehaviour": "automatic"
+        },
+        "func_TTC1t": {
+          "createdTime": 1795352736234,
+          "dataSourceIds": [],
+          "dpOn": [
+            {
+              "id": "sessionStorage",
+              "p": [
+                "sessionStorage['sdrActingAs']"
+              ]
+            }
+          ],
+          "functionBody": "const raw = {{ sessionStorage['sdrActingAs'] }};\nlet acting = raw;\nif (typeof raw === 'string') {\n  try {\n    acting = raw ? JSON.parse(raw) : null;\n  } catch (e) {\n    acting = null;\n  }\n}\nif (!acting || typeof acting !== 'object') {\n  acting = null;\n}\nconst ownerEmail = String((acting && acting['ownerEmail']) || '').trim();\nconst scopeMode = String((acting && acting['scopeMode']) || '').trim().toLowerCase();\n// Templates and snippets are covered only by an Everything grant.\nconst isActing = ownerEmail !== '' && scopeMode === 'everything';\nconst ownerName = isActing ? String(acting['ownerName'] || ownerEmail).trim() : '';\nconst mode = isActing ? String(acting['mode'] || 'view').trim().toLowerCase() : '';\nconst isView = isActing && mode !== 'edit';\nconst isEdit = isActing && mode === 'edit';\n\nreturn {\n  isActing: isActing,\n  isView: isView,\n  isEdit: isEdit,\n  mode: mode,\n  ownerEmail: isActing ? ownerEmail : '',\n  ownerId: isActing ? String(acting['ownerId'] || '') : '',\n  ownerName: ownerName,\n  grantId: isActing ? String(acting['grantId'] || '') : '',\n  viewAs: isActing ? ownerEmail : '',\n  viewTooltip: isView ? 'View only access from ' + ownerName : '',\n};\n",
+          "id": "func_TTC1t",
+          "name": "actingCtx",
+          "runBehaviour": "automatic"
+        },
+        "func_zp4xi": {
+          "createdTime": 1784294820612,
+          "dataSourceIds": [],
+          "dpOn": [
+            {
+              "id": "e_6a4de9e195c542323d02e736",
+              "p": [
+                "e_6a4de9e195c542323d02e736.data.updatedBody"
+              ]
+            }
+          ],
+          "functionBody": "const name = {{ e_6a4de9e195c542323d02e736?.data?.updatedBody ?? '' }};\n\n// Replace newline characters with <br>\nlet output = name.replace(/\\r\\n|\\r|\\n/g, '<br>');\n\n// Mark any variable the merge could not resolve, so a token that would ship\n// literally is visible in the preview instead of something you have to spot.\noutput = output.replace(/\\{\\s*[^{}<>]+?\\s*\\}/g, function (t) {\n  return '<span style=\"background:#FBEBE8;color:#A33A2C;border-radius:3px;padding:0 3px;\">' + t + '</span>';\n});\n\nreturn output;",
+          "id": "func_zp4xi",
+          "isGlobalPageEntity": false,
+          "name": "function14_copy",
+          "runBehaviour": "manual"
+        }
+      },
+      "pageVariables": {
+        "var_9zHbl": {
+          "createdTime": 1794653082326,
+          "id": "var_9zHbl",
+          "name": "prospects_total_all",
+          "type": "string"
+        },
+        "var_MdKtO": {
+          "createdTime": 1783490994345,
+          "id": "var_MdKtO",
+          "name": "selected_prospect",
+          "type": "string"
+        },
+        "var_d6YSp": {
+          "createdTime": 1792682702308,
+          "id": "var_d6YSp",
+          "name": "selected_prospect_name",
+          "type": "string"
+        },
+        "var_s6jJb": {
+          "createdTime": 1794653082359,
+          "id": "var_s6jJb",
+          "name": "selected_prospect_email",
+          "type": "string"
+        }
+      },
+      "publicAccess": false,
+      "slug": ""
+    },
+    "standard": false,
+    "version": 490
+  },
+  "entityType": "e_component",
+  "id": "e_6a4cd1ce95c542323dfb976a",
+  "key": "e_component:e_6a4cd1ce95c542323dfb976a",
+  "schemaVersion": 1,
+  "version": 490
+}

@@ -1,0 +1,143 @@
+{
+  "entity": {
+    "createdTime": 1795376438568,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322297,
+      "deployedBy": 3,
+      "entityVersion": 13,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b016cdbde3d7c5af9e81d80",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322302,
+    "modifiedTime": 1796129322302,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "no"
+                },
+                "property": "{{ (var_kOen5['value'] || {})['id'] ? 'yes' : 'no' }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_vEFCA",
+              "payload": {
+                "functionId": "func_yGSgq"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_3Yzxe"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_Lm010",
+              "payload": {
+                "functionId": "func_yGSgq"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_HVwmZ"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3260
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.parameters.grantId"
+        },
+        {
+          "p": "inputs.parameters.types"
+        },
+        {
+          "p": "inputs.parameters.fromDate"
+        },
+        {
+          "p": "inputs.parameters.toDate"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_kOen5",
+          "p": [
+            "var_kOen5['value']"
+          ]
+        },
+        {
+          "id": "var_BYhhq",
+          "p": [
+            "var_BYhhq['value']"
+          ]
+        },
+        {
+          "id": "func_lhS3l",
+          "p": [
+            "func_lhS3l['value']",
+            "func_lhS3l['value']['queryFrom']",
+            "func_lhS3l['value']['queryTo']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b015ef93fa3c76e54a5c69b",
+        "executeOnSameVM": false,
+        "inheritParentRuntimeConnections": false,
+        "parameters": {
+          "fromDate": "{{ typeof (func_lhS3l['value'] || {})['queryFrom'] === 'number' ? func_lhS3l['value']['queryFrom'] : null }}",
+          "grantId": "{{ (var_kOen5['value'] || {})['id'] || '' }}",
+          "toDate": "{{ typeof (func_lhS3l['value'] || {})['queryTo'] === 'number' ? func_lhS3l['value']['queryTo'] : null }}",
+          "types": "{{ Array.isArray(var_BYhhq['value']) ? var_BYhhq['value'] : [] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf6441dc07493166d132b1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "tmpAccessActivity",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 13
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b016cdbde3d7c5af9e81d80",
+  "key": "e_data_source:e_6b016cdbde3d7c5af9e81d80",
+  "schemaVersion": 1,
+  "version": 13
+}

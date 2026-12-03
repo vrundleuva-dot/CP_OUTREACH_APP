@@ -1,0 +1,190 @@
+{
+  "entity": {
+    "createdTime": 1793135513373,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327883,
+      "deployedBy": 3,
+      "entityVersion": 156,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfb9dafe800f2db8105372",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327889,
+    "modifiedTime": 1796129327889,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_XMD6s",
+              "payload": {
+                "description": "{{ (e_6adfb9dafe800f2db8105372['error'] && (e_6adfb9dafe800f2db8105372['error']['message'] || String(e_6adfb9dafe800f2db8105372['error']))) || 'Please try again.' }}",
+                "title": "Couldn't save the compliance settings",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_5sRSi"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_jFFi0",
+              "payload": {
+                "operationDetails": {
+                  "operation": "MERGE",
+                  "value": "{{ { \"footer\": (var_6JLgx['value'] || {})['footer'], \"unsubScope\": (var_6JLgx['value'] || {})['unsubScope'] } }}"
+                },
+                "variableId": "var_MQ8vj"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_g1hhv"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_ohO2m",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "Saved."
+                },
+                "variableId": "var_c4APA"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_K6DHC"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_Xc586",
+              "payload": {
+                "dataSourceId": "e_6adfb9da33138b70ed663cfc",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_cdK2P"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_upsert_record",
+        "resourceVersion": 16421
+      },
+      "dP": [
+        {
+          "p": "inputs.updateFields[2].setValue"
+        },
+        {
+          "p": "inputs.updateFields[3].setValue"
+        },
+        {
+          "p": "inputs.updateFields[4].setValue"
+        },
+        {
+          "p": "inputs.updateFields[5].setValue"
+        },
+        {
+          "p": "inputs.updateFields[6].setValue"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6adfb9dafe800f2db8105370",
+          "p": [
+            "e_6adfb9dafe800f2db8105370['data']['objects'][0]['properties']['value']"
+          ]
+        },
+        {
+          "id": "var_6JLgx",
+          "p": [
+            "var_6JLgx['value']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "id": "org_compliance",
+        "object_type": "sdr_sync_settings",
+        "skipIfBlank": false,
+        "skipSchemaValidation": true,
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.settingKey",
+            "setValue": "org_compliance"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.scope",
+            "setValue": "org"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.syncContacts",
+            "setValue": "{{ false }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.syncLeads",
+            "setValue": "{{ false }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.value",
+            "setValue": "{{ Object.assign({}, (e_6adfb9dafe800f2db8105370['data']?.['objects']?.[0]?.['properties']?.['value'] || {}), { \"unsubscribeFooterText\": String((var_6JLgx['value'] || {})['footer'] || ''), \"unsubscribeScope\": (var_6JLgx['value'] || {})['unsubScope'] === 'seq' ? 'sequence' : 'org' }) }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.updatedById",
+            "setValue": "{{ String(userContext['id'] || '') }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.updatedAt",
+            "setValue": "{{ Date.now() }}"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "saveComplianceSettings",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 156
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfb9dafe800f2db8105372",
+  "key": "e_data_source:e_6adfb9dafe800f2db8105372",
+  "schemaVersion": 1,
+  "version": 156
+}

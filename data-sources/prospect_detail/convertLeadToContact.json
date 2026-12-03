@@ -1,0 +1,146 @@
+{
+  "entity": {
+    "createdTime": 1796112650706,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129319937,
+      "deployedBy": 3,
+      "entityVersion": 3,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0e810a308c2f23b30c7eee",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129319942,
+    "modifiedTime": 1796129319942,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_JWfln",
+              "payload": {
+                "description": "{{ (e_6b0e810a308c2f23b30c7eee['error']||{})['message'] || 'Please try again.' }}",
+                "title": "Could not reach Salesforce to convert this lead",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_6eTDl"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_k63ka",
+              "payload": {
+                "dataSourceId": "e_6b0e811b308c2f23b30c7f11",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (e_6b0e810a308c2f23b30c7eee['data']||{})['success'] === true ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_FnlJk"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 352
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.leadId"
+        },
+        {
+          "p": "inputs.parameters.doNotCreateOpportunity"
+        },
+        {
+          "p": "inputs.parameters.opportunityName"
+        },
+        {
+          "p": "inputs.parameters.existingOpportunityId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a4e49aaf0fc262d964315e9",
+          "p": [
+            "e_6a4e49aaf0fc262d964315e9['data']['properties']['salesforceLeadId']"
+          ]
+        },
+        {
+          "id": "b_ksekh",
+          "p": [
+            "b_ksekh['value']"
+          ]
+        },
+        {
+          "id": "var_1DFNb",
+          "p": [
+            "var_1DFNb['value']"
+          ]
+        },
+        {
+          "id": "var_pKMai",
+          "p": [
+            "var_pKMai['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae1caa6ee6a624e0e6b4f43",
+        "parameters": {
+          "convertedStatus": "Closed - Converted",
+          "doNotCreateOpportunity": "{{ b_ksekh['value'] === 'none' }}",
+          "existingOpportunityId": "{{ b_ksekh['value'] === 'attach_existing' ? (var_pKMai['value'] || '') : '' }}",
+          "leadId": "{{ e_6a4e49aaf0fc262d964315e9['data']?.['properties']?.['salesforceLeadId'] || '' }}",
+          "opportunityName": "{{ b_ksekh['value'] === 'create_new' ? (var_1DFNb['value'] || '') : '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "convertLeadToContact",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 3
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0e810a308c2f23b30c7eee",
+  "key": "e_data_source:e_6b0e810a308c2f23b30c7eee",
+  "schemaVersion": 1,
+  "version": 3
+}

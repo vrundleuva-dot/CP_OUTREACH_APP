@@ -1,0 +1,180 @@
+{
+  "entity": {
+    "createdTime": 1792148215423,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331959,
+      "deployedBy": 3,
+      "entityVersion": 189,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a59e5d16454dc4d22fa8002",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331965,
+    "modifiedTime": 1796129331965,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 827
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[2].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[3].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        },
+        {
+          "p": "inputs.page.limit"
+        },
+        {
+          "p": "inputs.page.offset"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['accountNumber']"
+          ]
+        },
+        {
+          "id": "var_xtIrm",
+          "p": [
+            "var_xtIrm['value']"
+          ]
+        },
+        {
+          "id": "b_vjnwu",
+          "p": [
+            "b_vjnwu['state']",
+            "b_vjnwu['state']['dateTimeFilter']['epoch']['startTime']",
+            "b_vjnwu['state']['dateTimeFilter']['epoch']['endTime']",
+            "b_vjnwu['state']['search']"
+          ]
+        },
+        {
+          "id": "func_zQuyd",
+          "p": [
+            "func_zQuyd['value']"
+          ]
+        },
+        {
+          "id": "b_Ndu1n",
+          "p": [
+            "b_Ndu1n['pagination']['pageSize']",
+            "b_Ndu1n['pagination']['offset']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_activity_latest",
+        "page": {
+          "limit": "{{ b_Ndu1n['pagination']['pageSize'] }}",
+          "offset": "{{ b_Ndu1n['pagination']['offset'] }}",
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_vjnwu['state']['search'] }}",
+          "fields": [
+            "properties_taskName",
+            "properties_taskType",
+            "properties_description",
+            "properties_ownerName"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [
+          {
+            "field": "properties_activityDateEpoch",
+            "order": "DESC"
+          },
+          {
+            "field": "properties_activityDate",
+            "order": "DESC"
+          },
+          {
+            "field": "id",
+            "order": "DESC"
+          }
+        ],
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "CONTAINS",
+                "value": "{{ pageInputs['accountNumber'] }}"
+              },
+              "property": "properties_accountId"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ var_xtIrm['value'] && var_xtIrm['value'] !== 'All' ? { op: 'OR', values: [ { field: 'properties_channel', op: 'EQUAL', values: [String(var_xtIrm['value']).toLowerCase()] }, { field: 'properties_taskType', op: 'IN', values: [var_xtIrm['value'], String(var_xtIrm['value']).toLowerCase(), String(var_xtIrm['value']).toLowerCase().charAt(0).toUpperCase() + String(var_xtIrm['value']).toLowerCase().slice(1)] } ] } : undefined }}"
+              }
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ ((b_vjnwu['state'] || {})['dateTimeFilter'] || {})['epoch'] && b_vjnwu['state']['dateTimeFilter']['epoch']['startTime'] ? ({ op: 'AND', values: [ { field: 'properties_activityDateEpoch', op: 'GTE', values: [b_vjnwu['state']['dateTimeFilter']['epoch']['startTime']] }, { field: 'properties_activityDateEpoch', op: 'LTE', values: [b_vjnwu['state']['dateTimeFilter']['epoch']['endTime']] } ] }) : undefined }}"
+              }
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ (func_zQuyd['value'] || {})['isActing'] ? ({ op: 'OR', values: [ { field: 'properties_ownerId', op: 'EQUAL', values: [ String((func_zQuyd['value'] || {})['ownerId'] || '-') ] }, { field: 'properties_ownerName', op: 'IN', values: [ (func_zQuyd['value'] || {})['ownerName'], (func_zQuyd['value'] || {})['ownerEmail'] ] } ] }) : undefined }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchRecordsSdrActivityLatest",
+      "options": {
+        "cacheConfig": {}
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 189
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a59e5d16454dc4d22fa8002",
+  "key": "e_data_source:e_6a59e5d16454dc4d22fa8002",
+  "schemaVersion": 1,
+  "version": 189
+}

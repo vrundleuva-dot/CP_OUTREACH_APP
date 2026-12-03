@@ -1,0 +1,86 @@
+{
+  "entity": {
+    "createdTime": 1795892097249,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129320105,
+      "deployedBy": 3,
+      "entityVersion": 1,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0b2381308c2f23b3ebcf94",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129320110,
+    "modifiedTime": 1796129320110,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_5AcFh",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "0"
+                },
+                "variableId": "var_KLYDM"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_df1LF"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_XKqDS",
+              "payload": {
+                "title": "Could not get a Genesys access token",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_dIYkk"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation"
+      },
+      "dpOn": [],
+      "inputs": {
+        "automationId": "6aec7221850e2006408e40cd",
+        "parameters": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "genesysAccessTokenPD",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 1
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0b2381308c2f23b3ebcf94",
+  "key": "e_data_source:e_6b0b2381308c2f23b3ebcf94",
+  "schemaVersion": 1,
+  "version": 1
+}

@@ -1,0 +1,123 @@
+{
+  "entity": {
+    "createdTime": 1792148216022,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333300,
+      "deployedBy": 3,
+      "entityVersion": 183,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a5637ea6454dc4d22e88ce7",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333305,
+    "modifiedTime": 1796129333305,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 821
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        },
+        {
+          "p": "inputs.page.limit"
+        },
+        {
+          "p": "inputs.page.offset"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a4cca1b2dae9d196020c60b",
+          "p": [
+            "e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['accountNumber']"
+          ]
+        },
+        {
+          "id": "b_Xixju",
+          "p": [
+            "b_Xixju['filters']['filter']",
+            "b_Xixju['filters']['search']",
+            "b_Xixju['content']['page']['size']",
+            "b_Xixju['content']['page']['offset']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequence_wise_prospects",
+        "page": {
+          "limit": "{{ b_Xixju['content']['page']['size'] }}",
+          "offset": "{{ b_Xixju['content']['page']['offset'] }}",
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_Xixju['filters']['search'] }}",
+          "fields": [
+            "properties_sequenceName",
+            "properties_prospectName",
+            "properties_prospectTitle",
+            "properties_status"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ e_6a4cca1b2dae9d196020c60b['data']['objects'][0]['properties']['accountNumber'] }}"
+              },
+              "property": "properties_accountId"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ b_Xixju['filters']['filter'] }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "sequence",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 183
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a5637ea6454dc4d22e88ce7",
+  "key": "e_data_source:e_6a5637ea6454dc4d22e88ce7",
+  "schemaVersion": 1,
+  "version": 183
+}

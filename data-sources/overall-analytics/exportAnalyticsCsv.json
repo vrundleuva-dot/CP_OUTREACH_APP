@@ -1,0 +1,324 @@
+{
+  "entity": {
+    "createdTime": 1793376320690,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326552,
+      "deployedBy": 3,
+      "entityVersion": 121,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae4be4e7a5baa53a9522af6",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326560,
+    "modifiedTime": 1796129326560,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "custom"
+                },
+                "property": "{{ var_zoezY['value'] }}"
+              },
+              {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "NOT_REGEX",
+                      "value": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    "property": "{{ var_7ux0R['value'] || '' }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "NOT_REGEX",
+                      "value": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    "property": "{{ var_qzXml['value'] || '' }}"
+                  }
+                ],
+                "operator": "OR"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Cem0P",
+              "payload": {
+                "autoHideDuration": 6000,
+                "description": "{{ (e_6ae4be4e7a5baa53a9522af6['error'] || {})['message'] || 'Please try again.' }}",
+                "title": "Couldn't export analytics",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_TKJBA"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "downloadFile",
+              "id": "act_sckOP",
+              "payload": {
+                "fileName": "{{ (e_6ae4be4e7a5baa53a9522af6['data'] || {})['fileName'] || 'analytics.csv' }}",
+                "url": "{{ (e_6ae4be4e7a5baa53a9522af6['data'] || {})['downloadUrl'] }}"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6ae4be4e7a5baa53a9522af6['data'] || {})['status'] || '' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": ""
+                      },
+                      "property": "{{ (e_6ae4be4e7a5baa53a9522af6['data'] || {})['downloadUrl'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_xs2NG"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_9dAkU",
+              "payload": {
+                "autoHideDuration": 5000,
+                "title": "{{ 'Analytics exported (' + ((e_6ae4be4e7a5baa53a9522af6['data'] || {})['fileName'] || 'CSV') + ')' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6ae4be4e7a5baa53a9522af6['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Mqc8r"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_VdW4R",
+              "payload": {
+                "autoHideDuration": 6000,
+                "description": "{{ (e_6ae4be4e7a5baa53a9522af6['data'] || {})['message'] || (e_6ae4be4e7a5baa53a9522af6['data'] || {})['error'] || 'Please try again.' }}",
+                "title": "Couldn't export analytics",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6ae4be4e7a5baa53a9522af6['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_DXULf"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3194
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].filters[1].property"
+        },
+        {
+          "p": "inputs.parameters.rangeKey"
+        },
+        {
+          "p": "inputs.parameters.startDate"
+        },
+        {
+          "p": "inputs.parameters.endDate"
+        },
+        {
+          "p": "inputs.parameters.repEmail"
+        },
+        {
+          "p": "inputs.parameters.channel"
+        },
+        {
+          "p": "inputs.parameters.metric"
+        },
+        {
+          "p": "inputs.parameters.activityPeriod"
+        },
+        {
+          "p": "inputs.parameters.taskPeriod"
+        },
+        {
+          "p": "inputs.parameters.periods"
+        },
+        {
+          "p": "inputs.parameters.attrBy"
+        },
+        {
+          "p": "inputs.parameters.noTouchDays"
+        },
+        {
+          "p": "inputs.parameters.timeZone"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_zoezY",
+          "p": [
+            "var_zoezY['value']"
+          ]
+        },
+        {
+          "id": "var_7ux0R",
+          "p": [
+            "var_7ux0R['value']"
+          ]
+        },
+        {
+          "id": "var_qzXml",
+          "p": [
+            "var_qzXml['value']"
+          ]
+        },
+        {
+          "id": "var_upMJM",
+          "p": [
+            "var_upMJM['value']"
+          ]
+        },
+        {
+          "id": "var_KsAVW",
+          "p": [
+            "var_KsAVW['value']"
+          ]
+        },
+        {
+          "id": "var_QUjUP",
+          "p": [
+            "var_QUjUP['value']"
+          ]
+        },
+        {
+          "id": "var_fz4Cl",
+          "p": [
+            "var_fz4Cl['value']"
+          ]
+        },
+        {
+          "id": "var_YLmnA",
+          "p": [
+            "var_YLmnA['value']"
+          ]
+        },
+        {
+          "id": "var_NjwmP",
+          "p": [
+            "var_NjwmP['value']"
+          ]
+        },
+        {
+          "id": "var_Os4FP",
+          "p": [
+            "var_Os4FP['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae4bc676c50a7193cb2890a",
+        "executeOnSameVM": false,
+        "parameters": {
+          "activityPeriod": "{{ var_fz4Cl['value'] || 'd' }}",
+          "attrBy": "{{ var_NjwmP['value'] || 'sequence' }}",
+          "channel": "{{ var_KsAVW['value'] || 'calls' }}",
+          "endDate": "{{ var_zoezY['value'] === 'all_time' ? '' : (var_zoezY['value'] === 'custom' ? (var_qzXml['value'] || '') : (var_zoezY['value'] === 'last_12_months' ? (function () { var d = new Date(); var p = function (x) { return (x < 10 ? '0' : '') + x; }; return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); })() : '')) }}",
+          "metric": "{{ var_QUjUP['value'] || '' }}",
+          "noTouchDays": "{{ parseInt(var_Os4FP['value'] || '14', 10) || 14 }}",
+          "periods": "{{ ({ d: 7, w: 4, m: 6 })[var_fz4Cl['value'] || 'd'] || 7 }}",
+          "rangeKey": "{{ var_zoezY['value'] === 'all_time' ? 'all_time' : (var_zoezY['value'] === 'last_12_months' ? 'custom' : (var_zoezY['value'] || 'last_7_days')) }}",
+          "repEmail": "{{ var_upMJM['value'] || '' }}",
+          "scope": "overall",
+          "startDate": "{{ var_zoezY['value'] === 'all_time' ? '' : (var_zoezY['value'] === 'custom' ? (var_7ux0R['value'] || '') : (var_zoezY['value'] === 'last_12_months' ? (function () { var d = new Date(Date.now() - 365*86400000); var p = function (x) { return (x < 10 ? '0' : '') + x; }; return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); })() : '')) }}",
+          "taskPeriod": "{{ var_YLmnA['value'] || 'd' }}",
+          "timeZone": "{{ (Intl.DateTimeFormat().resolvedOptions().timeZone) || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adb6509925d2822554dc61c",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "exportAnalyticsCsv",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 121
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae4be4e7a5baa53a9522af6",
+  "key": "e_data_source:e_6ae4be4e7a5baa53a9522af6",
+  "schemaVersion": 1,
+  "version": 121
+}

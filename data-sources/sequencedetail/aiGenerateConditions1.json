@@ -1,0 +1,101 @@
+{
+  "entity": {
+    "createdTime": 1793135515615,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330965,
+      "deployedBy": 3,
+      "entityVersion": 173,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ad9dbe81a10ec0c9129d4cf",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330971,
+    "modifiedTime": 1796129330971,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_q3rra",
+              "payload": {
+                "title": "Couldn't generate conditions. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_NYxOB"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_HppkT",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (var_V28KK['value'] || []).filter(c => c && (c.field || String(c.value == null ? '' : c.value).trim())).concat(((e_6ad9dbe81a10ec0c9129d4cf['data'] || {})['conditions'] || []).filter((n, i, all) => n && n.field && !(var_V28KK['value'] || []).some(c => c && c.field === n.field && c.operator === n.operator && String(c.value == null ? '' : c.value).trim().toLowerCase() === String(n.value == null ? '' : n.value).trim().toLowerCase()) && all.findIndex(m => m && m.field === n.field && m.operator === n.operator && String(m.value == null ? '' : m.value).trim().toLowerCase() === String(n.value == null ? '' : n.value).trim().toLowerCase()) === i).map((n, i) => Object.assign({}, n, { id: 'ai_' + Date.now() + '_' + i }))) }}"
+                },
+                "variableId": "var_V28KK"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_lwBIY"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3165
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.description"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_hXV6n",
+          "p": [
+            "var_hXV6n['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ad9d65d62fef87b0c6e1c01",
+        "parameters": {
+          "description": "{{ var_hXV6n['value'] }}"
+        },
+        "synchronous": true
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "aiGenerateConditions1",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 173
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ad9dbe81a10ec0c9129d4cf",
+  "key": "e_data_source:e_6ad9dbe81a10ec0c9129d4cf",
+  "schemaVersion": 1,
+  "version": 173
+}

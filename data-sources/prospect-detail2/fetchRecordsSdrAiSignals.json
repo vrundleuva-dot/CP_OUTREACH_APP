@@ -1,0 +1,140 @@
+{
+  "entity": {
+    "createdTime": 1792148216581,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334276,
+      "deployedBy": 3,
+      "entityVersion": 308,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4e5243f0fc262d96433b70",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334282,
+    "modifiedTime": 1796129334282,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodInterval": 60000,
+          "runQueryPeriodically": true
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 657
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.page.limit"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['opportunityId']"
+          ]
+        },
+        {
+          "id": "e_6a4e4b7af0fc262d964318e9",
+          "p": [
+            "e_6a4e4b7af0fc262d964318e9['data']"
+          ]
+        },
+        {
+          "id": "var_Zr0dV",
+          "p": [
+            "var_Zr0dV['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_accounts_overview",
+        "page": {
+          "limit": "{{ var_Zr0dV['value'] }}",
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [
+          {
+            "field": "cTm",
+            "order": "DESC"
+          }
+        ],
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ (function () {\n  var currentId = String(pageInputs['opportunityId'] || '');\n  var oppData = (e_6a4e4b7af0fc262d964318e9['data'] || {});\n  var oppProps = (oppData['properties'] || {});\n  var oppMatches = currentId !== '' && (String(oppData['id'] || '') === currentId || String(oppProps['source_opportunity_id'] || '') === currentId);\n  var values = [currentId || '__none__'];\n  if (oppMatches) {\n    if (oppData['id']) { values.push(oppData['id']); }\n    if (oppProps['source_opportunity_id']) { values.push(oppProps['source_opportunity_id']); }\n  }\n  return { op: 'IN', field: 'properties_opportunityId', values: values.filter(function (v, i) { return i === 0 || !!v; }) };\n})() }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d4",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "fetchRecordsSdrAiSignals",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "function parseRelativeDate(dateStr) {\n  if (!dateStr) return null;\n  const str = dateStr.trim();\n  const today = new Date();\n  today.setHours(0, 0, 0, 0);\n\n  if (str.toLowerCase() === \"today\") {\n    return today;\n  }\n  if (str.toLowerCase() === \"yesterday\") {\n    const d = new Date(today);\n    d.setDate(d.getDate() - 1);\n    return d;\n  }\n  const agoMatch = str.match(/^(\\d+)\\s*d\\s*ago$/i);\n  if (agoMatch) {\n    const daysAgo = parseInt(agoMatch[1], 10);\n    const d = new Date(today);\n    d.setDate(d.getDate() - daysAgo);\n    return d;\n  }\n  const parsed = new Date(str);\n  return isNaN(parsed.getTime()) ? null : parsed;\n}\n\nconst sortedObjects = [...data.objects].sort((a, b) => {\n  const dateA = parseRelativeDate(a?.properties?.date);\n  const dateB = parseRelativeDate(b?.properties?.date);\n  if (!dateA && !dateB) return 0;\n  if (!dateA) return 1;\n  if (!dateB) return -1;\n  return dateB - dateA; // newest first\n});\n\nreturn {\n  ...data,\n  objects: sortedObjects\n};",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "properties": {
+          "hasMore": {
+            "type": "boolean"
+          },
+          "objects": {
+            "type": "array"
+          },
+          "total": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 308
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4e5243f0fc262d96433b70",
+  "key": "e_data_source:e_6a4e5243f0fc262d96433b70",
+  "schemaVersion": 1,
+  "version": 308
+}

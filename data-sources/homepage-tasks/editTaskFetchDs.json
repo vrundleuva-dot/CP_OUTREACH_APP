@@ -1,0 +1,162 @@
+{
+  "entity": {
+    "createdTime": 1794512744628,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324019,
+      "deployedBy": 3,
+      "entityVersion": 37,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af5ebc5bba6107ebbd4b4ac",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324024,
+    "modifiedTime": 1796129324024,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_vDVxk",
+              "payload": {
+                "title": "Could not load the task. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_GTFIV"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_6ElA6",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlModal",
+                  "id": "act_gbUDL",
+                  "payload": {
+                    "modalId": "b_1fG76",
+                    "operation": "show"
+                  }
+                }
+              ],
+              "payload": {
+                "functionId": "func_CW7Y9"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "MISSING"
+                      },
+                      "property": "{{ e_6af5ebc5bba6107ebbd4b4ac['error'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EXISTS"
+                      },
+                      "property": "{{ e_6af5ebc5bba6107ebbd4b4ac['data'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_0bIrg"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_a8zWa",
+              "payload": {
+                "title": "That task could not be found.",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "MISSING"
+                      },
+                      "property": "{{ e_6af5ebc5bba6107ebbd4b4ac['data'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_dbRIA"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16520
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_0zuG6",
+          "p": [
+            "var_0zuG6['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToFetch": "SINGLE",
+        "object_type": "cp_tasks_new_build",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ var_0zuG6['value'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "editTaskFetchDs",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 37
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af5ebc5bba6107ebbd4b4ac",
+  "key": "e_data_source:e_6af5ebc5bba6107ebbd4b4ac",
+  "schemaVersion": 1,
+  "version": 37
+}

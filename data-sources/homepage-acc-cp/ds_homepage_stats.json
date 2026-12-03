@@ -1,0 +1,75 @@
+{
+  "entity": {
+    "createdTime": 1792148215192,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331441,
+      "deployedBy": 3,
+      "entityVersion": 169,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6aca3b6a7164fd5ad7d2396a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331447,
+    "modifiedTime": 1796129331447,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3153
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.ownerEmail"
+        },
+        {
+          "p": "inputs.parameters.ownerName"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_mUE3B",
+          "p": [
+            "func_mUE3B['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6aca3abcac17cb36be503a61",
+        "executeOnSameVM": false,
+        "parameters": {
+          "ownerEmail": "{{ (func_mUE3B['value'] || {})['ownerEmail'] || '' }}",
+          "ownerName": "{{ (func_mUE3B['value'] || {})['isActing'] ? ((func_mUE3B['value'] || {})['ownerName'] || '') : '' }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "ds_homepage_stats",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 169
+  },
+  "entityType": "e_data_source",
+  "id": "e_6aca3b6a7164fd5ad7d2396a",
+  "key": "e_data_source:e_6aca3b6a7164fd5ad7d2396a",
+  "schemaVersion": 1,
+  "version": 169
+}

@@ -1,0 +1,93 @@
+{
+  "entity": {
+    "createdTime": 1794313613456,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325094,
+      "deployedBy": 3,
+      "entityVersion": 59,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af305b149de75340f37870c",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325100,
+    "modifiedTime": 1796129325100,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_biiRm",
+              "payload": {
+                "position": "bottom-center",
+                "title": "Couldn't load your default agenda.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_JaAjN"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records"
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToFetch": "SINGLE",
+        "object_type": "OBJ_sdr_rep_setting",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ userContext['id'] }}"
+              },
+              "property": "properties_owner_id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adcb22f5236864dd81bfaee",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "repDefaultAgenda",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 59
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af305b149de75340f37870c",
+  "key": "e_data_source:e_6af305b149de75340f37870c",
+  "schemaVersion": 1,
+  "version": 59
+}

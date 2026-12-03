@@ -1,0 +1,90 @@
+{
+  "entity": {
+    "createdTime": 1793135515056,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330118,
+      "deployedBy": 3,
+      "entityVersion": 154,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adb102c60be2b6a71d1c687",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330123,
+    "modifiedTime": 1796129330123,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16454
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_4eWPg",
+          "p": [
+            "b_4eWPg['filters']",
+            "b_4eWPg['filters']['search']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id",
+          "properties.prospectName"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 500,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ String((b_4eWPg['filters'] || {})['search'] || '').trim() ? { op: 'OR', values: [{ field: 'properties_prospectName', op: 'ICONTAINS', values: [String(b_4eWPg['filters']['search']).trim()] }, { field: 'properties_prospectDesignation', op: 'ICONTAINS', values: [String(b_4eWPg['filters']['search']).trim()] }, { field: 'properties_accountName', op: 'ICONTAINS', values: [String(b_4eWPg['filters']['search']).trim()] }] } : { op: 'AND', values: [{ field: 'id', op: 'IN', values: ['__none__'] }] } }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "prospectSearchMatches",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 154
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adb102c60be2b6a71d1c687",
+  "key": "e_data_source:e_6adb102c60be2b6a71d1c687",
+  "schemaVersion": 1,
+  "version": 154
+}

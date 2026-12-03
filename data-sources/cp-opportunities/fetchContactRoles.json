@@ -1,0 +1,91 @@
+{
+  "entity": {
+    "createdTime": 1794313613541,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325313,
+      "deployedBy": 3,
+      "entityVersion": 60,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af2e8b68d8b477b072e02fa",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325317,
+    "modifiedTime": 1796129325317,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_J3Tfv",
+              "payload": {
+                "functionId": "func_2TcOY"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_cw36U"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_S1EP5",
+              "payload": {
+                "dataSourceId": "e_6af4a238a6554636e772bcbe",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_g0fYn"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16515
+      },
+      "dpOn": [],
+      "inputs": {
+        "fields": [
+          "properties.opportunityId",
+          "properties.prospectId",
+          "properties.role"
+        ],
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_opportunity_contact_roles",
+        "page": {
+          "limit": 200,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d6",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchContactRoles",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 60
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af2e8b68d8b477b072e02fa",
+  "key": "e_data_source:e_6af2e8b68d8b477b072e02fa",
+  "schemaVersion": 1,
+  "version": 60
+}

@@ -1,0 +1,381 @@
+{
+  "entity": {
+    "createdTime": 1794355240109,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324888,
+      "deployedBy": 3,
+      "entityVersion": 55,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af335148d8b477b0735c5ba",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324895,
+    "modifiedTime": 1796129324895,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_4eNoT",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (e_6af335148d8b477b0735c5ba['error'] || {})['message'] || 'The prospect could not be saved. Please try again.' }}"
+                },
+                "variableId": "var_ngcHS"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_qyMPz"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_UmrLj",
+              "payload": {
+                "description": "{{ ((e_6af335148d8b477b0735c5ba['data'] || {})['code'] === 'NO_CHANGE') ? '' : ((func_4RRaN['value'] || {})['on'] === true ? (({ 'pending': 'Saved; syncing to Salesforce', 'disabled': 'Saved in the app (Salesforce not connected)' })[(e_6af335148d8b477b0735c5ba['data'] || {})['sfStatus']] || '') : 'Saved in the app (Salesforce not connected)') }}",
+                "title": "{{ e_6af335148d8b477b0735c5ba['data']['message'] || 'Saved' }}",
+                "type": "info"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6af335148d8b477b0735c5ba['data']['ok'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "IN",
+                        "value": "{{ ['SF_SKIPPED','NO_CHANGE'] }}"
+                      },
+                      "property": "{{ e_6af335148d8b477b0735c5ba['data']['code'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_INnjj"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_I7wJ4",
+              "payload": {
+                "description": "{{ ((func_4RRaN['value'] || {})['on'] === true ? (({ 'pending': 'Saved; syncing to Salesforce', 'disabled': 'Saved in the app (Salesforce not connected)' })[(e_6af335148d8b477b0735c5ba['data'] || {})['sfStatus']] || '') : 'Saved in the app (Salesforce not connected)') }}",
+                "title": "{{ e_6af335148d8b477b0735c5ba['data']['message'] || 'Prospect updated' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6af335148d8b477b0735c5ba['data']['ok'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_IN",
+                        "value": "{{ ['SF_SKIPPED','NO_CHANGE'] }}"
+                      },
+                      "property": "{{ e_6af335148d8b477b0735c5ba['data']['code'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_XZi1F"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_qR3gk",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_40KI8",
+                  "payload": {
+                    "dataSourceId": "e_6ade0f185236864dd83ca99e",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "modalId": "b_UEx3b",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6af335148d8b477b0735c5ba['data']['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_xRMui"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_UbfwY",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6af335148d8b477b0735c5ba['data']['message'] || 'The prospect could not be saved.' }}"
+                },
+                "variableId": "var_ngcHS"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6af335148d8b477b0735c5ba['data']['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_etrmU"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_eh5mi",
+              "onSuccessActions": [
+                {
+                  "actionType": "setInterfaceSessionStorage",
+                  "id": "act_ZMirX",
+                  "payload": {
+                    "operation": "REMOVE",
+                    "path": "sdrActingAs"
+                  }
+                },
+                {
+                  "actionType": "executeScript",
+                  "id": "act_L6AjT",
+                  "payload": {
+                    "script": "setTimeout(function () {\n  e_6ade0f185236864dd83ca99e.trigger();\n  e_6adcba870881d2257a38a851.trigger();\n  e_6adcba58925d282255f85817.trigger();\n  e_6af4b708a6554636e77bb265.trigger();\n}, 500);"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "Your access to {{ sessionStorage['sdrActingAs']?.['ownerName'] || 'your colleague' }}'s work has ended",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((func_8eVQj['value'] || {})['isActing'] && (['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6af335148d8b477b0735c5ba['data'] || {})['code']) !== -1 || ['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6af335148d8b477b0735c5ba['data'] || {})['reasonCode']) !== -1)) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_JOjv1"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Rk1hU",
+              "payload": {
+                "description": "{{ (e_6af335148d8b477b0735c5ba['data'] || {})['sfMessage'] || 'Salesforce refused this change.' }}",
+                "title": "Salesforce did not accept the change",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "refused"
+                      },
+                      "property": "{{ (e_6af335148d8b477b0735c5ba['data'] || {})['sfStatus'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_QgMYa"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3228
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectId"
+        },
+        {
+          "p": "inputs.parameters.firstName"
+        },
+        {
+          "p": "inputs.parameters.lastName"
+        },
+        {
+          "p": "inputs.parameters.prospectEmail"
+        },
+        {
+          "p": "inputs.parameters.prospectPhone"
+        },
+        {
+          "p": "inputs.parameters.mobilePhone"
+        },
+        {
+          "p": "inputs.parameters.prospectLinkedin"
+        },
+        {
+          "p": "inputs.parameters.prospectDesignation"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_wzo7W",
+          "p": [
+            "var_wzo7W['value']"
+          ]
+        },
+        {
+          "id": "b_wVT6J",
+          "p": [
+            "b_wVT6J['value']"
+          ]
+        },
+        {
+          "id": "b_rLmAA",
+          "p": [
+            "b_rLmAA['value']"
+          ]
+        },
+        {
+          "id": "b_l0pZP",
+          "p": [
+            "b_l0pZP['value']"
+          ]
+        },
+        {
+          "id": "b_9OuaR",
+          "p": [
+            "b_9OuaR['value']"
+          ]
+        },
+        {
+          "id": "b_WRzWx",
+          "p": [
+            "b_WRzWx['value']"
+          ]
+        },
+        {
+          "id": "b_25044",
+          "p": [
+            "b_25044['value']"
+          ]
+        },
+        {
+          "id": "b_0NUsR",
+          "p": [
+            "b_0NUsR['value']"
+          ]
+        },
+        {
+          "id": "func_8eVQj",
+          "p": [
+            "func_8eVQj['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af32aca5fccb60184f9784d",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "edit",
+          "firstName": "{{ b_wVT6J['value'] }}",
+          "lastName": "{{ b_rLmAA['value'] }}",
+          "mobilePhone": "{{ b_WRzWx['value'] }}",
+          "prospectDesignation": "{{ b_0NUsR['value'] }}",
+          "prospectEmail": "{{ b_l0pZP['value'] }}",
+          "prospectId": "{{ var_wzo7W['value'] }}",
+          "prospectLinkedin": "{{ b_25044['value'] }}",
+          "prospectPhone": "{{ b_9OuaR['value'] }}",
+          "viewAs": "{{ (func_8eVQj['value'] || {})['isActing'] ? ((func_8eVQj['value'] || {})['ownerEmail'] || '') : '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "prospectEditCall",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 55
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af335148d8b477b0735c5ba",
+  "key": "e_data_source:e_6af335148d8b477b0735c5ba",
+  "schemaVersion": 1,
+  "version": 55
+}

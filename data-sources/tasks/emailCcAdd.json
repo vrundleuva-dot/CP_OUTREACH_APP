@@ -1,0 +1,158 @@
+{
+  "entity": {
+    "createdTime": 1793135515399,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330667,
+      "deployedBy": 3,
+      "entityVersion": 162,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ada74bd06a1ec756ea3c08b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330672,
+    "modifiedTime": 1796129330672,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_UYecn",
+              "payload": {
+                "title": "Could not save this change. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_J3Oc6"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_DfXFi",
+              "payload": {
+                "dataSourceId": "e_6ad91c83f74f296705c5910a",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ada74bd06a1ec756ea3c08b['data']?.['ok'] === true) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_4CSfH"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ygCnO",
+              "payload": {
+                "title": "{{ e_6ada74bd06a1ec756ea3c08b['data']?.['message'] || 'You do not have access to change this task.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ada74bd06a1ec756ea3c08b['data']?.['ok'] !== true) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_NBw6v"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 413
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskId"
+        },
+        {
+          "p": "inputs.parameters.patch"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        },
+        {
+          "id": "e_6ad91c83f74f296705c5910a",
+          "p": [
+            "e_6ad91c83f74f296705c5910a['data']['properties']['emails']['cc']"
+          ]
+        },
+        {
+          "id": "b_B9kYh",
+          "p": [
+            "b_B9kYh['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6eaf3f3af8b4e47544e99",
+        "parameters": {
+          "patch": "{{ { emails: { cc: (Array.from(new Set([...(e_6ad91c83f74f296705c5910a['data']['properties']['emails']['cc']||[]), ...(b_B9kYh['value']||'').split(/[,;\\s]+/).map(function(s){return s.trim().toLowerCase();}).filter(function(s){return s && /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(s);})]))) } } }}",
+          "taskId": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "emailCcAdd",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 162
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ada74bd06a1ec756ea3c08b",
+  "key": "e_data_source:e_6ada74bd06a1ec756ea3c08b",
+  "schemaVersion": 1,
+  "version": 162
+}

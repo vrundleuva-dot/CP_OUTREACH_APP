@@ -1,0 +1,167 @@
+{
+  "entity": {
+    "createdTime": 1795799594960,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321551,
+      "deployedBy": 3,
+      "entityVersion": 13,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b08851ff778261c39178258",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321556,
+    "modifiedTime": 1796129321556,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_n4T14",
+              "payload": {
+                "title": "Could not mark this touch done. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_u09ZQ"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_xk6Fi",
+              "payload": {
+                "title": "Task marked done",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GT",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6b08851ff778261c39178258['data'] || {})['succeeded'] || 0 }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_mO8Lt"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_FXnEZ",
+              "payload": {
+                "description": "{{ (e_6b08851ff778261c39178258['data'] || {})['message'] || (((e_6b08851ff778261c39178258['data'] || {})['results'] || [])[0] || {})['note'] || (((e_6b08851ff778261c39178258['data'] || {})['results'] || [])[0] || {})['error'] || 'Nothing was saved. Try again.' }}",
+                "title": "Could not mark this task done",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6b08851ff778261c39178258['data'] || {})['succeeded'] || 0 }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_MqtwX"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_RP4T0",
+              "payload": {
+                "dataSourceId": "e_6b08851ff778261c3917825a",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_vvJdT"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_4LZj5",
+              "payload": {
+                "dataSourceId": "e_6b08a279466277122d5100ee",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_6xIdL"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3277
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskIds"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_dHpUt",
+          "p": [
+            "b_dHpUt['selectedRow']['taskId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6add038d97a3bf334da1e60b",
+        "parameters": {
+          "action": "complete",
+          "taskIds": "{{ [b_dHpUt['selectedRow']['taskId']] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b088473f778261c3917742f",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "doneLinkedInTaskDs",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 13
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b08851ff778261c39178258",
+  "key": "e_data_source:e_6b08851ff778261c39178258",
+  "schemaVersion": 1,
+  "version": 13
+}

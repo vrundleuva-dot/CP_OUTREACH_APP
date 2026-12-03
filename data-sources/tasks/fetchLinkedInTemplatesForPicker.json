@@ -1,0 +1,72 @@
+{
+  "entity": {
+    "createdTime": 1794518812693,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323251,
+      "deployedBy": 3,
+      "entityVersion": 34,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af624b4746b8e003d02af73",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323258,
+    "modifiedTime": 1796129323258,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16520
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_templates",
+        "page": {
+          "limit": 100,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ op: 'AND', values: [ { op: 'OR', values: [ { field: 'properties_channel', op: 'IN', values: ['LinkedIn','Linkedin'] }, { field: 'properties_type', op: 'IN', values: ['linkedin','linkedIn','LinkedIn'] } ] }, { field: 'properties_Status', op: 'NOT_EQUAL', values: ['ARCHIVED'] } ] }) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchLinkedInTemplatesForPicker",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 34
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af624b4746b8e003d02af73",
+  "key": "e_data_source:e_6af624b4746b8e003d02af73",
+  "schemaVersion": 1,
+  "version": 34
+}

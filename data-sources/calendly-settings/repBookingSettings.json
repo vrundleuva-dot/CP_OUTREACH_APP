@@ -1,0 +1,312 @@
+{
+  "entity": {
+    "createdTime": 1795376438558,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322280,
+      "deployedBy": 3,
+      "entityVersion": 11,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b01a307227d6877f31243d9",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322284,
+    "modifiedTime": 1796129322284,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_0b8Mn",
+              "payload": {
+                "position": "bottom-center",
+                "title": "Couldn't load your booking profile.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_iT7Pd"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_ECRbr",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ ((e_6b01a307227d6877f31243d9['data']?.['bookingProfile']?.['properties']?.['isPublished'] === true && !!e_6b01a307227d6877f31243d9['data']?.['repSetting']?.['properties']?.['bookingUrl']) && e_6b01a307227d6877f31243d9['data']?.['pageData']?.['accentColor']) || '#2563EB' }}"
+                },
+                "variableId": "var_xPdlE"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ !!e_6b01a307227d6877f31243d9['data']?.['repSetting']?.['properties']?.['bookingUrl'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_jkSjh"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_CnecI",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ ((e_6b01a307227d6877f31243d9['data']?.['bookingProfile']?.['properties']?.['isPublished'] === true && !!e_6b01a307227d6877f31243d9['data']?.['repSetting']?.['properties']?.['bookingUrl']) && e_6b01a307227d6877f31243d9['data']?.['pageData']?.['hostPanelColor']) || '#111827' }}"
+                },
+                "variableId": "var_q6L8q"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ !!e_6b01a307227d6877f31243d9['data']?.['repSetting']?.['properties']?.['bookingUrl'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ubPj3"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_BYSpJ",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ ((e_6b01a307227d6877f31243d9['data']?.['bookingProfile']?.['properties']?.['isPublished'] === true && !!e_6b01a307227d6877f31243d9['data']?.['repSetting']?.['properties']?.['bookingUrl']) && e_6b01a307227d6877f31243d9['data']?.['pageData']?.['logoAssetUrl']) || '' }}"
+                },
+                "variableId": "var_kZU3i"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ !!e_6b01a307227d6877f31243d9['data']?.['repSetting']?.['properties']?.['bookingUrl'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_dyO9v"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_ZQ2c8",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ ((e_6b01a307227d6877f31243d9['data']?.['bookingProfile']?.['properties']?.['isPublished'] === true && !!e_6b01a307227d6877f31243d9['data']?.['repSetting']?.['properties']?.['bookingUrl']) && e_6b01a307227d6877f31243d9['data']?.['pageData']?.['repTimeZone']) || (Intl.DateTimeFormat().resolvedOptions().timeZone) || 'UTC' }}"
+                },
+                "variableId": "var_bIJ9J"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ !!e_6b01a307227d6877f31243d9['data']?.['repSetting']?.['properties']?.['bookingUrl'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_evYB0"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_hVUUU",
+              "payload": {
+                "dataSourceId": "e_6ae25ce229ad2148060d5a7b",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6b01a307227d6877f31243d9['data']?.['ok'] === true }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_qKroi"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_hCZwy",
+              "onSuccessActions": [
+                {
+                  "actionType": "setInterfaceSessionStorage",
+                  "id": "act_YiWpO",
+                  "payload": {
+                    "operation": "REMOVE",
+                    "path": "sdrActingAs"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_TvBLs",
+                  "payload": {
+                    "dataSourceId": "e_6b01a307227d6877f31243d9",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "Your access to {{ sessionStorage['sdrActingAs']?.['ownerName'] || 'your colleague' }}'s work has ended",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6b01a307227d6877f31243d9['data']?.['ok'] !== true && ['NO_GRANT', 'AREA_NOT_GRANTED'].includes(e_6b01a307227d6877f31243d9['data']?.['code']) && !!sessionStorage['sdrActingAs']?.['ownerEmail'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_QHXrN"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_A8he1",
+              "payload": {
+                "position": "bottom-center",
+                "title": "Couldn't load the booking settings.",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6b01a307227d6877f31243d9['data']?.['ok'] === false && !['NO_GRANT', 'AREA_NOT_GRANTED'].includes(e_6b01a307227d6877f31243d9['data']?.['code']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_6nO2s"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3269
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "sessionStorage",
+          "p": [
+            "sessionStorage['sdrActingAs']['ownerEmail']",
+            "sessionStorage['sdrActingAs']['scopeMode']",
+            "sessionStorage['sdrActingAs']['areas']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b01985c78687c490ee104db",
+        "executeOnSameVM": false,
+        "inheritParentRuntimeConnections": false,
+        "parameters": {
+          "viewAs": "{{ (sessionStorage['sdrActingAs']?.['ownerEmail'] && (sessionStorage['sdrActingAs']?.['scopeMode'] === 'everything' || (sessionStorage['sdrActingAs']?.['areas'] || []).includes('meetings'))) ? sessionStorage['sdrActingAs']['ownerEmail'] : '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6ae2589195bd7673ce589bbf",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "repBookingSettings",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 11
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b01a307227d6877f31243d9",
+  "key": "e_data_source:e_6b01a307227d6877f31243d9",
+  "schemaVersion": 1,
+  "version": 11
+}

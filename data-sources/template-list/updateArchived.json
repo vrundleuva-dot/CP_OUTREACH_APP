@@ -1,0 +1,162 @@
+{
+  "entity": {
+    "createdTime": 1792148216666,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334427,
+      "deployedBy": 3,
+      "entityVersion": 182,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4e293cac1c9e6504836e8d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334432,
+    "modifiedTime": 1796129334432,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_xeiHF",
+              "payload": {
+                "title": "Failed to archive",
+                "type": "success"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_nd6u4"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_UUgtC",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5fd",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_R6uaF"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_EJJMo",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5f3",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_DGNHn"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_NFi0g",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5f0",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_PnikC"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_kXI8K",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5ef",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_sFDjw"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_update_records",
+        "resourceVersion": 657
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_D5faA",
+          "p": [
+            "var_D5faA['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToUpdate": "SINGLE",
+        "object_type": "cp_templates",
+        "page": {
+          "limit": 20,
+          "offset": 0
+        },
+        "skipIfBlank": false,
+        "skipSchemaValidation": true,
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ var_D5faA['value'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        },
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.Status",
+            "setValue": "ARCHIVED"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5ca",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "updateArchived",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 182
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4e293cac1c9e6504836e8d",
+  "key": "e_data_source:e_6a4e293cac1c9e6504836e8d",
+  "schemaVersion": 1,
+  "version": 182
+}

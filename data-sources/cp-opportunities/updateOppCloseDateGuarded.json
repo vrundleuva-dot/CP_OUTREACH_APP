@@ -1,0 +1,248 @@
+{
+  "entity": {
+    "createdTime": 1795376438444,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322051,
+      "deployedBy": 3,
+      "entityVersion": 10,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0202aa1f109f7608691caf",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322056,
+    "modifiedTime": 1796129322056,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "skip"
+                },
+                "property": "{{ (function(){ var cs=b_k61KY['changesetList']||[]; var last=cs[cs.length-1]||{}; var id=last['id']||((b_k61KY['selectedRow']||{})['id']); var v; var f=(last['updateFields']||[]).find(function(x){return x && (x.fieldName==='properties.close_date'||x.fieldName==='close_date');}); if(f) v=f['value']; if(v===undefined){ var m=((b_k61KY['changesetMap']||{})[id])||{}; v=(m['properties']||{})['close_date']; if(v===undefined) v=m['properties.close_date']; if(v===undefined) v=m['close_date']; } return (v===undefined||v===null||v==='') ? 'skip' : 'run'; })() }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_kgIn5",
+              "payload": {
+                "title": "Could not update the close date. Please try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_QlTGe"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_8lMvJ",
+              "payload": {
+                "description": "{{ ((e_6b06b369f778261c39ddd42b?.['data']?.['objects']?.[0]?.['properties']?.['salesforceEnabled'] !== true) || (e_6b0202aa1f109f7608691caf['data'] || {})['sfStatus'] === 'disabled') ? 'Saved in the app (Salesforce not connected)' : ((e_6b0202aa1f109f7608691caf['data'] || {})['sfStatus'] === 'pending' ? 'Saved; syncing to Salesforce' : '') }}",
+                "title": "Close date updated",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6b0202aa1f109f7608691caf['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_c8mbp"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_KLP17",
+              "payload": {
+                "dataSourceId": "e_6a4cfcab9e17db0d2934165e",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6b0202aa1f109f7608691caf['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_EqeDp"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_TUazz",
+              "payload": {
+                "title": "{{ e_6b0202aa1f109f7608691caf['data']['message'] || 'Could not update the close date. Please try again.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6b0202aa1f109f7608691caf['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Z1S2s"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_5dHdd",
+              "payload": {
+                "description": "{{ (e_6b0202aa1f109f7608691caf['data'] || {})['sfMessage'] || 'The change is saved in the app.' }}",
+                "title": "Salesforce did not accept this change",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6b0202aa1f109f7608691caf['data']['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "refused"
+                      },
+                      "property": "{{ (e_6b0202aa1f109f7608691caf['data'] || {})['sfStatus'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ e_6b06b369f778261c39ddd42b?.['data']?.['objects']?.[0]?.['properties']?.['salesforceEnabled'] === true ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_utImR"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3270
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.parameters.opportunityRecordId"
+        },
+        {
+          "p": "inputs.parameters.fields"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_k61KY",
+          "p": [
+            "b_k61KY['changesetList']",
+            "b_k61KY['selectedRow']",
+            "b_k61KY['changesetMap']",
+            "b_k61KY['currentData']"
+          ]
+        },
+        {
+          "id": "func_W4L8p",
+          "p": [
+            "func_W4L8p['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b01f74a53064d20415894e9",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "update_fields",
+          "fields": "{{ { \"close_date\": (function (v) { if (v === undefined || v === null || v === '') { return v; } if (typeof v === 'number') { return v; } var n = Number(v); if (!isNaN(n)) { return n; } var p = Date.parse(String(v)); return isNaN(p) ? v : p; })((function(){ var cs=b_k61KY['changesetList']||[]; var last=cs[cs.length-1]||{}; var id=last['id']||((b_k61KY['selectedRow']||{})['id']); var v; var f=(last['updateFields']||[]).find(function(x){return x && (x.fieldName==='properties.close_date'||x.fieldName==='close_date');}); if(f) v=f['value']; if(v===undefined){ var m=((b_k61KY['changesetMap']||{})[id])||{}; v=(m['properties']||{})['close_date']; if(v===undefined) v=m['properties.close_date']; if(v===undefined) v=m['close_date']; } if(v===undefined){ var rows=b_k61KY['currentData']||[]; var r=rows.find(function(x){return x && x['id']===id;}) || ((((b_k61KY['selectedRow']||{})['id'])===id) ? b_k61KY['selectedRow'] : null); var cur=r ? ((r['properties']||{})['close_date']) : undefined; v=cur; } return v; })()) } }}",
+          "opportunityRecordId": "{{ (function(){ var cs=b_k61KY['changesetList']||[]; var last=cs[cs.length-1]; return (last && last['id']) || ((b_k61KY['selectedRow']||{})['id']) || ''; })() }}",
+          "viewAs": "{{ ((func_W4L8p['value'] || {})['viewAs']) || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d6",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "updateOppCloseDateGuarded",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 10
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0202aa1f109f7608691caf",
+  "key": "e_data_source:e_6b0202aa1f109f7608691caf",
+  "schemaVersion": 1,
+  "version": 10
+}

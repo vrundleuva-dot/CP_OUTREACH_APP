@@ -1,0 +1,247 @@
+{
+  "entity": {
+    "createdTime": 1795799611466,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335504,
+      "deployedBy": 3,
+      "entityVersion": 37,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6b09348bdfeb7c2b380bfba1",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335509,
+    "modifiedTime": 1796129335509,
+    "ownerUserId": 795,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6b088473f778261c3917742f",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_0lpnj['component']['content']['label']": {
+          "value": "hidden column"
+        },
+        "b_1YBA5['component']['content']['value']": {
+          "value": "{{ (var_lhhuD['value'] || []).length ? 'Owner \u00b7 ' + var_lhhuD['value'].length : 'Owner' }}"
+        },
+        "b_4EXbj['component']['content']['value']": {
+          "value": "{{ ((func_FUuEt['value'] || {})['counts'] || {})['Send message'] || 0 }}"
+        },
+        "b_7L1kt['component']['content']['value']": {
+          "value": "Open"
+        },
+        "b_8qDIZ['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_8tW04['component']['content']['inputs']['pageKey']": {
+          "value": "linkedin_tasks"
+        },
+        "b_9EK6S['component']['content']['schema']['schema']['properties']['owner']['title']": {
+          "value": "Owners"
+        },
+        "b_DGKNK['component']['content']['value']": {
+          "value": "Connection requests, messages and profile touches from your sequences."
+        },
+        "b_Dtohp['component']['content']['value']": {
+          "value": "LinkedIn tasks"
+        },
+        "b_E5eLZ['component']['content']['value']": {
+          "value": "View profile"
+        },
+        "b_FB4f0['component']['content']['schema']['layout']['description']['ui:placeholder']": {
+          "value": "Add any notes for this task\u2026"
+        },
+        "b_FB4f0['component']['content']['schema']['layout']['linkedinMessage']['ui:placeholder']": {
+          "value": "Write the LinkedIn message."
+        },
+        "b_FB4f0['component']['content']['schema']['layout']['prospect']['ui:placeholder']": {
+          "value": "Select a prospect"
+        },
+        "b_FB4f0['component']['content']['schema']['layout']['stepTitle']['ui:placeholder']": {
+          "value": "e.g. Send a connection request"
+        },
+        "b_FB4f0['component']['content']['schema']['schema']['properties']['description']['title']": {
+          "value": "Description"
+        },
+        "b_FB4f0['component']['content']['schema']['schema']['properties']['dueAt']['title']": {
+          "value": "Due date & time"
+        },
+        "b_FB4f0['component']['content']['schema']['schema']['properties']['linkedinMessage']['title']": {
+          "value": "Message"
+        },
+        "b_FB4f0['component']['content']['schema']['schema']['properties']['priority']['oneOf']['0']['title']": {
+          "value": "Low"
+        },
+        "b_FB4f0['component']['content']['schema']['schema']['properties']['priority']['oneOf']['1']['title']": {
+          "value": "Medium"
+        },
+        "b_FB4f0['component']['content']['schema']['schema']['properties']['priority']['oneOf']['2']['title']": {
+          "value": "High"
+        },
+        "b_FB4f0['component']['content']['schema']['schema']['properties']['priority']['title']": {
+          "value": "Priority"
+        },
+        "b_FB4f0['component']['content']['schema']['schema']['properties']['prospect']['title']": {
+          "value": "Prospect"
+        },
+        "b_FB4f0['component']['content']['schema']['schema']['properties']['stepTitle']['title']": {
+          "value": "Title"
+        },
+        "b_Fz1x8['component']['content']['value']": {
+          "value": "Add Task"
+        },
+        "b_GYYst['component']['content']['value']": {
+          "value": "Clear"
+        },
+        "b_HXwCQ['component']['content']['value']": {
+          "value": "Clear"
+        },
+        "b_Jw7Lz['component']['content']['value']": {
+          "value": "Overdue"
+        },
+        "b_K6VC4['component']['content']['value']": {
+          "value": "All"
+        },
+        "b_MRSpq['component']['content']['schema']['schema']['properties']['sequence']['title']": {
+          "value": "Sequences"
+        },
+        "b_OkMpb['component']['content']['value']": {
+          "value": "{{ ((func_FUuEt['value'] || {})['counts'] || {})['Connection request'] || 0 }}"
+        },
+        "b_Qh3rG['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_R6VmG['component']['content']['value']": {
+          "value": "{{ (var_VLHUL['value'] || []).length ? 'Sequence \u00b7 ' + var_VLHUL['value'].length : 'Sequence' }}"
+        },
+        "b_T9pS6['component']['content']['value']": {
+          "value": "Loading LinkedIn touches\u2026"
+        },
+        "b_U5dXO['component']['content']['value']": {
+          "value": "Connection request"
+        },
+        "b_VGuho['component']['content']['value']": {
+          "value": "Sorted by due date"
+        },
+        "b_WQ0G7['component']['content']['value']": {
+          "value": "Could not load LinkedIn tasks. Try again in a moment."
+        },
+        "b_XwSPK['component']['content']['value']": {
+          "value": "Activity / Tasks"
+        },
+        "b_clqxG['component']['content']['value']": {
+          "value": "{{ (e_6b08a279466277122d5100ee['data'] && e_6b08a279466277122d5100ee['data']['count'] !== undefined) ? e_6b08a279466277122d5100ee['data']['count'] : ((func_FUuEt['value'] || {})['totalOpen'] || 0) }}"
+        },
+        "b_dD87u['component']['content']['value']": {
+          "value": "{{ (func_FUuEt['value'] || {})['emptyMessage'] || 'No open LinkedIn tasks right now.' }}"
+        },
+        "b_dHpUt['component']['content']['columns']['0']['addOns']['fallbackValue']": {
+          "value": "LinkedIn touch"
+        },
+        "b_dHpUt['component']['content']['columns']['0']['label']": {
+          "value": "Task"
+        },
+        "b_dHpUt['component']['content']['columns']['1']['addOns']['fallbackValue']": {
+          "value": "Unknown prospect"
+        },
+        "b_dHpUt['component']['content']['columns']['1']['label']": {
+          "value": "Contact"
+        },
+        "b_dHpUt['component']['content']['columns']['2']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_dHpUt['component']['content']['columns']['2']['label']": {
+          "value": "Account"
+        },
+        "b_dHpUt['component']['content']['columns']['3']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_dHpUt['component']['content']['columns']['3']['label']": {
+          "value": "Due"
+        },
+        "b_dHpUt['component']['content']['columns']['4']['label']": {
+          "value": "Owner"
+        },
+        "b_dHpUt['component']['content']['columns']['5']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_dHpUt['component']['content']['columns']['5']['label']": {
+          "value": "Type"
+        },
+        "b_dHpUt['component']['content']['columns']['6']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_dHpUt['component']['content']['columns']['6']['label']": {
+          "value": "Status"
+        },
+        "b_dHpUt['component']['content']['columns']['7']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_dHpUt['component']['content']['columns']['7']['label']": {
+          "value": "Created"
+        },
+        "b_dHpUt['component']['content']['columns']['8']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_dHpUt['component']['content']['columns']['8']['label']": {
+          "value": "Completed on"
+        },
+        "b_dHpUt['component']['content']['rowActions']['0']['label']": {
+          "value": "Open profile"
+        },
+        "b_dHpUt['component']['content']['rowActions']['1']['label']": {
+          "value": "Done"
+        },
+        "b_dHpUt['events']['3']['action']['payload']['description']": {
+          "value": "Only its owner can open it in Task Queue."
+        },
+        "b_dHpUt['events']['3']['action']['payload']['title']": {
+          "value": "{{ 'This task belongs to ' + (((b_dHpUt['selectedRow'] || {})['ui'] || {})['ownerName'] || 'another rep') }}"
+        },
+        "b_ejKrZ['component']['content']['placeholder']": {
+          "value": "Search tasks"
+        },
+        "b_hoN5y['component']['content']['value']": {
+          "value": "Send message"
+        },
+        "b_hyIPB['component']['content']['value']": {
+          "value": "Upcoming"
+        },
+        "b_iePFY['component']['content']['value']": {
+          "value": "{{ ((func_FUuEt['value'] || {})['counts'] || {})['View profile'] || 0 }}"
+        },
+        "b_otYWH['component']['content']['value']": {
+          "value": "Interact with post"
+        },
+        "b_pawOe['component']['content']['value']": {
+          "value": "{{ ((func_FUuEt['value'] || {})['counts'] || {})['Interact with post'] || 0 }}"
+        },
+        "b_qN0Yj['component']['content']['value']": {
+          "value": "Task"
+        },
+        "b_sAI6F['component']['content']['label']": {
+          "value": "hidden column"
+        },
+        "b_t1RP7['component']['content']['value']": {
+          "value": "Add LinkedIn task"
+        },
+        "b_ulpby['component']['content']['value']": {
+          "value": "Due today"
+        },
+        "b_zyod7['component']['content']['value']": {
+          "value": "{{ (func_FUuEt['value'] || {})['resultLabel'] || '0 results' }}"
+        }
+      }
+    },
+    "standard": false,
+    "version": 37
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6b09348bdfeb7c2b380bfba1",
+  "key": "e_i18n_namespace:e_6b09348bdfeb7c2b380bfba1",
+  "schemaVersion": 1,
+  "version": 37
+}

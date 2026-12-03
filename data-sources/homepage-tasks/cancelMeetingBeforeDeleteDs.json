@@ -1,0 +1,237 @@
+{
+  "entity": {
+    "createdTime": 1793368016186,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326578,
+      "deployedBy": 3,
+      "entityVersion": 123,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae48ee77a5baa53a94bbfdd",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326584,
+    "modifiedTime": 1796129326584,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_cbITV",
+              "payload": {
+                "description": "Please try again.",
+                "position": "bottom-center",
+                "title": "Couldn't cancel the meeting",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_gWmhM"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_Y0K0u",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ false }}"
+                },
+                "variableId": "var_tBCvh"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_jyYZy"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_VxJzZ",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "Couldn't cancel the meeting. Try again."
+                },
+                "variableId": "var_sNcWo"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_fZZBj"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_6JjjN",
+              "payload": {
+                "dataSourceId": "e_6aeb23e600c509147d8a808b",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae48ee77a5baa53a94bbfdd['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_8rBtn"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_fYZS2",
+              "payload": {
+                "description": "{{ e_6ae48ee77a5baa53a94bbfdd['data']['errorMessage'] || 'Please try again.' }}",
+                "position": "bottom-center",
+                "title": "Couldn't cancel the meeting",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae48ee77a5baa53a94bbfdd['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_1xU9t"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_RvSyz",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ false }}"
+                },
+                "variableId": "var_tBCvh"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae48ee77a5baa53a94bbfdd['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_7uSb1"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_g2tpl",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6ae48ee77a5baa53a94bbfdd['data']['errorMessage'] || \"Couldn't cancel the meeting. Try again.\" }}"
+                },
+                "variableId": "var_sNcWo"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae48ee77a5baa53a94bbfdd['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_qGRDN"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3193
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.meetingId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6ae48ede7a5baa53a94bbe92",
+          "p": [
+            "e_6ae48ede7a5baa53a94bbe92['data']['objects'][0]['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae3d30b6c50a7193ce92b20",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "cancel",
+          "meetingId": "{{ e_6ae48ede7a5baa53a94bbe92['data']['objects'][0]['id'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "cancelMeetingBeforeDeleteDs",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 123
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae48ee77a5baa53a94bbfdd",
+  "key": "e_data_source:e_6ae48ee77a5baa53a94bbfdd",
+  "schemaVersion": 1,
+  "version": 123
+}

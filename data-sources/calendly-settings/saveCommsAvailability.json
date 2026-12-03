@@ -1,0 +1,120 @@
+{
+  "entity": {
+    "createdTime": 1794313613520,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325256,
+      "deployedBy": 3,
+      "entityVersion": 60,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af2edfa49de75340f33b11a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325262,
+    "modifiedTime": 1796129325262,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_u65im",
+              "payload": {
+                "position": "bottom-center",
+                "title": "Couldn't save general availability.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_cxlAv"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_update_record_by_id",
+        "resourceVersion": 16513,
+        "type": "APPLICATION"
+      },
+      "dP": [
+        {
+          "p": "inputs.recordId"
+        },
+        {
+          "p": "inputs.record.commsSendWindowStart"
+        },
+        {
+          "p": "inputs.record.commsSendWindowEnd"
+        },
+        {
+          "p": "inputs.record.commsActiveDays"
+        },
+        {
+          "p": "inputs.record.owner_id"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        },
+        {
+          "id": "b_Q5066",
+          "p": [
+            "b_Q5066['value']"
+          ]
+        },
+        {
+          "id": "b_4M57S",
+          "p": [
+            "b_4M57S['value']"
+          ]
+        },
+        {
+          "id": "func_gNWlE",
+          "p": [
+            "func_gNWlE['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "OBJ_sdr_rep_setting",
+        "record": {
+          "commsActiveDays": "{{ func_gNWlE['value'] }}",
+          "commsSendWindowEnd": "{{ b_4M57S['value'] }}",
+          "commsSendWindowStart": "{{ b_Q5066['value'] }}",
+          "owner_id": "{{ userContext['id'] }}"
+        },
+        "recordId": "{{ userContext['id'] }}",
+        "upsert": true
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6ae2589195bd7673ce589bbf",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "saveCommsAvailability",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 60
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af2edfa49de75340f33b11a",
+  "key": "e_data_source:e_6af2edfa49de75340f33b11a",
+  "schemaVersion": 1,
+  "version": 60
+}

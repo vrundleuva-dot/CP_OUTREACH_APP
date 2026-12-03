@@ -1,0 +1,239 @@
+{
+  "entity": {
+    "createdTime": 1793796750249,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325888,
+      "deployedBy": 3,
+      "entityVersion": 69,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6aeb23e6336f1b3fe21ca961",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325893,
+    "modifiedTime": 1796129325893,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_OEMw4",
+              "payload": {
+                "description": "{{ (e_6aeb23e6336f1b3fe21ca961['error'] || {})['message'] || 'Please try again.' }}",
+                "title": "Couldn't delete this task",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_3gtAD"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_gXCR9",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ var_UAnkh['value'] || var_B3SwE['value'] }}"
+                },
+                "variableId": "var_B3SwE"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((e_6aeb23e6336f1b3fe21ca961['data'] || {})['status'] === 'ok' && (e_6aeb23e6336f1b3fe21ca961['data'] || {})['allowed'] !== false && String((e_6aeb23e6336f1b3fe21ca961['data'] || {})['code'] || '').toUpperCase() !== 'NOT_DELETABLE') ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_xG5lU"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_P2ldu",
+              "payload": {
+                "modalId": "b_7dX5k",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((e_6aeb23e6336f1b3fe21ca961['data'] || {})['status'] === 'ok' && (e_6aeb23e6336f1b3fe21ca961['data'] || {})['allowed'] !== false && String((e_6aeb23e6336f1b3fe21ca961['data'] || {})['code'] || '').toUpperCase() !== 'NOT_DELETABLE') ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_jOtMl"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Qkziv",
+              "payload": {
+                "description": "{{ (((((((e_6b06a0b8dfeb7c2b38bdb01e['data'] || {})['objects'] || [])[0] || {})['properties'] || {})['salesforceEnabled']) === true) ? (({ 'pending': 'Saved; syncing to Salesforce', 'disabled': 'Saved in the app (Salesforce not connected)', 'refused': String((e_6aeb23e6336f1b3fe21ca961['data'] || {})['sfMessage'] || '') })[String((e_6aeb23e6336f1b3fe21ca961['data'] || {})['sfStatus'] || '')] || '') : 'Saved in the app (Salesforce not connected)') }}",
+                "title": "Task deleted",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((e_6aeb23e6336f1b3fe21ca961['data'] || {})['status'] === 'ok' && (e_6aeb23e6336f1b3fe21ca961['data'] || {})['allowed'] !== false && String((e_6aeb23e6336f1b3fe21ca961['data'] || {})['code'] || '').toUpperCase() !== 'NOT_DELETABLE') ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_IiWDG"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_c7uFU",
+              "payload": {
+                "description": "{{ (e_6aeb23e6336f1b3fe21ca961['data'] || {})['message'] || 'Please try again.' }}",
+                "title": "Couldn't delete this task",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ ((e_6aeb23e6336f1b3fe21ca961['data'] || {})['status'] === 'ok' && (e_6aeb23e6336f1b3fe21ca961['data'] || {})['allowed'] !== false && String((e_6aeb23e6336f1b3fe21ca961['data'] || {})['code'] || '').toUpperCase() !== 'NOT_DELETABLE') ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_7bJVp"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_npYXh",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ ((var_B3SwE['value'] && var_B3SwE['value'] !== 'undefined' && var_B3SwE['value'] !== 'null') ? var_B3SwE['value'] : pageInputs['taskId']) }}"
+                },
+                "variableId": "var_eFLZZ"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((e_6aeb23e6336f1b3fe21ca961['data'] || {})['status'] === 'ok' && (e_6aeb23e6336f1b3fe21ca961['data'] || {})['allowed'] !== false && String((e_6aeb23e6336f1b3fe21ca961['data'] || {})['code'] || '').toUpperCase() !== 'NOT_DELETABLE') ? 'yes' : 'no' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(!var_UAnkh['value']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_XvG9T"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3197
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6aeb1c1603b6cd105e6819fe",
+        "executeOnSameVM": false,
+        "parameters": {
+          "taskId": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "deleteTaskDetailCallable",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 69
+  },
+  "entityType": "e_data_source",
+  "id": "e_6aeb23e6336f1b3fe21ca961",
+  "key": "e_data_source:e_6aeb23e6336f1b3fe21ca961",
+  "schemaVersion": 1,
+  "version": 69
+}

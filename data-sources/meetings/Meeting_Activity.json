@@ -1,0 +1,103 @@
+{
+  "entity": {
+    "createdTime": 1795376438549,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322262,
+      "deployedBy": 3,
+      "entityVersion": 11,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b01a330343da0002a0ecb49",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322267,
+    "modifiedTime": 1796129322267,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_1zbXq",
+              "payload": {
+                "position": "bottom-center",
+                "title": "Couldn't load this meeting's activity.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_jFJd8"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_M6VX4",
+              "payload": {
+                "functionId": "func_ZPBfm"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Q7iZ9"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3269
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.recordId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_qXljD",
+          "p": [
+            "var_qXljD['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b019837367e8729fce0f8df",
+        "executeOnSameVM": false,
+        "inheritParentRuntimeConnections": false,
+        "parameters": {
+          "limit": 20,
+          "recordId": "{{ (var_qXljD['value'] || {})['id'] || '' }}",
+          "recordType": "sdr_calendar"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adcb22f5236864dd81bfaee",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Meeting_Activity",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 11
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b01a330343da0002a0ecb49",
+  "key": "e_data_source:e_6b01a330343da0002a0ecb49",
+  "schemaVersion": 1,
+  "version": 11
+}

@@ -1,0 +1,681 @@
+{
+  "entity": {
+    "createdTime": 1792148215095,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331198,
+      "deployedBy": 3,
+      "entityVersion": 161,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ad0ab1770b66f57020c89cc",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331204,
+    "modifiedTime": 1796129331204,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_o20Al",
+              "payload": {
+                "description": "{{ e_6ad0ab1770b66f57020c89cc['error']['message'] || '' }}",
+                "title": "Could not add the prospect. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_PXEqL"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_R6ujJ",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_4jAX1",
+                  "payload": {
+                    "blockId": "b_ZLw0s",
+                    "methodName": "resetTextInput",
+                    "methodPayload": {
+                      "resetToDefault": false
+                    }
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_rlGcv",
+                  "payload": {
+                    "blockId": "b_icbKT",
+                    "methodName": "resetTextInput",
+                    "methodPayload": {
+                      "resetToDefault": false
+                    }
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_uszvK",
+                  "payload": {
+                    "blockId": "b_p7RCd",
+                    "methodName": "resetTextInput",
+                    "methodPayload": {
+                      "resetToDefault": false
+                    }
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_cdcT8",
+                  "payload": {
+                    "blockId": "b_fl9Kp",
+                    "methodName": "resetTextInput",
+                    "methodPayload": {
+                      "resetToDefault": false
+                    }
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_5D5cJ",
+                  "payload": {
+                    "blockId": "b_bvLZa",
+                    "methodName": "resetTextInput",
+                    "methodPayload": {
+                      "resetToDefault": false
+                    }
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_pgrkr",
+                  "payload": {
+                    "blockId": "b_WYvHB",
+                    "methodName": "resetTextInput",
+                    "methodPayload": {
+                      "resetToDefault": false
+                    }
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_eE4mA",
+                  "payload": {
+                    "blockId": "b_Ki4EP",
+                    "methodName": "resetTextInput",
+                    "methodPayload": {
+                      "resetToDefault": false
+                    }
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_tLayu",
+                  "payload": {
+                    "blockId": "b_Pabbf",
+                    "methodName": "resetTextInput",
+                    "methodPayload": {
+                      "resetToDefault": false
+                    }
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_wSS0e",
+                  "payload": {
+                    "blockId": "b_4joXy",
+                    "methodName": "resetDropdown",
+                    "methodPayload": {
+                      "resetToDefault": false
+                    }
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_gqQhY",
+                  "payload": {
+                    "blockId": "b_sjzbL",
+                    "methodName": "resetDropdown",
+                    "methodPayload": {
+                      "resetToDefault": false
+                    }
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_sg7wx",
+                  "payload": {
+                    "blockId": "b_o2qsY",
+                    "methodName": "resetDropdown",
+                    "methodPayload": {
+                      "resetToDefault": true
+                    }
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_FQDUG",
+                  "payload": {
+                    "blockId": "b_Eniti",
+                    "methodName": "resetDropdown",
+                    "methodPayload": {
+                      "resetToDefault": true
+                    }
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_Vg0jq",
+                  "payload": {
+                    "blockId": "b_fQt1S",
+                    "methodName": "resetDropdown",
+                    "methodPayload": {
+                      "resetToDefault": true
+                    }
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_tJF5a",
+                  "payload": {
+                    "blockId": "b_tA5PH",
+                    "methodName": "resetTextArea",
+                    "methodPayload": {
+                      "resetToDefault": false
+                    }
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_MUAeV",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ [] }}"
+                    },
+                    "variableId": "var_xXFHd"
+                  }
+                },
+                {
+                  "actionType": "controlModal",
+                  "id": "act_7urTc",
+                  "payload": {
+                    "modalId": "b_xhTlE",
+                    "operation": "hide"
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_xTiCz",
+                  "payload": {
+                    "blockId": "b_GDuoZ",
+                    "methodName": "refetchData"
+                  }
+                }
+              ],
+              "payload": {
+                "description": "{{ String(e_6ad0ab1770b66f57020c89cc['data']['salesforceId'] || '').trim() ? 'Created as a Salesforce ' + (e_6ad0ab1770b66f57020c89cc['data']['salesforceObjectType'] || 'record') + ' (' + e_6ad0ab1770b66f57020c89cc['data']['salesforceId'] + ')' : (((func_4RRaN['value'] || {})['on'] === true ? (({ 'pending': 'Saved; syncing to Salesforce', 'disabled': 'Saved in the app (Salesforce not connected)' })[(e_6ad0ab1770b66f57020c89cc['data'] || {})['sfStatus']] || '') : 'Saved in the app (Salesforce not connected)') || e_6ad0ab1770b66f57020c89cc['data']['message'] || 'Added in the app; Salesforce was not updated') }}",
+                "title": "{{ String(e_6ad0ab1770b66f57020c89cc['data']['salesforceId'] || '').trim() ? 'Prospect added and created in Salesforce' : 'Prospect added' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6ad0ab1770b66f57020c89cc['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_GSDeB"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_C3P0v",
+              "payload": {
+                "autoHideDuration": 6000,
+                "description": "{{ e_6ad0ab1770b66f57020c89cc['data']['message'] || 'No details were returned.' }}",
+                "title": "{{ ({ duplicate: 'This prospect already exists', invalid: 'Check the prospect details', sf_error: 'Salesforce rejected the prospect' })[e_6ad0ab1770b66f57020c89cc['data']['status']] || 'The prospect was not added' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6ad0ab1770b66f57020c89cc['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ptSKt"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_DNCNK",
+              "payload": {
+                "dataSourceId": "e_6adcba58925d282255f85817",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6ad0ab1770b66f57020c89cc['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_4VuAB"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_zqdbj",
+              "payload": {
+                "dataSourceId": "e_6adcba870881d2257a38a851",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6ad0ab1770b66f57020c89cc['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_SjOLc"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_5fvgd",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ [] }}"
+                },
+                "variableId": "var_3Sapj"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6ad0ab1770b66f57020c89cc['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_tqdVo"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_CPTdu",
+              "payload": {
+                "blockId": "b_IehfU",
+                "methodName": "resetTextInput",
+                "methodPayload": {
+                  "resetToDefault": false
+                }
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6ad0ab1770b66f57020c89cc['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_yBZfz"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_GeCND",
+              "onSuccessActions": [
+                {
+                  "actionType": "setInterfaceSessionStorage",
+                  "id": "act_7a6Oa",
+                  "payload": {
+                    "operation": "REMOVE",
+                    "path": "sdrActingAs"
+                  }
+                },
+                {
+                  "actionType": "executeScript",
+                  "id": "act_KBYa8",
+                  "payload": {
+                    "script": "setTimeout(function () {\n  e_6ade0f185236864dd83ca99e.trigger();\n  e_6adcba870881d2257a38a851.trigger();\n  e_6adcba58925d282255f85817.trigger();\n  e_6af4b708a6554636e77bb265.trigger();\n}, 500);"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "Your access to {{ sessionStorage['sdrActingAs']?.['ownerName'] || 'your colleague' }}'s work has ended",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((func_8eVQj['value'] || {})['isActing'] && (['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6ad0ab1770b66f57020c89cc['data'] || {})['code']) !== -1 || ['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6ad0ab1770b66f57020c89cc['data'] || {})['reasonCode']) !== -1)) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_cIJit"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ba2pt",
+              "payload": {
+                "description": "{{ (e_6ad0ab1770b66f57020c89cc['data'] || {})['sfMessage'] || 'Salesforce refused this change.' }}",
+                "title": "Salesforce did not accept the change",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "refused"
+                      },
+                      "property": "{{ (e_6ad0ab1770b66f57020c89cc['data'] || {})['sfStatus'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_6KVHt"
+          },
+          {
+            "action": {
+              "actionType": "executeScript",
+              "id": "act_AxRvs",
+              "payload": {
+                "script": "e_6b09531adfeb7c2b38100173.trigger();\ne_6b09531a466277122d663b77.trigger();\ne_6b09531adfeb7c2b3810016c.trigger();\ne_6b09531a466277122d663b7f.trigger();\ne_6b09531a466277122d663b76.trigger();\ne_6b09531adfeb7c2b3810016a.trigger();\ne_6b09531a466277122d663b7b.trigger();\ne_6b09531af778261c39299c9f.trigger();\ne_6b09531a466277122d663b75.trigger();\ne_6b09531a466277122d663b7a.trigger();\ne_6b09531adfeb7c2b38100170.trigger();\ne_6b09531a466277122d663b7d.trigger();\ne_6b09531adfeb7c2b38100168.trigger();\ne_6b09531a466277122d663b71.trigger();\ne_6b09531a466277122d663b82.trigger();\ne_6b09531af778261c39299c9d.trigger();\ne_6b09531adfeb7c2b3810016e.trigger();\ne_6b09531af778261c39299ca1.trigger();"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "created"
+                      },
+                      "property": "{{ e_6ad0ab1770b66f57020c89cc['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_jpjDe"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3155
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.firstName"
+        },
+        {
+          "p": "inputs.parameters.lastName"
+        },
+        {
+          "p": "inputs.parameters.title"
+        },
+        {
+          "p": "inputs.parameters.accountRecordId"
+        },
+        {
+          "p": "inputs.parameters.email"
+        },
+        {
+          "p": "inputs.parameters.persona"
+        },
+        {
+          "p": "inputs.parameters.stage"
+        },
+        {
+          "p": "inputs.parameters.phone"
+        },
+        {
+          "p": "inputs.parameters.linkedinUrl"
+        },
+        {
+          "p": "inputs.parameters.location"
+        },
+        {
+          "p": "inputs.parameters.source"
+        },
+        {
+          "p": "inputs.parameters.notes"
+        },
+        {
+          "p": "inputs.parameters.relationships"
+        },
+        {
+          "p": "inputs.parameters.tags"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_ZLw0s",
+          "p": [
+            "b_ZLw0s['value']"
+          ]
+        },
+        {
+          "id": "b_icbKT",
+          "p": [
+            "b_icbKT['value']"
+          ]
+        },
+        {
+          "id": "b_p7RCd",
+          "p": [
+            "b_p7RCd['value']"
+          ]
+        },
+        {
+          "id": "b_4joXy",
+          "p": [
+            "b_4joXy['value']"
+          ]
+        },
+        {
+          "id": "b_fl9Kp",
+          "p": [
+            "b_fl9Kp['value']"
+          ]
+        },
+        {
+          "id": "b_o2qsY",
+          "p": [
+            "b_o2qsY['value']"
+          ]
+        },
+        {
+          "id": "b_Eniti",
+          "p": [
+            "b_Eniti['value']"
+          ]
+        },
+        {
+          "id": "b_bvLZa",
+          "p": [
+            "b_bvLZa['value']"
+          ]
+        },
+        {
+          "id": "b_WYvHB",
+          "p": [
+            "b_WYvHB['value']"
+          ]
+        },
+        {
+          "id": "b_Ki4EP",
+          "p": [
+            "b_Ki4EP['value']"
+          ]
+        },
+        {
+          "id": "b_sjzbL",
+          "p": [
+            "b_sjzbL['value']"
+          ]
+        },
+        {
+          "id": "b_tA5PH",
+          "p": [
+            "b_tA5PH['value']"
+          ]
+        },
+        {
+          "id": "var_xXFHd",
+          "p": [
+            "var_xXFHd['value']"
+          ]
+        },
+        {
+          "id": "var_3Sapj",
+          "p": [
+            "var_3Sapj['value']"
+          ]
+        },
+        {
+          "id": "func_8eVQj",
+          "p": [
+            "func_8eVQj['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ad0a8986cac1d327e353077",
+        "parameters": {
+          "accountRecordId": "{{ b_4joXy['value'] }}",
+          "email": "{{ b_fl9Kp['value'] }}",
+          "firstName": "{{ b_ZLw0s['value'] }}",
+          "lastName": "{{ b_icbKT['value'] }}",
+          "linkedinUrl": "{{ b_WYvHB['value'] }}",
+          "location": "{{ b_Ki4EP['value'] }}",
+          "notes": "{{ b_tA5PH['value'] }}",
+          "persona": "{{ b_o2qsY['value'] }}",
+          "phone": "{{ b_bvLZa['value'] }}",
+          "relationships": "{{ var_xXFHd['value'] || [] }}",
+          "source": "{{ b_sjzbL['value'] }}",
+          "stage": "{{ b_Eniti['value'] }}",
+          "tags": "{{ var_3Sapj['value'] || [] }}",
+          "title": "{{ b_p7RCd['value'] }}",
+          "viewAs": "{{ (func_8eVQj['value'] || {})['isActing'] ? ((func_8eVQj['value'] || {})['ownerEmail'] || '') : '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "createProspectCall",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 161
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ad0ab1770b66f57020c89cc",
+  "key": "e_data_source:e_6ad0ab1770b66f57020c89cc",
+  "schemaVersion": 1,
+  "version": 161
+}

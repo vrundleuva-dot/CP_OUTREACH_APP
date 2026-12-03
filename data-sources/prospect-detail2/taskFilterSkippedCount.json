@@ -1,0 +1,162 @@
+{
+  "entity": {
+    "createdTime": 1793135514542,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129329466,
+      "deployedBy": 3,
+      "entityVersion": 156,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adc8f5b925d282255f0a611",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329472,
+    "modifiedTime": 1796129329472,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ pageInputs['opportunityId'] }}"
+              },
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": ""
+                },
+                "property": "{{ pageInputs['opportunityId'] }}"
+              }
+            ],
+            "operator": "OR"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 657
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[2].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['opportunityId']"
+          ]
+        },
+        {
+          "id": "func_4g5tC",
+          "p": [
+            "func_4g5tC['value']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['email']"
+          ]
+        },
+        {
+          "id": "func_2xyOr",
+          "p": [
+            "func_2xyOr['value']['skipped']"
+          ]
+        },
+        {
+          "id": "var_WxRJN",
+          "p": [
+            "var_WxRJN['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "searchField": {
+          "expression": "{{ var_WxRJN['value'] }}",
+          "fields": [
+            "properties_prospectName",
+            "properties_generic_taskName"
+          ]
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['opportunityId'] }}"
+              },
+              "property": "properties_opportunityId"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ (func_4g5tC['value'] || {})['ownerEmail'] || userContext['email'] }}"
+              },
+              "property": "properties_userEmail"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ func_2xyOr['value']['skipped'] }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "taskFilterSkippedCount",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 156
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adc8f5b925d282255f0a611",
+  "key": "e_data_source:e_6adc8f5b925d282255f0a611",
+  "schemaVersion": 1,
+  "version": 156
+}

@@ -1,0 +1,133 @@
+{
+  "entity": {
+    "createdTime": 1795079233420,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322627,
+      "deployedBy": 3,
+      "entityVersion": 16,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6afceee811cbb41f95a931cc",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322633,
+    "modifiedTime": 1796129322633,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_PVxyw",
+              "payload": {
+                "title": "Couldn't load email engagement signals",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_PZlzO"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_Qhauw",
+              "payload": {
+                "functionId": "func_cSniz"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_IcgsJ"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16524
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['prospectId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id",
+          "mTm",
+          "cTm",
+          "properties.prospectId",
+          "properties.taskType",
+          "properties.markedSentAt",
+          "properties.emailActivity",
+          "properties.clickCount"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 500,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['prospectId'] }}"
+              },
+              "property": "properties_prospectId"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "Email"
+              },
+              "property": "properties_taskType"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "emailTaskEngagementForProspect",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 16
+  },
+  "entityType": "e_data_source",
+  "id": "e_6afceee811cbb41f95a931cc",
+  "key": "e_data_source:e_6afceee811cbb41f95a931cc",
+  "schemaVersion": 1,
+  "version": 16
+}

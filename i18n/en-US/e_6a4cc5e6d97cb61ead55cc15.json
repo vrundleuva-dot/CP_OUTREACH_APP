@@ -1,0 +1,307 @@
+{
+  "entity": {
+    "createdTime": 1792148221367,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129338812,
+      "deployedBy": 3,
+      "entityVersion": 97,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6a4cc5e6d97cb61ead55cc75",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129338818,
+    "modifiedTime": 1796129338818,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6a4cc5e6d97cb61ead55cc15",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_add_btn['component']['content']['value']": {
+          "value": "+ Add Prospect"
+        },
+        "b_dr_ai_label['component']['content']['value']": {
+          "value": "\u2726 AI INSIGHT"
+        },
+        "b_dr_ai_text['component']['content']['value']": {
+          "value": "Owen replied on LinkedIn \u2014 best time to call is within 24 hours. His score jumped 14 pts today."
+        },
+        "b_dr_avatar['component']['content']['value']": {
+          "value": "{{ (var_prospects['value'].find(p => p.id === var_selectedProspectId['value']) || {}).initials }}"
+        },
+        "b_dr_bd_1_k['component']['content']['value']": {
+          "value": "Email opens"
+        },
+        "b_dr_bd_1_v['component']['content']['value']": {
+          "value": "5 opens this week"
+        },
+        "b_dr_bd_2_k['component']['content']['value']": {
+          "value": "Response rate"
+        },
+        "b_dr_bd_2_v['component']['content']['value']": {
+          "value": "2 replies in last 8 emails"
+        },
+        "b_dr_bd_3_k['component']['content']['value']": {
+          "value": "Meeting history"
+        },
+        "b_dr_bd_3_v['component']['content']['value']": {
+          "value": "0 no-show \u00b7 1 completed"
+        },
+        "b_dr_bd_4_k['component']['content']['value']": {
+          "value": "Recency"
+        },
+        "b_dr_bd_4_v['component']['content']['value']": {
+          "value": "Active today"
+        },
+        "b_dr_bd_label['component']['content']['value']": {
+          "value": "SCORE BREAKDOWN"
+        },
+        "b_dr_close_x['component']['content']['value']": {
+          "value": "\u2715"
+        },
+        "b_dr_ic_in['component']['content']['value']": {
+          "value": "in"
+        },
+        "b_dr_ic_mail['component']['content']['value']": {
+          "value": "\u2709"
+        },
+        "b_dr_ic_phone['component']['content']['value']": {
+          "value": "\u260e"
+        },
+        "b_dr_log['component']['content']['value']": {
+          "value": "\ud83d\udcde Log Call"
+        },
+        "b_dr_name['component']['content']['value']": {
+          "value": "{{ (var_prospects['value'].find(p => p.id === var_selectedProspectId['value']) || {}).name }}"
+        },
+        "b_dr_opp_1_name['component']['content']['value']": {
+          "value": "West Coast Freight Corridor DC Expansion"
+        },
+        "b_dr_opp_1_stage['component']['content']['value']": {
+          "value": "Discovery"
+        },
+        "b_dr_opp_1_val['component']['content']['value']": {
+          "value": "$180,000"
+        },
+        "b_dr_opp_2_name['component']['content']['value']": {
+          "value": "Normal Illinois Yard Deployment"
+        },
+        "b_dr_opp_2_stage['component']['content']['value']": {
+          "value": "Demo"
+        },
+        "b_dr_opp_2_val['component']['content']['value']": {
+          "value": "$320,000"
+        },
+        "b_dr_opp_label['component']['content']['value']": {
+          "value": "LINKED OPPORTUNITIES"
+        },
+        "b_dr_sc_days['component']['content']['value']": {
+          "value": "Last 7 days"
+        },
+        "b_dr_sc_delta['component']['content']['value']": {
+          "value": "{{ (p => p ? (p.delta>=0?'\u2191 +'+p.delta+' pts':'\u2193 '+p.delta+' pts') : '')(var_prospects['value'].find(x => x.id === var_selectedProspectId['value'])) }}"
+        },
+        "b_dr_sc_label['component']['content']['value']": {
+          "value": "RELATIONSHIP SCORE"
+        },
+        "b_dr_sc_val['component']['content']['value']": {
+          "value": "{{ (var_prospects['value'].find(p => p.id === var_selectedProspectId['value']) || {}).score }}"
+        },
+        "b_dr_sched['component']['content']['value']": {
+          "value": "\ud83d\udcc5 Schedule"
+        },
+        "b_dr_send['component']['content']['value']": {
+          "value": "\u2709 Send Email"
+        },
+        "b_dr_sub['component']['content']['value']": {
+          "value": "{{ (p => p ? p.title + ' \u00b7 ' + p.company : '')(var_prospects['value'].find(x => x.id === var_selectedProspectId['value'])) }}"
+        },
+        "b_dr_tl_1_l['component']['content']['value']": {
+          "value": "LinkedIn reply"
+        },
+        "b_dr_tl_1_t['component']['content']['value']": {
+          "value": "Today"
+        },
+        "b_dr_tl_2_l['component']['content']['value']": {
+          "value": "Connection accepted"
+        },
+        "b_dr_tl_2_t['component']['content']['value']": {
+          "value": "2d ago"
+        },
+        "b_dr_tl_3_l['component']['content']['value']": {
+          "value": "Profile viewed"
+        },
+        "b_dr_tl_3_t['component']['content']['value']": {
+          "value": "3d ago"
+        },
+        "b_dr_tl_label['component']['content']['value']": {
+          "value": "INTERACTION TIMELINE"
+        },
+        "b_filter_clock['component']['content']['value']": {
+          "value": "\ud83d\udd52"
+        },
+        "b_filter_label['component']['content']['value']": {
+          "value": "Activity"
+        },
+        "b_filter_select['component']['content']['options']['0']['label']": {
+          "value": "All time"
+        },
+        "b_filter_select['component']['content']['options']['1']['label']": {
+          "value": "Today"
+        },
+        "b_filter_select['component']['content']['options']['2']['label']": {
+          "value": "Yesterday"
+        },
+        "b_filter_select['component']['content']['options']['3']['label']": {
+          "value": "This week"
+        },
+        "b_filter_select['component']['content']['placeholder']": {
+          "value": "Select period"
+        },
+        "b_h_action['component']['content']['value']": {
+          "value": "NEXT ACTION"
+        },
+        "b_h_activity['component']['content']['value']": {
+          "value": "LAST ACTIVITY"
+        },
+        "b_h_company['component']['content']['value']": {
+          "value": "COMPANY"
+        },
+        "b_h_prospect['component']['content']['value']": {
+          "value": "PROSPECT"
+        },
+        "b_h_score['component']['content']['value']": {
+          "value": "REL. SCORE"
+        },
+        "b_h_stage['component']['content']['value']": {
+          "value": "STAGE"
+        },
+        "b_pr_nav_accounts_text['component']['content']['value']": {
+          "value": "Accounts"
+        },
+        "b_pr_nav_activities_chevron['component']['content']['value']": {
+          "value": "\u2228"
+        },
+        "b_pr_nav_activities_label_text['component']['content']['value']": {
+          "value": "Activities"
+        },
+        "b_pr_nav_cadence_chevron['component']['content']['value']": {
+          "value": "\u2228"
+        },
+        "b_pr_nav_cadence_label_text['component']['content']['value']": {
+          "value": "Agentic Cadence"
+        },
+        "b_pr_nav_calls_text['component']['content']['value']": {
+          "value": "Calls"
+        },
+        "b_pr_nav_email_text['component']['content']['value']": {
+          "value": "Email"
+        },
+        "b_pr_nav_forecast_rollup_text['component']['content']['value']": {
+          "value": "Forecast Rollup"
+        },
+        "b_pr_nav_forecasting_chevron['component']['content']['value']": {
+          "value": "\u2228"
+        },
+        "b_pr_nav_forecasting_label_text['component']['content']['value']": {
+          "value": "Forecasting"
+        },
+        "b_pr_nav_home_text['component']['content']['value']": {
+          "value": "Home"
+        },
+        "b_pr_nav_linkedin_text['component']['content']['value']": {
+          "value": "LinkedIn"
+        },
+        "b_pr_nav_opp_text['component']['content']['value']": {
+          "value": "Opportunities"
+        },
+        "b_pr_nav_pipeline_chevron['component']['content']['value']": {
+          "value": "\u2228"
+        },
+        "b_pr_nav_pipeline_label_text['component']['content']['value']": {
+          "value": "Pipeline Analytics & Repo..."
+        },
+        "b_pr_nav_prospects_text['component']['content']['value']": {
+          "value": "Prospects"
+        },
+        "b_pr_nav_scenario_planner_text['component']['content']['value']": {
+          "value": "Scenario Planner"
+        },
+        "b_pr_nav_sequences_text['component']['content']['value']": {
+          "value": "Sequences"
+        },
+        "b_pr_nav_success_plan_text['component']['content']['value']": {
+          "value": "Success Plan"
+        },
+        "b_pr_nav_tasks_text['component']['content']['value']": {
+          "value": "Tasks"
+        },
+        "b_pr_nav_templates_text['component']['content']['value']": {
+          "value": "Templates"
+        },
+        "b_pr_nav_workspace_chevron['component']['content']['value']": {
+          "value": "\u2228"
+        },
+        "b_pr_nav_workspace_label_text['component']['content']['value']": {
+          "value": "Workspace"
+        },
+        "b_pr_sidebar_brand['component']['content']['value']": {
+          "value": "SDR"
+        },
+        "b_pr_sidebar_footer_avatar['component']['content']['value']": {
+          "value": "AL"
+        },
+        "b_pr_sidebar_footer_name['component']['content']['value']": {
+          "value": "Alex Lee"
+        },
+        "b_pr_sidebar_footer_role['component']['content']['value']": {
+          "value": "SDR \u00b7 NAM"
+        },
+        "b_pr_sidebar_toggle_icon['component']['content']['value']": {
+          "value": "\u25c0"
+        },
+        "b_pr_toggle_icon_collapsed['component']['content']['value']": {
+          "value": "\u25b6"
+        },
+        "b_row_score_delta['component']['content']['value']": {
+          "value": "{{ b_repeater['context']['item']['delta'] >= 0 ? '\u2191 +' + b_repeater['context']['item']['delta'] : '\u2193 ' + b_repeater['context']['item']['delta'] }}"
+        },
+        "b_search['component']['content']['placeholder']": {
+          "value": "Search prospects..."
+        },
+        "b_stat_active_label['component']['content']['value']": {
+          "value": "ACTIVE TODAY"
+        },
+        "b_stat_active_val['component']['content']['value']": {
+          "value": "{{ var_prospects['value'].filter(p => { const f = var_activity_filter['value']; const a = p.lastActivity; if (f === 'all_time') return true; if (f === 'today') return a.startsWith('Today'); if (f === 'yesterday') return a.startsWith('Yesterday'); if (f === 'this_week') return a.startsWith('Today') || a.startsWith('Yesterday') || a.startsWith('2d ago') || a.startsWith('3d ago'); return true; }).filter(p => p.lastActivity.startsWith('Today')).length }}"
+        },
+        "b_stat_avg_label['component']['content']['value']": {
+          "value": "AVG SCORE"
+        },
+        "b_stat_avg_val['component']['content']['value']": {
+          "value": "{{ Math.round(var_prospects['value'].filter(p => { const f = var_activity_filter['value']; const a = p.lastActivity; if (f === 'all_time') return true; if (f === 'today') return a.startsWith('Today'); if (f === 'yesterday') return a.startsWith('Yesterday'); if (f === 'this_week') return a.startsWith('Today') || a.startsWith('Yesterday') || a.startsWith('2d ago') || a.startsWith('3d ago'); return true; }).reduce((sum, p, _, arr) => sum + p.score / arr.length, 0)) }}"
+        },
+        "b_stat_total_label['component']['content']['value']": {
+          "value": "TOTAL PROSPECTS"
+        },
+        "b_stat_total_val['component']['content']['value']": {
+          "value": "{{ var_prospects['value'].filter(p => { const f = var_activity_filter['value']; const a = p.lastActivity; if (f === 'all_time') return true; if (f === 'today') return a.startsWith('Today'); if (f === 'yesterday') return a.startsWith('Yesterday'); if (f === 'this_week') return a.startsWith('Today') || a.startsWith('Yesterday') || a.startsWith('2d ago') || a.startsWith('3d ago'); return true; }).length }}"
+        },
+        "b_title['component']['content']['value']": {
+          "value": "Prospects"
+        }
+      }
+    },
+    "standard": false,
+    "version": 97
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6a4cc5e6d97cb61ead55cc75",
+  "key": "e_i18n_namespace:e_6a4cc5e6d97cb61ead55cc75",
+  "schemaVersion": 1,
+  "version": 97
+}

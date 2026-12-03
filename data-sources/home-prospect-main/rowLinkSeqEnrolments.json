@@ -1,0 +1,119 @@
+{
+  "entity": {
+    "createdTime": 1794355240162,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325020,
+      "deployedBy": 3,
+      "entityVersion": 55,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af32aea49de75340f3a5f63",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325024,
+    "modifiedTime": 1796129325024,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ZLuat",
+              "payload": {
+                "description": "Please try again.",
+                "title": "Couldn't load this prospect's sequences",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_pZPQi"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_a8GlF",
+              "payload": {
+                "dataSourceId": "e_6af32c1058206354bd1d4b23",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Pd04Y"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 819
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_wzo7W",
+          "p": [
+            "var_wzo7W['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequence_wise_prospects",
+        "page": {
+          "limit": 2000,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ var_wzo7W['value'] }}"
+              },
+              "property": "properties_prospectId"
+            },
+            {
+              "filter": {
+                "operator": "EXISTS"
+              },
+              "property": "properties_sequenceName"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "rowLinkSeqEnrolments",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 55
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af32aea49de75340f3a5f63",
+  "key": "e_data_source:e_6af32aea49de75340f3a5f63",
+  "schemaVersion": 1,
+  "version": 55
+}

@@ -1,0 +1,133 @@
+{
+  "entity": {
+    "createdTime": 1795799594664,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321000,
+      "deployedBy": 3,
+      "entityVersion": 8,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b092f4edfeb7c2b380b53ac",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321005,
+    "modifiedTime": 1796129321005,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_0yGKW",
+              "payload": {
+                "description": "Close the filter and open it again to retry.",
+                "title": "Could not load the owner list.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_MjBUH"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_9sBHb",
+              "payload": {
+                "functionId": "func_rpq0V"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Jnv2q"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16561
+      },
+      "dpOn": [],
+      "inputs": {
+        "fields": [
+          "properties.ownerName"
+        ],
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 500,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "sortBy": [
+          {
+            "field": "properties_ownerName",
+            "order": "ASC"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": [
+                  "Generic",
+                  "LinkedIn"
+                ]
+              },
+              "property": "properties_taskType"
+            },
+            {
+              "filter": {
+                "operator": "GT",
+                "value": "0"
+              },
+              "property": "properties_dueTime"
+            },
+            {
+              "filter": {
+                "operator": "EXISTS"
+              },
+              "property": "properties_ownerName"
+            },
+            {
+              "filter": {
+                "operator": "NOT_EQUAL",
+                "value": ""
+              },
+              "property": "properties_ownerName"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b088409466277122d4bd59f",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "genericTaskOwnerOptions",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 8
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b092f4edfeb7c2b380b53ac",
+  "key": "e_data_source:e_6b092f4edfeb7c2b380b53ac",
+  "schemaVersion": 1,
+  "version": 8
+}

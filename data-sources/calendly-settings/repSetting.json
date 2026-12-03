@@ -1,0 +1,128 @@
+{
+  "entity": {
+    "createdTime": 1793259679575,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327002,
+      "deployedBy": 3,
+      "entityVersion": 139,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae25cdd18c68d63d6ea391b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327012,
+    "modifiedTime": 1796129327012,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_mGDjs",
+              "payload": {
+                "position": "bottom-center",
+                "title": "Couldn't load your booking profile.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_lUHaw"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_RHJJR",
+              "payload": {
+                "dataSourceId": "e_6ae25ce018c68d63d6ea3948",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_7J8NE"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_cCl0M",
+              "payload": {
+                "dataSourceId": "e_6ae25ce229ad2148060d5a7b",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_19Ep0"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16477
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "numberOfRecordsToFetch": "SINGLE",
+        "object_type": "OBJ_sdr_rep_setting",
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ userContext['id'] }}"
+              },
+              "property": "properties_owner_id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6ae2589195bd7673ce589bbf",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "repSetting",
+      "options": {
+        "cacheConfig": {}
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 139
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae25cdd18c68d63d6ea391b",
+  "key": "e_data_source:e_6ae25cdd18c68d63d6ea391b",
+  "schemaVersion": 1,
+  "version": 139
+}

@@ -1,0 +1,104 @@
+{
+  "entity": {
+    "createdTime": 1792148216078,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333397,
+      "deployedBy": 3,
+      "entityVersion": 175,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a561cb0271a1b5f9e2fa527",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333401,
+    "modifiedTime": 1796129333401,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 659
+      },
+      "dP": [
+        {
+          "p": "inputs.searchField.expression"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_8lP8U",
+          "p": [
+            "b_8lP8U['state']['search']"
+          ]
+        },
+        {
+          "id": "var_qnd7E",
+          "p": [
+            "var_qnd7E['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 200,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_8lP8U['state']['search'] }}",
+          "fields": [
+            "properties_stepTitle",
+            "properties_taskType",
+            "properties_dueTime",
+            "properties_prospectName"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ var_qnd7E['value'] }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchRecordsSdrTasks_copy",
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 175
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a561cb0271a1b5f9e2fa527",
+  "key": "e_data_source:e_6a561cb0271a1b5f9e2fa527",
+  "schemaVersion": 1,
+  "version": 175
+}

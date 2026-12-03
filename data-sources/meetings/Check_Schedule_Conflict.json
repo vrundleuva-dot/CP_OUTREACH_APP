@@ -1,0 +1,106 @@
+{
+  "entity": {
+    "createdTime": 1793796750240,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325869,
+      "deployedBy": 3,
+      "entityVersion": 69,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6aeb2401336f1b3fe21cad76",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325874,
+    "modifiedTime": 1796129325874,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "executeScript",
+              "id": "act_xo2cA",
+              "payload": {
+                "script": "var newStart = new Date(b_bSwPK['data']['date'].slice(0,10) + 'T' + b_bSwPK['data']['startTime']).getTime();\nvar newEnd = new Date(b_bSwPK['data']['date'].slice(0,10) + 'T' + b_bSwPK['data']['endTime']).getTime();\nvar rows = (e_6aeb2401336f1b3fe21cad76['data'] || {}).meetings || [];\nvar conflict = rows.find(function(m){ return m.startEpochOfCall < newEnd && m.endEpochOfCall > newStart; });\nif (conflict) {\n  var s = new Date(conflict.startEpochOfCall).toLocaleTimeString([], {hour:'numeric', minute:'2-digit'});\n  var e2 = new Date(conflict.endEpochOfCall).toLocaleTimeString([], {hour:'numeric', minute:'2-digit'});\n  var_u61Dz.setValue((conflict.title || 'a meeting') + ' (' + s + ' - ' + e2 + ')');\n  b_CkVh0.showModal();\n} else {\n  e_6adcb7395236864dd81c69f9.trigger();\n}"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Ue1Wm"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3218
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.rangeStartEpoch"
+        },
+        {
+          "p": "inputs.parameters.rangeEndEpoch"
+        },
+        {
+          "p": "inputs.parameters.nowEpoch"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_bSwPK",
+          "p": [
+            "b_bSwPK['data']['date']",
+            "b_bSwPK['data']['startTime']",
+            "b_bSwPK['data']['endTime']"
+          ]
+        },
+        {
+          "id": "func_84K63",
+          "p": [
+            "func_84K63['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6adcb126cac0655fe37d46cd",
+        "executeOnSameVM": false,
+        "parameters": {
+          "nowEpoch": "{{ Date.now() }}",
+          "queryType": "week",
+          "rangeEndEpoch": "{{ new Date(b_bSwPK['data']['date'].slice(0,10) + 'T' + b_bSwPK['data']['endTime']).getTime() }}",
+          "rangeStartEpoch": "{{ new Date(b_bSwPK['data']['date'].slice(0,10) + 'T' + b_bSwPK['data']['startTime']).getTime() - (4*60*60*1000) }}",
+          "viewAs": "{{ (func_84K63['value'] || {})['isActing'] ? ((func_84K63['value'] || {})['ownerEmail'] || '') : '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adcb22f5236864dd81bfaee",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Check_Schedule_Conflict",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 69
+  },
+  "entityType": "e_data_source",
+  "id": "e_6aeb2401336f1b3fe21cad76",
+  "key": "e_data_source:e_6aeb2401336f1b3fe21cad76",
+  "schemaVersion": 1,
+  "version": 69
+}

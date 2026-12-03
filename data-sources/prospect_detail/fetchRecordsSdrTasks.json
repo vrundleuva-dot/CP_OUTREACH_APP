@@ -1,0 +1,93 @@
+{
+  "entity": {
+    "createdTime": 1792148216420,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334029,
+      "deployedBy": 3,
+      "entityVersion": 196,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4f99d595c542323d0fb40d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334035,
+    "modifiedTime": 1796129334035,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 659
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['prospectId']"
+          ]
+        },
+        {
+          "id": "e_6a4e49aaf0fc262d964315e9",
+          "p": [
+            "e_6a4e49aaf0fc262d964315e9['data']['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 200,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ [pageInputs['prospectId'], e_6a4e49aaf0fc262d964315e9['data']?.['id']].filter(Boolean) }}"
+              },
+              "property": "properties_prospectId"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchRecordsSdrTasks",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 196
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4f99d595c542323d0fb40d",
+  "key": "e_data_source:e_6a4f99d595c542323d0fb40d",
+  "schemaVersion": 1,
+  "version": 196
+}

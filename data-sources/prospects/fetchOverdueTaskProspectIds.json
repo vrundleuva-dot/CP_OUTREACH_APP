@@ -1,0 +1,85 @@
+{
+  "entity": {
+    "createdTime": 1794432604936,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324399,
+      "deployedBy": 3,
+      "entityVersion": 48,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af4b03eb3157039e43532c9",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324404,
+    "modifiedTime": 1796129324404,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16517
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[1].filter.value"
+        }
+      ],
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 200,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "NOT_IN",
+                "value": [
+                  "completed",
+                  "skipped"
+                ]
+              },
+              "property": "properties_taskStatus"
+            },
+            {
+              "filter": {
+                "operator": "LT",
+                "value": "{{ Date.now() }}"
+              },
+              "property": "properties_dueTime"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e6",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchOverdueTaskProspectIds",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 48
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af4b03eb3157039e43532c9",
+  "key": "e_data_source:e_6af4b03eb3157039e43532c9",
+  "schemaVersion": 1,
+  "version": 48
+}

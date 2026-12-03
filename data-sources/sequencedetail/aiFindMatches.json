@@ -1,0 +1,198 @@
+{
+  "entity": {
+    "createdTime": 1793135515511,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330807,
+      "deployedBy": 3,
+      "entityVersion": 166,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ada33efa965b11545a374dc",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330812,
+    "modifiedTime": 1796129330812,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_3lQXP",
+              "payload": {
+                "title": "Failed to find matching prospects",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_mZr9h"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_6hptS",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "define"
+                },
+                "variableId": "var_wuQbI"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_9gRLO"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_3bV2K",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6ada33efa965b11545a374dc['data']['prospects'] || [] }}"
+                },
+                "variableId": "var_FtmkF"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_pDccY"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_kBgJv",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6ada33efa965b11545a374dc['data']['totalCount'] || 0 }}"
+                },
+                "variableId": "var_zaHXe"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_vieAh"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_FH8Ho",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6ada33efa965b11545a374dc['data']['skippedCount'] || 0 }}"
+                },
+                "variableId": "var_B6i2m"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_DCW4o"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_Lu7NW",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (e_6ada33efa965b11545a374dc['data']['prospects'] || []).filter(p => p && p['defaultSelected'] !== false).map(p => p['id']) }}"
+                },
+                "variableId": "var_65xH6"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_5WLRQ"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_uR1ID",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "review"
+                },
+                "variableId": "var_wuQbI"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_DslMl"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3165
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.conditions"
+        },
+        {
+          "p": "inputs.parameters.matchMode"
+        },
+        {
+          "p": "inputs.parameters.seqId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_V28KK",
+          "p": [
+            "var_V28KK['value']"
+          ]
+        },
+        {
+          "id": "var_SH6Nn",
+          "p": [
+            "var_SH6Nn['value']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ada2856b4bca45ceaf0feb7",
+        "executeOnSameVM": false,
+        "parameters": {
+          "conditions": "{{ var_V28KK['value'] }}",
+          "matchMode": "{{ var_SH6Nn['value'] }}",
+          "seqId": "{{ pageInputs['seqId'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "aiFindMatches",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 166
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ada33efa965b11545a374dc",
+  "key": "e_data_source:e_6ada33efa965b11545a374dc",
+  "schemaVersion": 1,
+  "version": 166
+}

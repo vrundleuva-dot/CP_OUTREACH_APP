@@ -1,0 +1,378 @@
+{
+  "entity": {
+    "createdTime": 1793461307222,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326410,
+      "deployedBy": 3,
+      "entityVersion": 112,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae5dae8b4f0d14b279ecd79",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326417,
+    "modifiedTime": 1796129326417,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_xx0v6",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "Could not save the meeting result. Check your connection and try again."
+                },
+                "variableId": "var_paJdy"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_nmS0F"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_BjEkv",
+              "payload": {
+                "description": "{{ e_6ae5dae8b4f0d14b279ecd79['data']['sfStatus'] === 'failed' ? ('Saved in the app. Salesforce was not updated: ' + (e_6ae5dae8b4f0d14b279ecd79['data']['sfMessage'] || '')) : (((((((e_6b06a0b8dfeb7c2b38bdb01e['data'] || {})['objects'] || [])[0] || {})['properties'] || {})['salesforceEnabled']) === true) ? (({ 'pending': 'Saved; syncing to Salesforce', 'disabled': 'Saved in the app (Salesforce not connected)', 'refused': String((e_6ae5dae8b4f0d14b279ecd79['data'] || {})['sfMessage'] || '') })[String((e_6ae5dae8b4f0d14b279ecd79['data'] || {})['sfStatus'] || '')] || '') : 'Saved in the app (Salesforce not connected)') }}",
+                "title": "Meeting result saved",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae5dae8b4f0d14b279ecd79['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_0O6pS"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_Uo9YZ",
+              "onSuccessActions": [
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_FbQ4M",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ func_TUfdM['value']['nextId'] || var_B3SwE['value'] }}"
+                    },
+                    "variableId": "var_B3SwE"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_z5ITR",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6a509cb995c542323d18ac42['data']['index'] }}"
+                    },
+                    "variableId": "var_ZwMLC"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_K6CF1",
+                  "payload": {
+                    "dataSourceId": "e_6a509cb995c542323d18ac42",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_WL8Ca",
+                  "payload": {
+                    "dataSourceId": "e_6a55263a87cd3b7aa8bf9094",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_UeEnC",
+                  "payload": {
+                    "dataSourceId": "e_6ad91c83f74f296705c5910a",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "true"
+                },
+                "variableId": "var_w9WHL"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae5dae8b4f0d14b279ecd79['data']['result'] }}"
+                    },
+                    {
+                      "filters": [
+                        {
+                          "filter": {
+                            "operator": "IN",
+                            "value": "{{ ['no_show', 'opp_created'] }}"
+                          },
+                          "property": "{{ e_6ae5dae8b4f0d14b279ecd79['data']['outcome'] }}"
+                        },
+                        {
+                          "filters": [
+                            {
+                              "filter": {
+                                "operator": "IN",
+                                "value": "{{ ['qualified', 'not_qualified'] }}"
+                              },
+                              "property": "{{ e_6ae5dae8b4f0d14b279ecd79['data']['outcome'] }}"
+                            },
+                            {
+                              "filter": {
+                                "operator": "EQUAL",
+                                "value": "{{ func_2PMb1['value']['taskId'] }}"
+                              },
+                              "property": "{{ var_RljVt['value'] }}"
+                            }
+                          ],
+                          "operator": "AND"
+                        }
+                      ],
+                      "operator": "OR"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_c588z"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_kpJ2S",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_pFdLY",
+                  "payload": {
+                    "dataSourceId": "e_6ad91c83f74f296705c5910a",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ func_2PMb1['value']['taskId'] + '|reschedule' }}"
+                },
+                "variableId": "var_Vy1pY"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae5dae8b4f0d14b279ecd79['data']['result'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "rescheduled"
+                      },
+                      "property": "{{ e_6ae5dae8b4f0d14b279ecd79['data']['outcome'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ErcO2"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_RQIqK",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6ae5dae8b4f0d14b279ecd79['data']['errorMessage'] || 'Could not save the meeting result. Please try again.' }}"
+                },
+                "variableId": "var_paJdy"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ e_6ae5dae8b4f0d14b279ecd79['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_R1fTq"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_kzgZ7",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlModal",
+                  "id": "act_OfmC5",
+                  "payload": {
+                    "modalId": "b_5J83E",
+                    "operation": "show"
+                  }
+                }
+              ],
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ func_2PMb1['value']['taskId'] }}"
+                },
+                "variableId": "var_RljVt"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae5dae8b4f0d14b279ecd79['data']['result'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "IN",
+                        "value": "{{ ['qualified', 'not_qualified'] }}"
+                      },
+                      "property": "{{ e_6ae5dae8b4f0d14b279ecd79['data']['outcome'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "{{ func_2PMb1['value']['taskId'] }}"
+                      },
+                      "property": "{{ var_RljVt['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_vJuaN"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3195
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskId"
+        },
+        {
+          "p": "inputs.parameters.meetingId"
+        },
+        {
+          "p": "inputs.parameters.outcome"
+        },
+        {
+          "p": "inputs.parameters.notes"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_2PMb1",
+          "p": [
+            "func_2PMb1['value']['taskId']",
+            "func_2PMb1['value']['meetingId']",
+            "func_2PMb1['value']['choice']"
+          ]
+        },
+        {
+          "id": "b_Vyj9E",
+          "p": [
+            "b_Vyj9E['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae5d5d53687116aedc7df00",
+        "parameters": {
+          "meetingId": "{{ func_2PMb1['value']['meetingId'] }}",
+          "notes": "{{ String(b_Vyj9E['value'] || '').trim() }}",
+          "outcome": "{{ func_2PMb1['value']['choice'] }}",
+          "taskId": "{{ func_2PMb1['value']['taskId'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "meetingOutcomeLogResult",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 112
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae5dae8b4f0d14b279ecd79",
+  "key": "e_data_source:e_6ae5dae8b4f0d14b279ecd79",
+  "schemaVersion": 1,
+  "version": 112
+}

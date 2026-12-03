@@ -1,0 +1,448 @@
+{
+  "entity": {
+    "createdTime": 1793135523027,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796295047101,
+      "deployedBy": 3,
+      "entityVersion": 313,
+      "version": 134
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6adce3945236864dd8235208",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796295047107,
+    "modifiedTime": 1796295047107,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6adcb22f5236864dd81bfaee",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_0OcaQ['component']['content']['value']": {
+          "value": "2 PM"
+        },
+        "b_0QgtK['component']['content']['value']": {
+          "value": "1 AM"
+        },
+        "b_0o3v9['component']['content']['value']": {
+          "value": "Join"
+        },
+        "b_10IkH['component']['content']['value']": {
+          "value": "{{ (b_axeEa['context']['item']['prospectName'] || '') + (b_axeEa['context']['item']['accountName'] ? ' \u00b7 ' + b_axeEa['context']['item']['accountName'] : '') }}"
+        },
+        "b_1X3Hq['component']['content']['value']": {
+          "value": "Calendar"
+        },
+        "b_1hvfZ['component']['content']['value']": {
+          "value": "Sat"
+        },
+        "b_1p8UA['component']['content']['value']": {
+          "value": "{{ (b_RwCxP['context']['item']['prospectName'] || '') + (b_RwCxP['context']['item']['accountName'] ? ' \u00b7 ' + b_RwCxP['context']['item']['accountName'] : '') }}"
+        },
+        "b_2Rf15['component']['content']['value']": {
+          "value": "Click an empty slot to schedule a meeting."
+        },
+        "b_3awfH['component']['content']['value']": {
+          "value": "Fri"
+        },
+        "b_3zM8W['component']['content']['value']": {
+          "value": "Booking Page"
+        },
+        "b_4M6yf['component']['content']['value']": {
+          "value": "Wed"
+        },
+        "b_4uMdn['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_84K63['value'] || {})['viewTooltip'] || '' }}"
+        },
+        "b_4uMdn['component']['content']['value']": {
+          "value": "Schedule meeting"
+        },
+        "b_5EMnx['component']['content']['value']": {
+          "value": "11 PM"
+        },
+        "b_5GkEt['component']['content']['value']": {
+          "value": "Copy"
+        },
+        "b_5i1tr['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (((e_6b06a0d4466277122d06f19e['data'] || {})['properties'] || {})['salesforceEnabled'] === true) ? b_axeEa['context']['item']['syncTip'] : 'Salesforce not connected' }}"
+        },
+        "b_5xut9['component']['content']['value']": {
+          "value": "{{ b_RwCxP['context']['item']['title'] || '\u2014' }}"
+        },
+        "b_7rlmr['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_84K63['value'] || {})['viewTooltip'] || '' }}"
+        },
+        "b_7rlmr['component']['content']['value']": {
+          "value": "Cancel meeting"
+        },
+        "b_84nrx['component']['content']['value']": {
+          "value": "{{ b_76bgm['context']['item']['timeLabel'] + ' ' + b_76bgm['context']['item']['title'] }}"
+        },
+        "b_8brOx['component']['content']['value']": {
+          "value": "9 AM"
+        },
+        "b_8pqFq['component']['content']['value']": {
+          "value": "Mon"
+        },
+        "b_8ux0p['component']['content']['value']": {
+          "value": "10 PM"
+        },
+        "b_9Z6gM['component']['content']['value']": {
+          "value": "10 AM"
+        },
+        "b_9f5QN['component']['content']['value']": {
+          "value": "Meetings"
+        },
+        "b_A2eRb['component']['content']['value']": {
+          "value": "Thu"
+        },
+        "b_AlB0q['component']['content']['options']['data']['0']['label']": {
+          "value": "Calendar"
+        },
+        "b_AlB0q['component']['content']['options']['data']['1']['label']": {
+          "value": "Booking Page"
+        },
+        "b_AtJOg['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (((e_6b06a0d4466277122d06f19e['data'] || {})['properties'] || {})['salesforceEnabled'] === true) ? b_o9SzL['context']['item']['syncTip'] : 'Salesforce not connected' }}"
+        },
+        "b_AvPeX['component']['content']['value']": {
+          "value": "{{ b_o9SzL['context']['item']['title'] || '\u2014' }}"
+        },
+        "b_B3baf['component']['content']['value']": {
+          "value": "{{ (var_qXljD['value'] && var_qXljD['value']['meeting_type'] === 'Phone') ? 'Phone call' : 'Teams meeting' }}"
+        },
+        "b_BuGMm['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_C92ra['component']['content']['description']": {
+          "value": "Off books a phone call instead \u2014 the agenda is used as the call note, and no Teams link is created."
+        },
+        "b_C92ra['component']['content']['label']": {
+          "value": "Video call (Microsoft Teams)"
+        },
+        "b_CkfFw['component']['content']['value']": {
+          "value": "{{ (b_PxTuz['context']['item']['prospectName'] || '') + (b_PxTuz['context']['item']['accountName'] ? ' \u00b7 ' + b_PxTuz['context']['item']['accountName'] : '') }}"
+        },
+        "b_Cttsa['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_84K63['value'] || {})['viewTooltip'] || '' }}"
+        },
+        "b_Cttsa['component']['content']['value']": {
+          "value": "Yes, cancel meeting"
+        },
+        "b_Dgsgn['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_84K63['value'] || {})['viewTooltip'] || '' }}"
+        },
+        "b_Dgsgn['component']['content']['value']": {
+          "value": "Schedule anyway"
+        },
+        "b_EOMVN['component']['content']['value']": {
+          "value": "Meeting"
+        },
+        "b_Fw2JU['component']['content']['value']": {
+          "value": "Fri"
+        },
+        "b_GSkgc['component']['content']['value']": {
+          "value": "{{ (b_R9hL8['context']['item']['prospectName'] || '') + (b_R9hL8['context']['item']['accountName'] ? ' \u00b7 ' + b_R9hL8['context']['item']['accountName'] : '') }}"
+        },
+        "b_GqtYj['component']['content']['value']": {
+          "value": "12 AM"
+        },
+        "b_Gwpob['component']['content']['value']": {
+          "value": "Week"
+        },
+        "b_HdL1M['component']['content']['value']": {
+          "value": "6 PM"
+        },
+        "b_ICBzi['component']['content']['value']": {
+          "value": "Mon"
+        },
+        "b_JZhQu['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_JhVgc['component']['content']['value']": {
+          "value": "11 AM"
+        },
+        "b_LIyFS['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_LPup4['component']['content']['value']": {
+          "value": "{{ (b_aJWmQ['context']['item']['prospectName'] || '') + (b_aJWmQ['context']['item']['accountName'] ? ' \u00b7 ' + b_aJWmQ['context']['item']['accountName'] : '') }}"
+        },
+        "b_LPxUW['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Next week"
+        },
+        "b_LU6rD['component']['content']['value']": {
+          "value": "2 AM"
+        },
+        "b_Mpkez['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (((e_6b06a0d4466277122d06f19e['data'] || {})['properties'] || {})['salesforceEnabled'] === true) ? b_RwCxP['context']['item']['syncTip'] : 'Salesforce not connected' }}"
+        },
+        "b_N4Y9J['component']['content']['value']": {
+          "value": "Cancel meeting?"
+        },
+        "b_NO3rA['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (((e_6b06a0d4466277122d06f19e['data'] || {})['properties'] || {})['salesforceEnabled'] === true) ? b_dH00v['context']['item']['syncTip'] : 'Salesforce not connected' }}"
+        },
+        "b_Nl6dp['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_84K63['value'] || {})['viewTooltip'] || '' }}"
+        },
+        "b_Nl6dp['component']['content']['value']": {
+          "value": "Schedule meeting"
+        },
+        "b_OCypY['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (((e_6b06a0d4466277122d06f19e['data'] || {})['properties'] || {})['salesforceEnabled'] === true) ? b_R9hL8['context']['item']['syncTip'] : 'Salesforce not connected' }}"
+        },
+        "b_OD3PQ['component']['content']['value']": {
+          "value": "Thu"
+        },
+        "b_OOYL5['component']['content']['value']": {
+          "value": "{{ b_R9hL8['context']['item']['title'] || '\u2014' }}"
+        },
+        "b_OPWhu['component']['content']['value']": {
+          "value": "8 AM"
+        },
+        "b_Q8kNl['component']['content']['value']": {
+          "value": "{{ var_qXljD['value'] ? ((var_qXljD['value']['prospectName'] || '\u2014') + ' \u00b7 ' + (var_qXljD['value']['title'] || '\u2014') + ' \u00b7 ' + (var_qXljD['value']['accountName'] || '\u2014')) : '' }}"
+        },
+        "b_QCMci['component']['content']['value']": {
+          "value": "Click any open slot on the grid, or schedule one directly."
+        },
+        "b_QCa1D['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Previous week"
+        },
+        "b_Rn7nG['component']['content']['value']": {
+          "value": "{{ b_dH00v['context']['item']['title'] || '\u2014' }}"
+        },
+        "b_Sqz7p['component']['content']['value']": {
+          "value": "Month"
+        },
+        "b_SueNs['component']['content']['value']": {
+          "value": "5 PM"
+        },
+        "b_UPodn['component']['content']['value']": {
+          "value": "4 PM"
+        },
+        "b_UUP1i['component']['content']['value']": {
+          "value": "7 AM"
+        },
+        "b_VLkCx['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Previous month"
+        },
+        "b_VbnKr['component']['content']['value']": {
+          "value": "5 AM"
+        },
+        "b_Wd1IG['component']['content']['value']": {
+          "value": "Cancel this meeting? The invitee will be notified."
+        },
+        "b_X6Wd3['component']['content']['value']": {
+          "value": "No meetings this week"
+        },
+        "b_YEGWM['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_84K63['value'] || {})['viewTooltip'] || '' }}"
+        },
+        "b_YEGWM['component']['content']['value']": {
+          "value": "Schedule"
+        },
+        "b_YEd8N['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Next month"
+        },
+        "b_YoMlp['component']['content']['value']": {
+          "value": "{{ b_axeEa['context']['item']['title'] || '\u2014' }}"
+        },
+        "b_aG98Z['component']['content']['value']": {
+          "value": "Couldn't load this activity. Try again."
+        },
+        "b_bLXQ4['component']['content']['value']": {
+          "value": "Schedule meeting"
+        },
+        "b_bSwPK['component']['content']['schema']['layout']['agenda']['ui:placeholder']": {
+          "value": "Shown in the invite"
+        },
+        "b_bSwPK['component']['content']['schema']['layout']['endTime']['ua:validationRules']['0']['errorMessage']": {
+          "value": "End time must be after the start time."
+        },
+        "b_bSwPK['component']['content']['schema']['layout']['prospect']['ua:validationRules']['0']['errorMessage']": {
+          "value": "Pick a prospect."
+        },
+        "b_bSwPK['component']['content']['schema']['layout']['prospect']['ui:placeholder']": {
+          "value": "Select a prospect"
+        },
+        "b_bSwPK['component']['content']['schema']['layout']['startTime']['ua:validationRules']['0']['errorMessage']": {
+          "value": "That start time has already passed. Pick a later time."
+        },
+        "b_bSwPK['component']['content']['schema']['schema']['properties']['agenda']['title']": {
+          "value": "Agenda (optional)"
+        },
+        "b_bSwPK['component']['content']['schema']['schema']['properties']['date']['title']": {
+          "value": "Date"
+        },
+        "b_bSwPK['component']['content']['schema']['schema']['properties']['endTime']['title']": {
+          "value": "End time"
+        },
+        "b_bSwPK['component']['content']['schema']['schema']['properties']['prospect']['title']": {
+          "value": "Prospect"
+        },
+        "b_bSwPK['component']['content']['schema']['schema']['properties']['startTime']['title']": {
+          "value": "Start time"
+        },
+        "b_bSwPK['component']['content']['schema']['schema']['properties']['title']['title']": {
+          "value": "Meeting title"
+        },
+        "b_cILBw['component']['content']['value']": {
+          "value": "{{ (var_qXljD['value'] && var_qXljD['value']['startEpochOfCall']) ? (new Date(var_qXljD['value']['startEpochOfCall']).toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'}) + ' \u00b7 ' + new Date(var_qXljD['value']['startEpochOfCall']).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}) + '\u2013' + new Date(var_qXljD['value']['endEpochOfCall']).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})) : '' }}"
+        },
+        "b_cjIuj['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (((e_6b06a0d4466277122d06f19e['data'] || {})['properties'] || {})['salesforceEnabled'] === true) ? b_PxTuz['context']['item']['syncTip'] : 'Salesforce not connected' }}"
+        },
+        "b_cs6OI['component']['content']['value']": {
+          "value": "{{ b_aJWmQ['context']['item']['title'] || '\u2014' }}"
+        },
+        "b_csIHh['component']['content']['value']": {
+          "value": "7 PM"
+        },
+        "b_dtnzM['component']['content']['value']": {
+          "value": "9 PM"
+        },
+        "b_e6TQv['component']['content']['value']": {
+          "value": "No activity yet"
+        },
+        "b_eLlNU['component']['content']['value']": {
+          "value": "6 AM"
+        },
+        "b_fpD59['component']['content']['addOns']['label']['value']": {
+          "value": "Phone call note"
+        },
+        "b_fpD59['component']['content']['defaultValue']": {
+          "value": "I will call you."
+        },
+        "b_fpD59['component']['content']['placeholder']": {
+          "value": "I will call you."
+        },
+        "b_fy7Vk['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (((e_6b06a0d4466277122d06f19e['data'] || {})['properties'] || {})['salesforceEnabled'] === true) ? b_aJWmQ['context']['item']['syncTip'] : 'Salesforce not connected' }}"
+        },
+        "b_g437D['component']['content']['value']": {
+          "value": "3 AM"
+        },
+        "b_g444C['component']['content']['schema']['layout']['reason']['ui:placeholder']": {
+          "value": "Add a note about why you're rescheduling (optional)"
+        },
+        "b_g444C['component']['content']['schema']['schema']['properties']['date']['title']": {
+          "value": "Date"
+        },
+        "b_g444C['component']['content']['schema']['schema']['properties']['endTime']['title']": {
+          "value": "End time"
+        },
+        "b_g444C['component']['content']['schema']['schema']['properties']['reason']['title']": {
+          "value": "Reason"
+        },
+        "b_g444C['component']['content']['schema']['schema']['properties']['startTime']['title']": {
+          "value": "Start time"
+        },
+        "b_gQV2i['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_84K63['value'] || {})['viewTooltip'] || '' }}"
+        },
+        "b_gQV2i['component']['content']['value']": {
+          "value": "Reschedule"
+        },
+        "b_iXHYS['component']['content']['value']": {
+          "value": "Tue"
+        },
+        "b_iXylY['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_ihubl['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_iiZ6Q['component']['content']['value']": {
+          "value": "Scheduling conflict"
+        },
+        "b_j2g9y['component']['content']['value']": {
+          "value": "Tue"
+        },
+        "b_k6qA4['component']['content']['value']": {
+          "value": "1 PM"
+        },
+        "b_kaKVV['component']['content']['value']": {
+          "value": "Sun"
+        },
+        "b_kclZ3['component']['content']['value']": {
+          "value": "12 PM"
+        },
+        "b_lyFkX['component']['content']['value']": {
+          "value": "Try again"
+        },
+        "b_mkuyC['component']['content']['value']": {
+          "value": "{{ b_PxTuz['context']['item']['title'] || '\u2014' }}"
+        },
+        "b_o1P33['component']['content']['value']": {
+          "value": "Reschedule meeting"
+        },
+        "b_oOLfj['component']['content']['value']": {
+          "value": "3 PM"
+        },
+        "b_oTHcj['component']['content']['value']": {
+          "value": "{{ (var_qXljD['value'] && var_qXljD['value']['meetingUrl']) || 'No link yet' }}"
+        },
+        "b_ohTzZ['component']['content']['value']": {
+          "value": "Schedule and join prospect meetings."
+        },
+        "b_p5345['component']['content']['value']": {
+          "value": "{{ (func_84K63['value'] || {})['calendarTitle'] || 'My calendar' }}"
+        },
+        "b_poMvv['component']['content']['value']": {
+          "value": "Activity"
+        },
+        "b_qi4P7['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_84K63['value'] || {})['viewTooltip'] || '' }}"
+        },
+        "b_qi4P7['component']['content']['value']": {
+          "value": "Reschedule"
+        },
+        "b_qlDI1['component']['content']['value']": {
+          "value": "No, keep it"
+        },
+        "b_r2B0q['component']['content']['value']": {
+          "value": "{{ (b_dH00v['context']['item']['prospectName'] || '') + (b_dH00v['context']['item']['accountName'] ? ' \u00b7 ' + b_dH00v['context']['item']['accountName'] : '') }}"
+        },
+        "b_rEiAA['component']['content']['value']": {
+          "value": "{{ (var_qXljD['value'] && var_qXljD['value']['agenda']) || 'No agenda set' }}"
+        },
+        "b_t9PlG['component']['content']['value']": {
+          "value": "Wed"
+        },
+        "b_uZRN7['component']['content']['value']": {
+          "value": "Sat"
+        },
+        "b_vT3aC['component']['content']['value']": {
+          "value": "{{ (b_o9SzL['context']['item']['prospectName'] || '') + (b_o9SzL['context']['item']['accountName'] ? ' \u00b7 ' + b_o9SzL['context']['item']['accountName'] : '') }}"
+        },
+        "b_vT7fj['component']['content']['value']": {
+          "value": "{{ 'This overlaps with ' + (var_u61Dz['value'] || 'an existing meeting') + '. Schedule anyway?' }}"
+        },
+        "b_wcIvr['component']['content']['value']": {
+          "value": "Sun"
+        },
+        "b_yfOsM['component']['content']['value']": {
+          "value": "4 AM"
+        },
+        "b_yu2Sx['component']['content']['value']": {
+          "value": "8 PM"
+        },
+        "b_z80oh['component']['content']['value']": {
+          "value": "{{ '+' + b_1Ed7W['context']['item']['overflowCount'] + ' more' }}"
+        }
+      }
+    },
+    "standard": false,
+    "version": 313
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6adce3945236864dd8235208",
+  "key": "e_i18n_namespace:e_6adce3945236864dd8235208",
+  "schemaVersion": 1,
+  "version": 313
+}

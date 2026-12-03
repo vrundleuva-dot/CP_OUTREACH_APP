@@ -1,0 +1,134 @@
+{
+  "entity": {
+    "createdTime": 1795799594943,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321515,
+      "deployedBy": 3,
+      "entityVersion": 11,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b088581dfeb7c2b38fcf89f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321520,
+    "modifiedTime": 1796129321520,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_wQug0",
+              "payload": {
+                "functionId": "func_WsfaI"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_4uw5H"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16561
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.page.limit"
+        },
+        {
+          "p": "inputs.page.offset"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_Or0B9",
+          "p": [
+            "var_Or0B9['value']"
+          ]
+        },
+        {
+          "id": "var_6dqWJ",
+          "p": [
+            "var_6dqWJ['value']"
+          ]
+        },
+        {
+          "id": "var_2AGDN",
+          "p": [
+            "var_2AGDN['value']"
+          ]
+        },
+        {
+          "id": "b_Vednf",
+          "p": [
+            "b_Vednf['content']['page']['size']",
+            "b_Vednf['content']['page']['offset']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": "{{ b_Vednf['content']['page']['size'] || 50 }}",
+          "offset": "{{ b_Vednf['content']['page']['offset'] || 0 }}",
+          "paginateBy": "OFFSET"
+        },
+        "sortBy": [
+          {
+            "field": "properties_dueTime",
+            "order": "DESC"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "Email"
+              },
+              "property": "properties_taskType"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ op: 'AND', values: [ { field: 'properties_taskType', op: 'EQUAL', values: ['Email'] } ].concat(((var_Or0B9['value'] || []).length ? [ { field: 'properties_userEmail', op: 'IN', values: var_Or0B9['value'] } ] : [])).concat(((var_6dqWJ['value'] || []).length ? [ { op: 'OR', values: var_6dqWJ['value'].map(function (s) { return ({ Failed: { op: 'OR', values: [ { field: 'properties_taskStatus', op: 'EQUAL', values: ['failed'] }, { op: 'AND', values: [ { field: 'properties_lastSendError', op: 'EXISTS', values: [true] }, { field: 'properties_lastSendError', op: 'NOT_EQUAL', values: [''] } ] } ] }, Replied: { op: 'AND', values: [ { op: 'AND', values: [ { field: 'properties_taskStatus', op: 'NOT_EQUAL', values: ['failed'] }, { op: 'OR', values: [ { field: 'properties_lastSendError', op: 'MISSING', values: [true] }, { field: 'properties_lastSendError', op: 'EQUAL', values: [''] } ] } ] }, { field: 'properties_emailActivity_emailReplied', op: 'EQUAL', values: [true] } ] }, Clicked: { op: 'AND', values: [ { op: 'AND', values: [ { field: 'properties_taskStatus', op: 'NOT_EQUAL', values: ['failed'] }, { op: 'OR', values: [ { field: 'properties_lastSendError', op: 'MISSING', values: [true] }, { field: 'properties_lastSendError', op: 'EQUAL', values: [''] } ] } ] }, { field: 'properties_emailActivity_emailReplied', op: 'NOT_EQUAL', values: [true] }, { field: 'properties_clickCount', op: 'GT', values: [0] } ] }, Opened: { op: 'AND', values: [ { op: 'AND', values: [ { field: 'properties_taskStatus', op: 'NOT_EQUAL', values: ['failed'] }, { op: 'OR', values: [ { field: 'properties_lastSendError', op: 'MISSING', values: [true] }, { field: 'properties_lastSendError', op: 'EQUAL', values: [''] } ] } ] }, { field: 'properties_emailActivity_emailReplied', op: 'NOT_EQUAL', values: [true] }, { op: 'OR', values: [ { field: 'properties_clickCount', op: 'MISSING', values: [true] }, { field: 'properties_clickCount', op: 'LTE', values: [0] } ] }, { field: 'properties_emailActivity_emailOpened', op: 'EQUAL', values: [true] } ] }, Delivering: { op: 'AND', values: [ { op: 'AND', values: [ { field: 'properties_taskStatus', op: 'NOT_EQUAL', values: ['failed'] }, { op: 'OR', values: [ { field: 'properties_lastSendError', op: 'MISSING', values: [true] }, { field: 'properties_lastSendError', op: 'EQUAL', values: [''] } ] } ] }, { field: 'properties_emailActivity_emailReplied', op: 'NOT_EQUAL', values: [true] }, { op: 'OR', values: [ { field: 'properties_clickCount', op: 'MISSING', values: [true] }, { field: 'properties_clickCount', op: 'LTE', values: [0] } ] }, { field: 'properties_emailActivity_emailOpened', op: 'NOT_EQUAL', values: [true] }, { field: 'properties_taskStatus', op: 'EQUAL', values: ['in_progress'] } ] }, Unopened: { op: 'AND', values: [ { op: 'AND', values: [ { field: 'properties_taskStatus', op: 'NOT_EQUAL', values: ['failed'] }, { op: 'OR', values: [ { field: 'properties_lastSendError', op: 'MISSING', values: [true] }, { field: 'properties_lastSendError', op: 'EQUAL', values: [''] } ] } ] }, { field: 'properties_emailActivity_emailReplied', op: 'NOT_EQUAL', values: [true] }, { op: 'OR', values: [ { field: 'properties_clickCount', op: 'MISSING', values: [true] }, { field: 'properties_clickCount', op: 'LTE', values: [0] } ] }, { field: 'properties_emailActivity_emailOpened', op: 'NOT_EQUAL', values: [true] }, { field: 'properties_taskStatus', op: 'EQUAL', values: ['completed'] }, { op: 'AND', values: [ { field: 'properties_emails_sentEmailRefId', op: 'EXISTS', values: [true] }, { field: 'properties_emails_sentEmailRefId', op: 'NOT_EQUAL', values: [''] } ] } ] }, Scheduled: { op: 'AND', values: [ { op: 'AND', values: [ { field: 'properties_taskStatus', op: 'NOT_EQUAL', values: ['failed'] }, { op: 'OR', values: [ { field: 'properties_lastSendError', op: 'MISSING', values: [true] }, { field: 'properties_lastSendError', op: 'EQUAL', values: [''] } ] } ] }, { field: 'properties_emailActivity_emailReplied', op: 'NOT_EQUAL', values: [true] }, { op: 'OR', values: [ { field: 'properties_clickCount', op: 'MISSING', values: [true] }, { field: 'properties_clickCount', op: 'LTE', values: [0] } ] }, { field: 'properties_emailActivity_emailOpened', op: 'NOT_EQUAL', values: [true] }, { field: 'properties_taskStatus', op: 'IN', values: ['pending', 'waiting', 'deferred'] }, { field: 'properties_dueTime', op: 'GT', values: [Math.floor(Date.now() / 60000) * 60000] } ] }, Drafted: { op: 'AND', values: [ { op: 'AND', values: [ { field: 'properties_taskStatus', op: 'NOT_EQUAL', values: ['failed'] }, { op: 'OR', values: [ { field: 'properties_lastSendError', op: 'MISSING', values: [true] }, { field: 'properties_lastSendError', op: 'EQUAL', values: [''] } ] } ] }, { field: 'properties_emailActivity_emailReplied', op: 'NOT_EQUAL', values: [true] }, { op: 'OR', values: [ { field: 'properties_clickCount', op: 'MISSING', values: [true] }, { field: 'properties_clickCount', op: 'LTE', values: [0] } ] }, { field: 'properties_emailActivity_emailOpened', op: 'NOT_EQUAL', values: [true] }, { field: 'properties_taskStatus', op: 'NOT_EQUAL', values: ['in_progress'] }, { op: 'OR', values: [ { field: 'properties_taskStatus', op: 'NOT_EQUAL', values: ['completed'] }, { op: 'OR', values: [ { field: 'properties_emails_sentEmailRefId', op: 'MISSING', values: [true] }, { field: 'properties_emails_sentEmailRefId', op: 'EQUAL', values: [''] } ] } ] }, { op: 'OR', values: [ { field: 'properties_taskStatus', op: 'NOT_IN', values: ['pending', 'waiting', 'deferred'] }, { field: 'properties_dueTime', op: 'MISSING', values: [true] }, { field: 'properties_dueTime', op: 'LTE', values: [Math.floor(Date.now() / 60000) * 60000] } ] } ] }, Delivered: { field: 'properties_taskType', op: 'EQUAL', values: ['__no_such_state__'] } })[s] || { field: 'properties_taskType', op: 'EQUAL', values: ['__no_such_state__'] }; }) } ] : [])).concat(((var_2AGDN['value'] || '').trim() ? [ { op: 'OR', values: [ { field: 'properties_prospectName', op: 'ICONTAINS', values: [ (var_2AGDN['value'] || '').trim() ] }, { field: 'properties_emails_subject', op: 'ICONTAINS', values: [ (var_2AGDN['value'] || '').trim() ] }, { field: 'properties_stepTitle', op: 'ICONTAINS', values: [ (var_2AGDN['value'] || '').trim() ] }, { field: 'properties_emails_emailContent', op: 'ICONTAINS', values: [ (var_2AGDN['value'] || '').trim() ] }, { field: 'properties_draftBody', op: 'ICONTAINS', values: [ (var_2AGDN['value'] || '').trim() ] } ] } ] : [])) .concat([{ op: 'OR', values: [{ op: 'AND', values: [{ field: 'properties_taskStatus', op: 'EQUAL', values: ['completed'] }, { field: 'properties_completedAt', op: 'GTE', values: [(function(){ var d = new Date(); d.setHours(0,0,0,0); return d.getTime() - 7*24*60*60*1000; })()] }] }, { op: 'AND', values: [{ field: 'properties_taskStatus', op: 'NOT_EQUAL', values: ['completed'] }, { field: 'mTm', op: 'GTE', values: [(function(){ var d = new Date(); d.setHours(0,0,0,0); return d.getTime() - 7*24*60*60*1000; })()] }] }] }])}) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b0883f5dfeb7c2b38fcc921",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "outboxEmailTasks",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 11
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b088581dfeb7c2b38fcf89f",
+  "key": "e_data_source:e_6b088581dfeb7c2b38fcf89f",
+  "schemaVersion": 1,
+  "version": 11
+}

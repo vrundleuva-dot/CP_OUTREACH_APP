@@ -1,0 +1,156 @@
+{
+  "entity": {
+    "createdTime": 1792148216344,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333919,
+      "deployedBy": 3,
+      "entityVersion": 270,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a50dbbb95c542323d1a5be0",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333924,
+    "modifiedTime": 1796129333924,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 661
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[3].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['accountNumber']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['email']"
+          ]
+        },
+        {
+          "id": "var_xtIrm",
+          "p": [
+            "var_xtIrm['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 200,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['accountNumber'] }}"
+              },
+              "property": "properties_accountId"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ userContext['email'] }}"
+              },
+              "property": "properties_userEmail"
+            },
+            {
+              "filter": {
+                "operator": "IN",
+                "value": [
+                  "completed",
+                  "Completed"
+                ]
+              },
+              "property": "properties_taskStatus"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ var_xtIrm['value'] && var_xtIrm['value'] !== 'All' ? { op: 'AND', values: [ { field: 'properties_taskType', op: 'EQUAL', values: [var_xtIrm['value']] } ] } : undefined }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Activity_tab",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const sortedObjects = [...data.objects].sort((a, b) => {\n  const dateA = a?.properties?.activityDate ? new Date(a.properties.activityDate) : null;\n  const dateB = b?.properties?.activityDate ? new Date(b.properties.activityDate) : null;\n\n  if (!dateA && !dateB) return 0;\n  if (!dateA) return 1;\n  if (!dateB) return -1;\n\n  return dateB - dateA; // descending: most recent first\n});\n\nreturn {\n  ...data,\n  objects: sortedObjects\n};",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "properties": {
+          "hasMore": {
+            "type": "boolean"
+          },
+          "objects": {
+            "type": "array"
+          }
+        },
+        "type": "object"
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 270
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a50dbbb95c542323d1a5be0",
+  "key": "e_data_source:e_6a50dbbb95c542323d1a5be0",
+  "schemaVersion": 1,
+  "version": 270
+}

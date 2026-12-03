@@ -1,0 +1,244 @@
+{
+  "entity": {
+    "createdTime": 1792148216139,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333521,
+      "deployedBy": 3,
+      "entityVersion": 178,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a55d93d271a1b5f9e2ded21",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333526,
+    "modifiedTime": 1796129333526,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "executionType": "delay",
+              "id": "act_FpJ0J",
+              "payload": {
+                "method": "setPageVariable"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Jvxf0"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_VP24O",
+              "payload": {
+                "description": "{{ e_6a55d93d271a1b5f9e2ded21['error']?.['message'] || 'The task is still open. Please try again.' }}",
+                "title": "Couldn't complete this task",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_IXpiD"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_4rgOi",
+              "payload": {
+                "functionId": "func_TUfdM"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_g5XRV"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_QaqTP",
+              "onSuccessActions": [
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_eOxdS",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6a509cb995c542323d18ac42['data']['index'] }}"
+                    },
+                    "variableId": "var_ZwMLC"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_N5T0K",
+                  "payload": {
+                    "dataSourceId": "e_6a509cb995c542323d18ac42",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_3NSaw",
+                  "payload": {
+                    "dataSourceId": "e_6a55263a87cd3b7aa8bf9094",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_SIboB",
+                  "payload": {
+                    "dataSourceId": "e_6ad91c83f74f296705c5910a",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "true"
+                },
+                "variableId": "var_w9WHL"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6a55d93d271a1b5f9e2ded21['data']?.['ok'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "MISSING"
+                      },
+                      "property": "{{ func_TUfdM['value']['nextId'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_XzL0Y"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_GHG0n",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ func_TUfdM['value']['nextId'] || var_B3SwE['value'] }}"
+                },
+                "variableId": "var_B3SwE"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6a55d93d271a1b5f9e2ded21['data']?.['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_PGUlU"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_DpwIP",
+              "payload": {
+                "description": "{{ e_6a55d93d271a1b5f9e2ded21['data']?.['message'] || 'The task is still open. Please try again.' }}",
+                "title": "Couldn't complete this task",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6a55d93d271a1b5f9e2ded21['data']?.['ok'] === true) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_w5xSv"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 400
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.id"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a55d8125ace31237e91b78e",
+        "distributeLoad": false,
+        "parameters": {
+          "id": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "sdrTasksComplete",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 178
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a55d93d271a1b5f9e2ded21",
+  "key": "e_data_source:e_6a55d93d271a1b5f9e2ded21",
+  "schemaVersion": 1,
+  "version": 178
+}

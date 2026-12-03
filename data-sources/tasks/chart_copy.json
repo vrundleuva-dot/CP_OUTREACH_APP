@@ -1,0 +1,187 @@
+{
+  "entity": {
+    "createdTime": 1792148215252,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796295042884,
+      "deployedBy": 3,
+      "entityVersion": 222,
+      "version": 134
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a6c564bf7a75d0e2bc50aba",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796295042889,
+    "modifiedTime": 1796295042889,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}"
+              },
+              {
+                "filter": {
+                  "operator": "MAX_LENGTH",
+                  "value": "0"
+                },
+                "property": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}"
+              }
+            ],
+            "operator": "OR"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 1003
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_activity_latest",
+        "page": {
+          "limit": 20000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "CONTAINS",
+                "value": "{{ e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] }}"
+              },
+              "property": "properties_prospectId"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "Completed"
+              },
+              "property": "properties_status"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "chart_copy",
+      "options": {
+        "cacheConfig": {},
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const today = new Date();\ntoday.setHours(0, 0, 0, 0);\n\nconst start = new Date(today);\nstart.setDate(start.getDate() - 6);\n\nconst grouped = {};\n\nfor (let i = 0; i < 7; i++) {\n  const d = new Date(start);\n  d.setDate(start.getDate() + i);\n\n  const date = d.toISOString().split(\"T\")[0];\n  const dayLabel = d.toLocaleDateString('en-US', { weekday: 'short' });\n\n  grouped[date] = {\n    date,\n    dayLabel,\n    outbound_count: 0,\n    inbound_count: 0,\n    outbound_activity: [],\n    inbound_activity: []\n  };\n}\n\n(data.objects || []).forEach(item => {\n  const p = item.properties || {};\n  const bucket = grouped[p.activityDate];\n\n  if (!bucket) return;\n\n  const activity = {\n    title: p.taskName || \"Untitled Activity\",\n    time: p.startTime && p.startTime !== \"-\" ? p.startTime : \"-\",\n    type: (p.taskType || p.taskSubType || \"task\").toLowerCase()\n  };\n\n  if (activity.type === \"call\" || activity.type === \"meeting\") {\n    activity.attendees = Array.isArray(p.prospectId) ? p.prospectId.length : 1;\n    activity.duration =\n      p.startTime &&\n      p.endTime &&\n      p.startTime !== \"-\" &&\n      p.endTime !== \"-\"\n        ? `${p.startTime} - ${p.endTime}`\n        : \"-\";\n  } else {\n    activity.participants = Array.isArray(p.prospectId) ? p.prospectId.length : 1;\n    activity.detail = p.description || p.taskFrom || p.status || \"\";\n  }\n\n  if (p.isInbound) {\n    bucket.inbound_activity.push(activity);\n    bucket.inbound_count++;\n  } else {\n    bucket.outbound_activity.push(activity);\n    bucket.outbound_count++;\n  }\n});\n\nreturn Object.values(grouped).sort((a, b) => a.date.localeCompare(b.date));",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "items": {
+          "properties": {
+            "date": {
+              "type": "string"
+            },
+            "dayLabel": {
+              "type": "string"
+            },
+            "inbound_activity": {
+              "type": "array"
+            },
+            "inbound_count": {
+              "type": "integer"
+            },
+            "outbound_activity": {
+              "items": {
+                "properties": {
+                  "attendees": {
+                    "type": "integer"
+                  },
+                  "duration": {
+                    "type": "string"
+                  },
+                  "time": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "outbound_count": {
+              "type": "integer"
+            }
+          },
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 222
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a6c564bf7a75d0e2bc50aba",
+  "key": "e_data_source:e_6a6c564bf7a75d0e2bc50aba",
+  "schemaVersion": 1,
+  "version": 222
+}

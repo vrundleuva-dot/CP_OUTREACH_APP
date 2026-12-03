@@ -1,0 +1,88 @@
+{
+  "entity": {
+    "createdTime": 1792148216917,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334722,
+      "deployedBy": 3,
+      "entityVersion": 185,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4cca1b2dae9d196020c608",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334727,
+    "modifiedTime": 1796129334727,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 2230
+      },
+      "dP": [
+        {
+          "p": "inputs.searchField.expression"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_aunHl",
+          "p": [
+            "b_aunHl['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_account",
+        "page": {
+          "limit": 2000000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_aunHl['value'] }}",
+          "fields": [
+            "properties_industry",
+            "properties_acc_name"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [
+          {
+            "field": "cTm",
+            "order": "ASC"
+          }
+        ],
+        "translationsOption": "DEFAULT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "accounts_object",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 185
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4cca1b2dae9d196020c608",
+  "key": "e_data_source:e_6a4cca1b2dae9d196020c608",
+  "schemaVersion": 1,
+  "version": 185
+}

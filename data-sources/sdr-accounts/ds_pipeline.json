@@ -1,0 +1,57 @@
+{
+  "entity": {
+    "createdTime": 1792148215208,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331480,
+      "deployedBy": 3,
+      "entityVersion": 166,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6aca1c0902d1e665829a28df",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331485,
+    "modifiedTime": 1796129331485,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16440
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "OBJ_sdr_account",
+        "page": {
+          "limit": 500,
+          "paginateBy": "OFFSET"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6aca0f951188472afba3e5dd",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "ds_pipeline",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 166
+  },
+  "entityType": "e_data_source",
+  "id": "e_6aca1c0902d1e665829a28df",
+  "key": "e_data_source:e_6aca1c0902d1e665829a28df",
+  "schemaVersion": 1,
+  "version": 166
+}

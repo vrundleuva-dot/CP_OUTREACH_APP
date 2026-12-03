@@ -1,0 +1,136 @@
+{
+  "entity": {
+    "createdTime": 1793135513971,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328875,
+      "deployedBy": 3,
+      "entityVersion": 156,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6add1456925d282255196008",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328881,
+    "modifiedTime": 1796129328881,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16458
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        },
+        {
+          "p": "inputs.sortBy[0].additionalSorts"
+        },
+        {
+          "p": "inputs.page.limit"
+        },
+        {
+          "p": "inputs.page.offset"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['accountNumber']"
+          ]
+        },
+        {
+          "id": "b_hO65Q",
+          "p": [
+            "b_hO65Q['filters']['filter']",
+            "b_hO65Q['filters']['search']",
+            "b_hO65Q['filters']",
+            "b_hO65Q['filters']['sort']",
+            "b_hO65Q['content']['page']['size']",
+            "b_hO65Q['content']['page']['offset']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": "{{ b_hO65Q['content']['page']['size'] }}",
+          "offset": "{{ b_hO65Q['content']['page']['offset'] }}",
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_hO65Q['filters']['search'] }}",
+          "fields": [
+            "properties_prospectName",
+            "properties_prospectEmail",
+            "properties_firstName",
+            "properties_lastName",
+            "properties_prospectDepartment",
+            "properties_prospectDesignation",
+            "properties_prospectRelationStage"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [
+          {
+            "additionalSorts": "{{ ((b_hO65Q['filters'] || {})['sort'] || []).length ? b_hO65Q['filters']['sort'] : [{ field: 'properties_lastContactedAt', order: 'DESC' }] }}"
+          }
+        ],
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['accountNumber'] }}"
+              },
+              "property": "properties_accountNumber"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ b_hO65Q['filters']['filter'] }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "accountProspects",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 156
+  },
+  "entityType": "e_data_source",
+  "id": "e_6add1456925d282255196008",
+  "key": "e_data_source:e_6add1456925d282255196008",
+  "schemaVersion": 1,
+  "version": 156
+}

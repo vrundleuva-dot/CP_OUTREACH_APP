@@ -1,0 +1,190 @@
+{
+  "entity": {
+    "createdTime": 1792148216719,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334503,
+      "deployedBy": 3,
+      "entityVersion": 182,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4d6b6495c542323d0157f8",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334508,
+    "modifiedTime": 1796129334508,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "executionType": "delay",
+              "id": "act_8YHxo",
+              "payload": {
+                "method": "setPageVariable",
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6a4d6b6495c542323d0157f8['data']['objects'][0]['id'] }}"
+                },
+                "variableId": "var_MdKtO"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_nOxVG"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_vFFnJ",
+              "payload": {
+                "dataSourceId": "e_6a4de9e195c542323d02e736",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_kbajD"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_Jktie",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ String(e_6a4d6b6495c542323d0157f8['data']['total'] ?? '') }}"
+                },
+                "variableId": "var_9zHbl"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "MAX_LENGTH",
+                        "value": "0"
+                      },
+                      "property": "{{ String(b_CTOw1['value'] || '') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_q6pLN"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_FRde3",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6a4d6b6495c542323d0157f8['data']['objects'][0]['properties']['prospectName'] }}"
+                },
+                "variableId": "var_d6YSp"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_viPtc"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_tcdLL",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6a4d6b6495c542323d0157f8['data']['objects'][0]['properties']['prospectEmail'] }}"
+                },
+                "variableId": "var_s6jJb"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_HRPgs"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_RSQHh",
+              "payload": {
+                "dataSourceId": "e_6af82f30bba6107ebbfbb1e1",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_WJYzU"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 653
+      },
+      "dP": [
+        {
+          "p": "inputs.searchField.expression"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_CTOw1",
+          "p": [
+            "b_CTOw1['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 200,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_CTOw1['value'] }}",
+          "fields": [
+            "properties_prospectName",
+            "properties_prospectDesignation",
+            "properties_accountName"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cd1ce95c542323dfb976a",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetch_prospects",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 182
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4d6b6495c542323d0157f8",
+  "key": "e_data_source:e_6a4d6b6495c542323d0157f8",
+  "schemaVersion": 1,
+  "version": 182
+}

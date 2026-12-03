@@ -1,0 +1,349 @@
+{
+  "entity": {
+    "createdTime": 1793135523018,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335706,
+      "deployedBy": 3,
+      "entityVersion": 79,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6add124d5236864dd827784d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335714,
+    "modifiedTime": 1796129335714,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6adcb22f5236864dd81bfaee",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_0OcaQ['component']['content']['value']": {
+          "value": "2 PM"
+        },
+        "b_0QgtK['component']['content']['value']": {
+          "value": "1 AM"
+        },
+        "b_10IkH['component']['content']['value']": {
+          "value": "{{ (b_axeEa['context']['item']['prospectName'] || '') + (b_axeEa['context']['item']['accountName'] ? ' \u00b7 ' + b_axeEa['context']['item']['accountName'] : '') }}"
+        },
+        "b_1ZY0F['component']['content']['value']": {
+          "value": "Next meeting"
+        },
+        "b_1p8UA['component']['content']['value']": {
+          "value": "{{ (b_RwCxP['context']['item']['prospectName'] || '') + (b_RwCxP['context']['item']['accountName'] ? ' \u00b7 ' + b_RwCxP['context']['item']['accountName'] : '') }}"
+        },
+        "b_2Rf15['component']['content']['value']": {
+          "value": "Click an empty slot to schedule a meeting at that time. Every meeting gets a Microsoft Teams link."
+        },
+        "b_2up7g['component']['content']['value']": {
+          "value": "still to join"
+        },
+        "b_38Zik['component']['content']['value']": {
+          "value": "{{ (e_6adcb7355236864dd81c6963['data'] && e_6adcb7355236864dd81c6963['data']['meetings']) ? e_6adcb7355236864dd81c6963['data']['meetings'].filter(function(m){return Date.now()<m.endEpochOfCall;}).length : 0 }}"
+        },
+        "b_4Ip2V['component']['content']['value']": {
+          "value": "Meetings you schedule for today show up here."
+        },
+        "b_4M6yf['component']['content']['value']": {
+          "value": "Wed"
+        },
+        "b_5EMnx['component']['content']['value']": {
+          "value": "11 PM"
+        },
+        "b_5GkEt['component']['content']['value']": {
+          "value": "Copy"
+        },
+        "b_5xut9['component']['content']['value']": {
+          "value": "{{ b_RwCxP['context']['item']['title'] || '\u2014' }}"
+        },
+        "b_66G6o['component']['content']['label']": {
+          "value": "{{ ((e_6adcb7355236864dd81c6963['data'] && e_6adcb7355236864dd81c6963['data']['meetings']) ? e_6adcb7355236864dd81c6963['data']['meetings'].length : 0) + ' today' }}"
+        },
+        "b_6FVhq['component']['content']['value']": {
+          "value": "{{ (e_6adcb7355236864dd81c6963['data'] && e_6adcb7355236864dd81c6963['data']['meetings']) ? e_6adcb7355236864dd81c6963['data']['meetings'].filter(function(m){return Date.now()>=m.endEpochOfCall;}).length : 0 }} of {{ (e_6adcb7355236864dd81c6963['data'] && e_6adcb7355236864dd81c6963['data']['meetings']) ? e_6adcb7355236864dd81c6963['data']['meetings'].length : 0 }}"
+        },
+        "b_8brOx['component']['content']['value']": {
+          "value": "9 AM"
+        },
+        "b_8ux0p['component']['content']['value']": {
+          "value": "10 PM"
+        },
+        "b_9Z6gM['component']['content']['value']": {
+          "value": "10 AM"
+        },
+        "b_9f5QN['component']['content']['value']": {
+          "value": "Meetings"
+        },
+        "b_A2Xrj['component']['content']['value']": {
+          "value": "Today's schedule"
+        },
+        "b_ALwI9['component']['content']['value']": {
+          "value": "{{ b_jMBaD['context']['item']['title'] || '\u2014' }}"
+        },
+        "b_AvPeX['component']['content']['value']": {
+          "value": "{{ b_o9SzL['context']['item']['title'] || '\u2014' }}"
+        },
+        "b_B3baf['component']['content']['value']": {
+          "value": "Microsoft Teams meeting"
+        },
+        "b_BrbrT['component']['content']['label']": {
+          "value": "{{ (Date.now() >= b_jMBaD['context']['item']['endEpochOfCall']) ? 'Done' : (Date.now() >= b_jMBaD['context']['item']['startEpochOfCall']) ? 'Live now' : (((b_jMBaD['context']['item']['startEpochOfCall'] - Date.now()) <= 900000) ? ('In ' + Math.round((b_jMBaD['context']['item']['startEpochOfCall'] - Date.now())/60000) + ' min') : 'Upcoming') }}"
+        },
+        "b_CkfFw['component']['content']['value']": {
+          "value": "{{ (b_PxTuz['context']['item']['prospectName'] || '') + (b_PxTuz['context']['item']['accountName'] ? ' \u00b7 ' + b_PxTuz['context']['item']['accountName'] : '') }}"
+        },
+        "b_EOMVN['component']['content']['value']": {
+          "value": "Meeting detail"
+        },
+        "b_Fw2JU['component']['content']['value']": {
+          "value": "Fri"
+        },
+        "b_GSkgc['component']['content']['value']": {
+          "value": "{{ (b_R9hL8['context']['item']['prospectName'] || '') + (b_R9hL8['context']['item']['accountName'] ? ' \u00b7 ' + b_R9hL8['context']['item']['accountName'] : '') }}"
+        },
+        "b_GqtYj['component']['content']['value']": {
+          "value": "12 AM"
+        },
+        "b_GwqXf['component']['content']['value']": {
+          "value": "{{ (e_6adcb7355236864dd81c6963['data'] && e_6adcb7355236864dd81c6963['data']['meetings']) ? e_6adcb7355236864dd81c6963['data']['meetings'].length : 0 }}"
+        },
+        "b_HdL1M['component']['content']['value']": {
+          "value": "6 PM"
+        },
+        "b_ICBzi['component']['content']['value']": {
+          "value": "Mon"
+        },
+        "b_JNi6g['component']['content']['value']": {
+          "value": "{{ ((e_6adcb737925d282255f5bef2['data'] && e_6adcb737925d282255f5bef2['data']['meetings'] && e_6adcb737925d282255f5bef2['data']['meetings'][0] && e_6adcb737925d282255f5bef2['data']['meetings'][0]['id']) ? (e_6adcb737925d282255f5bef2['data']['meetings'][0]['title'] || '\u2014') : 'No upcoming meetings') }}"
+        },
+        "b_JZhQu['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_JhVgc['component']['content']['value']": {
+          "value": "11 AM"
+        },
+        "b_LIyFS['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_LPup4['component']['content']['value']": {
+          "value": "{{ (b_aJWmQ['context']['item']['prospectName'] || '') + (b_aJWmQ['context']['item']['accountName'] ? ' \u00b7 ' + b_aJWmQ['context']['item']['accountName'] : '') }}"
+        },
+        "b_LPxUW['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Next week"
+        },
+        "b_LU6rD['component']['content']['value']": {
+          "value": "2 AM"
+        },
+        "b_MHy4z['component']['content']['value']": {
+          "value": "meetings today"
+        },
+        "b_ML8P7['component']['content']['value']": {
+          "value": "{{ ((e_6adcb737925d282255f5bef2['data'] && e_6adcb737925d282255f5bef2['data']['meetings'] && e_6adcb737925d282255f5bef2['data']['meetings'][0] && e_6adcb737925d282255f5bef2['data']['meetings'][0]['id']) ? ((e_6adcb737925d282255f5bef2['data']['meetings'][0]['prospectName'] || '\u2014') + ' \u00b7 ' + (e_6adcb737925d282255f5bef2['data']['meetings'][0]['accountName'] || '\u2014') + ' \u00b7 ' + new Date(e_6adcb737925d282255f5bef2['data']['meetings'][0]['startEpochOfCall']).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}) + ' \u00b7 ' + new Date(e_6adcb737925d282255f5bef2['data']['meetings'][0]['startEpochOfCall']).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}) + '\u2013' + new Date(e_6adcb737925d282255f5bef2['data']['meetings'][0]['endEpochOfCall']).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})) : 'Use Schedule meeting to book your next call.') }}"
+        },
+        "b_MMqTb['component']['content']['value']": {
+          "value": "Copy link"
+        },
+        "b_Nl6dp['component']['content']['value']": {
+          "value": "Schedule meeting"
+        },
+        "b_Nt6eK['component']['content']['value']": {
+          "value": "No meetings today"
+        },
+        "b_OD3PQ['component']['content']['value']": {
+          "value": "Thu"
+        },
+        "b_OOYL5['component']['content']['value']": {
+          "value": "{{ b_R9hL8['context']['item']['title'] || '\u2014' }}"
+        },
+        "b_OPWhu['component']['content']['value']": {
+          "value": "8 AM"
+        },
+        "b_Q8kNl['component']['content']['value']": {
+          "value": "{{ var_qXljD['value'] ? ((var_qXljD['value']['prospectName'] || '\u2014') + ' \u00b7 ' + (var_qXljD['value']['title'] || '\u2014') + ' \u00b7 ' + (var_qXljD['value']['accountName'] || '\u2014')) : '' }}"
+        },
+        "b_QCMci['component']['content']['value']": {
+          "value": "Click any open slot, or use Schedule meeting to book one."
+        },
+        "b_QCa1D['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Previous week"
+        },
+        "b_Rn7nG['component']['content']['value']": {
+          "value": "{{ b_dH00v['context']['item']['title'] || '\u2014' }}"
+        },
+        "b_SueNs['component']['content']['value']": {
+          "value": "5 PM"
+        },
+        "b_TxCu0['component']['content']['value']": {
+          "value": "Join on Teams"
+        },
+        "b_UPodn['component']['content']['value']": {
+          "value": "4 PM"
+        },
+        "b_UUP1i['component']['content']['value']": {
+          "value": "7 AM"
+        },
+        "b_VbnKr['component']['content']['value']": {
+          "value": "5 AM"
+        },
+        "b_VinQ3['component']['content']['value']": {
+          "value": "NOW {{ new Date().toLocaleTimeString('en-US',{hour:'2-digit',minute:'2-digit'}) }}"
+        },
+        "b_VwgWW['component']['content']['value']": {
+          "value": "completed"
+        },
+        "b_X6Wd3['component']['content']['value']": {
+          "value": "No meetings this week"
+        },
+        "b_YEGWM['component']['content']['value']": {
+          "value": "Schedule"
+        },
+        "b_YXInH['component']['content']['value']": {
+          "value": "Join on Teams"
+        },
+        "b_YoMlp['component']['content']['value']": {
+          "value": "{{ b_axeEa['context']['item']['title'] || '\u2014' }}"
+        },
+        "b_bLXQ4['component']['content']['value']": {
+          "value": "Schedule meeting"
+        },
+        "b_bSwPK['component']['content']['schema']['layout']['agenda']['ui:placeholder']": {
+          "value": "Shown in the invite"
+        },
+        "b_bSwPK['component']['content']['schema']['layout']['endTime']['ua:validationRules']['0']['errorMessage']": {
+          "value": "End time must be after the start time."
+        },
+        "b_bSwPK['component']['content']['schema']['layout']['prospect']['ua:validationRules']['0']['errorMessage']": {
+          "value": "Pick a prospect."
+        },
+        "b_bSwPK['component']['content']['schema']['layout']['prospect']['ui:placeholder']": {
+          "value": "Select a prospect"
+        },
+        "b_bSwPK['component']['content']['schema']['layout']['startTime']['ua:validationRules']['0']['errorMessage']": {
+          "value": "That start time has already passed. Pick a later time."
+        },
+        "b_bSwPK['component']['content']['schema']['schema']['properties']['agenda']['title']": {
+          "value": "Agenda (optional)"
+        },
+        "b_bSwPK['component']['content']['schema']['schema']['properties']['date']['title']": {
+          "value": "Date"
+        },
+        "b_bSwPK['component']['content']['schema']['schema']['properties']['endTime']['title']": {
+          "value": "End time"
+        },
+        "b_bSwPK['component']['content']['schema']['schema']['properties']['prospect']['title']": {
+          "value": "Prospect"
+        },
+        "b_bSwPK['component']['content']['schema']['schema']['properties']['startTime']['title']": {
+          "value": "Start time"
+        },
+        "b_bSwPK['component']['content']['schema']['schema']['properties']['title']['title']": {
+          "value": "Meeting title"
+        },
+        "b_cILBw['component']['content']['value']": {
+          "value": "{{ (var_qXljD['value'] && var_qXljD['value']['startEpochOfCall']) ? (new Date(var_qXljD['value']['startEpochOfCall']).toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'}) + ' \u00b7 ' + new Date(var_qXljD['value']['startEpochOfCall']).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}) + '\u2013' + new Date(var_qXljD['value']['endEpochOfCall']).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})) : '' }}"
+        },
+        "b_cs6OI['component']['content']['value']": {
+          "value": "{{ b_aJWmQ['context']['item']['title'] || '\u2014' }}"
+        },
+        "b_csIHh['component']['content']['value']": {
+          "value": "7 PM"
+        },
+        "b_d2n22['component']['content']['value']": {
+          "value": "{{ (e_6adcb7355236864dd81c6963['data'] && e_6adcb7355236864dd81c6963['data']['meetings']) ? e_6adcb7355236864dd81c6963['data']['meetings'].filter(function(m){return Date.now()>=m.endEpochOfCall;}).length : 0 }}"
+        },
+        "b_dtnzM['component']['content']['value']": {
+          "value": "9 PM"
+        },
+        "b_e5wSS['component']['content']['value']": {
+          "value": "Today"
+        },
+        "b_eI8oC['component']['content']['value']": {
+          "value": "Join"
+        },
+        "b_eLlNU['component']['content']['value']": {
+          "value": "6 AM"
+        },
+        "b_g437D['component']['content']['value']": {
+          "value": "3 AM"
+        },
+        "b_goixo['component']['content']['value']": {
+          "value": "Couldn't load today's schedule. Try again."
+        },
+        "b_iXylY['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_j2g9y['component']['content']['value']": {
+          "value": "Tue"
+        },
+        "b_k6qA4['component']['content']['value']": {
+          "value": "1 PM"
+        },
+        "b_kclZ3['component']['content']['value']": {
+          "value": "12 PM"
+        },
+        "b_mkuyC['component']['content']['value']": {
+          "value": "{{ b_PxTuz['context']['item']['title'] || '\u2014' }}"
+        },
+        "b_oOLfj['component']['content']['value']": {
+          "value": "3 PM"
+        },
+        "b_oTHcj['component']['content']['value']": {
+          "value": "{{ (var_qXljD['value'] && var_qXljD['value']['meetingUrl']) || 'No link yet' }}"
+        },
+        "b_ohTzZ['component']['content']['value']": {
+          "value": "Schedule prospect meetings and join them on Microsoft Teams."
+        },
+        "b_p5345['component']['content']['value']": {
+          "value": "My calendar"
+        },
+        "b_peGxw['component']['content']['value']": {
+          "value": "{{ (b_jMBaD['context']['item']['prospectName'] || '\u2014') + ' \u00b7 ' + (b_jMBaD['context']['item']['accountName'] || '\u2014') }}"
+        },
+        "b_r2B0q['component']['content']['value']": {
+          "value": "{{ (b_dH00v['context']['item']['prospectName'] || '') + (b_dH00v['context']['item']['accountName'] ? ' \u00b7 ' + b_dH00v['context']['item']['accountName'] : '') }}"
+        },
+        "b_shGXm['component']['content']['label']": {
+          "value": "{{ ((e_6adcb7330881d2257a36cb5e['data'] && e_6adcb7330881d2257a36cb5e['data']['meetings']) ? e_6adcb7330881d2257a36cb5e['data']['meetings'].length : 0) + ' meetings' }}"
+        },
+        "b_tiy0m['component']['content']['value']": {
+          "value": "Close"
+        },
+        "b_uZRN7['component']['content']['value']": {
+          "value": "Sat"
+        },
+        "b_vRy2R['component']['content']['value']": {
+          "value": "Copy link"
+        },
+        "b_vRy2R['events']['1']['action']['payload']['title']": {
+          "value": "Teams link copied"
+        },
+        "b_vT3aC['component']['content']['value']": {
+          "value": "{{ (b_o9SzL['context']['item']['prospectName'] || '') + (b_o9SzL['context']['item']['accountName'] ? ' \u00b7 ' + b_o9SzL['context']['item']['accountName'] : '') }}"
+        },
+        "b_wcIvr['component']['content']['value']": {
+          "value": "Sun"
+        },
+        "b_wcMH8['component']['content']['value']": {
+          "value": "{{ new Date(b_jMBaD['context']['item']['startEpochOfCall']).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}) }}"
+        },
+        "b_yfOsM['component']['content']['value']": {
+          "value": "4 AM"
+        },
+        "b_yu2Sx['component']['content']['value']": {
+          "value": "8 PM"
+        }
+      }
+    },
+    "standard": false,
+    "version": 79
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6add124d5236864dd827784d",
+  "key": "e_i18n_namespace:e_6add124d5236864dd827784d",
+  "schemaVersion": 1,
+  "version": 79
+}

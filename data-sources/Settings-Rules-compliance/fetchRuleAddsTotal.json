@@ -1,0 +1,104 @@
+{
+  "entity": {
+    "createdTime": 1794313613704,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325769,
+      "deployedBy": 3,
+      "entityVersion": 58,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6aedd322db79c46320b765be",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325774,
+    "modifiedTime": 1796129325774,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_totalErr",
+              "payload": {
+                "description": "Please reload the page to try again.",
+                "title": "Couldn't load how many prospects each rule added in total",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_totalErr"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_aggregate_records",
+        "resourceVersion": 2784
+      },
+      "dpOn": [],
+      "inputs": {
+        "object_type": "sdr_sequence_wise_prospects",
+        "page": {
+          "limit": 1000,
+          "offset": 0
+        },
+        "projections": [
+          {
+            "aggregationFunction": "GROUP",
+            "alias": "ruleId",
+            "name": "properties_ruleId"
+          },
+          {
+            "aggregationFunction": "DISTINCT_COUNT",
+            "alias": "added",
+            "name": "properties_prospectId"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EXISTS",
+                "value": true
+              },
+              "property": "properties_ruleId"
+            },
+            {
+              "filter": {
+                "operator": "NOT_EQUAL",
+                "value": "FAILED"
+              },
+              "property": "properties_status"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchRuleAddsTotal",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 58
+  },
+  "entityType": "e_data_source",
+  "id": "e_6aedd322db79c46320b765be",
+  "key": "e_data_source:e_6aedd322db79c46320b765be",
+  "schemaVersion": 1,
+  "version": 58
+}

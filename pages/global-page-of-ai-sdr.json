@@ -1,0 +1,205 @@
+{
+  "entity": {
+    "createdTime": 1792148213577,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129298839,
+      "deployedBy": 3,
+      "entityVersion": 188,
+      "version": 122
+    },
+    "entityType": "e_component",
+    "id": "e_global_ai-sdr",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129298846,
+    "modifiedTime": 1796129298846,
+    "ownerUserId": 3,
+    "properties": {
+      "blocks": {
+        "footer_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-xl"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "footer",
+          "dpOn": [],
+          "id": "footer_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "header_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "padding": {
+                  "all": "p-xl"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "header",
+          "dpOn": [],
+          "id": "header_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "root_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-workspace",
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "height": "h-full",
+                "padding": {
+                  "all": "p-xl"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body",
+          "dpOn": [],
+          "id": "root_id",
+          "visibility": {
+            "value": true
+          }
+        }
+      },
+      "componentType": "PAGE",
+      "dataSources": {},
+      "flags": {
+        "shouldUseBuiltDependencies": true
+      },
+      "interfaceId": "ai-sdr",
+      "interfaceType": "application",
+      "layout": {
+        "body": "root_id",
+        "footer": "footer_id",
+        "header": "header_id"
+      },
+      "metadata": {
+        "_version": 2
+      },
+      "name": "global-page-of-ai-sdr",
+      "pageFunctions": {},
+      "pageVariables": {
+        "var_B3SwE": {
+          "createdTime": 1784109569186,
+          "id": "var_B3SwE",
+          "initialValue": "undefined",
+          "name": "taskRecordId",
+          "type": "string"
+        },
+        "var_S7SkY": {
+          "createdTime": 1784288596446,
+          "id": "var_S7SkY",
+          "initialValue": "{{ utils.formatDate(new Date(), 'yyyy') }}",
+          "name": "year",
+          "type": "string"
+        },
+        "var_YaxKJ": {
+          "createdTime": 1782812149602,
+          "id": "var_YaxKJ",
+          "name": "var_selectedAcc",
+          "type": "string"
+        },
+        "var_cQ3h5": {
+          "createdTime": 1784288557962,
+          "id": "var_cQ3h5",
+          "initialValue": "{{ utils.formatDate(new Date(), 'dd') }}",
+          "name": "day",
+          "type": "string"
+        },
+        "var_iBSpm": {
+          "createdTime": 1784288588732,
+          "id": "var_iBSpm",
+          "initialValue": "{{ utils.formatDate(new Date(), 'MM') }}",
+          "name": "month",
+          "type": "string"
+        },
+        "var_xMwI7": {
+          "createdTime": 1794650665716,
+          "id": "var_xMwI7",
+          "initialValue": "[]",
+          "name": "startTasksQueueIds",
+          "type": "array"
+        }
+      },
+      "slug": "global-page-of-ai-sdr"
+    },
+    "standard": false,
+    "version": 188
+  },
+  "entityType": "e_component",
+  "id": "e_global_ai-sdr",
+  "key": "e_component:e_global_ai-sdr",
+  "schemaVersion": 1,
+  "version": 188
+}

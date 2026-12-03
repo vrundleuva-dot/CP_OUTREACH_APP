@@ -1,0 +1,166 @@
+{
+  "entity": {
+    "createdTime": 1793135513110,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327534,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfd14fb373722e3cb16660",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327538,
+    "modifiedTime": 1796129327538,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_omeQc",
+              "payload": {
+                "description": "{{ (e_6adfd14fb373722e3cb16660['error'] && (e_6adfd14fb373722e3cb16660['error']['message'] || String(e_6adfd14fb373722e3cb16660['error']))) || 'Please try again.' }}",
+                "title": "Couldn't update the rule",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_6UBG9"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_8fY5U",
+              "payload": {
+                "dataSourceId": "e_6adfd14ffe800f2db8300f0a",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_taxSD"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_8r0CR",
+              "payload": {
+                "title": "{{ var_2twKM['value'] }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ Number(((e_6adfd14fb373722e3cb16660['data'] || {})['failedCount']) || 0) > 0 ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_haEXD"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_RATL9",
+              "payload": {
+                "description": "{{ JSON.stringify((e_6adfd14fb373722e3cb16660['data'] || {})['errors'] || {}) }}",
+                "title": "Some rules weren't updated",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ Number(((e_6adfd14fb373722e3cb16660['data'] || {})['failedCount']) || 0) > 0 ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_dGIok"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_Tu3zZ",
+              "payload": {
+                "dataSourceId": "e_6adfd14ffe800f2db8300f0a",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_aWBXB"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_bulk_upsert_records_by_id",
+        "resourceVersion": 16385
+      },
+      "dP": [
+        {
+          "p": "inputs.updates"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_8KdUB",
+          "p": [
+            "var_8KdUB['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "sdr_enrollment_rules",
+        "skipIfBlank": false,
+        "skipSchemaValidation": true,
+        "unsetIfNull": false,
+        "updates": "{{ var_8KdUB['value'] }}"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "writeRuleFields",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfd14fb373722e3cb16660",
+  "key": "e_data_source:e_6adfd14fb373722e3cb16660",
+  "schemaVersion": 1,
+  "version": 155
+}

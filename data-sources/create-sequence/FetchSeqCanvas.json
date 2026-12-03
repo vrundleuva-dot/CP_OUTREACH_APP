@@ -1,0 +1,105 @@
+{
+  "entity": {
+    "createdTime": 1792148215518,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332170,
+      "deployedBy": 3,
+      "entityVersion": 175,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a58f44987cd3b7aa8d2c654",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332174,
+    "modifiedTime": 1796129332174,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_8wcdx",
+              "payload": {
+                "title": "Failed to fetch!",
+                "type": "success"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_NA3zI"
+          }
+        ],
+        "successEvents": []
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 827
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "SINGLE",
+        "object_type": "sdr_sequences",
+        "page": {
+          "limit": 20,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['seqId'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a564c0fe37aa80dd4ab9c54",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "FetchSeqCanvas",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 175
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a58f44987cd3b7aa8d2c654",
+  "key": "e_data_source:e_6a58f44987cd3b7aa8d2c654",
+  "schemaVersion": 1,
+  "version": 175
+}

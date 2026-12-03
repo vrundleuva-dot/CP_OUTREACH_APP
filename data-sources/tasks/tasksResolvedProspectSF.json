@@ -1,0 +1,75 @@
+{
+  "entity": {
+    "createdTime": 1794313613670,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325669,
+      "deployedBy": 3,
+      "entityVersion": 58,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af2c9e78650c21ecc17d8a1",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325674,
+    "modifiedTime": 1796129325674,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16515
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToFetch": "SINGLE",
+        "object_type": "charge_point_cm_prospects",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ op: 'OR', values: [ { field: 'properties_prospectId', op: 'EQUAL', values: [e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] || ''] }, { field: 'id', op: 'EQUAL', values: [e_6a509cb995c542323d18ac42['data']['object']['properties']['prospectId'] || ''] } ] }) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "tasksResolvedProspectSF",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 58
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af2c9e78650c21ecc17d8a1",
+  "key": "e_data_source:e_6af2c9e78650c21ecc17d8a1",
+  "schemaVersion": 1,
+  "version": 58
+}

@@ -1,0 +1,113 @@
+{
+  "entity": {
+    "createdTime": 1792148215659,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332483,
+      "deployedBy": 3,
+      "entityVersion": 204,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a58a13e271a1b5f9e3d9361",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332489,
+    "modifiedTime": 1796129332489,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 827
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['accountNumber']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_activity_latest",
+        "page": {
+          "limit": 2000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['accountNumber'] }}"
+              },
+              "property": "properties_accountId"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "TasksForActivityOpportunity",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const validDates = new Set();\nconst today = new Date();\nfor (let i = 6; i >= 0; i--) {\n  const d = new Date(today);\n  d.setDate(d.getDate() - i);\n  const dateKey =\n    d.getFullYear() + \"-\" +\n    String(d.getMonth() + 1).padStart(2, \"0\") + \"-\" +\n    String(d.getDate()).padStart(2, \"0\");\n  validDates.add(dateKey);\n}\n\nconst mappedData = {};\n\ndata.objects.forEach(obj => {\n  const opportunityId = obj?.properties?.opportunityId;\n  const taskStatus = obj?.properties?.status;\n  const isInbound = obj?.properties?.isInbound;\n  const activityDateStr = obj?.properties?.activityDate;\n\n  if (!opportunityId || !activityDateStr) return;\n\n  const d = new Date(activityDateStr);\n  if (isNaN(d.getTime())) return;\n\n  const dateKey =\n    d.getFullYear() + \"-\" +\n    String(d.getMonth() + 1).padStart(2, \"0\") + \"-\" +\n    String(d.getDate()).padStart(2, \"0\");\n\n  if (!validDates.has(dateKey)) return;\n\n  if (!mappedData[opportunityId]) {\n    mappedData[opportunityId] = {};\n  }\n\n  const newDirection = isInbound ? \"prospect_to_account\" : \"account_to_prospect\";\n  const existing = mappedData[opportunityId][dateKey];\n\n  if (!existing) {\n    mappedData[opportunityId][dateKey] = {\n      status: taskStatus ?? null,\n      direction: newDirection\n    };\n  } else if (existing.direction !== newDirection && existing.direction !== \"both\") {\n    mappedData[opportunityId][dateKey] = {\n      status: taskStatus ?? existing.status,\n      direction: \"both\"\n    };\n  } else {\n    mappedData[opportunityId][dateKey] = {\n      status: taskStatus ?? existing.status,\n      direction: existing.direction\n    };\n  }\n});\n\nreturn {\n  mappedData\n};",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "properties": {
+          "mappedData": {
+            "type": "object"
+          }
+        },
+        "type": "object"
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 204
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a58a13e271a1b5f9e3d9361",
+  "key": "e_data_source:e_6a58a13e271a1b5f9e3d9361",
+  "schemaVersion": 1,
+  "version": 204
+}

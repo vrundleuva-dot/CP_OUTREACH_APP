@@ -1,0 +1,108 @@
+{
+  "entity": {
+    "createdTime": 1792148216413,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334012,
+      "deployedBy": 3,
+      "entityVersion": 188,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4f9d8e95c542323d0fbfb7",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334017,
+    "modifiedTime": 1796129334017,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 336
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.dayOfTheMonth"
+        },
+        {
+          "p": "inputs.parameters.month"
+        },
+        {
+          "p": "inputs.parameters.year"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_cQ3h5",
+          "p": [
+            "var_cQ3h5['value']"
+          ]
+        },
+        {
+          "id": "var_iBSpm",
+          "p": [
+            "var_iBSpm['value']"
+          ]
+        },
+        {
+          "id": "var_S7SkY",
+          "p": [
+            "var_S7SkY['value']"
+          ]
+        },
+        {
+          "id": "func_CXg6p",
+          "p": [
+            "func_CXg6p['value']",
+            "func_CXg6p['value']['ownerEmail']"
+          ]
+        },
+        {
+          "id": "sessionStorage",
+          "p": [
+            "sessionStorage['sdrActingAs']['ownerEmail']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a4f9c2a8f2ac13ab091d0a2",
+        "executeOnSameVM": false,
+        "parameters": {
+          "dayOfTheMonth": "{{ var_cQ3h5['value'] }}",
+          "month": "{{ var_iBSpm['value'] }}",
+          "viewAs": "{{ (func_CXg6p['value'] ? func_CXg6p['value']['ownerEmail'] : sessionStorage['sdrActingAs']?.['ownerEmail']) || '' }}",
+          "year": "{{ var_S7SkY['value'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e4",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "sdrTopTasksFetch",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 188
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4f9d8e95c542323d0fbfb7",
+  "key": "e_data_source:e_6a4f9d8e95c542323d0fbfb7",
+  "schemaVersion": 1,
+  "version": 188
+}

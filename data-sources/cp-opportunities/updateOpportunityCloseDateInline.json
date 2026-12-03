@@ -1,0 +1,144 @@
+{
+  "entity": {
+    "createdTime": 1795079233487,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322792,
+      "deployedBy": 3,
+      "entityVersion": 13,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6afbf3aec16eeb7a445a4915",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322797,
+    "modifiedTime": 1796129322797,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "skip"
+                },
+                "property": "{{ (function(){ var cs=b_k61KY['changesetList']||[]; var last=cs[cs.length-1]||{}; var id=last['id']||((b_k61KY['selectedRow']||{})['id']); var v; var f=(last['updateFields']||[]).find(function(x){return x && (x.fieldName==='properties.close_date'||x.fieldName==='close_date');}); if(f) v=f['value']; if(v===undefined){ var m=((b_k61KY['changesetMap']||{})[id])||{}; v=(m['properties']||{})['close_date']; if(v===undefined) v=m['properties.close_date']; if(v===undefined) v=m['close_date']; } return (v===undefined||v===null||v==='') ? 'skip' : 'run'; })() }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_cdErr1",
+              "payload": {
+                "title": "Could not update the close date. Please try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_cdErr1"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_cdOk1",
+              "payload": {
+                "title": "Close date updated",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_cdOk1"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_cdRef1",
+              "payload": {
+                "dataSourceId": "e_6a4cfcab9e17db0d2934165e",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_cdRef1"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_update_record_fields_by_id",
+        "resourceVersion": 16487,
+        "type": "APPLICATION"
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.recordId"
+        },
+        {
+          "p": "inputs.updateFields[0].setValue"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_k61KY",
+          "p": [
+            "b_k61KY['changesetList']",
+            "b_k61KY['selectedRow']",
+            "b_k61KY['changesetMap']",
+            "b_k61KY['currentData']"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "OBJ_cm_opportunity",
+        "recordId": "{{ (function(){ var cs=b_k61KY['changesetList']||[]; var last=cs[cs.length-1]; return (last && last['id']) || ((b_k61KY['selectedRow']||{})['id']) || ''; })() }}",
+        "skipIfBlank": false,
+        "skipPermissionCheck": false,
+        "skipSchemaValidation": true,
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.close_date",
+            "setValue": "{{ (function(){ var cs=b_k61KY['changesetList']||[]; var last=cs[cs.length-1]||{}; var id=last['id']||((b_k61KY['selectedRow']||{})['id']); var v; var f=(last['updateFields']||[]).find(function(x){return x && (x.fieldName==='properties.close_date'||x.fieldName==='close_date');}); if(f) v=f['value']; if(v===undefined){ var m=((b_k61KY['changesetMap']||{})[id])||{}; v=(m['properties']||{})['close_date']; if(v===undefined) v=m['properties.close_date']; if(v===undefined) v=m['close_date']; } if(v===undefined){ var rows=b_k61KY['currentData']||[]; var r=rows.find(function(x){return x && x['id']===id;}) || ((((b_k61KY['selectedRow']||{})['id'])===id) ? b_k61KY['selectedRow'] : null); var cur=r ? ((r['properties']||{})['close_date']) : undefined; v=cur; } return v; })() }}"
+          }
+        ],
+        "writeThroughSessionVariables": false
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d6",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "updateOpportunityCloseDateInline",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 13
+  },
+  "entityType": "e_data_source",
+  "id": "e_6afbf3aec16eeb7a445a4915",
+  "key": "e_data_source:e_6afbf3aec16eeb7a445a4915",
+  "schemaVersion": 1,
+  "version": 13
+}

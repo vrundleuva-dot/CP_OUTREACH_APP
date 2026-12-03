@@ -1,0 +1,97 @@
+{
+  "entity": {
+    "createdTime": 1794578849249,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323001,
+      "deployedBy": 3,
+      "entityVersion": 29,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af6fe87bba6107ebbe7f060",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323011,
+    "modifiedTime": 1796129323011,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ustEg",
+              "payload": {
+                "description": "{{ e_6af6fe87bba6107ebbe7f060['error']['message'] || 'Please try again.' }}",
+                "title": "Couldn't fetch call details",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_jRSAm"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3233
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.conversationId"
+        },
+        {
+          "p": "inputs.parameters.connectedTime"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_ZdFxY",
+          "p": [
+            "var_ZdFxY['value']"
+          ]
+        },
+        {
+          "id": "var_uSsW4",
+          "p": [
+            "var_uSsW4['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6f468cbdeda4054c59b0f",
+        "executeOnSameVM": false,
+        "parameters": {
+          "connectedTime": "{{ var_uSsW4['value'] }}",
+          "conversationId": "{{ var_ZdFxY['value'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "genesysGetCallDataPD",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 29
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af6fe87bba6107ebbe7f060",
+  "key": "e_data_source:e_6af6fe87bba6107ebbe7f060",
+  "schemaVersion": 1,
+  "version": 29
+}

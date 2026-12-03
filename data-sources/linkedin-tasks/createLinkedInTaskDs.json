@@ -1,0 +1,371 @@
+{
+  "entity": {
+    "createdTime": 1795799594811,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321244,
+      "deployedBy": 3,
+      "entityVersion": 11,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b08a3aedfeb7c2b38012aad",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321250,
+    "modifiedTime": 1796129321250,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Lss2q",
+              "payload": {
+                "title": "Could not add the task. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_tsFLY"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_06roA",
+              "payload": {
+                "title": "{{ ((b_FB4f0['data'] || {})['stepTitle'] || 'LinkedIn task') + ' added' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6b08a3aedfeb7c2b38012aad['data'] || {})['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "OK"
+                      },
+                      "property": "{{ (e_6b08a3aedfeb7c2b38012aad['data'] || {})['code'] }}"
+                    }
+                  ],
+                  "operator": "OR"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_N94uI"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_hu6GX",
+              "payload": {
+                "modalId": "b_b2F7S",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6b08a3aedfeb7c2b38012aad['data'] || {})['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "OK"
+                      },
+                      "property": "{{ (e_6b08a3aedfeb7c2b38012aad['data'] || {})['code'] }}"
+                    }
+                  ],
+                  "operator": "OR"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_IcRbW"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_fkiw5",
+              "payload": {
+                "dataSourceId": "e_6b08851ff778261c3917825a",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6b08a3aedfeb7c2b38012aad['data'] || {})['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "OK"
+                      },
+                      "property": "{{ (e_6b08a3aedfeb7c2b38012aad['data'] || {})['code'] }}"
+                    }
+                  ],
+                  "operator": "OR"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_vHeb1"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_tKEfK",
+              "payload": {
+                "dataSourceId": "e_6b08a279466277122d5100ee",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6b08a3aedfeb7c2b38012aad['data'] || {})['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "OK"
+                      },
+                      "property": "{{ (e_6b08a3aedfeb7c2b38012aad['data'] || {})['code'] }}"
+                    }
+                  ],
+                  "operator": "OR"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_1Kobk"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_x7aST",
+              "payload": {
+                "description": "{{ (e_6b08a3aedfeb7c2b38012aad['data'] || {})['message'] || 'Please check the fields and try again.' }}",
+                "title": "Could not add the task",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6b08a3aedfeb7c2b38012aad['data'] || {})['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "OK"
+                      },
+                      "property": "{{ (e_6b08a3aedfeb7c2b38012aad['data'] || {})['code'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_gXij0"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3277
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.stepTitle"
+        },
+        {
+          "p": "inputs.parameters.description"
+        },
+        {
+          "p": "inputs.parameters.priority"
+        },
+        {
+          "p": "inputs.parameters.timeZone"
+        },
+        {
+          "p": "inputs.parameters.day"
+        },
+        {
+          "p": "inputs.parameters.month"
+        },
+        {
+          "p": "inputs.parameters.year"
+        },
+        {
+          "p": "inputs.parameters.time"
+        },
+        {
+          "p": "inputs.parameters.dueTimeString"
+        },
+        {
+          "p": "inputs.parameters.utcTimeEpoch"
+        },
+        {
+          "p": "inputs.parameters.prospectId"
+        },
+        {
+          "p": "inputs.parameters.prospectName"
+        },
+        {
+          "p": "inputs.parameters.accountId"
+        },
+        {
+          "p": "inputs.parameters.accountName"
+        },
+        {
+          "p": "inputs.parameters.emails"
+        },
+        {
+          "p": "inputs.parameters.linkedIn"
+        },
+        {
+          "p": "inputs.parameters.meetings"
+        },
+        {
+          "p": "inputs.parameters.generic"
+        },
+        {
+          "p": "inputs.parameters.links"
+        },
+        {
+          "p": "inputs.parameters.attachments"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_FB4f0",
+          "p": [
+            "b_FB4f0['data']['stepTitle']",
+            "b_FB4f0['data']['description']",
+            "b_FB4f0['data']['priority']",
+            "b_FB4f0['data']['linkedinMessage']"
+          ]
+        },
+        {
+          "id": "var_4AmaF",
+          "p": [
+            "var_4AmaF['value']"
+          ]
+        },
+        {
+          "id": "func_0yu8b",
+          "p": [
+            "func_0yu8b['value']['day']",
+            "func_0yu8b['value']['month']",
+            "func_0yu8b['value']['year']",
+            "func_0yu8b['value']['time']",
+            "func_0yu8b['value']['dueTimeString']",
+            "func_0yu8b['value']['utcTimeEpoch']"
+          ]
+        },
+        {
+          "id": "func_LpdLU",
+          "p": [
+            "func_LpdLU['value']['prospectId']",
+            "func_LpdLU['value']['prospectName']",
+            "func_LpdLU['value']['accountId']",
+            "func_LpdLU['value']['accountName']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae61686662b51356c8b6b91",
+        "parameters": {
+          "accountId": "{{ func_LpdLU['value']['accountId'] }}",
+          "accountName": "{{ func_LpdLU['value']['accountName'] }}",
+          "attachments": "{{ [] }}",
+          "autoExec": "false",
+          "callScript": "",
+          "day": "{{ func_0yu8b['value']['day'] }}",
+          "description": "{{ b_FB4f0['data']['description'] || '' }}",
+          "dueTimeString": "{{ func_0yu8b['value']['dueTimeString'] }}",
+          "emails": "{{ { subject: '', emailContent: '', cc: [], bcc: [], attachments: [] } }}",
+          "executionMode": "manual",
+          "generic": "{{ { taskName: b_FB4f0['data']['stepTitle'] || '', taskDesc: b_FB4f0['data']['description'] || '', stepsToComplete: [], links: [], attachments: [] } }}",
+          "linkedIn": "{{ { draftMessage: b_FB4f0['data']['linkedinMessage'] || '' } }}",
+          "links": "{{ [] }}",
+          "meetings": "{{ { title: '', meetingType: '', duration: '', startTime: '', attendees: [], agendaMessage: '' } }}",
+          "month": "{{ func_0yu8b['value']['month'] }}",
+          "priority": "{{ ({low:'Low',medium:'Medium',high:'High'})[b_FB4f0['data']['priority']] || 'Medium' }}",
+          "prospectId": "{{ func_LpdLU['value']['prospectId'] }}",
+          "prospectName": "{{ func_LpdLU['value']['prospectName'] }}",
+          "stepTitle": "{{ b_FB4f0['data']['stepTitle'] }}",
+          "taskStatus": "pending",
+          "taskType": "LinkedIn",
+          "templateId": "",
+          "templateVersionId": "",
+          "time": "{{ func_0yu8b['value']['time'] }}",
+          "timeZone": "{{ var_4AmaF['value'] }}",
+          "utcTimeEpoch": "{{ func_0yu8b['value']['utcTimeEpoch'] }}",
+          "visibility": 1,
+          "year": "{{ func_0yu8b['value']['year'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b088473f778261c3917742f",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "createLinkedInTaskDs",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 11
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b08a3aedfeb7c2b38012aad",
+  "key": "e_data_source:e_6b08a3aedfeb7c2b38012aad",
+  "schemaVersion": 1,
+  "version": 11
+}

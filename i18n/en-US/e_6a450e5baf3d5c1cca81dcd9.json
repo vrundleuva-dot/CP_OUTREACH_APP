@@ -1,0 +1,133 @@
+{
+  "entity": {
+    "createdTime": 1792148221502,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129339053,
+      "deployedBy": 3,
+      "entityVersion": 97,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6a4cc5e6d97cb61ead55cc69",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129339060,
+    "modifiedTime": 1796129339059,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6a450e5baf3d5c1cca81dcd9",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_0bVSZ['component']['content']['value']": {
+          "value": "{{ b_LcRYP['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_7Yl1E['component']['content']['value']": {
+          "value": "{{ b_LcRYP['context']['currentRow']['properties']['noOfSteps'] }} steps \u00b7 {{ b_LcRYP['context']['currentRow']['properties']['noOfDays'] }}d"
+        },
+        "b_9v340['component']['content']['value']": {
+          "value": "Pending"
+        },
+        "b_CY1Ij['component']['content']['value']": {
+          "value": "Paused"
+        },
+        "b_HFfWc['component']['content']['value']": {
+          "value": "Bounced"
+        },
+        "b_LcRYP['component']['content']['addOns']['topToolbar']['primaryActions']['0']['label']": {
+          "value": "Filter"
+        },
+        "b_LcRYP['component']['content']['addOns']['topToolbar']['primaryActions']['1']['label']": {
+          "value": "Keyword Search"
+        },
+        "b_LcRYP['component']['content']['addOns']['topToolbar']['primaryActions']['2']['label']": {
+          "value": "Sort"
+        },
+        "b_LcRYP['component']['content']['columns']['0']['label']": {
+          "value": "Prospect Name"
+        },
+        "b_LcRYP['component']['content']['columns']['1']['label']": {
+          "value": "status"
+        },
+        "b_LcRYP['component']['content']['columns']['10']['label']": {
+          "value": "Replied"
+        },
+        "b_LcRYP['component']['content']['columns']['11']['label']": {
+          "value": "meetings"
+        },
+        "b_LcRYP['component']['content']['columns']['11']['value']": {
+          "value": "2%"
+        },
+        "b_LcRYP['component']['content']['columns']['12']['label']": {
+          "value": "Last run"
+        },
+        "b_LcRYP['component']['content']['columns']['12']['value']": {
+          "value": "{{ Math.floor((Date.now() - b_LcRYP['context']['currentRow']['createdTime']) / 60000) < 60 ? Math.floor((Date.now() - b_LcRYP['context']['currentRow']['createdTime']) / 60000) + 'min ago' : Math.floor((Date.now() - b_LcRYP['context']['currentRow']['createdTime']) / 3600000) + 'hr ago' }}"
+        },
+        "b_LcRYP['component']['content']['columns']['13']['label']": {
+          "value": "owner"
+        },
+        "b_LcRYP['component']['content']['columns']['2']['label']": {
+          "value": "Score"
+        },
+        "b_LcRYP['component']['content']['columns']['3']['label']": {
+          "value": "active"
+        },
+        "b_LcRYP['component']['content']['columns']['4']['label']": {
+          "value": "paused"
+        },
+        "b_LcRYP['component']['content']['columns']['5']['label']": {
+          "value": "failed"
+        },
+        "b_LcRYP['component']['content']['columns']['6']['label']": {
+          "value": "bounced"
+        },
+        "b_LcRYP['component']['content']['columns']['7']['label']": {
+          "value": "pending"
+        },
+        "b_LcRYP['component']['content']['columns']['8']['addOns']['description']": {
+          "value": "bbb"
+        },
+        "b_LcRYP['component']['content']['columns']['8']['label']": {
+          "value": "total"
+        },
+        "b_LcRYP['component']['content']['columns']['9']['label']": {
+          "value": "Opened"
+        },
+        "b_LcRYP['component']['content']['columns']['9']['value']": {
+          "value": "{{ b_LcRYP['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_NSkLl['component']['content']['value']": {
+          "value": "Failed"
+        },
+        "b_Rqt78['component']['content']['value']": {
+          "value": "{{ b_LcRYP['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_hpSG9['component']['content']['value']": {
+          "value": "{{ b_LcRYP['context']['currentRow']['properties']['replied'] }}%"
+        },
+        "b_ifjUk['component']['content']['value']": {
+          "value": "{{ Math.round((b_LcRYP['context']['currentRow']['properties']['replied'] * (b_LcRYP['context']['currentRow']['properties']['activeCount'] + b_LcRYP['context']['currentRow']['properties']['pausedCount'] + b_LcRYP['context']['currentRow']['properties']['failedCount'] + b_LcRYP['context']['currentRow']['properties']['bouncedCount'] + b_LcRYP['context']['currentRow']['properties']['pendingCount'])) / 100) }}"
+        },
+        "b_l4ATZ['component']['content']['value']": {
+          "value": "{{ Math.round((b_LcRYP['context']['currentRow']['properties']['opened'] * (b_LcRYP['context']['currentRow']['properties']['activeCount'] + b_LcRYP['context']['currentRow']['properties']['pausedCount'] + b_LcRYP['context']['currentRow']['properties']['failedCount'] + b_LcRYP['context']['currentRow']['properties']['bouncedCount'] + b_LcRYP['context']['currentRow']['properties']['pendingCount'])) / 100) }}"
+        },
+        "b_qrLU9['component']['content']['value']": {
+          "value": "Active"
+        },
+        "b_z2Inn['component']['content']['value']": {
+          "value": "{{ Math.round((b_LcRYP['context']['currentRow']['properties']['opened'] * (b_LcRYP['context']['currentRow']['properties']['activeCount'] + b_LcRYP['context']['currentRow']['properties']['pausedCount'] + b_LcRYP['context']['currentRow']['properties']['failedCount'] + b_LcRYP['context']['currentRow']['properties']['bouncedCount'] + b_LcRYP['context']['currentRow']['properties']['pendingCount'])) / 100) }}"
+        }
+      }
+    },
+    "standard": false,
+    "version": 97
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6a4cc5e6d97cb61ead55cc69",
+  "key": "e_i18n_namespace:e_6a4cc5e6d97cb61ead55cc69",
+  "schemaVersion": 1,
+  "version": 97
+}

@@ -1,0 +1,92 @@
+{
+  "entity": {
+    "createdTime": 1794432604892,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324274,
+      "deployedBy": 3,
+      "entityVersion": 48,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af4b708a6554636e77bb265",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324281,
+    "modifiedTime": 1796129324281,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16517
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_8eVQj",
+          "p": [
+            "func_8eVQj['value']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['email']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_saved_views",
+        "page": {
+          "limit": 100,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "sortBy": [
+          {
+            "field": "properties_sortOrder",
+            "order": "ASC"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ (function(){ var email = ((func_8eVQj['value'] || {})['isActing'] && (func_8eVQj['value'] || {})['ownerEmail']) ? (func_8eVQj['value'] || {})['ownerEmail'] : ((userContext && userContext['email']) || ''); return { op: 'OR', values: [ { field: 'properties_scope', op: 'IN', values: ['system','team'] }, { op: 'AND', values: [ { field: 'properties_scope', op: 'EQUAL', values: ['private'] }, { field: 'properties_ownerId', op: 'EQUAL', values: [email] } ] } ] }; })() }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "fetchSavedViews",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 48
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af4b708a6554636e77bb265",
+  "key": "e_data_source:e_6af4b708a6554636e77bb265",
+  "schemaVersion": 1,
+  "version": 48
+}

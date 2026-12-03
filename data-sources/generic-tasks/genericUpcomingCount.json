@@ -1,0 +1,85 @@
+{
+  "entity": {
+    "createdTime": 1795799594873,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321362,
+      "deployedBy": 3,
+      "entityVersion": 6,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b08898ddfeb7c2b38fd9920",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321367,
+    "modifiedTime": 1796129321367,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_count_records"
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[2].filter.value"
+        }
+      ],
+      "dpOn": [],
+      "inputs": {
+        "object_type": "cp_tasks_new_build",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": [
+                  "Generic",
+                  "LinkedIn"
+                ]
+              },
+              "property": "properties_taskType"
+            },
+            {
+              "filter": {
+                "operator": "NOT_EQUAL",
+                "value": "completed"
+              },
+              "property": "properties_taskStatus"
+            },
+            {
+              "filter": {
+                "operator": "GTE",
+                "value": "{{ String((function(){ var s = new Date(); s.setHours(0,0,0,0); return s.getTime() + 86400000; })()) }}"
+              },
+              "property": "properties_dueTime"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b088409466277122d4bd59f",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "genericUpcomingCount",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 6
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b08898ddfeb7c2b38fd9920",
+  "key": "e_data_source:e_6b08898ddfeb7c2b38fd9920",
+  "schemaVersion": 1,
+  "version": 6
+}

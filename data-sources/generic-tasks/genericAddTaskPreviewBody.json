@@ -1,0 +1,222 @@
+{
+  "entity": {
+    "createdTime": 1795799594731,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321148,
+      "deployedBy": 3,
+      "entityVersion": 7,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b08a466dfeb7c2b38013f72",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321153,
+    "modifiedTime": 1796129321153,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "NOT_EQUAL",
+                  "value": "go"
+                },
+                "property": "{{ ((b_O8QlI?.['data']?.['prospect']) && (b_O8QlI?.['data']?.['templateId']) && ['Email', 'LinkedIn', 'Call'].indexOf(b_O8QlI?.['data']?.['taskType']) !== -1) ? 'go' : 'wait' }}"
+              }
+            ],
+            "operator": "OR"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_GEdrO",
+              "onSuccessActions": [
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_bFwey",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "MERGE",
+                      "value": "{{ { [(b_O8QlI?.['data']?.['taskType'] === 'Email' ? 'emailBody' : (b_O8QlI?.['data']?.['taskType'] === 'LinkedIn' ? 'linkedinMessage' : 'callScript'))]: e_6b08a466dfeb7c2b38013f72?.['data']?.['updatedBody'] } }}"
+                    },
+                    "variableId": "var_1ehCk"
+                  }
+                }
+              ],
+              "payload": {
+                "blockId": "b_O8QlI",
+                "methodName": "setFieldsValue",
+                "methodPayload": {
+                  "fields": "{{ [{ fieldId: (b_O8QlI?.['data']?.['taskType'] === 'Email' ? 'emailBody' : (b_O8QlI?.['data']?.['taskType'] === 'LinkedIn' ? 'linkedinMessage' : 'callScript')), value: e_6b08a466dfeb7c2b38013f72?.['data']?.['updatedBody'] }] }}"
+                }
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ func_EAIIN?.['value']?.['bodyEdited'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EXISTS"
+                      },
+                      "property": "{{ e_6b08a466dfeb7c2b38013f72?.['data']?.['updatedBody'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6b08a466dfeb7c2b38013f72?.['data']?.['reasonCode']) ? 'refused' : 'ok' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_mPDUC"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_a0Kye",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "yes"
+                },
+                "variableId": "var_4U0Vf"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ func_EAIIN?.['value']?.['bodyEdited'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EXISTS"
+                      },
+                      "property": "{{ e_6b08a466dfeb7c2b38013f72?.['data']?.['updatedBody'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6b08a466dfeb7c2b38013f72?.['data']?.['reasonCode']) ? 'refused' : 'ok' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Y4Bzp"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3237
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.parameters.prospectId"
+        },
+        {
+          "p": "inputs.parameters.body"
+        },
+        {
+          "p": "inputs.parameters.fillUnknownTokens"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_O8QlI",
+          "p": [
+            "b_O8QlI['data']['prospect']",
+            "b_O8QlI['data']['templateId']",
+            "b_O8QlI['data']['taskType']"
+          ]
+        },
+        {
+          "id": "func_astGR",
+          "p": [
+            "func_astGR['value']['body']",
+            "func_astGR['value']['message']",
+            "func_astGR['value']['script']"
+          ]
+        },
+        {
+          "id": "func_jqZGk",
+          "p": [
+            "func_jqZGk['value']",
+            "func_jqZGk['value']['isActing']",
+            "func_jqZGk['value']['ownerEmail']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a4d577b2fc16c1d83dd47dd",
+        "executeOnSameVM": false,
+        "parameters": {
+          "body": "{{ b_O8QlI?.['data']?.['taskType'] === 'Email' ? (func_astGR['value']?.['body'] || '') : (b_O8QlI?.['data']?.['taskType'] === 'LinkedIn' ? (func_astGR['value']?.['message'] || '') : (func_astGR['value']?.['script'] || '')) }}",
+          "fillUnknownTokens": "{{ true }}",
+          "prospectId": "{{ b_O8QlI?.['data']?.['prospect'] || '' }}",
+          "viewAs": "{{ (func_jqZGk['value'] && func_jqZGk['value']['isActing']) ? (func_jqZGk['value']['ownerEmail'] || '') : '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b088409466277122d4bd59f",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "genericAddTaskPreviewBody",
+      "parentId": "fd_g6eLM",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 7
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b08a466dfeb7c2b38013f72",
+  "key": "e_data_source:e_6b08a466dfeb7c2b38013f72",
+  "schemaVersion": 1,
+  "version": 7
+}

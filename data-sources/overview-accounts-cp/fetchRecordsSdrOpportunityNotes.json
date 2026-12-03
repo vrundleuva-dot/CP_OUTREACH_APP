@@ -1,0 +1,165 @@
+{
+  "entity": {
+    "createdTime": 1792148215354,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331830,
+      "deployedBy": 3,
+      "entityVersion": 189,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a61b98487cd3b7aa8043a91",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331835,
+    "modifiedTime": 1796129331835,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 826
+      },
+      "dP": [
+        {
+          "p": "inputs.searchField.expression"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_XKWMX",
+          "p": [
+            "b_XKWMX['state']['search']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "OBJ_cm_opportunity",
+        "page": {
+          "limit": 20000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_XKWMX['state']['search'] }}",
+          "fields": [
+            "properties_opportunity_name"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchRecordsSdrOpportunityNotes",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const counts = {};\n\ndata.objects.forEach(obj => {\n  const accountName = obj?.properties?.account_name;\n  if (accountName) {\n    counts[accountName] = (counts[accountName] || 0) + 1;\n  }\n});\n\nreturn counts;",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "properties": {
+          "AMN Healthcare [SAMPLE]": {
+            "type": "integer"
+          },
+          "Alta Warehousing & Logistics": {
+            "type": "integer"
+          },
+          "Amazon [SAMPLE]": {
+            "type": "integer"
+          },
+          "ChargePoint Headquarters": {
+            "type": "integer"
+          },
+          "City Of Racine": {
+            "type": "integer"
+          },
+          "DHL Express [SAMPLE]": {
+            "type": "integer"
+          },
+          "Dusty Transportion LLC": {
+            "type": "integer"
+          },
+          "FedEx [SAMPLE]": {
+            "type": "integer"
+          },
+          "Fino Payments Bank [SAMPLE]": {
+            "type": "integer"
+          },
+          "Lithia Motors, Inc_ [SAMPLE]": {
+            "type": "integer"
+          },
+          "Munters Corporation": {
+            "type": "integer"
+          },
+          "PROTEK PROPERTY SOLUTIONS, INC": {
+            "type": "integer"
+          },
+          "Procol Ltd": {
+            "type": "integer"
+          },
+          "SEVEN STATES POWER CORP": {
+            "type": "integer"
+          },
+          "Saunders Real Estate, L_L_C_": {
+            "type": "integer"
+          },
+          "Toms Thumb Fresh Market, L_L_C_": {
+            "type": "integer"
+          },
+          "Trentino Trasporti S_p_A_": {
+            "type": "integer"
+          },
+          "UPS [SAMPLE]": {
+            "type": "integer"
+          },
+          "Walmart(SAMPLE)": {
+            "type": "integer"
+          },
+          "Wasl [SAMPLE]": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 189
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a61b98487cd3b7aa8043a91",
+  "key": "e_data_source:e_6a61b98487cd3b7aa8043a91",
+  "schemaVersion": 1,
+  "version": 189
+}

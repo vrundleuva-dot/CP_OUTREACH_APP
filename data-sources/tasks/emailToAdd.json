@@ -1,0 +1,189 @@
+{
+  "entity": {
+    "createdTime": 1793135515186,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330288,
+      "deployedBy": 3,
+      "entityVersion": 161,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ada8bf509059604708590f1",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330293,
+    "modifiedTime": 1796129330293,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_XgURO",
+              "payload": {
+                "title": "Could not save this change. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_3gNja"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_1x2zG",
+              "payload": {
+                "dataSourceId": "e_6ad91c83f74f296705c5910a",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ada8bf509059604708590f1['data']?.['ok'] === true) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_vHExM"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_GhgbZ",
+              "payload": {
+                "title": "{{ e_6ada8bf509059604708590f1['data']?.['message'] || 'You do not have access to change this task.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ada8bf509059604708590f1['data']?.['ok'] !== true) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_IaJMz"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_ZC99j",
+              "payload": {
+                "blockId": "b_PXBVM",
+                "methodName": "resetTextInput",
+                "methodPayload": {
+                  "resetToDefault": false
+                }
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6ada8bf509059604708590f1['data']?.['ok'] === true) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_VUCXk"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 413
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskId"
+        },
+        {
+          "p": "inputs.parameters.patch"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        },
+        {
+          "id": "func_qTjfc",
+          "p": [
+            "func_qTjfc['value']",
+            "func_qTjfc['value']['list']"
+          ]
+        },
+        {
+          "id": "b_PXBVM",
+          "p": [
+            "b_PXBVM['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6eaf3f3af8b4e47544e99",
+        "parameters": {
+          "patch": "{{ { emails: { to: Array.from(new Set([...((func_qTjfc['value'] && func_qTjfc['value']['list']) || []).map(function (x) { return String(x).trim().toLowerCase(); }), ...String(b_PXBVM['value'] || '').split(/[,;\\s]+/).map(function (s) { return s.trim().toLowerCase(); }).filter(function (s) { return s && /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(s); })].filter(Boolean))) } } }}",
+          "taskId": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "emailToAdd",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 161
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ada8bf509059604708590f1",
+  "key": "e_data_source:e_6ada8bf509059604708590f1",
+  "schemaVersion": 1,
+  "version": 161
+}

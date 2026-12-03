@@ -1,0 +1,120 @@
+{
+  "entity": {
+    "createdTime": 1793259679560,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326954,
+      "deployedBy": 3,
+      "entityVersion": 138,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae25ce229ad2148060d5a7b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326959,
+    "modifiedTime": 1796129326959,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ e_6b01a307227d6877f31243d9['data']?.['repSetting']?.['properties']?.['bookingUrl'] }}"
+              },
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": ""
+                },
+                "property": "{{ e_6b01a307227d6877f31243d9['data']?.['repSetting']?.['properties']?.['bookingUrl'] }}"
+              }
+            ],
+            "operator": "OR"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ayAjE",
+              "payload": {
+                "position": "bottom-center",
+                "title": "Couldn't refresh the live preview.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_JoOqo"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3189
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].property"
+        },
+        {
+          "p": "inputs.parameters.slug"
+        },
+        {
+          "p": "inputs.parameters.forDate"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6b01a307227d6877f31243d9",
+          "p": [
+            "e_6b01a307227d6877f31243d9['data']['repSetting']['properties']['bookingUrl']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae258219564b77e5f25a726",
+        "parameters": {
+          "forDate": "{{ new Date().toISOString().slice(0,10) }}",
+          "slug": "{{ e_6b01a307227d6877f31243d9['data']?.['repSetting']?.['properties']?.['bookingUrl'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6ae2589195bd7673ce589bbf",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "getPageDataPreview",
+      "options": {
+        "cacheConfig": {}
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 138
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae25ce229ad2148060d5a7b",
+  "key": "e_data_source:e_6ae25ce229ad2148060d5a7b",
+  "schemaVersion": 1,
+  "version": 138
+}

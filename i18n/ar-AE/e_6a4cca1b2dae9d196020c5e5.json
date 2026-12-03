@@ -1,0 +1,269 @@
+{
+  "entity": {
+    "createdTime": 1792148220475,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129336865,
+      "deployedBy": 3,
+      "entityVersion": 82,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6ace655a70b66f5702f84c9c",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129336872,
+    "modifiedTime": 1796129336872,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {
+        "desktop": {
+          "translations": {}
+        },
+        "mobile": {
+          "translations": {}
+        },
+        "tablet": {
+          "translations": {}
+        }
+      },
+      "interfaceComponentId": "e_6a4cca1b2dae9d196020c5e5",
+      "interfaceId": "ai-sdr",
+      "locale": "ar-AE",
+      "translations": {
+        "b_cell_fpct['component']['content']['value']": {
+          "value": "{{ b_repeater['context']['item']['forecast'] }}%"
+        },
+        "b_dr_act1_text['component']['content']['value']": {
+          "value": "\u0645\u064a\u0631\u0627 \u062a\u0634\u064a\u0646 - \u062a\u0645 \u0641\u062a\u062d \u0627\u0644\u0628\u0631\u064a\u062f \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a"
+        },
+        "b_dr_act1_time['component']['content']['value']": {
+          "value": "\u0627\u0644\u064a\u0648\u0645"
+        },
+        "b_dr_act2_text['component']['content']['value']": {
+          "value": "\u0645\u064a\u0631\u0627 \u062a\u0634\u064a\u0646 - \u062a\u0645 \u0627\u0644\u0646\u0642\u0631 \u0639\u0644\u0649 \u0631\u0627\u0628\u0637 \u0633\u0637\u062d \u0627\u0644\u0633\u0641\u064a\u0646\u0629"
+        },
+        "b_dr_act2_time['component']['content']['value']": {
+          "value": "\u0642\u0628\u0644 2 \u062b\u0627\u0646\u064a\u0629"
+        },
+        "b_dr_act_label['component']['content']['value']": {
+          "value": "\u0627\u0644\u0646\u0634\u0627\u0637 \u0627\u0644\u0623\u062e\u064a\u0631"
+        },
+        "b_dr_ai_label['component']['content']['value']": {
+          "value": "\u2726 \u0631\u0624\u064a\u0629 \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a"
+        },
+        "b_dr_ai_text['component']['content']['value']": {
+          "value": "\u0627\u0631\u062a\u0641\u0639\u062a \u0646\u062a\u064a\u062c\u0629 \u0645\u064a\u0631\u0627 \u062a\u0634\u064a\u0646 (\u0627\u0644\u0631\u0627\u0639\u064a) +8 \u0627\u0644\u064a\u0648\u0645 \u0628\u0639\u062f \u0627\u0644\u0645\u0634\u0627\u0631\u0643\u0629 \u0627\u0644\u0623\u062e\u064a\u0631\u0629. \u0636\u0639 \u0641\u064a \u0627\u0639\u062a\u0628\u0627\u0631\u0643 \u0625\u0631\u0633\u0627\u0644 \u0645\u062c\u0645\u0648\u0639\u0629 \u0627\u0644\u0645\u0642\u062a\u0631\u062d\u0627\u062a \u0627\u0644\u0622\u0646."
+        },
+        "b_dr_btn_account['component']['content']['value']": {
+          "value": "\u0639\u0631\u0636 \u0627\u0644\u062d\u0633\u0627\u0628"
+        },
+        "b_dr_btn_email['component']['content']['value']": {
+          "value": "\u0627\u0644\u0628\u0631\u064a\u062f \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a \u0644\u0623\u0635\u062d\u0627\u0628 \u0627\u0644\u0645\u0635\u0644\u062d\u0629"
+        },
+        "b_dr_close['component']['content']['value']": {
+          "value": "\u2715"
+        },
+        "b_dr_forecast_label['component']['content']['value']": {
+          "value": "\u0627\u062d\u062a\u0645\u0627\u0644 \u0627\u0644\u062a\u0646\u0628\u0624"
+        },
+        "b_dr_forecast_pct['component']['content']['value']": {
+          "value": "{{ [{\"id\":\"OPP-VOL-1\",\"forecast\":45},{\"id\":\"OPP-VOL-2\",\"forecast\":60},{\"id\":\"OPP-CP-1\",\"forecast\":40},{\"id\":\"OPP-CP-2\",\"forecast\":55},{\"id\":\"OPP-CP-3\",\"forecast\":25},{\"id\":\"OPP-EVG-1\",\"forecast\":38},{\"id\":\"OPP-EVG-2\",\"forecast\":20},{\"id\":\"OPP-BLK-1\",\"forecast\":22},{\"id\":\"OPP-BLK-2\",\"forecast\":50},{\"id\":\"OPP-TES-1\",\"forecast\":48}].filter(function(o){return o.id===var_selectedOppId['value'];}).map(function(o){return o.forecast;})[0] }}%"
+        },
+        "b_dr_meta['component']['content']['value']": {
+          "value": "{{ [{\"id\":\"OPP-VOL-1\",\"code\":\"OPP-VOL-1\",\"account\":\"Volta Charging\"},{\"id\":\"OPP-VOL-2\",\"code\":\"OPP-VOL-2\",\"account\":\"Volta Charging\"},{\"id\":\"OPP-CP-1\",\"code\":\"OPP-CP-1\",\"account\":\"ChargePoint\"},{\"id\":\"OPP-CP-2\",\"code\":\"OPP-CP-2\",\"account\":\"ChargePoint\"},{\"id\":\"OPP-CP-3\",\"code\":\"OPP-CP-3\",\"account\":\"ChargePoint\"},{\"id\":\"OPP-EVG-1\",\"code\":\"OPP-EVG-1\",\"account\":\"EVgo\"},{\"id\":\"OPP-EVG-2\",\"code\":\"OPP-EVG-2\",\"account\":\"EVgo\"},{\"id\":\"OPP-BLK-1\",\"code\":\"OPP-BLK-1\",\"account\":\"Blink Charging\"},{\"id\":\"OPP-BLK-2\",\"code\":\"OPP-BLK-2\",\"account\":\"Blink Charging\"},{\"id\":\"OPP-TES-1\",\"code\":\"OPP-TES-1\",\"account\":\"Tesla\"}].filter(function(o){return o.id===var_selectedOppId['value'];}).map(function(o){return o.code + ' \u00b7 ' + o.account;})[0] }}"
+        },
+        "b_dr_p1['component']['content']['value']": {
+          "value": "\u062a\u0646\u0642\u064a\u0628 \u203a"
+        },
+        "b_dr_p2['component']['content']['value']": {
+          "value": "\u0627\u0643\u062a\u0634\u0627\u0641 \u203a"
+        },
+        "b_dr_p3['component']['content']['value']": {
+          "value": "\u0639\u0631\u0636 \u062a\u062c\u0631\u064a\u0628\u064a \u203a"
+        },
+        "b_dr_p4['component']['content']['value']": {
+          "value": "\u0627\u0642\u062a\u0631\u0627\u062d \u203a"
+        },
+        "b_dr_p5['component']['content']['value']": {
+          "value": "\u0645\u063a\u0644\u0642"
+        },
+        "b_dr_progress_label['component']['content']['value']": {
+          "value": "\u062a\u0642\u062f\u0645 \u0627\u0644\u0645\u0631\u062d\u0644\u0629"
+        },
+        "b_dr_s1_av['component']['content']['value']": {
+          "value": "\u0642\u0644\u0645"
+        },
+        "b_dr_s1_delta['component']['content']['value']": {
+          "value": "\u2191 0"
+        },
+        "b_dr_s1_name['component']['content']['value']": {
+          "value": "\u0628\u0631\u064a\u0627 \u0646\u0627\u064a\u0631"
+        },
+        "b_dr_s1_role['component']['content']['value']": {
+          "value": "\u062a\u0634\u0627\u0645\u0628\u064a\u0648\u0646"
+        },
+        "b_dr_s2_av['component']['content']['value']": {
+          "value": "MC"
+        },
+        "b_dr_s2_delta['component']['content']['value']": {
+          "value": "\u2191 +8"
+        },
+        "b_dr_s2_name['component']['content']['value']": {
+          "value": "\u0645\u064a\u0631\u0627 \u062a\u0634\u064a\u0646"
+        },
+        "b_dr_s2_role['component']['content']['value']": {
+          "value": "\u0627\u0644\u0631\u0627\u0639\u064a"
+        },
+        "b_dr_stage['component']['content']['value']": {
+          "value": "{{ [{\"id\":\"OPP-VOL-1\",\"stage\":\"Discovery\"},{\"id\":\"OPP-VOL-2\",\"stage\":\"Demo\"},{\"id\":\"OPP-CP-1\",\"stage\":\"Discovery\"},{\"id\":\"OPP-CP-2\",\"stage\":\"Demo\"},{\"id\":\"OPP-CP-3\",\"stage\":\"Prospecting\"},{\"id\":\"OPP-EVG-1\",\"stage\":\"Discovery\"},{\"id\":\"OPP-EVG-2\",\"stage\":\"Prospecting\"},{\"id\":\"OPP-BLK-1\",\"stage\":\"Prospecting\"},{\"id\":\"OPP-BLK-2\",\"stage\":\"Trial\"},{\"id\":\"OPP-TES-1\",\"stage\":\"Demo\"}].filter(function(o){return o.id===var_selectedOppId['value'];}).map(function(o){return o.stage;})[0] }}"
+        },
+        "b_dr_stake_label['component']['content']['value']": {
+          "value": "\u0623\u0635\u062d\u0627\u0628 \u0627\u0644\u0645\u0635\u0644\u062d\u0629"
+        },
+        "b_dr_title['component']['content']['value']": {
+          "value": "{{ [{\"id\":\"OPP-VOL-1\",\"name\":\"Bay Area Fleet Charging Rollout\"},{\"id\":\"OPP-VOL-2\",\"name\":\"Downtown Depot Upgrade\"},{\"id\":\"OPP-CP-1\",\"name\":\"West Coast Freight Corridor DC Expansion\"},{\"id\":\"OPP-CP-2\",\"name\":\"Normal Illinois Yard Deployment\"},{\"id\":\"OPP-CP-3\",\"name\":\"Irvine Headquarters Station\"},{\"id\":\"OPP-EVG-1\",\"name\":\"Fleet Integration & SSO Pilot\"},{\"id\":\"OPP-EVG-2\",\"name\":\"Metro Corridor Expansion\"},{\"id\":\"OPP-BLK-1\",\"name\":\"Commercial Sales Enablement\"},{\"id\":\"OPP-BLK-2\",\"name\":\"Regional Trial Program\"},{\"id\":\"OPP-TES-1\",\"name\":\"Supercharger Partnership\"}].filter(function(o){return o.id===var_selectedOppId['value'];}).map(function(o){return o.name;})[0] }}"
+        },
+        "b_dr_update['component']['content']['value']": {
+          "value": "\u0645\u0631\u062d\u0644\u0629 \u0627\u0644\u062a\u062d\u062f\u064a\u062b"
+        },
+        "b_dr_value['component']['content']['value']": {
+          "value": "{{ [{\"id\":\"OPP-VOL-1\",\"value\":\"$180,000\"},{\"id\":\"OPP-VOL-2\",\"value\":\"$95,000\"},{\"id\":\"OPP-CP-1\",\"value\":\"$180,000\"},{\"id\":\"OPP-CP-2\",\"value\":\"$320,000\"},{\"id\":\"OPP-CP-3\",\"value\":\"$95,000\"},{\"id\":\"OPP-EVG-1\",\"value\":\"$140,000\"},{\"id\":\"OPP-EVG-2\",\"value\":\"$210,000\"},{\"id\":\"OPP-BLK-1\",\"value\":\"$60,000\"},{\"id\":\"OPP-BLK-2\",\"value\":\"$120,000\"},{\"id\":\"OPP-TES-1\",\"value\":\"$280,000\"}].filter(function(o){return o.id===var_selectedOppId['value'];}).map(function(o){return o.value;})[0] }}"
+        },
+        "b_sb_act_chevron['component']['content']['value']": {
+          "value": "\u2228"
+        },
+        "b_sb_act_label_text['component']['content']['value']": {
+          "value": "\u0627\u0644\u0623\u0646\u0634\u0637\u0629"
+        },
+        "b_sb_brand['component']['content']['value']": {
+          "value": "\u062d\u0642\u0648\u0642 \u0627\u0644\u0633\u062d\u0628 \u0627\u0644\u062e\u0627\u0635\u0629"
+        },
+        "b_sb_cad_chevron['component']['content']['value']": {
+          "value": "\u2228"
+        },
+        "b_sb_cad_label_text['component']['content']['value']": {
+          "value": "\u0625\u064a\u0642\u0627\u0639 \u0627\u0644\u0648\u0643\u064a\u0644"
+        },
+        "b_sb_collapse_icon['component']['content']['value']": {
+          "value": "\u25c0"
+        },
+        "b_sb_expand_icon['component']['content']['value']": {
+          "value": "\u25b6"
+        },
+        "b_sb_fc_chevron['component']['content']['value']": {
+          "value": "\u2228"
+        },
+        "b_sb_fc_label_text['component']['content']['value']": {
+          "value": "\u0627\u0644\u062a\u0646\u0628\u0624"
+        },
+        "b_sb_footer_avatar['component']['content']['value']": {
+          "value": "\u0622\u0644"
+        },
+        "b_sb_footer_name['component']['content']['value']": {
+          "value": "\u0623\u0644\u064a\u0643\u0633 \u0644\u064a"
+        },
+        "b_sb_footer_role['component']['content']['value']": {
+          "value": "\u062d\u0642\u0648\u0642 \u0627\u0644\u0633\u062d\u0628 \u00b7 \u0627\u0644\u0627\u0633\u0645"
+        },
+        "b_sb_nav_accounts_text['component']['content']['value']": {
+          "value": "\u0627\u0644\u062d\u0633\u0627\u0628\u0627\u062a"
+        },
+        "b_sb_nav_calls_text['component']['content']['value']": {
+          "value": "\u0645\u0643\u0627\u0644\u0645\u0627\u062a"
+        },
+        "b_sb_nav_email_text['component']['content']['value']": {
+          "value": "\u0627\u0644\u0628\u0631\u064a\u062f \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a"
+        },
+        "b_sb_nav_forecast_rollup_text['component']['content']['value']": {
+          "value": "\u0645\u062c\u0645\u0648\u0639\u0629 \u0627\u0644\u062a\u0648\u0642\u0639\u0627\u062a"
+        },
+        "b_sb_nav_home_text['component']['content']['value']": {
+          "value": "\u0627\u0644\u0635\u0641\u062d\u0629 \u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629"
+        },
+        "b_sb_nav_linkedin_text['component']['content']['value']": {
+          "value": "\u0644\u064a\u0646\u0643\u062f \u0625\u0646"
+        },
+        "b_sb_nav_opps_text['component']['content']['value']": {
+          "value": "\u0641\u0631\u0635"
+        },
+        "b_sb_nav_prospects_text['component']['content']['value']": {
+          "value": "\u0622\u0641\u0627\u0642"
+        },
+        "b_sb_nav_scenario_planner_text['component']['content']['value']": {
+          "value": "\u0645\u062e\u0637\u0637 \u0627\u0644\u0633\u064a\u0646\u0627\u0631\u064a\u0648"
+        },
+        "b_sb_nav_sequences_text['component']['content']['value']": {
+          "value": "\u0645\u062a\u0648\u0627\u0644\u064a\u0627\u062a"
+        },
+        "b_sb_nav_success_plan_text['component']['content']['value']": {
+          "value": "\u062e\u0637\u0629 \u0627\u0644\u0646\u062c\u0627\u062d"
+        },
+        "b_sb_nav_tasks_text['component']['content']['value']": {
+          "value": "\u0627\u0644\u0645\u0647\u0627\u0645"
+        },
+        "b_sb_nav_templates_text['component']['content']['value']": {
+          "value": "\u0642\u0648\u0627\u0644\u0628"
+        },
+        "b_sb_pipeline_chevron['component']['content']['value']": {
+          "value": "\u2228"
+        },
+        "b_sb_pipeline_label_text['component']['content']['value']": {
+          "value": "\u062a\u062d\u0644\u064a\u0644\u0627\u062a \u062e\u0637\u0648\u0637 \u0627\u0644\u0623\u0646\u0627\u0628\u064a\u0628 \u0648\u0627\u0644\u0625\u0639\u0627\u062f\u0629..."
+        },
+        "b_sb_ws_chevron['component']['content']['value']": {
+          "value": "\u2228"
+        },
+        "b_sb_ws_label_text['component']['content']['value']": {
+          "value": "\u0645\u0633\u0627\u062d\u0629 \u0627\u0644\u0639\u0645\u0644"
+        },
+        "b_search['component']['content']['placeholder']": {
+          "value": "\u0641\u0631\u0635 \u0627\u0644\u0628\u062d\u062b..."
+        },
+        "b_stat_open_label['component']['content']['value']": {
+          "value": "\u0627\u0641\u062a\u062d OPPS"
+        },
+        "b_stat_pipeline_label['component']['content']['value']": {
+          "value": "\u062e\u0637 \u0623\u0646\u0627\u0628\u064a\u0628"
+        },
+        "b_stat_pipeline_value['component']['content']['value']": {
+          "value": "1780 \u0623\u0644\u0641 \u062f\u0648\u0644\u0627\u0631"
+        },
+        "b_stat_weighted_label['component']['content']['value']": {
+          "value": "\u0645\u0648\u0632\u0648\u0646"
+        },
+        "b_stat_weighted_value['component']['content']['value']": {
+          "value": "754 \u0623\u0644\u0641 \u062f\u0648\u0644\u0627\u0631"
+        },
+        "b_th_account['component']['content']['value']": {
+          "value": "\u062d\u0633\u0627\u0628"
+        },
+        "b_th_forecast['component']['content']['value']": {
+          "value": "\u062a\u0648\u0642\u0639\u0627\u062a"
+        },
+        "b_th_opp['component']['content']['value']": {
+          "value": "\u0641\u0631\u0635\u0629"
+        },
+        "b_th_stage['component']['content']['value']": {
+          "value": "\u062e\u0634\u0628\u0629 \u0627\u0644\u0645\u0633\u0631\u062d"
+        },
+        "b_th_stake['component']['content']['value']": {
+          "value": "\u0623\u0635\u062d\u0627\u0628 \u0627\u0644\u0645\u0635\u0644\u062d\u0629 \u0627\u0644\u0631\u0626\u064a\u0633\u064a\u064a\u0646"
+        },
+        "b_th_value['component']['content']['value']": {
+          "value": "\u0642\u064a\u0645\u0629"
+        },
+        "b_title['component']['content']['value']": {
+          "value": "\u0641\u0631\u0635"
+        }
+      }
+    },
+    "standard": false,
+    "version": 82
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6ace655a70b66f5702f84c9c",
+  "key": "e_i18n_namespace:e_6ace655a70b66f5702f84c9c",
+  "schemaVersion": 1,
+  "version": 82
+}

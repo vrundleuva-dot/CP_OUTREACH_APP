@@ -1,0 +1,588 @@
+{
+  "entity": {
+    "createdTime": 1795376432777,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129300517,
+      "deployedBy": 3,
+      "entityVersion": 24,
+      "version": 122
+    },
+    "entityType": "e_component",
+    "id": "e_6b015c904181652abad61bcd",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129300524,
+    "modifiedTime": 1796129300524,
+    "ownerUserId": 795,
+    "properties": {
+      "blocks": {
+        "b_aT16S": {
+          "additional": {
+            "customCSS": "[data-block-id='b_aT16S'] {\n  max-width: 240px !important;\n  min-width: 160px !important;\n  overflow: hidden !important;\n  flex-shrink: 1 !important;\n  align-self: center !important;\n}\n\n[data-block-id='b_aT16S'] .MuiAutocomplete-root {\n  max-width: 100% !important;\n  width: 100% !important;\n  height: 36px !important;\n  min-height: 36px !important;\n  padding-top: 0 !important;\n  padding-bottom: 0 !important;\n  padding-left: 12px !important;\n  padding-right: 12px !important;\n  border-radius: 8px !important;\n  font-size: 14px !important;\n  line-height: 20px !important;\n  box-sizing: border-box !important;\n}\n\n[data-block-id='b_aT16S'] input {\n  max-width: 100% !important;\n  width: 100% !important;\n  box-sizing: border-box !important;\n  font-size: 14px !important;\n  line-height: 20px !important;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n  overflow: hidden;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "size": "md",
+              "startDecorator": "SvgUsers01",
+              "styles": {
+                "maxWidth": {
+                  "custom": "190px"
+                },
+                "minWidth": {
+                  "custom": "160px"
+                }
+              }
+            },
+            "componentType": "SingleSelect",
+            "content": {
+              "defaultValue": "{{ (func_dZCZk['value']?.['byGrant'] || {})[sessionStorage['sdrActingAs']?.['grantId']] ? sessionStorage['sdrActingAs']['grantId'] : 'me' }}",
+              "foreignKeyReference": {
+                "dataSource": "{{ func_dZCZk['value']?.['options'] || [{ 'value': 'me', 'label': 'Me' }] }}",
+                "lookupOptions": {
+                  "mappedLabel": {
+                    "key": "label",
+                    "originalKey": "label",
+                    "originalPath": "label",
+                    "path": "label"
+                  },
+                  "mappedValue": {
+                    "key": "value",
+                    "originalKey": "value",
+                    "originalPath": "value",
+                    "path": "value"
+                  }
+                }
+              },
+              "label": "",
+              "options": [
+                {
+                  "label": "Me",
+                  "value": "me"
+                },
+                {
+                  "label": "Priya Shah \u00b7 Can edit",
+                  "value": "priya.shah@example.com"
+                },
+                {
+                  "caption": "Tasks, Meetings",
+                  "label": "Arjun Mehta \u00b7 View only",
+                  "value": "arjun.mehta@example.com"
+                }
+              ],
+              "optionsType": "LOOKUP",
+              "placeholder": "Me"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.defaultValue"
+            },
+            {
+              "p": "content.foreignKeyReference.dataSource"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "actingSelect",
+          "dpOn": [
+            {
+              "id": "func_dZCZk",
+              "p": [
+                "func_dZCZk['value']['byGrant']",
+                "func_dZCZk['value']['options']"
+              ]
+            },
+            {
+              "id": "sessionStorage",
+              "p": [
+                "sessionStorage['sdrActingAs']['grantId']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setInterfaceSessionStorage",
+                "id": "act_2tGZF",
+                "onSuccessActions": [
+                  {
+                    "actionType": "emitPageEvent",
+                    "id": "act_FexCG",
+                    "payload": {
+                      "eventPayload": {
+                        "reason": "me"
+                      },
+                      "eventType": "actingChanged"
+                    }
+                  }
+                ],
+                "payload": {
+                  "operation": "REMOVE",
+                  "path": "sdrActingAs"
+                },
+                "runCondition": {
+                  "payload": {
+                    "filters": [
+                      {
+                        "filter": {
+                          "operator": "EQUAL",
+                          "value": "me"
+                        },
+                        "property": "{{ value }}"
+                      }
+                    ],
+                    "operator": "AND"
+                  },
+                  "type": "filter"
+                }
+              },
+              "eventType": "onChange",
+              "id": "evt_CKuDn"
+            },
+            {
+              "action": {
+                "actionType": "setInterfaceSessionStorage",
+                "id": "act_zrnWE",
+                "onSuccessActions": [
+                  {
+                    "actionType": "emitPageEvent",
+                    "id": "act_WGTFz",
+                    "payload": {
+                      "eventPayload": {
+                        "reason": "pick"
+                      },
+                      "eventType": "actingChanged"
+                    }
+                  }
+                ],
+                "payload": {
+                  "operation": "SET_IN",
+                  "path": "sdrActingAs",
+                  "value": "{{ func_dZCZk['value']?.['byGrant']?.[value] }}"
+                },
+                "runCondition": {
+                  "payload": {
+                    "filters": [
+                      {
+                        "filter": {
+                          "operator": "EXISTS"
+                        },
+                        "property": "{{ func_dZCZk['value']?.['byGrant']?.[value]?.['grantId'] }}"
+                      }
+                    ],
+                    "operator": "AND"
+                  },
+                  "type": "filter"
+                }
+              },
+              "eventType": "onChange",
+              "id": "evt_3N4lH"
+            }
+          ],
+          "id": "b_aT16S",
+          "parentId": "b_nBk6t",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_nBk6t": {
+          "additional": {
+            "customCSS": "[data-block-id='b_nBk6t'] {\n  width: max-content !important;\n  max-width: max-content !important;\n  flex-shrink: 0 !important;\n  flex-wrap: nowrap !important;\n  align-items: center !important;\n  min-height: 32px;\n  margin: 0 !important;\n  padding: 0 !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "borderRadius": {
+                  "all": "rounded-md"
+                },
+                "gap": {
+                  "all": "gap-md"
+                },
+                "layout": "flex-shrink-0",
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-fit"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_zTGRY",
+                "b_xgknV",
+                "b_aT16S",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6b016c42de3d7c5af9e8164c"
+          ],
+          "displayName": "actingStrip",
+          "dpOn": [
+            {
+              "id": "e_6b016c42de3d7c5af9e8164c",
+              "p": [
+                "e_6b016c42de3d7c5af9e8164c['data']['hasAny']"
+              ]
+            },
+            {
+              "id": "func_dZCZk",
+              "p": [
+                "func_dZCZk['value']['options']"
+              ]
+            }
+          ],
+          "id": "b_nBk6t",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "true"
+                    },
+                    "property": "{{ e_6b016c42de3d7c5af9e8164c['data']?.['hasAny'] === true && (func_dZCZk['value']?.['options'] || []).length > 1 }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_xgknV": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-secondary",
+              "styles": {
+                "layout": "flex-shrink-0"
+              },
+              "variant": "text-sm",
+              "weight": "medium"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Acting as:"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "actingLabel",
+          "dpOn": [],
+          "id": "b_xgknV",
+          "parentId": "b_nBk6t",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_zTGRY": {
+          "additional": {
+            "customCSS": "@media (min-width: 1400px) {\n  [data-block-id='b_zTGRY'] {\n    flex-shrink: 0 !important;\n  }\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-warning-primary",
+              "styles": {
+                "layout": "flex-grow"
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "addOns": {
+                "truncation": {
+                  "enableTruncation": true,
+                  "maxNumberOfLines": 1,
+                  "showTooltipOnTextOverflow": true,
+                  "truncateWith": "ellipsis"
+                }
+              },
+              "type": "PLAIN_TEXT",
+              "value": "Acting for {{ sessionStorage['sdrActingAs']?.['ownerName'] || '' }} \u00b7 {{ sessionStorage['sdrActingAs']?.['mode'] === 'view' ? 'View only' : 'Edit access' }}{{ func_dZCZk['value']?.['untilByGrant']?.[sessionStorage['sdrActingAs']?.['grantId']] || '' }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "actingText",
+          "dpOn": [
+            {
+              "id": "sessionStorage",
+              "p": [
+                "sessionStorage['sdrActingAs']['ownerName']",
+                "sessionStorage['sdrActingAs']['mode']",
+                "sessionStorage['sdrActingAs']['grantId']"
+              ]
+            },
+            {
+              "id": "func_dZCZk",
+              "p": [
+                "func_dZCZk['value']['untilByGrant']"
+              ]
+            }
+          ],
+          "id": "b_zTGRY",
+          "parentId": "b_nBk6t",
+          "v": 0,
+          "visibility": {
+            "value": false
+          }
+        },
+        "footer_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "footer",
+          "dpOn": [],
+          "id": "footer_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "header_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "header",
+          "dpOn": [],
+          "id": "header_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "root_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-0"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_nBk6t",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body",
+          "dpOn": [],
+          "id": "root_id",
+          "visibility": {
+            "value": true
+          }
+        }
+      },
+      "componentType": "MODULE",
+      "dataSources": {},
+      "dependencies": {
+        "documentTitle": {
+          "dpOn": []
+        }
+      },
+      "documentTitle": "Acting as",
+      "events": [
+        {
+          "eventType": "actingChanged",
+          "label": "Acting changed",
+          "payload": {}
+        }
+      ],
+      "flags": {
+        "shouldUseBuiltDependencies": true
+      },
+      "inboundEvents": [],
+      "inputSchema": {
+        "dynamic": false,
+        "layout": {
+          "ua:valueSemanticsVersion": 2
+        },
+        "schema": {
+          "properties": {
+            "area": {
+              "description": "Optional area code of the host page (tasks, sequences, meetings, prospects, accounts, opportunities, templates, booking_settings, analytics). Empty: worked out from the page address.",
+              "title": "Page area",
+              "type": "string"
+            }
+          },
+          "required": []
+        },
+        "type": "SCHEMA_AND_LAYOUT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfaceType": "application",
+      "layout": {
+        "body": "root_id",
+        "footer": "footer_id",
+        "header": "header_id"
+      },
+      "metadata": {
+        "_blockCounter": {
+          "Button": 1,
+          "SingleSelect": 1,
+          "Stack": 1,
+          "Typography": 2
+        },
+        "_pageEventCounter": 1,
+        "_version": 2
+      },
+      "name": "Acting as strip",
+      "outputSchema": {
+        "schema": {
+          "properties": {},
+          "required": []
+        }
+      },
+      "pageFunctions": {
+        "func_dZCZk": {
+          "createdTime": 1795255454279,
+          "dataSourceIds": [
+            "e_6b016c42de3d7c5af9e8164c"
+          ],
+          "dpOn": [
+            {
+              "id": "e_6b016c42de3d7c5af9e8164c",
+              "p": [
+                "e_6b016c42de3d7c5af9e8164c['data']"
+              ]
+            },
+            {
+              "id": "location",
+              "p": [
+                "location['pathname']"
+              ]
+            },
+            {
+              "id": "sessionStorage",
+              "p": [
+                "sessionStorage['sdrActingAs']"
+              ]
+            },
+            {
+              "id": "pageInputs",
+              "p": [
+                "pageInputs"
+              ]
+            }
+          ],
+          "functionBody": "const nowMs = Date.now();\nconst allOwners = ({{ e_6b016c42de3d7c5af9e8164c['data'] }} || {})['owners'] || [];\n\n// Only grants in force right now: active, started, not yet ended.\n// The list is cached between fetches, so a grant whose end time passed since the last fetch is dropped here.\nfunction inForce(owner) {\n  if (!owner || !owner.grantId) {\n    return false;\n  }\n  if (owner.status && String(owner.status).toLowerCase() !== 'active') {\n    return false;\n  }\n  if (owner.fromDate !== undefined && owner.fromDate !== null && owner.fromDate !== '' && Number(owner.fromDate) > nowMs) {\n    return false;\n  }\n  if (owner.toDate !== undefined && owner.toDate !== null && owner.toDate !== '' && Number(owner.toDate) <= nowMs) {\n    return false;\n  }\n  return true;\n}\n\n// The area of the page this strip sits on: the module input `area` when the host passes one,\n// else worked out from the address (a page slug, or a page id in the builder and preview).\nconst AREA_BY_PAGE = {\n  'homepage-tasks': 'tasks',\n  'tasks': 'tasks',\n  'e_6a4cca1b2dae9d196020c5e4': 'tasks',\n  'e_6a4cca1b2dae9d196020c5e7': 'tasks',\n  'sequences-table': 'sequences',\n  'sequencedetail': 'sequences',\n  'create-sequence': 'sequences',\n  'e_6a4cca1b2dae9d196020c5e0': 'sequences',\n  'e_6a4cca1b2dae9d196020c5e1': 'sequences',\n  'e_6a564c0fe37aa80dd4ab9c54': 'sequences',\n  'meetings': 'meetings',\n  'e_6adcb22f5236864dd81bfaee': 'meetings',\n  'home-prospect-main': 'prospects',\n  'prospect_detail': 'prospects',\n  'prospects': 'prospects',\n  'e_6a4cca1b2dae9d196020c5cb': 'prospects',\n  'e_6a4cca1b2dae9d196020c5db': 'prospects',\n  'e_6a43e4baaf3d5c1cca72af00': 'prospects',\n  'e_6a4cca1b2dae9d196020c5e6': 'prospects',\n  'homepage-acc-cp': 'accounts',\n  'overview-accounts-cp': 'accounts',\n  'sdr-accounts': 'accounts',\n  'sdr-account-overview': 'accounts',\n  'e_6a4cca1b2dae9d196020c5d0': 'accounts',\n  'e_6a4cc5e6d97cb61ead55cbff': 'accounts',\n  'e_6a43e4baaf3d5c1cca72aefc': 'accounts',\n  'e_6a4cca1b2dae9d196020c5d2': 'accounts',\n  'e_6aca0f951188472afba3e5dd': 'accounts',\n  'e_6aca0f9602d1e665829897d2': 'accounts',\n  'cp-opportunities': 'opportunities',\n  'prospect-detail2': 'opportunities',\n  'e_6a4cca1b2dae9d196020c5d6': 'opportunities',\n  'e_6a4cc5e6d97cb61ead55cc05': 'opportunities',\n  'e_6a4cca1b2dae9d196020c5d4': 'opportunities',\n  'e_6a4cc5e6d97cb61ead55cc03': 'opportunities',\n  'template-list': 'templates',\n  'template-details-page': 'templates',\n  'snippets': 'templates',\n  'e_6a4cca1b2dae9d196020c5ca': 'templates',\n  'e_6a4cc5e6d97cb61ead55cbf9': 'templates',\n  'e_6a4cca1b2dae9d196020c5c0': 'templates',\n  'e_6a4cc5e6d97cb61ead55cbef': 'templates',\n  'e_6af5c987bba6107ebbd347eb': 'templates',\n  'calendly-settings': 'booking_settings',\n  'e_6ae2589195bd7673ce589bbf': 'booking_settings',\n  'overall-analytics': 'analytics',\n  'e_6adb6509925d2822554dc61c': 'analytics',\n};\n// Areas a custom grant can never cover: only an everything grant is listed there.\nconst EVERYTHING_ONLY = ['templates', 'booking_settings', 'analytics'];\n\nconst inputArea = String(({{ pageInputs }} || {})['area'] || '').trim();\nlet pathname = '';\ntry {\n  pathname = String({{ location['pathname'] }} || '');\n} catch (e) {\n  pathname = '';\n}\n\nfunction areaFromPath(path) {\n  const segments = path.split('/').filter(function (segment) {\n    return segment;\n  });\n  for (let i = segments.length - 1; i >= 0; i -= 1) {\n    const key = decodeURIComponent(segments[i]);\n    if (AREA_BY_PAGE[key]) {\n      return AREA_BY_PAGE[key];\n    }\n  }\n  return '';\n}\n\n// Empty means no filter (Admin Settings, or a page this map does not know).\nconst pageArea = inputArea || areaFromPath(pathname);\n\nfunction coversArea(owner) {\n  if (!pageArea) {\n    return true;\n  }\n  if (owner.scopeMode === 'everything') {\n    return true;\n  }\n  if (EVERYTHING_ONLY.indexOf(pageArea) !== -1) {\n    return false;\n  }\n  const areas = Array.isArray(owner.areas) ? owner.areas : [];\n  return areas.indexOf(pageArea) !== -1;\n}\n\nconst owners = allOwners.filter(inForce);\nconst listedOwners = owners.filter(coversArea);\nconst months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];\n\nfunction formatUntil(epoch) {\n  if (!epoch) {\n    return '';\n  }\n  const d = new Date(Number(epoch));\n  const hours = d.getHours();\n  const h12 = hours % 12 === 0 ? 12 : hours % 12;\n  const minutes = String(d.getMinutes()).padStart(2, '0');\n  const ampm = hours < 12 ? 'AM' : 'PM';\n  return d.getDate() + ' ' + months[d.getMonth()] + ', ' + h12 + ':' + minutes + ' ' + ampm;\n}\n\nfunction areaLabel(code) {\n  const text = String(code || '').replace(/_/g, ' ');\n  return text.charAt(0).toUpperCase() + text.slice(1);\n}\n\nconst options = [{ value: 'me', label: 'Me' }];\nconst byGrant = {};\nconst untilByGrant = {};\n\nlistedOwners.forEach(function (owner) {\n  const isCustom = owner.scopeMode !== 'everything';\n  const areas = Array.isArray(owner.areas) ? owner.areas : [];\n  const modeLabel = owner.mode === 'view' ? 'View only' : 'Can edit';\n  const areaText = isCustom && areas.length ? ' \u00b7 ' + areas.map(areaLabel).join(', ') : '';\n  options.push({\n    value: owner.grantId,\n    label: (owner.name || owner.email) + ' \u00b7 ' + modeLabel + areaText,\n  });\n  const until = formatUntil(owner.toDate);\n  byGrant[owner.grantId] = {\n    ownerEmail: owner.email,\n    ownerId: owner.id,\n    ownerName: owner.name || owner.email,\n    mode: owner.mode,\n    scopeMode: owner.scopeMode || 'custom',\n    areas: areas,\n    grantId: owner.grantId,\n  };\n  untilByGrant[owner.grantId] = until ? ' \u00b7 until ' + until : '';\n});\n\nconst current = {{ sessionStorage['sdrActingAs'] }} || null;\nlet refreshedActing = null;\nlet actingNeedsRefresh = false;\nlet actingNotCoveredHere = false;\n\nfunction findIn(list) {\n  return list.find(function (owner) {\n    return owner && owner.grantId && owner.grantId === current.grantId;\n  }) || list.find(function (owner) {\n    return owner && owner.grantId && (\n      (current.ownerEmail && owner.email === current.ownerEmail) ||\n      (current.ownerId && owner.id === current.ownerId)\n    );\n  });\n}\n\nif (current && (current.ownerEmail || current.ownerId)) {\n  const match = findIn(listedOwners);\n  if (match && byGrant[match.grantId]) {\n    const fresh = Object.assign({}, current, byGrant[match.grantId]);\n    if (Object.prototype.hasOwnProperty.call(current, 'toDate')) {\n      fresh.toDate = match.toDate;\n    }\n    refreshedActing = fresh;\n    actingNeedsRefresh = JSON.stringify(fresh) !== JSON.stringify(current);\n  } else if (findIn(owners)) {\n    // The grant is still in force but does not cover this page's area:\n    // the page shows Me, and the acting choice is dropped without a toast.\n    actingNotCoveredHere = true;\n  }\n}\n\nreturn {\n  options: options,\n  byGrant: byGrant,\n  untilByGrant: untilByGrant,\n  refreshedActing: refreshedActing,\n  actingNeedsRefresh: actingNeedsRefresh,\n  actingNotCoveredHere: actingNotCoveredHere,\n  pageArea: pageArea,\n};\n",
+          "id": "func_dZCZk",
+          "name": "actingOptions",
+          "runBehaviour": "manual"
+        }
+      },
+      "pageVariables": {}
+    },
+    "standard": false,
+    "version": 24
+  },
+  "entityType": "e_component",
+  "id": "e_6b015c904181652abad61bcd",
+  "key": "e_component:e_6b015c904181652abad61bcd",
+  "schemaVersion": 1,
+  "version": 24
+}

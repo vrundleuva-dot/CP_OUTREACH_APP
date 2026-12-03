@@ -1,0 +1,117 @@
+{
+  "entity": {
+    "createdTime": 1792148215277,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331644,
+      "deployedBy": 3,
+      "entityVersion": 171,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a6b0968a15e2e3e18cef85e",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331648,
+    "modifiedTime": 1796129331648,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_4ZI0e",
+              "payload": {
+                "description": "{{ e_6a6b0968a15e2e3e18cef85e['error']?.['message'] || 'Please try again.' }}",
+                "title": "Couldn't unarchive this sequence",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_wxJHQ"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_lrsBb",
+              "payload": {
+                "title": "{{ e_6a6b0968a15e2e3e18cef85e['data']['message'] || \"Couldn't unarchive this sequence\" }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6a6b0968a15e2e3e18cef85e['data']['ok'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_FEsG9"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3233
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.sequenceId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_oBLE6",
+          "p": [
+            "b_oBLE6['selectedRow']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6ea2e3f29a2164adbf2f6",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "unarchive",
+          "sequenceId": "{{ (b_oBLE6['selectedRow'] || {})['id'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "unarchiveRecords",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 171
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a6b0968a15e2e3e18cef85e",
+  "key": "e_data_source:e_6a6b0968a15e2e3e18cef85e",
+  "schemaVersion": 1,
+  "version": 171
+}

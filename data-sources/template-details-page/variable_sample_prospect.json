@@ -1,0 +1,80 @@
+{
+  "entity": {
+    "createdTime": 1792148215076,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331161,
+      "deployedBy": 3,
+      "entityVersion": 160,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ad10502875ed2429a95a5c7",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331167,
+    "modifiedTime": 1796129331167,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16444
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_uoB35",
+          "p": [
+            "func_uoB35.value.selected.salesforceObject",
+            "func_uoB35.value.selected.sourceField"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 1,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ op: 'AND', values: [ { field: 'properties_' + ((func_uoB35?.value?.selected?.salesforceObject === 'Contact' || func_uoB35?.value?.selected?.salesforceObject === 'Lead') ? func_uoB35.value.selected.sourceField : 'firstName'), op: 'EXISTS', values: [] }, { field: 'properties_' + ((func_uoB35?.value?.selected?.salesforceObject === 'Contact' || func_uoB35?.value?.selected?.salesforceObject === 'Lead') ? func_uoB35.value.selected.sourceField : 'firstName'), op: 'NOT_EQUAL', values: [''] } ] }) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5c0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "variable_sample_prospect",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 160
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ad10502875ed2429a95a5c7",
+  "key": "e_data_source:e_6ad10502875ed2429a95a5c7",
+  "schemaVersion": 1,
+  "version": 160
+}

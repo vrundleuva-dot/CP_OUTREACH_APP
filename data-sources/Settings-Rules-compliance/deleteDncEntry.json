@@ -1,0 +1,123 @@
+{
+  "entity": {
+    "createdTime": 1793135513347,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327844,
+      "deployedBy": 3,
+      "entityVersion": 156,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfb9dafe800f2db8105376",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327849,
+    "modifiedTime": 1796129327849,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ZlG5u",
+              "payload": {
+                "description": "{{ (e_6adfb9dafe800f2db8105376['error'] && (e_6adfb9dafe800f2db8105376['error']['message'] || String(e_6adfb9dafe800f2db8105376['error']))) || 'Please try again.' }}",
+                "title": "Couldn't remove from the do-not-contact list",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_eiPRm"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_hkT2P",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ String((var_BlaEt['value'] || {})['value'] || 'Entry') + ' removed from do-not-contact.' }}"
+                },
+                "variableId": "var_c4APA"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_nMog1"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_yxamB",
+              "payload": {
+                "dataSourceId": "e_6adfb9dafe800f2db8105374",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_jExMi"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_wMLL6",
+              "payload": {
+                "dataSourceId": "e_6ae0aebab373722e3c124df3",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_vs10O"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_delete_record_by_id",
+        "resourceVersion": 16395
+      },
+      "dP": [
+        {
+          "p": "inputs.entityId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_BlaEt",
+          "p": [
+            "var_BlaEt['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "entityId": "{{ (var_BlaEt['value'] || {})['id'] }}",
+        "object_type": "OBJ_sdr_do_not_contact"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "deleteDncEntry",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 156
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfb9dafe800f2db8105376",
+  "key": "e_data_source:e_6adfb9dafe800f2db8105376",
+  "schemaVersion": 1,
+  "version": 156
+}

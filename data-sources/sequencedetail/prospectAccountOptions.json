@@ -1,0 +1,63 @@
+{
+  "entity": {
+    "createdTime": 1793135515196,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330307,
+      "deployedBy": 3,
+      "entityVersion": 165,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ada825d60be2b6a71a6a2a8",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330312,
+    "modifiedTime": 1796129330312,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_aggregate_records",
+        "resourceVersion": 2766
+      },
+      "dpOn": [],
+      "inputs": {
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 5000,
+          "offset": 0
+        },
+        "projections": [
+          {
+            "aggregationFunction": "DISTINCT",
+            "alias": "v",
+            "name": "properties_accountName"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "prospectAccountOptions",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 165
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ada825d60be2b6a71a6a2a8",
+  "key": "e_data_source:e_6ada825d60be2b6a71a6a2a8",
+  "schemaVersion": 1,
+  "version": 165
+}

@@ -1,0 +1,344 @@
+{
+  "entity": {
+    "createdTime": 1794578849240,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322976,
+      "deployedBy": 3,
+      "entityVersion": 29,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af6fe87bba6107ebbe7f062",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322985,
+    "modifiedTime": 1796129322985,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_e9FdB",
+              "payload": {
+                "description": "{{ e_6af6fe87bba6107ebbe7f062['error']['message'] || 'Please try again.' }}",
+                "title": "Couldn't log the call",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_UvEaj"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_VK0eN",
+              "payload": {
+                "description": "{{ !(func_I3ON3['value'] || {})['on'] ? 'Saved in the app (Salesforce not connected)' : (({ pending: 'Saved; syncing to Salesforce', disabled: 'Saved in the app (Salesforce not connected)', saved_app_only: 'Saved in the app (Salesforce not connected)' })[String((e_6af6fe87bba6107ebbe7f062['data'] || {})['sfStatus'] || '')] || '') }}",
+                "title": "Call logged",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6af6fe87bba6107ebbe7f062['data']?.['ok']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_qRto0"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_h6kYW",
+              "payload": {
+                "modalId": "b_xuy7g",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6af6fe87bba6107ebbe7f062['data']?.['ok']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_2Bu6B"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_vbI6e",
+              "payload": {
+                "blockId": "b_V75Jx",
+                "methodName": "resetTextArea",
+                "methodPayload": {
+                  "resetToDefault": false
+                }
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6af6fe87bba6107ebbe7f062['data']?.['ok']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_qzUJh"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_zbjxW",
+              "payload": {
+                "blockId": "b_MJEUR",
+                "methodName": "resetDropdown",
+                "methodPayload": {
+                  "resetToDefault": false
+                }
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6af6fe87bba6107ebbe7f062['data']?.['ok']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_pvZbl"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_Xp6vD",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": ""
+                },
+                "variableId": "var_mE6kT"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6af6fe87bba6107ebbe7f062['data']?.['ok']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_DfNHF"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_UxQAj",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET"
+                },
+                "variableId": "var_flvrw"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6af6fe87bba6107ebbe7f062['data']?.['ok']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_FBJhh"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_dDh0k",
+              "payload": {
+                "description": "{{ e_6af6fe87bba6107ebbe7f062['data']?.['message'] || e_6af6fe87bba6107ebbe7f062['data']?.['sfMessage'] || 'The call outcome was not saved.' }}",
+                "title": "Couldn't log the call",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6af6fe87bba6107ebbe7f062['data']?.['ok']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_AYWp2"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_f0C31",
+              "payload": {
+                "description": "{{ (e_6af6fe87bba6107ebbe7f062['data'] || {})['sfMessage'] || 'Salesforce refused this change. It is saved in the app.' }}",
+                "title": "Salesforce did not accept the change",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((String(e_6af6fe87bba6107ebbe7f062['data']?.['ok']) === 'true') && (func_I3ON3['value'] || {})['on'] && String((e_6af6fe87bba6107ebbe7f062['data'] || {})['sfStatus'] || '') === 'refused') ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Fx4k9"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3233
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskId"
+        },
+        {
+          "p": "inputs.parameters.action"
+        },
+        {
+          "p": "inputs.parameters.callOutcome"
+        },
+        {
+          "p": "inputs.parameters.notes"
+        },
+        {
+          "p": "inputs.parameters.details"
+        },
+        {
+          "p": "inputs.parameters.callDurationSeconds"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_flvrw",
+          "p": [
+            "var_flvrw['value']['taskId']",
+            "var_flvrw['value']['action']",
+            "var_flvrw['value']['callOutcome']",
+            "var_flvrw['value']['notes']",
+            "var_flvrw['value']['details']",
+            "var_flvrw['value']['callDurationSeconds']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ad1e649baada8326ed7602e",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "{{ var_flvrw['value']['action'] }}",
+          "callDurationSeconds": "{{ var_flvrw['value']['callDurationSeconds'] }}",
+          "callOutcome": "{{ var_flvrw['value']['callOutcome'] }}",
+          "details": "{{ var_flvrw['value']['details'] }}",
+          "notes": "{{ var_flvrw['value']['notes'] }}",
+          "taskId": "{{ var_flvrw['value']['taskId'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "logTaskActivityPD",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 29
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af6fe87bba6107ebbe7f062",
+  "key": "e_data_source:e_6af6fe87bba6107ebbe7f062",
+  "schemaVersion": 1,
+  "version": 29
+}

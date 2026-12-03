@@ -1,0 +1,195 @@
+{
+  "entity": {
+    "createdTime": 1794432604928,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324377,
+      "deployedBy": 3,
+      "entityVersion": 49,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af4b123a6554636e77b284d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324385,
+    "modifiedTime": 1796129324385,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_SVxTu",
+              "payload": {
+                "title": "Could not save the view. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_yrc8D"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_5wVM9",
+              "payload": {
+                "dataSourceId": "e_6af4b03ea9e4d66ca4d8c6e0",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_bSVOm"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_HM6fi",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6af4b123a6554636e77b284d['data']['id'] }}"
+                },
+                "variableId": "var_JlbeY"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_VdDiW"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_jCy2V",
+              "payload": {
+                "modalId": "b_4CxyS",
+                "operation": "hide"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_S11js"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Lf8sO",
+              "payload": {
+                "title": "View saved",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Qb7u8"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_create_record",
+        "resourceVersion": 16515
+      },
+      "dP": [
+        {
+          "p": "inputs.record.name"
+        },
+        {
+          "p": "inputs.record.scope"
+        },
+        {
+          "p": "inputs.record.ownerId"
+        },
+        {
+          "p": "inputs.record.ownerName"
+        },
+        {
+          "p": "inputs.record.searchText"
+        },
+        {
+          "p": "inputs.record.activityFilterValue"
+        },
+        {
+          "p": "inputs.record.sortOrder"
+        },
+        {
+          "p": "inputs.record.createdAt"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_dRhDD",
+          "p": [
+            "b_dRhDD['data']['viewName']",
+            "b_dRhDD['data']['viewScope']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']",
+            "userContext['username']",
+            "userContext['name']",
+            "userContext['contactDetails']",
+            "userContext['contactDetails']['email']"
+          ]
+        },
+        {
+          "id": "var_search",
+          "p": [
+            "var_search['value']"
+          ]
+        },
+        {
+          "id": "var_activity_filter",
+          "p": [
+            "var_activity_filter['value']"
+          ]
+        },
+        {
+          "id": "e_6af4b03ea9e4d66ca4d8c6e0",
+          "p": [
+            "e_6af4b03ea9e4d66ca4d8c6e0['data']",
+            "e_6af4b03ea9e4d66ca4d8c6e0['data']['objects']"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "sdr_saved_views",
+        "record": {
+          "activityFilterValue": "{{ var_activity_filter['value'] }}",
+          "createdAt": "{{ Date.now() }}",
+          "name": "{{ b_dRhDD['data']['viewName'] }}",
+          "ownerId": "{{ String(userContext?.['id'] ?? '') }}",
+          "ownerName": "{{ userContext?.['username'] || userContext?.['name'] || (userContext?.['contactDetails'] && userContext['contactDetails']['email']) || '' }}",
+          "scope": "{{ b_dRhDD['data']['viewScope'] }}",
+          "searchText": "{{ var_search['value'] }}",
+          "sortOrder": "{{ ((e_6af4b03ea9e4d66ca4d8c6e0['data'] && e_6af4b03ea9e4d66ca4d8c6e0['data']['objects']) || []).reduce(function (m, o) { return Math.max(m, (o.properties && o.properties.sortOrder) || 0); }, 0) + 1 }}",
+          "viewCode": "custom"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e6",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "createSavedView",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 49
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af4b123a6554636e77b284d",
+  "key": "e_data_source:e_6af4b123a6554636e77b284d",
+  "schemaVersion": 1,
+  "version": 49
+}

@@ -1,0 +1,189 @@
+{
+  "entity": {
+    "createdTime": 1792148215269,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331625,
+      "deployedBy": 3,
+      "entityVersion": 184,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a6b0c03aaa69b1c76b52196",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331630,
+    "modifiedTime": 1796129331630,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ pageInputs['opportunityId'] }}"
+              },
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": ""
+                },
+                "property": "{{ pageInputs['opportunityId'] }}"
+              }
+            ],
+            "operator": "OR"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 1003
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[2].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['opportunityId']"
+          ]
+        },
+        {
+          "id": "func_4g5tC",
+          "p": [
+            "func_4g5tC['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_activity_latest",
+        "page": {
+          "limit": 20000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['opportunityId'] }}"
+              },
+              "property": "properties_opportunityId"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "Completed"
+              },
+              "property": "properties_status"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ ((func_4g5tC['value'] || {})['isActing']) ? ({ op: 'OR', values: [ { field: 'properties_ownerId', op: 'IN', values: [(func_4g5tC['value'] || {})['ownerEmail'], (func_4g5tC['value'] || {})['ownerEmailLower']] }, { field: 'properties_onBehalfOfEmail', op: 'IN', values: [(func_4g5tC['value'] || {})['ownerEmail'], (func_4g5tC['value'] || {})['ownerEmailLower']] } ] }) : ({ op: 'AND', values: [ { field: 'properties_opportunityId', op: 'EQUAL', values: [pageInputs['opportunityId'] || ''] } ] }) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "chart",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const today = new Date();\ntoday.setHours(0, 0, 0, 0);\n\n// Anchor the 7-day window to the most recent activity date actually present\n// in the fetched data (capped at real today), instead of real \"today\", so\n// seeded/historical activity still shows. Falls back to today when there is\n// no activity at all, so a genuinely empty opportunity still shows the real\n// empty state.\nlet maxActivityDate = null;\n(data.objects || []).forEach(item => {\n  const p = item.properties || {};\n  if (!p.activityDate) return;\n  const d = new Date(p.activityDate);\n  if (isNaN(d.getTime())) return;\n  if (!maxActivityDate || d > maxActivityDate) maxActivityDate = d;\n});\n\nlet windowEnd = today;\nif (maxActivityDate) {\n  maxActivityDate.setHours(0, 0, 0, 0);\n  windowEnd = maxActivityDate < today ? maxActivityDate : today;\n}\n\nconst start = new Date(windowEnd);\nstart.setDate(start.getDate() - 6);\n\n// Pre-create all 7 days\nconst grouped = {};\n\nfor (let i = 0; i < 7; i++) {\n  const d = new Date(start);\n  d.setDate(start.getDate() + i);\n\n  const date = d.toISOString().split(\"T\")[0];\n\n  grouped[date] = {\n    date,\n    in: 1,\n    out: 0,\n    dummy1: 1,\n    dummy2: 2,\n    outbound_count: 0,\n    inbound_count: 0,\n    outbound_activity: [],\n    inbound_activity: []\n  };\n}\n\n// Fill data\n(data.objects || []).forEach(item => {\n  const p = item.properties || {};\n  const bucket = grouped[p.activityDate];\n\n  // Ignore dates outside last 7 days\n  if (!bucket) return;\n\n  const activity = {\n    taskId: p.taskId || item.id || \"\",\n    title: p.taskName || \"Untitled Activity\",\n    time: p.startTime && p.startTime !== \"-\" ? p.startTime : \"-\",\n    type: (p.taskType || p.taskSubType || \"task\").toLowerCase()\n  };\n\n  if (activity.type === \"call\" || activity.type === \"meeting\") {\n    activity.attendees = Array.isArray(p.prospectId)\n      ? p.prospectId.length\n      : 1;\n\n    activity.duration =\n      p.startTime &&\n      p.endTime &&\n      p.startTime !== \"-\" &&\n      p.endTime !== \"-\"\n        ? `${p.startTime} - ${p.endTime}`\n        : \"-\";\n  } else {\n    activity.participants = Array.isArray(p.prospectId)\n      ? p.prospectId.length\n      : 1;\n\n    activity.detail =\n      p.description ||\n      p.taskFrom ||\n      p.status ||\n      \"\";\n  }\n\n  if (p.isInbound) {\n    bucket.inbound_activity.push(activity);\n    bucket.inbound_count++;\n  } else {\n    bucket.outbound_activity.push(activity);\n    bucket.outbound_count++;\n  }\n});\n\n// Always returns exactly 7 days\nreturn Object.values(grouped).sort((a, b) => a.date.localeCompare(b.date));\n",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "items": {
+          "properties": {
+            "date": {
+              "type": "string"
+            },
+            "dummy1": {
+              "type": "integer"
+            },
+            "dummy2": {
+              "type": "integer"
+            },
+            "in": {
+              "type": "integer"
+            },
+            "inbound_activity": {
+              "type": "array"
+            },
+            "inbound_count": {
+              "type": "integer"
+            },
+            "out": {
+              "type": "integer"
+            },
+            "outbound_activity": {
+              "type": "array"
+            },
+            "outbound_count": {
+              "type": "integer"
+            }
+          },
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 184
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a6b0c03aaa69b1c76b52196",
+  "key": "e_data_source:e_6a6b0c03aaa69b1c76b52196",
+  "schemaVersion": 1,
+  "version": 184
+}

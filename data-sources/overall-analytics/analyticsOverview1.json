@@ -1,0 +1,292 @@
+{
+  "entity": {
+    "createdTime": 1793135514710,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129329713,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adb6cf10881d2257a8df752",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329720,
+    "modifiedTime": 1796129329720,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "custom"
+                },
+                "property": "{{ var_zoezY['value'] }}"
+              },
+              {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "NOT_REGEX",
+                      "value": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    "property": "{{ var_7ux0R['value'] || '' }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "NOT_REGEX",
+                      "value": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    "property": "{{ var_qzXml['value'] || '' }}"
+                  }
+                ],
+                "operator": "OR"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodInterval": 60000,
+          "runQueryPeriodically": true
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_lsNHp",
+              "payload": {
+                "autoHideDuration": 6000,
+                "description": "{{ (e_6adb6cf10881d2257a8df752['error'] || {})['message'] || 'Please try again.' }}",
+                "title": "Couldn't load analytics",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_8y9mC"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_E6dxs",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ false }}"
+                },
+                "variableId": "var_fbkQ9"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_yKNyH"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_ypxJO",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (e_6adb6cf10881d2257a8df752['data'] || {})['reps'] || [] }}"
+                },
+                "variableId": "var_LOYzP"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6adb6cf10881d2257a8df752['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_97X8A"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_UAlJ7",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (e_6adb6cf10881d2257a8df752['data'] || {})['hero'] || [] }}"
+                },
+                "variableId": "var_QNnsI"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ (e_6adb6cf10881d2257a8df752['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_dqoGG"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ixUlB",
+              "payload": {
+                "autoHideDuration": 6000,
+                "description": "{{ (e_6adb6cf10881d2257a8df752['data'] || {})['message'] || 'Please try again.' }}",
+                "title": "Couldn't load analytics",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ (e_6adb6cf10881d2257a8df752['data'] || {})['status'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ZNEWp"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_IeXA3",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ false }}"
+                },
+                "variableId": "var_fbkQ9"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ly1nN"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3166
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].filters[1].property"
+        },
+        {
+          "p": "inputs.parameters.rangeKey"
+        },
+        {
+          "p": "inputs.parameters.startDate"
+        },
+        {
+          "p": "inputs.parameters.endDate"
+        },
+        {
+          "p": "inputs.parameters.repEmail"
+        },
+        {
+          "p": "inputs.parameters.timeZone"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_zoezY",
+          "p": [
+            "var_zoezY['value']"
+          ]
+        },
+        {
+          "id": "var_7ux0R",
+          "p": [
+            "var_7ux0R['value']"
+          ]
+        },
+        {
+          "id": "var_qzXml",
+          "p": [
+            "var_qzXml['value']"
+          ]
+        },
+        {
+          "id": "var_upMJM",
+          "p": [
+            "var_upMJM['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6adb6880eb71d135d6ee8205",
+        "executeOnSameVM": false,
+        "parameters": {
+          "endDate": "{{ var_zoezY['value'] === 'all_time' ? '' : (var_zoezY['value'] === 'custom' ? (var_qzXml['value'] || '') : (var_zoezY['value'] === 'last_12_months' ? (function () { var d = new Date(); var p = function (x) { return (x < 10 ? '0' : '') + x; }; return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); })() : '')) }}",
+          "rangeKey": "{{ var_zoezY['value'] === 'all_time' ? 'all_time' : (var_zoezY['value'] === 'last_12_months' ? 'custom' : (var_zoezY['value'] || 'last_7_days')) }}",
+          "repEmail": "{{ var_upMJM['value'] || '' }}",
+          "startDate": "{{ var_zoezY['value'] === 'all_time' ? '' : (var_zoezY['value'] === 'custom' ? (var_7ux0R['value'] || '') : (var_zoezY['value'] === 'last_12_months' ? (function () { var d = new Date(Date.now() - 365*86400000); var p = function (x) { return (x < 10 ? '0' : '') + x; }; return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); })() : '')) }}",
+          "timeZone": "{{ (Intl.DateTimeFormat().resolvedOptions().timeZone) || '' }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adb6509925d2822554dc61c",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "analyticsOverview1",
+      "options": {
+        "cacheConfig": {}
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adb6cf10881d2257a8df752",
+  "key": "e_data_source:e_6adb6cf10881d2257a8df752",
+  "schemaVersion": 1,
+  "version": 155
+}

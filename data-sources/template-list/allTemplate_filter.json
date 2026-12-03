@@ -1,0 +1,113 @@
+{
+  "entity": {
+    "createdTime": 1792148217173,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335285,
+      "deployedBy": 3,
+      "entityVersion": 180,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4cc5e6d97cb61ead55cc1f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335291,
+    "modifiedTime": 1796129335291,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 2231
+      },
+      "dP": [
+        {
+          "p": "inputs.searchField.expression"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_CDJqg",
+          "p": [
+            "b_CDJqg['value']"
+          ]
+        },
+        {
+          "id": "var_o3h52",
+          "p": [
+            "var_o3h52['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_templates",
+        "page": {
+          "limit": 20,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_CDJqg['value'] }}",
+          "fields": [
+            "properties_channel",
+            "properties_owner_department",
+            "properties_subject",
+            "properties_templateHeading"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "false"
+              },
+              "property": "properties_isPinned"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ var_o3h52['value'] }}"
+              },
+              "property": "properties_channel"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cc5e6d97cb61ead55cbf9",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "allTemplate_filter",
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 180
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4cc5e6d97cb61ead55cc1f",
+  "key": "e_data_source:e_6a4cc5e6d97cb61ead55cc1f",
+  "schemaVersion": 1,
+  "version": 180
+}

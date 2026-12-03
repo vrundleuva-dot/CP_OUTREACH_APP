@@ -1,0 +1,284 @@
+{
+  "entity": {
+    "createdTime": 1793135515535,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330850,
+      "deployedBy": 3,
+      "entityVersion": 165,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ada1f5e1a10ec0c91345a35",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330857,
+    "modifiedTime": 1796129330857,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_UbBAX",
+              "payload": {
+                "title": "Failed to enroll prospects. Please retry.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_aDTKY"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "executionType": "delay",
+              "id": "act_b2a1L",
+              "payload": {
+                "blockId": "b_4eWPg",
+                "methodName": "refetchData"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_DDd9N"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_lIA7g",
+              "payload": {
+                "dataSourceId": "e_6ada811d60be2b6a71a67724",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_QbIHc"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_HJssZ",
+              "payload": {
+                "dataSourceId": "e_6adb45ba0881d2257a7c6d88",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_v4AN0"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_iy1Xl",
+              "payload": {
+                "dataSourceId": "e_6adb45ba925d28225526a82c",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ZI3gR"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_CfNGz",
+              "payload": {
+                "dataSourceId": "e_6adb45ba925d28225526a839",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_h7ZCG"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "executionType": "delay",
+              "id": "act_OTmEI",
+              "payload": {
+                "modalId": "b_p4iDw",
+                "operation": "hide"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_dsoIt"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_ABVGm",
+              "payload": {
+                "title": "Prospects enrolled successfully",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "false"
+                      },
+                      "property": "{{ ((e_6ada1f5e1a10ec0c91345a35['data'] || {})['skipped'] || []).length > 0 || Number((e_6ada1f5e1a10ec0c91345a35['data'] || {})['skippedCount']) > 0 }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ilOSg"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "executionType": "delay",
+              "id": "act_cTbpy",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ false }}"
+                },
+                "variableId": "var_ErhxZ"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_rO61A"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_Zz6Tw",
+              "onSuccessActions": [
+                {
+                  "actionType": "triggerFunction",
+                  "id": "act_EFUxh",
+                  "payload": {
+                    "functionId": "func_ogvdP"
+                  }
+                },
+                {
+                  "actionType": "controlModal",
+                  "id": "act_ipS5J",
+                  "payload": {
+                    "modalId": "b_hpiyy",
+                    "operation": "show"
+                  }
+                }
+              ],
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "aiRule"
+                },
+                "variableId": "var_5wbKC"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ ((e_6ada1f5e1a10ec0c91345a35['data'] || {})['skipped'] || []).length > 0 || Number((e_6ada1f5e1a10ec0c91345a35['data'] || {})['skippedCount']) > 0 }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_dUOIy"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3165
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.conditions"
+        },
+        {
+          "p": "inputs.parameters.matchMode"
+        },
+        {
+          "p": "inputs.parameters.seqId"
+        },
+        {
+          "p": "inputs.parameters.seqName"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_V28KK",
+          "p": [
+            "var_V28KK['value']"
+          ]
+        },
+        {
+          "id": "var_SH6Nn",
+          "p": [
+            "var_SH6Nn['value']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        },
+        {
+          "id": "e_6a4cca1b2dae9d196020c5f9",
+          "p": [
+            "e_6a4cca1b2dae9d196020c5f9['data']['properties']['title']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ada1e74f3b40669f5831086",
+        "executeOnSameVM": false,
+        "parameters": {
+          "conditions": "{{ var_V28KK['value'] }}",
+          "matchMode": "{{ var_SH6Nn['value'] }}",
+          "seqId": "{{ pageInputs['seqId'] }}",
+          "seqName": "{{ e_6a4cca1b2dae9d196020c5f9['data']['properties']['title'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "aiEnrollProspects",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 165
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ada1f5e1a10ec0c91345a35",
+  "key": "e_data_source:e_6ada1f5e1a10ec0c91345a35",
+  "schemaVersion": 1,
+  "version": 165
+}

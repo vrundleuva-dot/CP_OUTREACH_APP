@@ -1,0 +1,128 @@
+{
+  "entity": {
+    "createdTime": 1792148215609,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332371,
+      "deployedBy": 3,
+      "entityVersion": 188,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a58c6316454dc4d22f47070",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332376,
+    "modifiedTime": 1796129332376,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "executionType": "delay",
+              "id": "act_NcRHA",
+              "payload": {
+                "method": "setPageVariable",
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6a58c6316454dc4d22f47070['data'][0]['category'] }}"
+                },
+                "variableId": "var_5Mte2"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_8DqyR"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 827
+      },
+      "dpOn": [],
+      "inputs": {
+        "fields": [
+          "properties.category"
+        ],
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_notes",
+        "page": {
+          "limit": 4000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "",
+          "fields": []
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [
+          {
+            "field": "properties_timestamp",
+            "order": "ASC"
+          }
+        ],
+        "translationsOption": "DEFAULT"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a5280c1ac1c9e6504a937d4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Notes",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "return [...new Set(data.objects.map(obj => obj.properties.category))]\n  .map(category => ({ category }));",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "items": {
+          "properties": {
+            "category": {
+              "type": "string"
+            }
+          },
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 188
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a58c6316454dc4d22f47070",
+  "key": "e_data_source:e_6a58c6316454dc4d22f47070",
+  "schemaVersion": 1,
+  "version": 188
+}

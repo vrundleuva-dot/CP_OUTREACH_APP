@@ -1,0 +1,134 @@
+{
+  "entity": {
+    "createdTime": 1793135513390,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327903,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfb9dafe800f2db8105370",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327909,
+    "modifiedTime": 1796129327909,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_cPnZD",
+              "payload": {
+                "description": "{{ (e_6adfb9dafe800f2db8105370['error'] && (e_6adfb9dafe800f2db8105370['error']['message'] || String(e_6adfb9dafe800f2db8105370['error']))) || 'Please try again.' }}",
+                "title": "Couldn't load the saved compliance settings",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_S9KF0"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_FncpX",
+              "payload": {
+                "operationDetails": {
+                  "operation": "MERGE",
+                  "value": "{{ { \"footer\": ((t) => (String(t ?? '').trim() ? t : \"Don't want these emails? Unsubscribe.\"))(e_6adfb9dafe800f2db8105370['data']?.['objects']?.[0]?.['properties']?.['value']?.['unsubscribeFooterText']), \"unsubScope\": (e_6adfb9dafe800f2db8105370['data']?.['objects']?.[0]?.['properties']?.['value']?.['unsubscribeScope'] === 'sequence' ? 'seq' : 'org') } }}"
+                },
+                "variableId": "var_6JLgx"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Zla52"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_36KAE",
+              "payload": {
+                "operationDetails": {
+                  "operation": "MERGE",
+                  "value": "{{ { \"footer\": ((t) => (String(t ?? '').trim() ? t : \"Don't want these emails? Unsubscribe.\"))(e_6adfb9dafe800f2db8105370['data']?.['objects']?.[0]?.['properties']?.['value']?.['unsubscribeFooterText']), \"unsubScope\": (e_6adfb9dafe800f2db8105370['data']?.['objects']?.[0]?.['properties']?.['value']?.['unsubscribeScope'] === 'sequence' ? 'seq' : 'org') } }}"
+                },
+                "variableId": "var_MQ8vj"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_IOkZx"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_GTcBM",
+              "payload": {
+                "blockId": "b_Y4RKl",
+                "methodName": "setValue",
+                "methodPayload": {
+                  "value": "{{ ((t) => (String(t ?? '').trim() ? t : \"Don't want these emails? Unsubscribe.\"))(e_6adfb9dafe800f2db8105370['data']?.['objects']?.[0]?.['properties']?.['value']?.['unsubscribeFooterText']) }}"
+                }
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_iFUPt"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16472
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sync_settings",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "org_compliance"
+              },
+              "property": "properties_settingKey"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchComplianceSettings",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfb9dafe800f2db8105370",
+  "key": "e_data_source:e_6adfb9dafe800f2db8105370",
+  "schemaVersion": 1,
+  "version": 155
+}

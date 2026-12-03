@@ -1,0 +1,450 @@
+{
+  "entity": {
+    "createdTime": 1795799594423,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129320421,
+      "deployedBy": 3,
+      "entityVersion": 7,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b095477f778261c3929c29a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129320430,
+    "modifiedTime": 1796129320430,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_piFUC",
+              "payload": {
+                "title": "Could not save the snippet. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Em1yy"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_tlYBT",
+              "payload": {
+                "modalId": "b_AcxpR",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes:update"
+                      },
+                      "property": "{{ (String(e_6b095477f778261c3929c29a?.['data']?.['allowed']) === 'true' ? 'yes' : 'no') + ':' + (var_jcAlu['value'] || '') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_YqWhT"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_k57iz",
+              "payload": {
+                "modalId": "b_fKshq",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes:delete"
+                      },
+                      "property": "{{ (String(e_6b095477f778261c3929c29a?.['data']?.['allowed']) === 'true' ? 'yes' : 'no') + ':' + (var_jcAlu['value'] || '') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_5gIRD"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_HQAFf",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5ee",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ String(e_6b095477f778261c3929c29a?.['data']?.['allowed']) === 'true' ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_7bJ4E"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_iv7LF",
+              "payload": {
+                "dataSourceId": "e_6a4d0efcf0fc262d963903da",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ String(e_6b095477f778261c3929c29a?.['data']?.['allowed']) === 'true' ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_k3GPB"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_9n5jl",
+              "payload": {
+                "dataSourceId": "e_6a4d22f19e17db0d293467ee",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ String(e_6b095477f778261c3929c29a?.['data']?.['allowed']) === 'true' ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_YJFJ0"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_5V58d",
+              "onSuccessActions": [
+                {
+                  "actionType": "setPageVariable",
+                  "delayDuration": 60,
+                  "id": "act_SftkA",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "true"
+                    },
+                    "variableId": "var_GydSD"
+                  }
+                }
+              ],
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "false"
+                },
+                "variableId": "var_GydSD"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ String(e_6b095477f778261c3929c29a?.['data']?.['allowed']) === 'true' ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_099ge"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_hQqGo",
+              "payload": {
+                "autoHideDuration": 2500,
+                "title": "{{ (e_6b095477f778261c3929c29a['data'] || {})['wording'] || ({ update: 'Snippet updated', duplicate: 'Snippet duplicated', delete: 'Snippet removed', reset: 'Reset to the shared snippet', restore: 'Snippet restored' })[var_jcAlu['value']] || 'Done' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ String(e_6b095477f778261c3929c29a?.['data']?.['allowed']) === 'true' ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_wHwJ9"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_g11hO",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ { snippetId: e_6b095477f778261c3929c29a['data']['id'], isPersonalVersion: false, originalSnippetId: '', isShared: false, name: 'Copy of ' + ((var_gLqjF['value'] || {})['name'] || ''), category: (var_gLqjF['value'] || {})['category'] || '', body: (var_gLqjF['value'] || {})['body'] || '' } }}"
+                },
+                "variableId": "var_gLqjF"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes:duplicate"
+                      },
+                      "property": "{{ (String(e_6b095477f778261c3929c29a?.['data']?.['allowed']) === 'true' ? 'yes' : 'no') + ':' + (var_jcAlu['value'] || '') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_VrDLb"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_tI18l",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "update"
+                },
+                "variableId": "var_cI4DJ"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes:duplicate"
+                      },
+                      "property": "{{ (String(e_6b095477f778261c3929c29a?.['data']?.['allowed']) === 'true' ? 'yes' : 'no') + ':' + (var_jcAlu['value'] || '') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_APFQV"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_EtiGi",
+              "payload": {
+                "modalId": "b_AcxpR",
+                "operation": "show"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes:duplicate"
+                      },
+                      "property": "{{ (String(e_6b095477f778261c3929c29a?.['data']?.['allowed']) === 'true' ? 'yes' : 'no') + ':' + (var_jcAlu['value'] || '') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Fh4e6"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_zgnUg",
+              "payload": {
+                "title": "{{ (e_6b095477f778261c3929c29a['data'] || {})['wording'] || (e_6b095477f778261c3929c29a['data'] || {})['message'] || 'This action could not be completed' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ String(e_6b095477f778261c3929c29a?.['data']?.['allowed']) === 'true' ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_9pxcp"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3277
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.action"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        },
+        {
+          "p": "inputs.parameters.snippetId"
+        },
+        {
+          "p": "inputs.parameters.name"
+        },
+        {
+          "p": "inputs.parameters.category"
+        },
+        {
+          "p": "inputs.parameters.body"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_jcAlu",
+          "p": [
+            "var_jcAlu['value']"
+          ]
+        },
+        {
+          "id": "func_Ok67S",
+          "p": [
+            "func_Ok67S['value']['viewAs']"
+          ]
+        },
+        {
+          "id": "var_gLqjF",
+          "p": [
+            "var_gLqjF['value']"
+          ]
+        },
+        {
+          "id": "b_S4xQ9",
+          "p": [
+            "b_S4xQ9['data']['name']",
+            "b_S4xQ9['data']['category']",
+            "b_S4xQ9['data']['body']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b02dd3d8287ce3c2fa7e327",
+        "parameters": {
+          "action": "{{ var_jcAlu['value'] }}",
+          "body": "{{ var_jcAlu['value'] === 'update' ? (b_S4xQ9['data']['body'] || '') : '' }}",
+          "category": "{{ var_jcAlu['value'] === 'update' ? (b_S4xQ9['data']['category'] || '') : '' }}",
+          "name": "{{ var_jcAlu['value'] === 'update' ? (b_S4xQ9['data']['name'] || '') : '' }}",
+          "scope": "personal",
+          "sharing": "",
+          "snippetId": "{{ (var_gLqjF['value'] || {})['snippetId'] || '' }}",
+          "viewAs": "{{ func_Ok67S['value']?.['viewAs'] || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5c0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "snippetActionPersonal",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 7
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b095477f778261c3929c29a",
+  "key": "e_data_source:e_6b095477f778261c3929c29a",
+  "schemaVersion": 1,
+  "version": 7
+}

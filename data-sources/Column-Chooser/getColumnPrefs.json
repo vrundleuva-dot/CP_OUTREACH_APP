@@ -1,0 +1,194 @@
+{
+  "entity": {
+    "createdTime": 1795799594378,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129320314,
+      "deployedBy": 3,
+      "entityVersion": 8,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b097c8c466277122d7afc90",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129320321,
+    "modifiedTime": 1796129320321,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_TqzfL",
+              "payload": {
+                "title": "Couldn't load your columns. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_DU3z2"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_skPrA",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6b097c8c466277122d7afc90['data']['columns'] }}"
+                },
+                "variableId": "var_sVnjg"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_QjvPd"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_MSSCK",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6b097c8c466277122d7afc90['data']['minVisible'] }}"
+                },
+                "variableId": "var_YnTf2"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_cltLU"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_FQi8v",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6b097c8c466277122d7afc90['data']['lockedField'] }}"
+                },
+                "variableId": "var_2Uzz7"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_4DLOs"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_ASwWi",
+              "payload": {
+                "functionId": "func_JFLyF"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Wf7oe"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_qEreM",
+              "payload": {
+                "functionId": "func_ONxeR"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_8RA3D"
+          },
+          {
+            "action": {
+              "actionType": "emitPageEvent",
+              "id": "act_B05lO",
+              "payload": {
+                "eventPayload": {
+                  "visibleMap": "{{ func_JFLyF['value'] }}",
+                  "visibleOrder": "{{ func_ONxeR['value'] }}"
+                },
+                "eventType": "columnsChanged"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_DMAAO"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_5GiOc",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6b097c8c466277122d7afc90['data']['isDefault'] ? 'Default columns' : 'Saved for you' }}"
+                },
+                "variableId": "var_upR4Q"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_OaAtP"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3278
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.pageKey"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['pageKey']"
+          ]
+        },
+        {
+          "id": "sessionStorage",
+          "p": [
+            "sessionStorage['sdrActingAs']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b09764bfcc0c3006d57f2b2",
+        "parameters": {
+          "pageKey": "{{ pageInputs['pageKey'] }}",
+          "viewAs": "{{ String(((typeof sessionStorage['sdrActingAs'] === 'string') ? (String(sessionStorage['sdrActingAs']).trim().charCodeAt(0) === 123 ? JSON.parse(sessionStorage['sdrActingAs']) : {}) : (sessionStorage['sdrActingAs'] || {}))['ownerEmail'] || '').trim() }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b097c5e466277122d7afab8",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "getColumnPrefs",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 8
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b097c8c466277122d7afc90",
+  "key": "e_data_source:e_6b097c8c466277122d7afc90",
+  "schemaVersion": 1,
+  "version": 8
+}

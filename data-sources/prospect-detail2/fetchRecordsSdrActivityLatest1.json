@@ -1,0 +1,188 @@
+{
+  "entity": {
+    "createdTime": 1792148215315,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331737,
+      "deployedBy": 3,
+      "entityVersion": 176,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a67467598cb7c7677d75400",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331741,
+    "modifiedTime": 1796129331741,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ pageInputs['opportunityId'] }}"
+              },
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": ""
+                },
+                "property": "{{ pageInputs['opportunityId'] }}"
+              }
+            ],
+            "operator": "OR"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 827
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[2].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['opportunityId']"
+          ]
+        },
+        {
+          "id": "b_aDBQL",
+          "p": [
+            "b_aDBQL['value']"
+          ]
+        },
+        {
+          "id": "func_4g5tC",
+          "p": [
+            "func_4g5tC['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_activity_latest",
+        "page": {
+          "limit": 20000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "",
+          "fields": []
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['opportunityId'] }}"
+              },
+              "property": "properties_opportunityId"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ L7: 7, L30: 30, L90: 90 })[b_aDBQL['value']] ? ({ op: 'AND', values: [ { field: 'properties_activityDateEpoch', op: 'GTE', values: [(Math.floor(Date.now() / 86400000) - ({ L7: 7, L30: 30, L90: 90 })[b_aDBQL['value']]) * 86400000] } ] }) : ({ op: 'AND', values: [ { field: 'properties_opportunityId', op: 'EQUAL', values: [pageInputs['opportunityId']] } ] }) }}"
+              }
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ ((func_4g5tC['value'] || {})['isActing']) ? ({ op: 'OR', values: [ { field: 'properties_ownerId', op: 'IN', values: [(func_4g5tC['value'] || {})['ownerEmail'], (func_4g5tC['value'] || {})['ownerEmailLower']] }, { field: 'properties_onBehalfOfEmail', op: 'IN', values: [(func_4g5tC['value'] || {})['ownerEmail'], (func_4g5tC['value'] || {})['ownerEmailLower']] } ] }) : ({ op: 'AND', values: [ { field: 'properties_opportunityId', op: 'EQUAL', values: [pageInputs['opportunityId'] || ''] } ] }) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d4",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "fetchRecordsSdrActivityLatest1",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const all = data.objects.length;\nlet calls = 0;\nlet meetings = 0;\nlet emails = 0;\nlet linkedIn = 0;\nlet tasks = 0;\n\ndata.objects.forEach(item => {\n  const p = item.properties || {};\n  const type = (p.channel || p.taskType || p.taskSubType || \"\").toLowerCase();\n\n  if (type.includes(\"call\")) {\n    calls++;\n  } else if (type.includes(\"meeting\")) {\n    meetings++;\n  } else if (type.includes(\"email\")) {\n    emails++;\n  } else if (type.includes(\"linkedin\") || type.includes(\"linked in\")) {\n    linkedIn++;\n  } else if (type.includes(\"task\")) {\n    tasks++;\n  }\n});\n\nreturn {\n  all,\n  calls,\n  meetings,\n  emails,\n  linkedIn,\n  tasks\n};",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "properties": {
+          "all": {
+            "type": "integer"
+          },
+          "calls": {
+            "type": "integer"
+          },
+          "emails": {
+            "type": "integer"
+          },
+          "linkedIn": {
+            "type": "integer"
+          },
+          "meetings": {
+            "type": "integer"
+          },
+          "tasks": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 176
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a67467598cb7c7677d75400",
+  "key": "e_data_source:e_6a67467598cb7c7677d75400",
+  "schemaVersion": 1,
+  "version": 176
+}

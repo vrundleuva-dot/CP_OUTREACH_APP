@@ -1,0 +1,248 @@
+{
+  "entity": {
+    "createdTime": 1795376438436,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322029,
+      "deployedBy": 3,
+      "entityVersion": 10,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0202aaa7df17570a745031",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322035,
+    "modifiedTime": 1796129322035,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "skip"
+                },
+                "property": "{{ (function(){ var cs=b_k61KY['changesetList']||[]; var last=cs[cs.length-1]||{}; var id=last['id']||((b_k61KY['selectedRow']||{})['id']); var v; var f=(last['updateFields']||[]).find(function(x){return x && (x.fieldName==='properties.next_steps'||x.fieldName==='next_steps');}); if(f) v=f['value']; if(v===undefined){ var m=((b_k61KY['changesetMap']||{})[id])||{}; v=(m['properties']||{})['next_steps']; if(v===undefined) v=m['properties.next_steps']; if(v===undefined) v=m['next_steps']; } return (v===undefined||v===null||v==='') ? 'skip' : 'run'; })() }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Sr8ae",
+              "payload": {
+                "title": "Could not update the next step. Please try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_0Atr0"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_0Yypf",
+              "payload": {
+                "description": "{{ ((e_6b06b369f778261c39ddd42b?.['data']?.['objects']?.[0]?.['properties']?.['salesforceEnabled'] !== true) || (e_6b0202aaa7df17570a745031['data'] || {})['sfStatus'] === 'disabled') ? 'Saved in the app (Salesforce not connected)' : ((e_6b0202aaa7df17570a745031['data'] || {})['sfStatus'] === 'pending' ? 'Saved; syncing to Salesforce' : '') }}",
+                "title": "Next step updated",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6b0202aaa7df17570a745031['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_QvKXn"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_RA3XU",
+              "payload": {
+                "dataSourceId": "e_6a4cfcab9e17db0d2934165e",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6b0202aaa7df17570a745031['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_tkvQP"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_pPk59",
+              "payload": {
+                "title": "{{ e_6b0202aaa7df17570a745031['data']['message'] || 'Could not update the next step. Please try again.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6b0202aaa7df17570a745031['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_pRRQK"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Ey0r9",
+              "payload": {
+                "description": "{{ (e_6b0202aaa7df17570a745031['data'] || {})['sfMessage'] || 'The change is saved in the app.' }}",
+                "title": "Salesforce did not accept this change",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6b0202aaa7df17570a745031['data']['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "refused"
+                      },
+                      "property": "{{ (e_6b0202aaa7df17570a745031['data'] || {})['sfStatus'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ e_6b06b369f778261c39ddd42b?.['data']?.['objects']?.[0]?.['properties']?.['salesforceEnabled'] === true ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_3YbL8"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3270
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.parameters.opportunityRecordId"
+        },
+        {
+          "p": "inputs.parameters.fields"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_k61KY",
+          "p": [
+            "b_k61KY['changesetList']",
+            "b_k61KY['selectedRow']",
+            "b_k61KY['changesetMap']",
+            "b_k61KY['currentData']"
+          ]
+        },
+        {
+          "id": "func_W4L8p",
+          "p": [
+            "func_W4L8p['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b01f74a53064d20415894e9",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "update_fields",
+          "fields": "{{ { \"next_steps\": (function(){ var cs=b_k61KY['changesetList']||[]; var last=cs[cs.length-1]||{}; var id=last['id']||((b_k61KY['selectedRow']||{})['id']); var v; var f=(last['updateFields']||[]).find(function(x){return x && (x.fieldName==='properties.next_steps'||x.fieldName==='next_steps');}); if(f) v=f['value']; if(v===undefined){ var m=((b_k61KY['changesetMap']||{})[id])||{}; v=(m['properties']||{})['next_steps']; if(v===undefined) v=m['properties.next_steps']; if(v===undefined) v=m['next_steps']; } if(v===undefined){ var rows=b_k61KY['currentData']||[]; var r=rows.find(function(x){return x && x['id']===id;}) || ((((b_k61KY['selectedRow']||{})['id'])===id) ? b_k61KY['selectedRow'] : null); var cur=r ? ((r['properties']||{})['next_steps']) : undefined; v=cur; } return v; })() } }}",
+          "opportunityRecordId": "{{ (function(){ var cs=b_k61KY['changesetList']||[]; var last=cs[cs.length-1]; return (last && last['id']) || ((b_k61KY['selectedRow']||{})['id']) || ''; })() }}",
+          "viewAs": "{{ ((func_W4L8p['value'] || {})['viewAs']) || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d6",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "updateOppNextStepGuarded",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 10
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0202aaa7df17570a745031",
+  "key": "e_data_source:e_6b0202aaa7df17570a745031",
+  "schemaVersion": 1,
+  "version": 10
+}

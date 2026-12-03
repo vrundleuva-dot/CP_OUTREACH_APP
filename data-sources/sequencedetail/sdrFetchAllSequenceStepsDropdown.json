@@ -1,0 +1,70 @@
+{
+  "entity": {
+    "createdTime": 1792148215601,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332353,
+      "deployedBy": 3,
+      "entityVersion": 174,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a58c6ca271a1b5f9e3e2d44",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332358,
+    "modifiedTime": 1796129332358,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 417
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.inputJson"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a55dd9de37aa80dd4a95737",
+          "p": [
+            "e_6a55dd9de37aa80dd4a95737['data']['res']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a58c694b75e4008f9932085",
+        "parameters": {
+          "inputJson": "{{ e_6a55dd9de37aa80dd4a95737['data']?.['res'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "sdrFetchAllSequenceStepsDropdown",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 174
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a58c6ca271a1b5f9e3e2d44",
+  "key": "e_data_source:e_6a58c6ca271a1b5f9e3e2d44",
+  "schemaVersion": 1,
+  "version": 174
+}

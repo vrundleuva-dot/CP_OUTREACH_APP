@@ -1,0 +1,138 @@
+{
+  "entity": {
+    "createdTime": 1792148215911,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333059,
+      "deployedBy": 3,
+      "entityVersion": 174,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a564c0fe37aa80dd4ab9c5f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333064,
+    "modifiedTime": 1796129333064,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_Xu0vV",
+              "payload": {
+                "title": "Failed to add prospect!",
+                "type": "success"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_4rzt5"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "executionType": "delay",
+              "id": "act_Rylqw",
+              "payload": {
+                "blockId": "b_4eWPg",
+                "methodName": "refetchData"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_JmuqS"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "executionType": "delay",
+              "id": "act_8ATaP",
+              "payload": {
+                "modalId": "b_p4iDw",
+                "operation": "hide"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_7FCrU"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_9wNGo",
+              "payload": {
+                "title": "Prospects have been added",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_HkkuA"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 397
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.selectedRow"
+        },
+        {
+          "p": "inputs.parameters.seqId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_S5DBJ",
+          "p": [
+            "b_S5DBJ['selectedRows']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a54e2c478da0d1982ced003",
+        "parameters": {
+          "selectedRow": "{{ b_S5DBJ['selectedRows'] }}",
+          "seqId": "{{ pageInputs['seqId'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a564c0fe37aa80dd4ab9c54",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "AddProspectManually",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 174
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a564c0fe37aa80dd4ab9c5f",
+  "key": "e_data_source:e_6a564c0fe37aa80dd4ab9c5f",
+  "schemaVersion": 1,
+  "version": 174
+}

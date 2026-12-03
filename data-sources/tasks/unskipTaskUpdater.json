@@ -1,0 +1,176 @@
+{
+  "entity": {
+    "createdTime": 1795079233341,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322466,
+      "deployedBy": 3,
+      "entityVersion": 14,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6afdaf3639cba84a93ba44fa",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322471,
+    "modifiedTime": 1796129322471,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Pl6PU",
+              "payload": {
+                "description": "{{ e_6afdaf3639cba84a93ba44fa['error']?.['message'] || 'Please try again.' }}",
+                "title": "Couldn't unskip this task",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_ID46T"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_bo5JW",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_bKFfN",
+                  "payload": {
+                    "dataSourceId": "e_6a509cb995c542323d18ac42",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_awgZc",
+                  "payload": {
+                    "dataSourceId": "e_6ad91c83f74f296705c5910a",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_T1XIG",
+                  "payload": {
+                    "dataSourceId": "e_6a55263a87cd3b7aa8bf9094",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "description": "It is back in the queue with its due date unchanged.",
+                "title": "Task unskipped",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6afdaf3639cba84a93ba44fa['data']?.['ok'] === true) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Ulr5n"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_TZ0NN",
+              "payload": {
+                "description": "{{ e_6afdaf3639cba84a93ba44fa['data']?.['message'] || 'Please try again.' }}",
+                "title": "Couldn't unskip this task",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6afdaf3639cba84a93ba44fa['data']?.['ok'] === true) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Kte9h"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3237
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskId"
+        },
+        {
+          "p": "inputs.parameters.patch"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6eaf3f3af8b4e47544e99",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "unskip",
+          "patch": "{{ { skipped: 0, taskStatus: 'pending' } }}",
+          "taskId": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "unskipTaskUpdater",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 14
+  },
+  "entityType": "e_data_source",
+  "id": "e_6afdaf3639cba84a93ba44fa",
+  "key": "e_data_source:e_6afdaf3639cba84a93ba44fa",
+  "schemaVersion": 1,
+  "version": 14
+}

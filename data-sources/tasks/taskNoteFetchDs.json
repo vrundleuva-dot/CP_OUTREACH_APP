@@ -1,0 +1,88 @@
+{
+  "entity": {
+    "createdTime": 1793135515589,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330946,
+      "deployedBy": 3,
+      "entityVersion": 164,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ad9e8e3a965b1154597621a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330951,
+    "modifiedTime": 1796129330951,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16453
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "numberOfRecordsToFetch": "SINGLE",
+        "object_type": "sdr_notes",
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [
+          {
+            "order": "DESC",
+            "property": "properties_timestamp"
+          }
+        ],
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+              },
+              "property": "properties_taskId"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "taskNoteFetchDs",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 164
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ad9e8e3a965b1154597621a",
+  "key": "e_data_source:e_6ad9e8e3a965b1154597621a",
+  "schemaVersion": 1,
+  "version": 164
+}

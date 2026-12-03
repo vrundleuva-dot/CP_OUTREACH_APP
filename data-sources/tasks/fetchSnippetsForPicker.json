@@ -1,0 +1,133 @@
+{
+  "entity": {
+    "createdTime": 1794512744523,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323776,
+      "deployedBy": 3,
+      "entityVersion": 36,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af5edfd746b8e003dff402a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323782,
+    "modifiedTime": 1796129323782,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ e_6b0972bfdfeb7c2b3812fc14['data'] }}"
+              },
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ e_6b0972bfdfeb7c2b3812fc14['error'] }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_Lggv3",
+              "payload": {
+                "functionId": "func_zDxiK"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_lyHNZ"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_YEQiP",
+              "payload": {
+                "functionId": "func_BVH8W"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_TmWLY"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16520
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[1].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6b0972bfdfeb7c2b3812fc14",
+          "p": [
+            "e_6b0972bfdfeb7c2b3812fc14['data']",
+            "e_6b0972bfdfeb7c2b3812fc14['error']",
+            "e_6b0972bfdfeb7c2b3812fc14['data']['effectiveUserId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_snippets_for_templates",
+        "page": {
+          "limit": 2000,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ op: 'OR', values: [ { field: 'properties_isLibrary', op: 'NOT_EQUAL', values: [false] }, { field: 'properties_ownerId', op: 'EQUAL', values: [String((e_6b0972bfdfeb7c2b3812fc14['data'] && e_6b0972bfdfeb7c2b3812fc14['data']['effectiveUserId']) || '__none__')] } ] }) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchSnippetsForPicker",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 36
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af5edfd746b8e003dff402a",
+  "key": "e_data_source:e_6af5edfd746b8e003dff402a",
+  "schemaVersion": 1,
+  "version": 36
+}

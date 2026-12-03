@@ -1,0 +1,119 @@
+{
+  "entity": {
+    "createdTime": 1793537496693,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326058,
+      "deployedBy": 3,
+      "entityVersion": 102,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae722d4b4f0d14b27d837bb",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326065,
+    "modifiedTime": 1796129326065,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_K4Za0",
+              "payload": {
+                "description": "{{ (e_6ae722d4b4f0d14b27d837bb['error'] && (e_6ae722d4b4f0d14b27d837bb['error']['message'] || String(e_6ae722d4b4f0d14b27d837bb['error']))) || 'Please try again.' }}",
+                "title": "Couldn\u2019t load the health score settings",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_1qC9R"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_e8Kek",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ { \"pw_engagement\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['weights']?.['engagement'] ?? 45), \"pw_recency\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['weights']?.['recency'] ?? 25), \"pw_reachability\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['weights']?.['reachability'] ?? 15), \"pw_pipeline\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['weights']?.['pipeline'] ?? 15), \"pl_healthy\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['labels']?.['healthy'] ?? 70), \"pl_needs\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['labels']?.['needs_attention'] ?? 40), \"pt_reply_positive\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['reply_positive'] ?? 20), \"pt_reply_neutral\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['reply_neutral'] ?? 10), \"pt_reply_negative\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['reply_negative'] ?? -15), \"pt_reply_objection\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['reply_objection'] ?? -5), \"pt_meeting_booked\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['meeting_booked'] ?? 20), \"pt_meeting_held\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['meeting_held'] ?? 25), \"pt_meeting_no_show\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['meeting_no_show'] ?? -10), \"pt_call_meeting_set\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['call_meeting_set'] ?? 25), \"pt_call_connected\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['call_connected'] ?? 10), \"pt_call_not_interested\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['call_not_interested'] ?? -20), \"pt_call_wrong_person\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['call_wrong_person'] ?? -10), \"pt_call_bad_number\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['call_bad_number'] ?? -10), \"pt_email_click\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['email_click'] ?? 5), \"pt_email_open\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['email_open'] ?? 2), \"pt_email_open_weekly_cap\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['email_open_weekly_cap'] ?? 3), \"pt_linkedin_accepted\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['linkedin_accepted'] ?? 8), \"pt_linkedin_replied\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['linkedin_replied'] ?? 12), \"pt_inbound_call\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['inbound_call'] ?? 12), \"halfLifeDays\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['halfLifeDays'] ?? 14), \"b0_max\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['recencyBands']?.[0]?.['maxDays'] ?? 7), \"b0_score\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['recencyBands']?.[0]?.['score'] ?? 100), \"b1_max\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['recencyBands']?.[1]?.['maxDays'] ?? 14), \"b1_score\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['recencyBands']?.[1]?.['score'] ?? 80), \"b2_max\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['recencyBands']?.[2]?.['maxDays'] ?? 30), \"b2_score\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['recencyBands']?.[2]?.['score'] ?? 55), \"b3_max\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['recencyBands']?.[3]?.['maxDays'] ?? 60), \"b3_score\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['recencyBands']?.[3]?.['score'] ?? 30), \"b4_score\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['recencyBands']?.[4]?.['score'] ?? 10), \"aw_contacts\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['weights']?.['contacts'] ?? 40), \"aw_coverage\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['weights']?.['coverage'] ?? 15), \"aw_pipeline\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['weights']?.['pipeline'] ?? 30), \"aw_recency\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['weights']?.['recency'] ?? 15), \"ar_champion\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['roleWeights']?.['champion'] ?? 2), \"ar_decision_maker\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['roleWeights']?.['decision_maker'] ?? 2), \"ar_default\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['roleWeights']?.['default'] ?? 1), \"a_noTouch\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['noTouchPenaltyDays'] ?? 30), \"al_healthy\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['labels']?.['healthy'] ?? 70), \"al_needs\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['labels']?.['needs_attention'] ?? 40), \"ow_progress\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['opportunity']?.['weights']?.['progress'] ?? 30), \"ow_engagement\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['opportunity']?.['weights']?.['engagement'] ?? 30), \"ow_recency\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['opportunity']?.['weights']?.['recency'] ?? 20), \"ow_momentum\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['opportunity']?.['weights']?.['momentum'] ?? 20), \"ol_healthy\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['opportunity']?.['labels']?.['healthy'] ?? 70), \"ol_needs\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['opportunity']?.['labels']?.['needs_attention'] ?? 40) } }}"
+                },
+                "variableId": "var_KIFtB"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_cSzRK"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_0Qj5P",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ { \"pw_engagement\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['weights']?.['engagement'] ?? 45), \"pw_recency\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['weights']?.['recency'] ?? 25), \"pw_reachability\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['weights']?.['reachability'] ?? 15), \"pw_pipeline\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['weights']?.['pipeline'] ?? 15), \"pl_healthy\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['labels']?.['healthy'] ?? 70), \"pl_needs\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['labels']?.['needs_attention'] ?? 40), \"pt_reply_positive\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['reply_positive'] ?? 20), \"pt_reply_neutral\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['reply_neutral'] ?? 10), \"pt_reply_negative\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['reply_negative'] ?? -15), \"pt_reply_objection\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['reply_objection'] ?? -5), \"pt_meeting_booked\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['meeting_booked'] ?? 20), \"pt_meeting_held\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['meeting_held'] ?? 25), \"pt_meeting_no_show\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['meeting_no_show'] ?? -10), \"pt_call_meeting_set\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['call_meeting_set'] ?? 25), \"pt_call_connected\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['call_connected'] ?? 10), \"pt_call_not_interested\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['call_not_interested'] ?? -20), \"pt_call_wrong_person\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['call_wrong_person'] ?? -10), \"pt_call_bad_number\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['call_bad_number'] ?? -10), \"pt_email_click\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['email_click'] ?? 5), \"pt_email_open\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['email_open'] ?? 2), \"pt_email_open_weekly_cap\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['email_open_weekly_cap'] ?? 3), \"pt_linkedin_accepted\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['linkedin_accepted'] ?? 8), \"pt_linkedin_replied\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['linkedin_replied'] ?? 12), \"pt_inbound_call\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['points']?.['inbound_call'] ?? 12), \"halfLifeDays\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['halfLifeDays'] ?? 14), \"b0_max\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['recencyBands']?.[0]?.['maxDays'] ?? 7), \"b0_score\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['recencyBands']?.[0]?.['score'] ?? 100), \"b1_max\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['recencyBands']?.[1]?.['maxDays'] ?? 14), \"b1_score\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['recencyBands']?.[1]?.['score'] ?? 80), \"b2_max\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['recencyBands']?.[2]?.['maxDays'] ?? 30), \"b2_score\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['recencyBands']?.[2]?.['score'] ?? 55), \"b3_max\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['recencyBands']?.[3]?.['maxDays'] ?? 60), \"b3_score\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['recencyBands']?.[3]?.['score'] ?? 30), \"b4_score\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['prospect']?.['recencyBands']?.[4]?.['score'] ?? 10), \"aw_contacts\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['weights']?.['contacts'] ?? 40), \"aw_coverage\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['weights']?.['coverage'] ?? 15), \"aw_pipeline\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['weights']?.['pipeline'] ?? 30), \"aw_recency\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['weights']?.['recency'] ?? 15), \"ar_champion\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['roleWeights']?.['champion'] ?? 2), \"ar_decision_maker\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['roleWeights']?.['decision_maker'] ?? 2), \"ar_default\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['roleWeights']?.['default'] ?? 1), \"a_noTouch\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['noTouchPenaltyDays'] ?? 30), \"al_healthy\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['labels']?.['healthy'] ?? 70), \"al_needs\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['account']?.['labels']?.['needs_attention'] ?? 40), \"ow_progress\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['opportunity']?.['weights']?.['progress'] ?? 30), \"ow_engagement\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['opportunity']?.['weights']?.['engagement'] ?? 30), \"ow_recency\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['opportunity']?.['weights']?.['recency'] ?? 20), \"ow_momentum\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['opportunity']?.['weights']?.['momentum'] ?? 20), \"ol_healthy\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['opportunity']?.['labels']?.['healthy'] ?? 70), \"ol_needs\": String(e_6ae722d4b4f0d14b27d837bb['data']?.['objects']?.[0]?.['properties']?.['value']?.['opportunity']?.['labels']?.['needs_attention'] ?? 40) } }}"
+                },
+                "variableId": "var_FIwrp"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Pluwr"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16485
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sync_settings",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "health_model"
+              },
+              "property": "properties_settingKey"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6ae722a6b4f0d14b27d8364e",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchHealthModel",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 102
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae722d4b4f0d14b27d837bb",
+  "key": "e_data_source:e_6ae722d4b4f0d14b27d837bb",
+  "schemaVersion": 1,
+  "version": 102
+}

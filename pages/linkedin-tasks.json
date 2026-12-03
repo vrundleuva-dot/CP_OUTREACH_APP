@@ -1,0 +1,4964 @@
+{
+  "entity": {
+    "createdTime": 1795799587019,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129299299,
+      "deployedBy": 3,
+      "entityVersion": 124,
+      "version": 122
+    },
+    "entityType": "e_component",
+    "id": "e_6b088473f778261c3917742f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129299314,
+    "modifiedTime": 1796129299314,
+    "ownerUserId": 795,
+    "properties": {
+      "blocks": {
+        "b_0lpnj": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "gray",
+              "shape": "rounded",
+              "size": "xs",
+              "variant": "soft"
+            },
+            "componentType": "Tag",
+            "content": {
+              "label": "hidden column"
+            }
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "hiddenColumnTagDue",
+          "dpOn": [
+            {
+              "id": "var_3pT4q",
+              "p": [
+                "var_3pT4q['value']"
+              ]
+            },
+            {
+              "id": "var_YzarW",
+              "p": [
+                "var_YzarW['value']"
+              ]
+            }
+          ],
+          "id": "b_0lpnj",
+          "parentId": "b_esnJ9",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "true"
+                    },
+                    "property": "{{ var_3pT4q['value'] !== 'ALL' ? 'true' : 'false' }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "true"
+                    },
+                    "property": "{{ (var_YzarW['value'] || {})['col_due'] !== true ? 'true' : 'false' }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_1YBA5": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-pill",
+                "value": "owner"
+              },
+              {
+                "key": "data-sel",
+                "value": "{{ (var_lhhuD['value'] || []).length ? 'on' : 'off' }}"
+              },
+              {
+                "key": "aria-haspopup",
+                "value": "dialog"
+              },
+              {
+                "key": "aria-label",
+                "value": "Filter by owner"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "endDecorator": "ChevronDown",
+              "size": "md",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "contentMode": "text",
+              "type": "default",
+              "value": "{{ (var_lhhuD['value'] || []).length ? 'Owner \u00b7 ' + var_lhhuD['value'].length : 'Owner' }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            },
+            {
+              "p": "additional.htmlAttributes[1].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "ownerFilterPill",
+          "dpOn": [
+            {
+              "id": "var_lhhuD",
+              "p": [
+                "var_lhhuD['value']",
+                "var_lhhuD['value'].length"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlBlockMethod",
+                "id": "act_E4cWI",
+                "payload": {
+                  "blockId": "b_5kZ9d",
+                  "methodName": "toggleContextualDialog"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_BGsEI"
+            }
+          ],
+          "id": "b_1YBA5",
+          "parentId": "b_WhKWK",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_4EXbj": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-num",
+                "value": "1"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-primary",
+              "variant": "text-lg",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ ((func_FUuEt['value'] || {})['counts'] || {})['Send message'] || 0 }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "sendMessageCount",
+          "dpOn": [
+            {
+              "id": "func_FUuEt",
+              "p": [
+                "func_FUuEt['value']"
+              ]
+            }
+          ],
+          "id": "b_4EXbj",
+          "parentId": "b_V0DgO",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_5kZ9d": {
+          "additional": {
+            "customCSS": "/* Owner/Sequence checklist panel, matched to the Calls page's User dropdown (b_M7kmG):\n   one white card 300px wide, Clear on top, a small grey section label, one row per option\n   with the platform's own 16px checkbox. The option list scrolls inside the card so Clear stays in view. */\n\n[data-block-id='b_5kZ9d'] {\n  width: 300px !important;\n  max-width: 300px !important;\n  overflow: visible !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "alignment": "start",
+              "offset": 4,
+              "side": "bottom",
+              "styles": {
+                "height": "h-auto",
+                "maxHeight": {
+                  "custom": "360px"
+                },
+                "minHeight": "none",
+                "minWidth": "none",
+                "padding": {
+                  "all": "p-md"
+                },
+                "width": {
+                  "custom": "300px"
+                }
+              }
+            },
+            "componentType": "ContextualDialog",
+            "content": {
+              "pageId": "",
+              "variant": "card"
+            },
+            "slots": {
+              "body": {
+                "blockId": "b_IsoUf",
+                "wrappedInLayout": true
+              }
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "ownerFilterDialog",
+          "dpOn": [],
+          "id": "b_5kZ9d",
+          "parentId": "root_id",
+          "v": 1
+        },
+        "b_6KqrZ": {
+          "additional": {
+            "customCSS": "/* Owner/Sequence checklist panel, matched to the Calls page's User dropdown (b_M7kmG):\n   one white card 300px wide, Clear on top, a small grey section label, one row per option\n   with the platform's own 16px checkbox. The option list scrolls inside the card so Clear stays in view. */\n\n[data-block-id='b_6KqrZ'] {\n  width: 300px !important;\n  max-width: 300px !important;\n  overflow: visible !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "alignment": "start",
+              "offset": 4,
+              "side": "bottom",
+              "styles": {
+                "height": "h-auto",
+                "maxHeight": {
+                  "custom": "360px"
+                },
+                "minHeight": "none",
+                "minWidth": "none",
+                "padding": {
+                  "all": "p-md"
+                },
+                "width": {
+                  "custom": "300px"
+                }
+              }
+            },
+            "componentType": "ContextualDialog",
+            "content": {
+              "pageId": "",
+              "variant": "card"
+            },
+            "slots": {
+              "body": {
+                "blockId": "b_x3N8j",
+                "wrappedInLayout": true
+              }
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "sequenceFilterDialog",
+          "dpOn": [],
+          "id": "b_6KqrZ",
+          "parentId": "root_id",
+          "v": 1
+        },
+        "b_7L1kt": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-label",
+                "value": "1"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-primary",
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Open"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "openLabel",
+          "dpOn": [],
+          "id": "b_7L1kt",
+          "parentId": "b_vWZF3",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_8qDIZ": {
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "sm",
+              "variant": "ghost"
+            },
+            "componentType": "IconButton",
+            "content": {
+              "addOns": {
+                "tooltip": {
+                  "content": "Close",
+                  "type": "text"
+                }
+              },
+              "icon": "XCloseSm"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "addTaskCloseButton",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlModal",
+                "id": "act_p9mts",
+                "payload": {
+                  "modalId": "b_b2F7S",
+                  "operation": "hide"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_ghMct"
+            }
+          ],
+          "id": "b_8qDIZ",
+          "parentId": "b_npjho",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_8tW04": {
+          "component": {
+            "appearance": {
+              "styles": {
+                "width": {
+                  "custom": "93px"
+                }
+              }
+            },
+            "componentType": "Module",
+            "content": {
+              "inputs": {
+                "pageKey": "linkedin_tasks"
+              },
+              "moduleId": "e_6b097c5e466277122d7afab8",
+              "moduleInterfaceRecordId": "ai-sdr"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "columnChooser",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_blaI8",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "{{ eventPayload['visibleMap'] }}"
+                  },
+                  "variableId": "var_YzarW"
+                }
+              },
+              "eventType": "columnsChanged",
+              "id": "evt_7azXk"
+            }
+          ],
+          "id": "b_8tW04",
+          "parentId": "b_fdOxS",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_9EK6S": {
+          "additional": {
+            "customCSS": "[data-block-id='b_9EK6S'] {\n  max-height: 280px !important;\n  overflow-y: auto !important;\n}\n\n[data-block-id='b_9EK6S'] label,\n[data-block-id='b_9EK6S'] p {\n  overflow-wrap: anywhere;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "fieldTitle": {
+                "color": "text-tertiary",
+                "variant": "text-xs",
+                "weight": "medium"
+              },
+              "layout": "column",
+              "styles": {
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": {
+                  "custom": "100%"
+                }
+              }
+            },
+            "componentType": "Form",
+            "content": {
+              "fieldsType": "manual",
+              "initialFormData": "{{ { owner: var_lhhuD['value'] || [] } }}",
+              "resetFormWhenHidden": true,
+              "schema": {
+                "layout": {
+                  "owner": {
+                    "items": {},
+                    "ua:dataSourceMapping": "(func_FUuEt['value'] || {})['ownerOptions'] || []",
+                    "ua:fieldType": "CHECKBOX",
+                    "ua:orientation": "vertical",
+                    "ua:width": "100%",
+                    "ui:label": "Owners",
+                    "ui:options": {
+                      "ua:response-accessor": {
+                        "id": "value",
+                        "name": "label"
+                      }
+                    },
+                    "ui:widget": "CheckboxesWidget"
+                  },
+                  "ui:order": [
+                    "owner"
+                  ]
+                },
+                "schema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "owner": {
+                      "foreignKey": {
+                        "reference": {
+                          "dataSource": "{{ (func_FUuEt['value'] || {})['ownerOptions'] || [] }}",
+                          "lookupOptions": {
+                            "mappedLabel": {
+                              "key": "label",
+                              "originalKey": "label",
+                              "originalPath": "label",
+                              "path": "label"
+                            },
+                            "mappedValue": {
+                              "key": "value",
+                              "originalKey": "value",
+                              "originalPath": "value",
+                              "path": "value"
+                            }
+                          }
+                        }
+                      },
+                      "format": "checkbox",
+                      "items": {
+                        "type": "string"
+                      },
+                      "optionsValueType": "string",
+                      "title": "Owners",
+                      "type": "array"
+                    }
+                  },
+                  "required": [],
+                  "type": "object"
+                }
+              },
+              "source": "custom"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.schema.schema.properties.owner.foreignKey.reference.dataSource"
+            },
+            {
+              "p": "content.initialFormData"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "ownerFilterForm",
+          "dpOn": [
+            {
+              "id": "func_FUuEt",
+              "p": [
+                "func_FUuEt['value']"
+              ]
+            },
+            {
+              "id": "var_lhhuD",
+              "p": [
+                "var_lhhuD['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_MfNbY",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "{{ (b_9EK6S['data'] || {})['owner'] || [] }}"
+                  },
+                  "variableId": "var_lhhuD"
+                }
+              },
+              "eventType": "onChange",
+              "id": "evt_dAqbu",
+              "targetId": "owner"
+            }
+          ],
+          "id": "b_9EK6S",
+          "parentId": "b_IsoUf",
+          "v": 0
+        },
+        "b_Awwy9": {
+          "component": {
+            "appearance": {
+              "styles": {
+                "height": {
+                  "custom": "36px"
+                }
+              }
+            },
+            "componentType": "Module",
+            "content": {
+              "moduleId": "e_6a5a6c4d6454dc4d22ff7bfa",
+              "moduleInterfaceRecordId": "ai-sdr"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "feedbackModule",
+          "dpOn": [],
+          "id": "b_Awwy9",
+          "parentId": "b_rucXd",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_CWBif": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-tile",
+                "value": "Interact with post"
+              },
+              {
+                "key": "data-active",
+                "value": "{{ var_XMuoy['value'] === 'Interact with post' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "role",
+                "value": "button"
+              },
+              {
+                "key": "tabindex",
+                "value": "0"
+              },
+              {
+                "key": "aria-pressed",
+                "value": "{{ var_XMuoy['value'] === 'Interact with post' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "aria-label",
+                "value": "Show interact with post tasks"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "4px"
+                },
+                "minWidth": {
+                  "custom": "104px"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "12px",
+                    "l": "16px",
+                    "r": "16px",
+                    "t": "12px"
+                  }
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_pawOe",
+                "b_otYWH",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "additional.htmlAttributes[1].value"
+            },
+            {
+              "p": "additional.htmlAttributes[4].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "interactWithPostTile",
+          "dpOn": [
+            {
+              "id": "var_XMuoy",
+              "p": [
+                "var_XMuoy['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_lTAJk",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "Interact with post"
+                  },
+                  "variableId": "var_XMuoy"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_Lwflm"
+            }
+          ],
+          "id": "b_CWBif",
+          "parentId": "b_Xq8fU",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_DGKNK": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#6B6B6B"
+              },
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Connection requests, messages and profile touches from your sequences."
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "pageSubtitle",
+          "dpOn": [],
+          "id": "b_DGKNK",
+          "parentId": "b_VAodt",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_DGNVS": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "margin": {
+                  "all": "m-0"
+                },
+                "overflow": {
+                  "y": "overflow-y-auto"
+                },
+                "padding": {
+                  "all": "p-3xl"
+                }
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_FB4f0",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body1",
+          "dpOn": [],
+          "id": "b_DGNVS",
+          "parentId": "b_b2F7S",
+          "v": 0
+        },
+        "b_Dtohp": {
+          "additional": {
+            "customCSS": "[data-block-id='b_Dtohp'] {\n  font-size: 20px !important;\n  line-height: 28px !important;\n  font-weight: 600 !important;\n  color: #1A1A1A !important;\n  margin: 0;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-primary",
+              "variant": "text-xl",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "LinkedIn tasks"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "text1",
+          "dpOn": [],
+          "id": "b_Dtohp",
+          "parentId": "b_VAodt",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_E5eLZ": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-label",
+                "value": "1"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-primary",
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "View profile"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "viewProfileLabel",
+          "dpOn": [],
+          "id": "b_E5eLZ",
+          "parentId": "b_VTTOF",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_ET7TV": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "displayName": "stack34",
+          "dpOn": [],
+          "id": "b_ET7TV",
+          "parentId": "b_JGUak",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_FB4f0": {
+          "additional": {
+            "customCSS": "[data-block-id='b_FB4f0'] .MuiInput-root,\n[data-block-id='b_FB4f0'] .MuiAutocomplete-root,\n[data-block-id='b_FB4f0'] .MuiTextarea-root {\n  border-color: #E5E1DB !important;\n}\n\n[data-block-id='b_FB4f0'] .MuiInput-root:focus-within,\n[data-block-id='b_FB4f0'] .MuiAutocomplete-root:focus-within,\n[data-block-id='b_FB4f0'] .MuiTextarea-root:focus-within {\n  border-color: #D97757 !important;\n  box-shadow: 0 0 0 3px rgba(217,119,87,0.12) !important;\n}\n\n[data-block-id='b_FB4f0'] input::placeholder,\n[data-block-id='b_FB4f0'] textarea::placeholder {\n  color: #9CA3AF !important;\n  opacity: 1 !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "fieldTitle": {
+                "color": "text-tertiary",
+                "variant": "text-sm",
+                "weight": "medium"
+              },
+              "layout": "column",
+              "styles": {
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": {
+                  "custom": "100%"
+                }
+              }
+            },
+            "componentType": "Form",
+            "content": {
+              "fieldsType": "manual",
+              "resetFormWhenHidden": true,
+              "schema": {
+                "layout": {
+                  "description": {
+                    "ua:fieldType": "TEXTAREA",
+                    "ua:options": {
+                      "maxRows": 6,
+                      "minRows": 3
+                    },
+                    "ua:width": "100%",
+                    "ui:label": "Description",
+                    "ui:placeholder": "Add any notes for this task\u2026",
+                    "ui:widget": "TextareaWidget"
+                  },
+                  "dueAt": {
+                    "ua:displayFormat": "dd MMM yyyy, h:mma",
+                    "ua:fieldType": "DATE_TIME",
+                    "ua:width": "50%",
+                    "ui:label": "Due date & time"
+                  },
+                  "linkedinMessage": {
+                    "ua:fieldType": "TEXTAREA",
+                    "ua:options": {
+                      "maxRows": 16,
+                      "minRows": 6
+                    },
+                    "ua:width": "100%",
+                    "ui:help": "Personalise before sending.",
+                    "ui:label": "Message",
+                    "ui:placeholder": "Write the LinkedIn message.",
+                    "ui:widget": "TextareaWidget"
+                  },
+                  "priority": {
+                    "ua:disableClearable": true,
+                    "ua:fieldType": "SINGLE_SELECT_DROPDOWN",
+                    "ua:hideTagsInDropdown": true,
+                    "ua:width": "50%",
+                    "ui:label": "Priority",
+                    "ui:options": {
+                      "ua:styles": {
+                        "listbox": {}
+                      }
+                    }
+                  },
+                  "prospect": {
+                    "ua:dataSourceMapping": "e_6b08a279dfeb7c2b38010716['data']['objects']",
+                    "ua:disableClearable": true,
+                    "ua:fieldType": "SINGLE_SELECT_DROPDOWN",
+                    "ua:hideTagsInDropdown": true,
+                    "ua:width": "100%",
+                    "ui:label": "Prospect",
+                    "ui:options": {
+                      "ua:response-accessor": {
+                        "id": "id",
+                        "name": "properties.prospectName"
+                      },
+                      "ua:searchBy": "LABEL",
+                      "ua:searchPlaceholder": "Search prospects",
+                      "ua:searchType": "ICONTAINS",
+                      "ua:styles": {
+                        "listbox": {}
+                      }
+                    },
+                    "ui:placeholder": "Select a prospect",
+                    "ui:widget": "LookupByDatasourceWidget"
+                  },
+                  "stepTitle": {
+                    "ua:fieldType": "STRING",
+                    "ua:width": "100%",
+                    "ui:label": "Title",
+                    "ui:options": {
+                      "blockClipboard": false
+                    },
+                    "ui:placeholder": "e.g. Send a connection request"
+                  },
+                  "ui:order": [
+                    "stepTitle",
+                    "description",
+                    "dueAt",
+                    "priority",
+                    "prospect",
+                    "linkedinMessage"
+                  ]
+                },
+                "schema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "description": {
+                      "format": "textarea",
+                      "title": "Description",
+                      "type": "string"
+                    },
+                    "dueAt": {
+                      "default": "{{ func_tCOnq['value'] }}",
+                      "disablePast": false,
+                      "disablePicker": false,
+                      "format": "date-time",
+                      "title": "Due date & time",
+                      "type": "string"
+                    },
+                    "linkedinMessage": {
+                      "format": "textarea",
+                      "title": "Message",
+                      "type": "string"
+                    },
+                    "priority": {
+                      "default": "medium",
+                      "format": "single-select",
+                      "oneOf": [
+                        {
+                          "const": "low",
+                          "title": "Low"
+                        },
+                        {
+                          "const": "medium",
+                          "title": "Medium"
+                        },
+                        {
+                          "const": "high",
+                          "title": "High"
+                        }
+                      ],
+                      "title": "Priority",
+                      "type": "string"
+                    },
+                    "prospect": {
+                      "foreignKey": {
+                        "reference": {
+                          "dataSource": "{{ e_6b08a279dfeb7c2b38010716['data']['objects'] }}",
+                          "lookupOptions": {
+                            "mappedLabel": {
+                              "key": "prospectName",
+                              "originalKey": "prospectName",
+                              "originalPath": "properties.prospectName",
+                              "path": "properties.prospectName"
+                            },
+                            "mappedValue": {
+                              "key": "id",
+                              "originalKey": "id",
+                              "originalPath": "id",
+                              "path": "id"
+                            }
+                          }
+                        }
+                      },
+                      "format": "single-select",
+                      "searchBy": "LABEL",
+                      "searchPlaceholder": "Search prospects",
+                      "searchType": "ICONTAINS",
+                      "title": "Prospect",
+                      "type": "string"
+                    },
+                    "stepTitle": {
+                      "title": "Title",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "stepTitle",
+                    "dueAt",
+                    "priority",
+                    "prospect"
+                  ],
+                  "type": "object"
+                }
+              },
+              "source": "custom"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.schema.schema.properties.dueAt.default"
+            },
+            {
+              "p": "content.schema.schema.properties.prospect.foreignKey.reference.dataSource"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6b08a279dfeb7c2b38010716"
+          ],
+          "displayName": "addLinkedInTaskForm",
+          "dpOn": [
+            {
+              "id": "func_tCOnq",
+              "p": [
+                "func_tCOnq['value']"
+              ]
+            },
+            {
+              "id": "e_6b08a279dfeb7c2b38010716",
+              "p": [
+                "e_6b08a279dfeb7c2b38010716['data']['objects']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "id": "act_R0Azu",
+                "payload": {
+                  "dataSourceId": "e_6b08a3aedfeb7c2b38012aad",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onSubmit",
+              "id": "evt_b4RGY"
+            }
+          ],
+          "id": "b_FB4f0",
+          "parentId": "b_DGNVS",
+          "v": 0
+        },
+        "b_Fz1x8": {
+          "cP": [
+            {
+              "p": "appearance.loading"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "brand",
+              "loading": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6b08a3aedfeb7c2b38012aad['isLoading'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "size": "md",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "solid"
+            },
+            "componentType": "Button",
+            "content": {
+              "formBlockId": "b_FB4f0",
+              "type": "submit",
+              "value": "Add Task"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "appearance.loading.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6b08a3aedfeb7c2b38012aad"
+          ],
+          "displayName": "addTaskSubmitButton",
+          "dpOn": [
+            {
+              "id": "e_6b08a3aedfeb7c2b38012aad",
+              "p": [
+                "e_6b08a3aedfeb7c2b38012aad['isLoading']"
+              ]
+            }
+          ],
+          "id": "b_Fz1x8",
+          "parentId": "b_YbFAr",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_GYYst": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "aria-label",
+                "value": "Clear owner filter"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "sm",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "ghost"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "Clear"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "ownerFilterClear",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_nYdCo",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "{{ [] }}"
+                  },
+                  "variableId": "var_lhhuD"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_cwqjb"
+            },
+            {
+              "action": {
+                "actionType": "controlBlockMethod",
+                "id": "act_QnkZD",
+                "payload": {
+                  "blockId": "b_9EK6S",
+                  "methodName": "resetFields",
+                  "methodPayload": {
+                    "fieldIds": [
+                      "owner"
+                    ]
+                  }
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_fIC7o"
+            }
+          ],
+          "id": "b_GYYst",
+          "parentId": "b_IsoUf",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_HXwCQ": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "aria-label",
+                "value": "Clear sequence filter"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "sm",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "ghost"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "Clear"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "sequenceFilterClear",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_Px00x",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "{{ [] }}"
+                  },
+                  "variableId": "var_VLHUL"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_85cy7"
+            },
+            {
+              "action": {
+                "actionType": "controlBlockMethod",
+                "id": "act_VU2Q7",
+                "payload": {
+                  "blockId": "b_MRSpq",
+                  "methodName": "resetFields",
+                  "methodPayload": {
+                    "fieldIds": [
+                      "sequence"
+                    ]
+                  }
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_ffiwe"
+            }
+          ],
+          "id": "b_HXwCQ",
+          "parentId": "b_x3N8j",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_IsoUf": {
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "margin": {
+                  "all": "m-0"
+                },
+                "overflow": {
+                  "all": "overflow-auto"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_GYYst",
+                "b_9EK6S",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body11",
+          "dpOn": [],
+          "id": "b_IsoUf",
+          "parentId": "b_5kZ9d",
+          "v": 0
+        },
+        "b_JGUak": {
+          "additional": {
+            "customCSS": "[data-block-id='b_JGUak'] {\n  flex-shrink: 0 !important;\n  background-color: #FFFFFF !important;\n  border: 1px solid #F0EDE8 !important;\n  border-radius: 12px !important;\n  overflow: hidden !important;\n}\n\n[data-block-id='b_JGUak'] > * {\n  flex-shrink: 0 !important;\n}\n\n[data-block-id='b_JGUak'] [data-li-foot] {\n  font-size: 12px !important;\n  line-height: 16px !important;\n  color: #6B6B6B !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-primary",
+                "gap": {
+                  "all": "8px"
+                },
+                "layout": "flex-shrink-0",
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_dWBO5",
+                "b_dHpUt",
+                "b_L3BYP",
+                "b_ET7TV",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "tasksPanel",
+          "dpOn": [],
+          "id": "b_JGUak",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_Jw7Lz": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-chip",
+                "value": "overdue"
+              },
+              {
+                "key": "data-active",
+                "value": "{{ (var_3pT4q['value'] || 'ALL') === 'overdue' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "aria-pressed",
+                "value": "{{ (var_3pT4q['value'] || 'ALL') === 'overdue' ? 'true' : 'false' }}"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "sm",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "ghost"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "Overdue"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "additional.htmlAttributes[1].value"
+            },
+            {
+              "p": "additional.htmlAttributes[2].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "overdueChip",
+          "dpOn": [
+            {
+              "id": "var_3pT4q",
+              "p": [
+                "var_3pT4q['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_CtBkl",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "overdue"
+                  },
+                  "variableId": "var_3pT4q"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_Bpgjq"
+            }
+          ],
+          "id": "b_Jw7Lz",
+          "parentId": "b_esnJ9",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_K6VC4": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-chip",
+                "value": "ALL"
+              },
+              {
+                "key": "data-active",
+                "value": "{{ (var_3pT4q['value'] || 'ALL') === 'ALL' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "aria-pressed",
+                "value": "{{ (var_3pT4q['value'] || 'ALL') === 'ALL' ? 'true' : 'false' }}"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "sm",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "ghost"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "All"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "additional.htmlAttributes[1].value"
+            },
+            {
+              "p": "additional.htmlAttributes[2].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "allChip",
+          "dpOn": [
+            {
+              "id": "var_3pT4q",
+              "p": [
+                "var_3pT4q['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_7tv9O",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "ALL"
+                  },
+                  "variableId": "var_3pT4q"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_3B5nu"
+            }
+          ],
+          "id": "b_K6VC4",
+          "parentId": "b_esnJ9",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_L3BYP": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "reverseOrder": false,
+              "styles": {
+                "padding": {
+                  "custom": {
+                    "b": "12px",
+                    "l": "16px",
+                    "r": "16px",
+                    "t": "12px"
+                  }
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_zyod7",
+                "b_VGuho",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "tableFooterRow",
+          "dpOn": [],
+          "id": "b_L3BYP",
+          "parentId": "b_JGUak",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_MRSpq": {
+          "additional": {
+            "customCSS": "[data-block-id='b_MRSpq'] {\n  max-height: 280px !important;\n  overflow-y: auto !important;\n}\n\n[data-block-id='b_MRSpq'] label,\n[data-block-id='b_MRSpq'] p {\n  overflow-wrap: anywhere;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "fieldTitle": {
+                "color": "text-tertiary",
+                "variant": "text-xs",
+                "weight": "medium"
+              },
+              "layout": "column",
+              "styles": {
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": {
+                  "custom": "100%"
+                }
+              }
+            },
+            "componentType": "Form",
+            "content": {
+              "fieldsType": "manual",
+              "initialFormData": "{{ { sequence: var_VLHUL['value'] || [] } }}",
+              "resetFormWhenHidden": true,
+              "schema": {
+                "layout": {
+                  "sequence": {
+                    "items": {},
+                    "ua:dataSourceMapping": "(func_FUuEt['value'] || {})['sequenceOptions'] || []",
+                    "ua:fieldType": "CHECKBOX",
+                    "ua:orientation": "vertical",
+                    "ua:width": "100%",
+                    "ui:label": "Sequences",
+                    "ui:options": {
+                      "ua:response-accessor": {
+                        "id": "value",
+                        "name": "label"
+                      }
+                    },
+                    "ui:widget": "CheckboxesWidget"
+                  },
+                  "ui:order": [
+                    "sequence"
+                  ]
+                },
+                "schema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "sequence": {
+                      "foreignKey": {
+                        "reference": {
+                          "dataSource": "{{ (func_FUuEt['value'] || {})['sequenceOptions'] || [] }}",
+                          "lookupOptions": {
+                            "mappedLabel": {
+                              "key": "label",
+                              "originalKey": "label",
+                              "originalPath": "label",
+                              "path": "label"
+                            },
+                            "mappedValue": {
+                              "key": "value",
+                              "originalKey": "value",
+                              "originalPath": "value",
+                              "path": "value"
+                            }
+                          }
+                        }
+                      },
+                      "format": "checkbox",
+                      "items": {
+                        "type": "string"
+                      },
+                      "optionsValueType": "string",
+                      "title": "Sequences",
+                      "type": "array"
+                    }
+                  },
+                  "required": [],
+                  "type": "object"
+                }
+              },
+              "source": "custom"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.schema.schema.properties.sequence.foreignKey.reference.dataSource"
+            },
+            {
+              "p": "content.initialFormData"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "sequenceFilterForm",
+          "dpOn": [
+            {
+              "id": "func_FUuEt",
+              "p": [
+                "func_FUuEt['value']"
+              ]
+            },
+            {
+              "id": "var_VLHUL",
+              "p": [
+                "var_VLHUL['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_p2ihy",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "{{ (b_MRSpq['data'] || {})['sequence'] || [] }}"
+                  },
+                  "variableId": "var_VLHUL"
+                }
+              },
+              "eventType": "onChange",
+              "id": "evt_HnviF",
+              "targetId": "sequence"
+            }
+          ],
+          "id": "b_MRSpq",
+          "parentId": "b_x3N8j",
+          "v": 0
+        },
+        "b_OkMpb": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-num",
+                "value": "1"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-primary",
+              "variant": "text-lg",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ ((func_FUuEt['value'] || {})['counts'] || {})['Connection request'] || 0 }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "connectionRequestCount",
+          "dpOn": [
+            {
+              "id": "func_FUuEt",
+              "p": [
+                "func_FUuEt['value']"
+              ]
+            }
+          ],
+          "id": "b_OkMpb",
+          "parentId": "b_R6Wvx",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_Qh3rG": {
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "md",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "Cancel"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "addTaskCancelButton",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlModal",
+                "id": "act_Bhorg",
+                "payload": {
+                  "modalId": "b_b2F7S",
+                  "operation": "hide"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_6yVuv"
+            }
+          ],
+          "id": "b_Qh3rG",
+          "parentId": "b_YbFAr",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_R6VmG": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-pill",
+                "value": "sequence"
+              },
+              {
+                "key": "data-sel",
+                "value": "{{ (var_VLHUL['value'] || []).length ? 'on' : 'off' }}"
+              },
+              {
+                "key": "aria-haspopup",
+                "value": "dialog"
+              },
+              {
+                "key": "aria-label",
+                "value": "Filter by sequence"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "endDecorator": "ChevronDown",
+              "size": "md",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "contentMode": "text",
+              "type": "default",
+              "value": "{{ (var_VLHUL['value'] || []).length ? 'Sequence \u00b7 ' + var_VLHUL['value'].length : 'Sequence' }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            },
+            {
+              "p": "additional.htmlAttributes[1].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "sequenceFilterPill",
+          "dpOn": [
+            {
+              "id": "var_VLHUL",
+              "p": [
+                "var_VLHUL['value']",
+                "var_VLHUL['value'].length"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlBlockMethod",
+                "id": "act_RnnXC",
+                "payload": {
+                  "blockId": "b_6KqrZ",
+                  "methodName": "toggleContextualDialog"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_yAEhW"
+            }
+          ],
+          "id": "b_R6VmG",
+          "parentId": "b_WhKWK",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_R6Wvx": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-tile",
+                "value": "Connection request"
+              },
+              {
+                "key": "data-active",
+                "value": "{{ var_XMuoy['value'] === 'Connection request' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "role",
+                "value": "button"
+              },
+              {
+                "key": "tabindex",
+                "value": "0"
+              },
+              {
+                "key": "aria-pressed",
+                "value": "{{ var_XMuoy['value'] === 'Connection request' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "aria-label",
+                "value": "Show connection request tasks"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "4px"
+                },
+                "minWidth": {
+                  "custom": "104px"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "12px",
+                    "l": "16px",
+                    "r": "16px",
+                    "t": "12px"
+                  }
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_OkMpb",
+                "b_U5dXO",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "additional.htmlAttributes[1].value"
+            },
+            {
+              "p": "additional.htmlAttributes[4].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "connectionRequestTile",
+          "dpOn": [
+            {
+              "id": "var_XMuoy",
+              "p": [
+                "var_XMuoy['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_Eo3lz",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "Connection request"
+                  },
+                  "variableId": "var_XMuoy"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_jHnUM"
+            }
+          ],
+          "id": "b_R6Wvx",
+          "parentId": "b_Xq8fU",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_RBMJu": {
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "16px"
+                },
+                "layout": "flex-shrink-0",
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_VAodt",
+                "b_rucXd",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stack1",
+          "dpOn": [],
+          "id": "b_RBMJu",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_T9pS6": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-secondary",
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Loading LinkedIn touches\u2026"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].filters[1].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6b08851ff778261c3917825a"
+          ],
+          "displayName": "text3",
+          "dpOn": [
+            {
+              "id": "e_6b08851ff778261c3917825a",
+              "p": [
+                "e_6b08851ff778261c3917825a['error']",
+                "e_6b08851ff778261c3917825a['isLoading']",
+                "e_6b08851ff778261c3917825a['data']"
+              ]
+            }
+          ],
+          "id": "b_T9pS6",
+          "parentId": "b_sMNWL",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "MISSING"
+                    },
+                    "property": "{{ e_6b08851ff778261c3917825a['error'] }}"
+                  },
+                  {
+                    "filters": [
+                      {
+                        "filter": {
+                          "operator": "EQUAL",
+                          "value": "true"
+                        },
+                        "property": "{{ e_6b08851ff778261c3917825a['isLoading'] }}"
+                      },
+                      {
+                        "filter": {
+                          "operator": "MISSING"
+                        },
+                        "property": "{{ e_6b08851ff778261c3917825a['data'] }}"
+                      }
+                    ],
+                    "operator": "OR"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_U5dXO": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-label",
+                "value": "1"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-primary",
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Connection request"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "connectionRequestLabel",
+          "dpOn": [],
+          "id": "b_U5dXO",
+          "parentId": "b_R6Wvx",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_V0DgO": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-tile",
+                "value": "Send message"
+              },
+              {
+                "key": "data-active",
+                "value": "{{ var_XMuoy['value'] === 'Send message' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "role",
+                "value": "button"
+              },
+              {
+                "key": "tabindex",
+                "value": "0"
+              },
+              {
+                "key": "aria-pressed",
+                "value": "{{ var_XMuoy['value'] === 'Send message' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "aria-label",
+                "value": "Show send message tasks"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "4px"
+                },
+                "minWidth": {
+                  "custom": "104px"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "12px",
+                    "l": "16px",
+                    "r": "16px",
+                    "t": "12px"
+                  }
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_4EXbj",
+                "b_hoN5y",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "additional.htmlAttributes[1].value"
+            },
+            {
+              "p": "additional.htmlAttributes[4].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "sendMessageTile",
+          "dpOn": [
+            {
+              "id": "var_XMuoy",
+              "p": [
+                "var_XMuoy['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_me4YL",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "Send message"
+                  },
+                  "variableId": "var_XMuoy"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_l5wKh"
+            }
+          ],
+          "id": "b_V0DgO",
+          "parentId": "b_Xq8fU",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_VAodt": {
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "4px"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_XwSPK",
+                "b_Dtohp",
+                "b_DGKNK",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "pageTitleGroup",
+          "dpOn": [],
+          "id": "b_VAodt",
+          "parentId": "b_RBMJu",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_VGuho": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-foot",
+                "value": "1"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-primary",
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Sorted by due date"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "sortedByText",
+          "dpOn": [],
+          "id": "b_VGuho",
+          "parentId": "b_L3BYP",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_VTTOF": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-tile",
+                "value": "View profile"
+              },
+              {
+                "key": "data-active",
+                "value": "{{ var_XMuoy['value'] === 'View profile' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "role",
+                "value": "button"
+              },
+              {
+                "key": "tabindex",
+                "value": "0"
+              },
+              {
+                "key": "aria-pressed",
+                "value": "{{ var_XMuoy['value'] === 'View profile' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "aria-label",
+                "value": "Show view profile tasks"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "4px"
+                },
+                "minWidth": {
+                  "custom": "104px"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "12px",
+                    "l": "16px",
+                    "r": "16px",
+                    "t": "12px"
+                  }
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_iePFY",
+                "b_E5eLZ",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "additional.htmlAttributes[1].value"
+            },
+            {
+              "p": "additional.htmlAttributes[4].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "viewProfileTile",
+          "dpOn": [
+            {
+              "id": "var_XMuoy",
+              "p": [
+                "var_XMuoy['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_dkEKw",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "View profile"
+                  },
+                  "variableId": "var_XMuoy"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_UVRNC"
+            }
+          ],
+          "id": "b_VTTOF",
+          "parentId": "b_Xq8fU",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_WQ0G7": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-error-primary",
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Could not load LinkedIn tasks. Try again in a moment."
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6b08851ff778261c3917825a"
+          ],
+          "displayName": "text4",
+          "dpOn": [
+            {
+              "id": "e_6b08851ff778261c3917825a",
+              "p": [
+                "e_6b08851ff778261c3917825a['error']"
+              ]
+            }
+          ],
+          "id": "b_WQ0G7",
+          "parentId": "b_sMNWL",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EXISTS"
+                    },
+                    "property": "{{ e_6b08851ff778261c3917825a['error'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_WhKWK": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "8px"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": true
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_esnJ9",
+                "b_1YBA5",
+                "b_sAI6F",
+                "b_R6VmG",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "toolbarLeftGroup",
+          "dpOn": [],
+          "id": "b_WhKWK",
+          "parentId": "b_dWBO5",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_Xq8fU": {
+          "additional": {
+            "customCSS": "[data-block-id='b_Xq8fU'] {\n  overflow-x: auto;\n  overflow-y: visible;\n}\n\n/* Stat tiles share the row evenly: every tile the same width (flex 1 1 0, min-width 0),\n   long labels truncate with an ellipsis rather than widening a tile. */\n\n[data-block-id='b_Xq8fU'] > * {\n  flex: 1 1 0 !important;\n  min-width: 0 !important;\n}\n\n[data-block-id='b_Xq8fU'] [data-li-tile] {\n  border: 1px solid #E5E1DB;\n  border-radius: 10px;\n  background-color: #FFFFFF;\n  cursor: pointer;\n  flex: 1 1 0 !important;\n  min-width: 0 !important;\n  box-sizing: border-box;\n  transition: border-color 160ms ease-out, background-color 160ms ease-out;\n}\n\n[data-block-id='b_Xq8fU'] [data-li-tile]:hover {\n  border-color: #D97757;\n}\n\n[data-block-id='b_Xq8fU'] [data-li-tile]:focus-visible {\n  outline: 2px solid #D97757;\n  outline-offset: 2px;\n}\n\n[data-block-id='b_Xq8fU'] [data-li-tile][data-active='true'] {\n  border-color: #D97757;\n  background-color: #FDF8F7;\n}\n\n[data-block-id='b_Xq8fU'] [data-li-num] {\n  font-size: 18px !important;\n  line-height: 24px !important;\n  font-weight: 600 !important;\n  color: #1A1A1A !important;\n}\n\n[data-block-id='b_Xq8fU'] [data-li-tile][data-active='true'] [data-li-num] {\n  color: #CE562F !important;\n}\n\n[data-block-id='b_Xq8fU'] [data-li-label] {\n  font-size: 12px !important;\n  line-height: 16px !important;\n  color: #6B6B6B !important;\n  white-space: nowrap;\n  max-width: 100% !important;\n  overflow: hidden !important;\n  text-overflow: ellipsis !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "12px"
+                },
+                "layout": "flex-shrink-0",
+                "padding": {
+                  "custom": {
+                    "b": "0px",
+                    "l": "16px",
+                    "r": "16px",
+                    "t": "0px"
+                  }
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_vWZF3",
+                "b_R6Wvx",
+                "b_V0DgO",
+                "b_VTTOF",
+                "b_CWBif",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "statTilesRow",
+          "dpOn": [],
+          "id": "b_Xq8fU",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_XwSPK": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#6B7280"
+              },
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Activity / Tasks"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "breadcrumbText",
+          "dpOn": [],
+          "id": "b_XwSPK",
+          "parentId": "b_VAodt",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_YbFAr": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-end",
+              "reverseOrder": false,
+              "styles": {
+                "borderColor": "border-secondary",
+                "borderWidth": {
+                  "t": "border-t"
+                },
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "pb-xl",
+                    "l": "ps-3xl",
+                    "r": "pe-3xl",
+                    "t": "pt-xl"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_Qh3rG",
+                "b_Fz1x8",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "addTaskFooter",
+          "dpOn": [],
+          "id": "b_YbFAr",
+          "parentId": "b_b2F7S",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_b2F7S": {
+          "additional": {
+            "customCSS": "[data-block-id='b_b2F7S'] [role='dialog'] {\n  max-width: calc(100vw - 48px) !important;\n  max-height: 85vh !important;\n  display: flex !important;\n  flex-direction: column !important;\n  overflow: hidden !important;\n}\n\n[data-block-id='b_b2F7S'] [data-block-id='b_npjho'],\n[data-block-id='b_b2F7S'] [data-block-id='b_YbFAr'] {\n  flex-shrink: 0 !important;\n}\n\n[data-block-id='b_b2F7S'] [data-block-id='b_DGNVS'] {\n  flex: 1 1 auto !important;\n  min-height: 0 !important;\n  overflow-y: auto !important;\n}\n\n[data-block-id='b_b2F7S'] [data-block-id='b_Fz1x8'] {\n  background-color: #D97757 !important;\n  color: #FFFFFF !important;\n}\n\n[data-block-id='b_b2F7S'] [data-block-id='b_Fz1x8']:hover {\n  background-color: #CE562F !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "styles": {
+                "borderRadius": {
+                  "all": "rounded-5xl"
+                }
+              },
+              "width": {
+                "custom": "560px"
+              }
+            },
+            "componentType": "Modal",
+            "content": {
+              "hideOnClickOutside": true,
+              "hideOnEscape": true,
+              "pageId": "",
+              "variant": "card"
+            },
+            "slots": {
+              "body": {
+                "blockId": "b_DGNVS",
+                "wrappedInLayout": true
+              },
+              "footer": {
+                "blockId": "b_YbFAr",
+                "wrappedInLayout": true
+              },
+              "header": {
+                "blockId": "b_npjho",
+                "wrappedInLayout": true
+              }
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "addLinkedInTaskModal",
+          "dpOn": [],
+          "id": "b_b2F7S",
+          "parentId": "root_id",
+          "v": 0
+        },
+        "b_clqxG": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-num",
+                "value": "1"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-primary",
+              "variant": "text-lg",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ (e_6b08a279466277122d5100ee['data'] && e_6b08a279466277122d5100ee['data']['count'] !== undefined) ? e_6b08a279466277122d5100ee['data']['count'] : ((func_FUuEt['value'] || {})['totalOpen'] || 0) }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6b08a279466277122d5100ee"
+          ],
+          "displayName": "openCount",
+          "dpOn": [
+            {
+              "id": "e_6b08a279466277122d5100ee",
+              "p": [
+                "e_6b08a279466277122d5100ee['data']",
+                "e_6b08a279466277122d5100ee['data']['count']"
+              ]
+            },
+            {
+              "id": "func_FUuEt",
+              "p": [
+                "func_FUuEt['value']"
+              ]
+            }
+          ],
+          "id": "b_clqxG",
+          "parentId": "b_vWZF3",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_dD87u": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-secondary",
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ (func_FUuEt['value'] || {})['emptyMessage'] || 'No open LinkedIn tasks right now.' }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[2].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[3].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6b08851ff778261c3917825a"
+          ],
+          "displayName": "text5",
+          "dpOn": [
+            {
+              "id": "func_FUuEt",
+              "p": [
+                "func_FUuEt['value']"
+              ]
+            },
+            {
+              "id": "e_6b08851ff778261c3917825a",
+              "p": [
+                "e_6b08851ff778261c3917825a['error']",
+                "e_6b08851ff778261c3917825a['isLoading']",
+                "e_6b08851ff778261c3917825a['data']"
+              ]
+            }
+          ],
+          "id": "b_dD87u",
+          "parentId": "b_sMNWL",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "MISSING"
+                    },
+                    "property": "{{ e_6b08851ff778261c3917825a['error'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "NOT_EQUAL",
+                      "value": "true"
+                    },
+                    "property": "{{ e_6b08851ff778261c3917825a['isLoading'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "EXISTS"
+                    },
+                    "property": "{{ e_6b08851ff778261c3917825a['data'] }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "0"
+                    },
+                    "property": "{{ ((func_FUuEt['value'] || {})['rows'] || []).length }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_dHpUt": {
+          "additional": {
+            "customCSS": "[data-block-id='b_dHpUt'] {\n  border: 0 !important;\n  border-radius: 0 !important;\n}\n\n[data-block-id='b_dHpUt'] thead th {\n  text-transform: uppercase;\n  font-size: 12px !important;\n  font-weight: 500 !important;\n  color: #6B6B6B !important;\n  letter-spacing: 0.02em;\n  background-color: #FFFFFF !important;\n}\n\n[data-block-id='b_dHpUt'] tbody td:nth-of-type(3) [data-shape='square'] {\n  border: 0 !important;\n  border-radius: 9999px !important;\n  background-color: #F4F2EF !important;\n  padding: 2px 8px !important;\n  gap: 5px;\n}\n\n[data-block-id='b_dHpUt'] tbody td:nth-of-type(3) [data-shape='square'] p, [data-block-id='b_dHpUt'] tbody td:nth-of-type(3) [data-shape='square'] svg {\n  color: #525252 !important;\n  font-size: 12px !important;\n  font-weight: 500 !important;\n}\n\n[data-block-id='b_dHpUt'] tbody td:nth-of-type(5) [data-shape='square'] {\n  width: 28px !important;\n  height: 28px !important;\n  min-width: 28px;\n  padding: 0 !important;\n  border: 0 !important;\n  border-radius: 9999px !important;\n  background-color: #F5EEEA !important;\n  justify-content: center !important;\n}\n\n[data-block-id='b_dHpUt'] tbody td:nth-of-type(5) [data-shape='square'] p {\n  color: #CE562F !important;\n  font-size: 11px !important;\n  font-weight: 600 !important;\n}\n\n[data-block-id='b_dHpUt'] tbody td:nth-of-type(7) button {\n  height: 30px !important;\n  min-height: 30px !important;\n  padding: 0 10px !important;\n  font-size: 12px !important;\n  font-weight: 500 !important;\n  border-radius: 8px !important;\n  gap: 6px;\n  transition: background-color 160ms ease-out;\n}\n\n[data-block-id='b_dHpUt'] tbody td:nth-of-type(7) button::before {\n  content: '';\n  width: 13px;\n  height: 13px;\n  flex: 0 0 auto;\n  background-color: currentColor;\n  -webkit-mask: var(--li-icon) center / contain no-repeat;\n  mask: var(--li-icon) center / contain no-repeat;\n}\n\n[data-block-id='b_dHpUt'] tbody td:nth-of-type(7) button:nth-of-type(1) {\n  --li-icon: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M15%203h6v6%27/%3E%3Cpath%20d%3D%27M10%2014%2021%203%27/%3E%3Cpath%20d%3D%27M18%2013v6a2%202%200%200%201-2%202H5a2%202%200%200%201-2-2V8a2%202%200%200%201%202-2h6%27/%3E%3C/svg%3E\");\n  border: 1px solid #D97757 !important;\n  color: #CE562F !important;\n  background-color: transparent !important;\n}\n\n[data-block-id='b_dHpUt'] tbody td:nth-of-type(7) button:nth-of-type(1):hover {\n  background-color: #FDF8F7 !important;\n}\n\n[data-block-id='b_dHpUt'] tbody td:nth-of-type(7) button:nth-of-type(2) {\n  --li-icon: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M20%206%209%2017l-5-5%27/%3E%3C/svg%3E\");\n  border: 1px solid #C7C7C7 !important;\n  color: #525252 !important;\n  background-color: #FFFFFF !important;\n  margin-left: 6px;\n}\n\n[data-block-id='b_dHpUt'] tbody td:nth-of-type(7) button:nth-of-type(2):hover {\n  background-color: #F4F2EF !important;\n}\n\n[data-block-id='b_dHpUt'] tbody td:nth-of-type(7) button:focus-visible {\n  outline: 2px solid #D97757;\n  outline-offset: 2px;\n}\n\n[data-block-id='b_dHpUt'] tbody tr:hover td {\n  background-color: #FCFBF9;\n}\n\n[data-block-id='b_dHpUt'] tbody tr {\n  cursor: pointer;\n}\n\n[data-block-id='b_dHpUt'] tbody td:first-of-type,\n[data-block-id='b_dHpUt'] tbody td:nth-of-type(7) {\n  cursor: default;\n}\n\n[data-block-id='b_dHpUt'] tbody tr td {\n  transition: background-color 120ms ease-out;\n}",
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "content.rowActions[1].appearance.disabled"
+            },
+            {
+              "p": "content.columns[1].visibility.conditions"
+            },
+            {
+              "p": "content.columns[2].visibility.conditions"
+            },
+            {
+              "p": "content.columns[3].visibility.conditions"
+            },
+            {
+              "p": "content.columns[3].columnComponentProps.appearance.color.conditionalValueFilters[0].conditions"
+            },
+            {
+              "p": "content.columns[4].visibility.conditions"
+            },
+            {
+              "p": "content.columns[5].visibility.conditions"
+            },
+            {
+              "p": "content.columns[6].visibility.conditions"
+            },
+            {
+              "p": "content.columns[7].visibility.conditions"
+            },
+            {
+              "p": "content.columns[8].visibility.conditions"
+            },
+            {
+              "p": "content.isDataEmpty"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "cellStyles": {
+                "tableCellPadding": {
+                  "custom": {
+                    "b": "8px",
+                    "l": "12px",
+                    "r": "12px",
+                    "t": "8px"
+                  }
+                }
+              },
+              "gridLineAxis": "x",
+              "gridLineColor": {
+                "0": "v",
+                "1": "a",
+                "10": "t",
+                "11": "t",
+                "12": "e",
+                "13": "-",
+                "14": "g",
+                "15": "r",
+                "16": "a",
+                "17": "y",
+                "18": "-",
+                "19": "1",
+                "2": "r",
+                "20": "0",
+                "21": "0",
+                "22": ")",
+                "3": "(",
+                "4": "-",
+                "5": "-",
+                "6": "p",
+                "7": "a",
+                "8": "l",
+                "9": "e",
+                "custom": "#F2F2F2"
+              },
+              "headerAppearance": {
+                "styles": {
+                  "backgroundColor": "transparent",
+                  "color": "text-tertiary"
+                }
+              },
+              "headerStyles": {
+                "tableCellPadding": {
+                  "custom": {
+                    "b": "0px",
+                    "l": "12px",
+                    "r": "12px",
+                    "t": "0px"
+                  }
+                }
+              },
+              "rowHeight": "comfortable",
+              "styles": {
+                "gap": {
+                  "all": "gap-md"
+                }
+              }
+            },
+            "componentType": "Table",
+            "content": {
+              "addOns": {
+                "columnOrdering": {
+                  "enabled": true
+                },
+                "page": {
+                  "size": 25,
+                  "total": "{{ ((func_FUuEt['value'] || {})['rows'] || []).length }}",
+                  "type": "PAGE"
+                },
+                "saveAction": {
+                  "autoClearChangeset": true
+                },
+                "stateSettings": {
+                  "persistTableState": true
+                }
+              },
+              "bulkActions": [],
+              "columns": [
+                {
+                  "addOns": {
+                    "description": "{{ b_dHpUt['context']['currentRow']['ui']['stepLine'] }}",
+                    "fallbackValue": "LinkedIn touch"
+                  },
+                  "columnActions": [],
+                  "columnAddOns": {
+                    "tooltip": {
+                      "type": "overflow"
+                    }
+                  },
+                  "columnComponentProps": {
+                    "appearance": {
+                      "align": "left",
+                      "description": {
+                        "color": "text-brand-primary",
+                        "variant": "text-xs",
+                        "weight": "regular"
+                      },
+                      "grow": false,
+                      "header": {
+                        "variant": "text-xs",
+                        "weight": "medium"
+                      },
+                      "pinned": "left",
+                      "title": {
+                        "color": "text-primary",
+                        "variant": "text-sm",
+                        "weight": "regular"
+                      },
+                      "width": 320
+                    }
+                  },
+                  "enableHiding": false,
+                  "fieldKey": {
+                    "key": "details",
+                    "path": "ui.details"
+                  },
+                  "id": "col_detail",
+                  "label": "Task",
+                  "reorderable": false,
+                  "type": "TEXT_DESCRIPTION"
+                },
+                {
+                  "addOns": {
+                    "description": "{{ b_dHpUt['context']['currentRow']['ui']['contactSub'] }}",
+                    "fallbackValue": "Unknown prospect"
+                  },
+                  "columnActions": [],
+                  "columnAddOns": {
+                    "tooltip": {
+                      "type": "overflow"
+                    }
+                  },
+                  "columnComponentProps": {
+                    "appearance": {
+                      "align": "left",
+                      "description": {
+                        "color": "text-tertiary",
+                        "variant": "text-xs",
+                        "weight": "regular"
+                      },
+                      "grow": true,
+                      "header": {
+                        "variant": "text-xs",
+                        "weight": "medium"
+                      },
+                      "pinned": "none",
+                      "title": {
+                        "color": "text-primary",
+                        "variant": "text-sm",
+                        "weight": "medium"
+                      },
+                      "width": 150
+                    }
+                  },
+                  "fieldKey": {
+                    "key": "contactName",
+                    "path": "ui.contactName"
+                  },
+                  "id": "col_prospect",
+                  "label": "Contact",
+                  "type": "TEXT_DESCRIPTION",
+                  "visibility": {
+                    "conditions": {
+                      "payload": {
+                        "filters": [
+                          {
+                            "filter": {
+                              "operator": "EQUAL",
+                              "value": "true"
+                            },
+                            "property": "{{ (var_YzarW['value'] || {})['col_prospect'] === true ? 'true' : 'false' }}"
+                          }
+                        ],
+                        "operator": "AND"
+                      },
+                      "type": "filter"
+                    },
+                    "value": "conditions"
+                  }
+                },
+                {
+                  "addOns": {
+                    "fallbackValue": "\u2014"
+                  },
+                  "columnActions": [],
+                  "columnComponentProps": {
+                    "appearance": {
+                      "align": "left",
+                      "grow": true,
+                      "header": {
+                        "variant": "text-xs",
+                        "weight": "medium"
+                      },
+                      "pinned": "none",
+                      "textOverflow": "clip",
+                      "variant": "text-sm",
+                      "weight": "regular",
+                      "width": 160
+                    }
+                  },
+                  "editable": {
+                    "value": false
+                  },
+                  "fieldKey": {
+                    "key": "accountName",
+                    "path": "properties.accountName"
+                  },
+                  "id": "lnAccount",
+                  "label": "Account",
+                  "type": "TEXT",
+                  "visibility": {
+                    "conditions": {
+                      "payload": {
+                        "filters": [
+                          {
+                            "filter": {
+                              "operator": "EQUAL",
+                              "value": "true"
+                            },
+                            "property": "{{ (var_YzarW['value'] || {})['lnAccount'] === true ? 'true' : 'false' }}"
+                          }
+                        ],
+                        "operator": "AND"
+                      },
+                      "type": "filter"
+                    },
+                    "value": "conditions"
+                  }
+                },
+                {
+                  "addOns": {
+                    "fallbackValue": "\u2014"
+                  },
+                  "columnActions": [],
+                  "columnComponentProps": {
+                    "appearance": {
+                      "align": "left",
+                      "color": {
+                        "conditionalValueFilters": [
+                          {
+                            "conditions": {
+                              "payload": {
+                                "filters": [
+                                  {
+                                    "filter": {
+                                      "operator": "EQUAL",
+                                      "value": "yes"
+                                    },
+                                    "property": "{{ b_dHpUt['context']['currentRow']['ui']['isOverdue'] }}"
+                                  }
+                                ],
+                                "operator": "AND"
+                              },
+                              "type": "filter"
+                            },
+                            "propertyValue": "text-error-primary"
+                          }
+                        ],
+                        "defaultValue": "text-primary"
+                      },
+                      "grow": true,
+                      "header": {
+                        "variant": "text-xs",
+                        "weight": "medium"
+                      },
+                      "pinned": "none",
+                      "textOverflow": "clip",
+                      "variant": "text-sm",
+                      "weight": "regular",
+                      "width": 118
+                    }
+                  },
+                  "editable": {
+                    "value": false
+                  },
+                  "fieldKey": {
+                    "key": "dueLabel",
+                    "path": "ui.dueLabel"
+                  },
+                  "id": "col_due",
+                  "label": "Due",
+                  "type": "TEXT",
+                  "visibility": {
+                    "conditions": {
+                      "payload": {
+                        "filters": [
+                          {
+                            "filter": {
+                              "operator": "EQUAL",
+                              "value": "true"
+                            },
+                            "property": "{{ (var_YzarW['value'] || {})['col_due'] === true ? 'true' : 'false' }}"
+                          }
+                        ],
+                        "operator": "AND"
+                      },
+                      "type": "filter"
+                    },
+                    "value": "conditions"
+                  }
+                },
+                {
+                  "addOns": {
+                    "colorMapping": {},
+                    "labelMapping": {}
+                  },
+                  "columnActions": [],
+                  "columnAddOns": {
+                    "tooltip": {
+                      "content": "{{ b_dHpUt['context']['currentRow']['ui']['ownerName'] }}",
+                      "type": "custom"
+                    }
+                  },
+                  "columnComponentProps": {
+                    "appearance": {
+                      "align": "left",
+                      "color": "brand",
+                      "grow": true,
+                      "header": {
+                        "variant": "text-xs",
+                        "weight": "medium"
+                      },
+                      "overflow": "clip",
+                      "pinned": "none",
+                      "tagColorvariant": "soft",
+                      "width": 72
+                    }
+                  },
+                  "editable": {
+                    "value": false
+                  },
+                  "fieldKey": {
+                    "key": "initials",
+                    "path": "ui.initials"
+                  },
+                  "id": "col_owner",
+                  "label": "Owner",
+                  "type": "TAG",
+                  "visibility": {
+                    "conditions": {
+                      "payload": {
+                        "filters": [
+                          {
+                            "filter": {
+                              "operator": "EQUAL",
+                              "value": "true"
+                            },
+                            "property": "{{ (var_YzarW['value'] || {})['col_owner'] === true ? 'true' : 'false' }}"
+                          }
+                        ],
+                        "operator": "AND"
+                      },
+                      "type": "filter"
+                    },
+                    "value": "conditions"
+                  }
+                },
+                {
+                  "addOns": {
+                    "fallbackValue": "\u2014"
+                  },
+                  "columnComponentProps": {
+                    "appearance": {
+                      "align": "left",
+                      "width": 120
+                    }
+                  },
+                  "fieldKey": {
+                    "key": "taskType",
+                    "path": "properties.taskType"
+                  },
+                  "id": "lnType",
+                  "label": "Type",
+                  "type": "TEXT",
+                  "visibility": {
+                    "conditions": {
+                      "payload": {
+                        "filters": [
+                          {
+                            "filter": {
+                              "operator": "EQUAL",
+                              "value": "true"
+                            },
+                            "property": "{{ (var_YzarW['value'] || {})['lnType'] === true ? 'true' : 'false' }}"
+                          }
+                        ],
+                        "operator": "AND"
+                      },
+                      "type": "filter"
+                    },
+                    "value": "conditions"
+                  }
+                },
+                {
+                  "addOns": {
+                    "fallbackValue": "\u2014"
+                  },
+                  "columnComponentProps": {
+                    "appearance": {
+                      "align": "left",
+                      "width": 120
+                    }
+                  },
+                  "fieldKey": {
+                    "key": "taskStatus",
+                    "path": "properties.taskStatus"
+                  },
+                  "id": "lnStatus",
+                  "label": "Status",
+                  "type": "TEXT",
+                  "visibility": {
+                    "conditions": {
+                      "payload": {
+                        "filters": [
+                          {
+                            "filter": {
+                              "operator": "EQUAL",
+                              "value": "true"
+                            },
+                            "property": "{{ (var_YzarW['value'] || {})['lnStatus'] === true ? 'true' : 'false' }}"
+                          }
+                        ],
+                        "operator": "AND"
+                      },
+                      "type": "filter"
+                    },
+                    "value": "conditions"
+                  }
+                },
+                {
+                  "addOns": {
+                    "fallbackValue": "\u2014",
+                    "format": "dmyhma"
+                  },
+                  "columnComponentProps": {
+                    "appearance": {
+                      "align": "left",
+                      "width": 150
+                    }
+                  },
+                  "fieldKey": {
+                    "key": "createdTime",
+                    "path": "createdTime"
+                  },
+                  "id": "lnCreated",
+                  "label": "Created",
+                  "type": "DATE",
+                  "visibility": {
+                    "conditions": {
+                      "payload": {
+                        "filters": [
+                          {
+                            "filter": {
+                              "operator": "EQUAL",
+                              "value": "true"
+                            },
+                            "property": "{{ (var_YzarW['value'] || {})['lnCreated'] === true ? 'true' : 'false' }}"
+                          }
+                        ],
+                        "operator": "AND"
+                      },
+                      "type": "filter"
+                    },
+                    "value": "conditions"
+                  }
+                },
+                {
+                  "addOns": {
+                    "fallbackValue": "\u2014",
+                    "format": "dmyhma"
+                  },
+                  "columnComponentProps": {
+                    "appearance": {
+                      "align": "left",
+                      "width": 150
+                    }
+                  },
+                  "fieldKey": {
+                    "key": "completedAt",
+                    "path": "properties.completedAt"
+                  },
+                  "id": "lnCompletedOn",
+                  "label": "Completed on",
+                  "type": "DATE",
+                  "visibility": {
+                    "conditions": {
+                      "payload": {
+                        "filters": [
+                          {
+                            "filter": {
+                              "operator": "EQUAL",
+                              "value": "true"
+                            },
+                            "property": "{{ (var_YzarW['value'] || {})['lnCompletedOn'] === true ? 'true' : 'false' }}"
+                          }
+                        ],
+                        "operator": "AND"
+                      },
+                      "type": "filter"
+                    },
+                    "value": "conditions"
+                  }
+                }
+              ],
+              "data": "{{ ((func_FUuEt['value'] || {})['rows'] || []).slice(b_dHpUt['content']['page']['offset'] || 0, (b_dHpUt['content']['page']['offset'] || 0) + 25) }}",
+              "identifier": {
+                "key": "id",
+                "path": "id"
+              },
+              "isDataEmpty": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6b08851ff778261c3917825a['isLoading'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "MISSING"
+                      },
+                      "property": "{{ e_6b08851ff778261c3917825a['data'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EXISTS"
+                      },
+                      "property": "{{ e_6b08851ff778261c3917825a['error'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "0"
+                      },
+                      "property": "{{ ((func_FUuEt['value'] || {})['rows'] || []).length }}"
+                    }
+                  ],
+                  "operator": "OR"
+                },
+                "type": "filter"
+              },
+              "rowActions": [
+                {
+                  "appearance": {
+                    "color": "brand",
+                    "size": "sm",
+                    "startDecorator": "LinkExternal01",
+                    "variant": "outline"
+                  },
+                  "buttonType": "button",
+                  "id": "openProfile",
+                  "label": "Open profile"
+                },
+                {
+                  "appearance": {
+                    "color": "neutral",
+                    "disabled": {
+                      "payload": {
+                        "filters": [
+                          {
+                            "filter": {
+                              "operator": "EQUAL",
+                              "value": "completed"
+                            },
+                            "property": "{{ b_dHpUt['context']['currentRow']['properties']['taskStatus'] }}"
+                          }
+                        ],
+                        "operator": "AND"
+                      },
+                      "type": "filter"
+                    },
+                    "size": "sm",
+                    "startDecorator": "SvgCheck",
+                    "variant": "outline"
+                  },
+                  "buttonType": "button",
+                  "id": "markDone",
+                  "label": "Done"
+                }
+              ],
+              "rowSelection": "SINGLE",
+              "source": "mapped",
+              "uaColumnOptions": {
+                "rowActions": {
+                  "appearance": {
+                    "align": "flex-start",
+                    "gap": "gap-lg",
+                    "width": 202
+                  }
+                },
+                "rowSelection": {
+                  "appearance": {
+                    "width": 44
+                  }
+                }
+              }
+            },
+            "slots": {
+              "emptyState": {
+                "blockId": "b_sMNWL",
+                "wrappedInLayout": true
+              }
+            }
+          },
+          "dP": [
+            {
+              "p": "content.data"
+            },
+            {
+              "p": "content.rowActions[1].appearance.disabled.payload.filters[0].property"
+            },
+            {
+              "p": "content.columns[0].addOns.description"
+            },
+            {
+              "p": "content.columns[1].addOns.description"
+            },
+            {
+              "p": "content.columns[1].visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "content.columns[2].visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "content.columns[3].visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "content.columns[3].columnComponentProps.appearance.color.conditionalValueFilters[0].conditions.payload.filters[0].property"
+            },
+            {
+              "p": "content.columns[4].columnAddOns.tooltip.content"
+            },
+            {
+              "p": "content.columns[4].visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "content.columns[5].visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "content.columns[6].visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "content.columns[7].visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "content.columns[8].visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "content.isDataEmpty.payload.filters[0].property"
+            },
+            {
+              "p": "content.isDataEmpty.payload.filters[1].property"
+            },
+            {
+              "p": "content.isDataEmpty.payload.filters[2].property"
+            },
+            {
+              "p": "content.isDataEmpty.payload.filters[3].property"
+            },
+            {
+              "p": "content.page.total"
+            },
+            {
+              "p": "addOns.page.total"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6b08851ff778261c3917825a"
+          ],
+          "displayName": "dataTable1",
+          "dpOn": [
+            {
+              "id": "func_FUuEt",
+              "p": [
+                "func_FUuEt['value']"
+              ]
+            },
+            {
+              "id": "var_YzarW",
+              "p": [
+                "var_YzarW['value']"
+              ]
+            },
+            {
+              "id": "e_6b08851ff778261c3917825a",
+              "p": [
+                "e_6b08851ff778261c3917825a['isLoading']",
+                "e_6b08851ff778261c3917825a['data']",
+                "e_6b08851ff778261c3917825a['error']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "navigate",
+                "id": "act_Ev7tL",
+                "payload": {
+                  "path": "{{ (b_dHpUt['selectedRow'] && b_dHpUt['selectedRow']['ui'] && b_dHpUt['selectedRow']['ui']['profileUrl']) || 'https://www.linkedin.com/' }}",
+                  "target": "_blank"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_I1RQg",
+              "targetId": "openProfile"
+            },
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "id": "act_TUMNZ",
+                "payload": {
+                  "dataSourceId": "e_6b08851ff778261c39178258",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_Yz4kH",
+              "targetId": "markDone"
+            },
+            {
+              "action": {
+                "actionType": "navigateToPage",
+                "id": "act_jyG4u",
+                "payload": {
+                  "history": "push",
+                  "pageId": "e_6a4cca1b2dae9d196020c5e7",
+                  "pageInputs": {
+                    "autoExec": "0",
+                    "endTime": 4102444799999,
+                    "skipped": "0",
+                    "startTime": 1,
+                    "taskId": "{{ (b_dHpUt['selectedRow'] || {})['id'] }}",
+                    "taskStatus": "All",
+                    "taskType": "All",
+                    "visibility": 1
+                  },
+                  "target": "_self"
+                },
+                "runCondition": {
+                  "payload": {
+                    "filters": [
+                      {
+                        "filter": {
+                          "operator": "EQUAL",
+                          "value": "true"
+                        },
+                        "property": "{{ String(String((b_dHpUt['selectedRow'] || {})['id'] || '').trim() !== '' && (String(((b_dHpUt['selectedRow'] || {})['properties'] || {})['userEmail'] || '').trim().toLowerCase().indexOf('@') === -1 || String(((b_dHpUt['selectedRow'] || {})['properties'] || {})['userEmail'] || '').trim().toLowerCase() === String(((typeof sessionStorage['sdrActingAs'] === 'string' ? (sessionStorage['sdrActingAs'] ? JSON.parse(sessionStorage['sdrActingAs']) : null) : sessionStorage['sdrActingAs']) || {})['ownerEmail'] || userContext['email'] || '').trim().toLowerCase())) }}"
+                      }
+                    ],
+                    "operator": "AND"
+                  },
+                  "type": "filter"
+                }
+              },
+              "eventType": "onRowSelect",
+              "id": "evt_0aDJZ"
+            },
+            {
+              "action": {
+                "actionType": "showNotification",
+                "id": "act_IW8Gs",
+                "payload": {
+                  "description": "Only its owner can open it in Task Queue.",
+                  "title": "{{ 'This task belongs to ' + (((b_dHpUt['selectedRow'] || {})['ui'] || {})['ownerName'] || 'another rep') }}",
+                  "type": "info"
+                },
+                "runCondition": {
+                  "payload": {
+                    "filters": [
+                      {
+                        "filter": {
+                          "operator": "EQUAL",
+                          "value": "true"
+                        },
+                        "property": "{{ String(String((b_dHpUt['selectedRow'] || {})['id'] || '').trim() !== '' && String(((b_dHpUt['selectedRow'] || {})['properties'] || {})['userEmail'] || '').trim().toLowerCase().indexOf('@') > -1 && String(((b_dHpUt['selectedRow'] || {})['properties'] || {})['userEmail'] || '').trim().toLowerCase() !== String(((typeof sessionStorage['sdrActingAs'] === 'string' ? (sessionStorage['sdrActingAs'] ? JSON.parse(sessionStorage['sdrActingAs']) : null) : sessionStorage['sdrActingAs']) || {})['ownerEmail'] || userContext['email'] || '').trim().toLowerCase()) }}"
+                      }
+                    ],
+                    "operator": "AND"
+                  },
+                  "type": "filter"
+                }
+              },
+              "eventType": "onRowSelect",
+              "id": "evt_TYkSu"
+            }
+          ],
+          "id": "b_dHpUt",
+          "parentId": "b_JGUak",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_dWBO5": {
+          "additional": {
+            "customCSS": "[data-block-id='b_dWBO5'] {\n  border-bottom: 1px solid #F0EDE8 !important;\n}\n\n[data-block-id='b_dWBO5'] [data-li-chip] {\n  height: 24px !important;\n  min-height: 24px !important;\n  padding: 0 12px !important;\n  border-radius: 8px !important;\n  font-size: 12px !important;\n  font-weight: 400 !important;\n  color: #6B6B6B !important;\n  background-color: transparent !important;\n  border: 0 !important;\n  box-shadow: none !important;\n  transition: background-color 160ms ease-out, color 160ms ease-out;\n}\n\n[data-block-id='b_dWBO5'] [data-li-chip]:hover {\n  background-color: #F4F2EF !important;\n  color: #1A1A1A !important;\n}\n\n[data-block-id='b_dWBO5'] [data-li-chip][data-active='true'] {\n  background-color: #FAEEEA !important;\n  color: #9A4A2C !important;\n  box-shadow: inset 0 0 0 1px #E8C5B8 !important;\n  font-weight: 500 !important;\n}\n\n[data-block-id='b_dWBO5'] [data-li-chip]:focus-visible {\n  outline: 2px solid #D97757;\n  outline-offset: 2px;\n}\n\n/* Owner and Sequence multi-select pills (Buttons with data-li-pill). Each opens its own\n   ContextualDialog with a checkbox list and a Clear button; the pill shows only 'Owner' or\n   'Owner \u00b7 N', never the chosen values. data-sel='on' tints it once something is chosen. */\n\n[data-block-id='b_dWBO5'] [data-li-pill] {\n  box-sizing: border-box !important;\n  flex: none !important;\n  display: inline-flex !important;\n  align-items: center !important;\n  justify-content: space-between !important;\n  gap: 8px !important;\n  height: 32px !important;\n  min-height: 32px !important;\n  max-height: 32px !important;\n  width: auto !important;\n  min-width: 0 !important;\n  padding: 0 12px !important;\n  border: 1px solid #E3DED7 !important;\n  border-radius: 8px !important;\n  background-color: #FFFFFF !important;\n  box-shadow: none !important;\n  color: #1A1A1A !important;\n  white-space: nowrap !important;\n  user-select: none !important;\n  -webkit-user-select: none !important;\n  cursor: pointer;\n  transition: background-color .15s ease, border-color .15s ease;\n}\n\n[data-block-id='b_dWBO5'] [data-li-pill='owner'] {\n  margin-left: 8px !important;\n}\n\n[data-block-id='b_dWBO5'] [data-li-pill]:hover {\n  background-color: #F6F4F1 !important;\n  border-color: #D6D0C8 !important;\n}\n\n[data-block-id='b_dWBO5'] [data-li-pill]:focus-visible {\n  outline: 2px solid #D97757 !important;\n  outline-offset: 2px !important;\n}\n\n[data-block-id='b_dWBO5'] [data-li-pill][data-sel='on'] {\n  background-color: #FAEEEA !important;\n  border-color: #E8C5B8 !important;\n  color: #9A4A2C !important;\n}\n\n[data-block-id='b_dWBO5'] [data-li-pill] p,\n[data-block-id='b_dWBO5'] [data-li-pill] span {\n  font-size: 13px !important;\n  font-weight: 500 !important;\n  line-height: 20px !important;\n  color: inherit !important;\n  white-space: nowrap !important;\n}\n\n[data-block-id='b_dWBO5'] [data-li-pill] svg {\n  width: 16px !important;\n  height: 16px !important;\n  color: #5C5853 !important;\n  flex-shrink: 0 !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "8px"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "14px",
+                    "l": "16px",
+                    "r": "16px",
+                    "t": "14px"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": true
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_WhKWK",
+                "b_fdOxS",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stack5",
+          "dpOn": [],
+          "id": "b_dWBO5",
+          "parentId": "b_JGUak",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_ejKrZ": {
+          "additional": {
+            "customCSS": "[data-block-id='b_ejKrZ'] {\n  margin-left: auto !important;\n  width: 240px !important;\n  flex: 0 0 240px;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "size": "sm",
+              "styles": {
+                "maxWidth": {
+                  "custom": "240px"
+                },
+                "width": {
+                  "custom": "240px"
+                }
+              },
+              "variant": "outlined"
+            },
+            "componentType": "TextInput",
+            "content": {
+              "addOns": {
+                "prefixIcon": {
+                  "name": "SvgSearchMd"
+                }
+              },
+              "placeholder": "Search"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "textInput1",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_H5C8E",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "{{ value }}"
+                  },
+                  "variableId": "var_coezB"
+                }
+              },
+              "eventType": "onChange",
+              "id": "evt_6d83Z"
+            }
+          ],
+          "id": "b_ejKrZ",
+          "parentId": "b_fdOxS",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_esnJ9": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "4px"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_K6VC4",
+                "b_ulpby",
+                "b_Jw7Lz",
+                "b_hyIPB",
+                "b_0lpnj",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "dueChipsRow",
+          "dpOn": [],
+          "id": "b_esnJ9",
+          "parentId": "b_WhKWK",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_fdOxS": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "8px"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": true
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_ejKrZ",
+                "b_8tW04",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "toolbarRightGroup",
+          "dpOn": [],
+          "id": "b_fdOxS",
+          "parentId": "b_dWBO5",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_hoN5y": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-label",
+                "value": "1"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-primary",
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Send message"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "sendMessageLabel",
+          "dpOn": [],
+          "id": "b_hoN5y",
+          "parentId": "b_V0DgO",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_hyIPB": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-chip",
+                "value": "upcoming"
+              },
+              {
+                "key": "data-active",
+                "value": "{{ (var_3pT4q['value'] || 'ALL') === 'upcoming' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "aria-pressed",
+                "value": "{{ (var_3pT4q['value'] || 'ALL') === 'upcoming' ? 'true' : 'false' }}"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "sm",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "ghost"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "Upcoming"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "additional.htmlAttributes[1].value"
+            },
+            {
+              "p": "additional.htmlAttributes[2].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "upcomingChip",
+          "dpOn": [
+            {
+              "id": "var_3pT4q",
+              "p": [
+                "var_3pT4q['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_TvHvM",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "upcoming"
+                  },
+                  "variableId": "var_3pT4q"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_pCE0h"
+            }
+          ],
+          "id": "b_hyIPB",
+          "parentId": "b_esnJ9",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_iePFY": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-num",
+                "value": "1"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-primary",
+              "variant": "text-lg",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ ((func_FUuEt['value'] || {})['counts'] || {})['View profile'] || 0 }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "viewProfileCount",
+          "dpOn": [
+            {
+              "id": "func_FUuEt",
+              "p": [
+                "func_FUuEt['value']"
+              ]
+            }
+          ],
+          "id": "b_iePFY",
+          "parentId": "b_VTTOF",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_npjho": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "styles": {
+                "borderColor": "border-secondary",
+                "borderWidth": {
+                  "b": "border-b"
+                },
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "pb-xl",
+                    "l": "ps-3xl",
+                    "r": "pe-xl",
+                    "t": "pt-xl"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_t1RP7",
+                "b_8qDIZ",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "header1",
+          "dpOn": [],
+          "id": "b_npjho",
+          "parentId": "b_b2F7S",
+          "v": 0
+        },
+        "b_otYWH": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-label",
+                "value": "1"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-primary",
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Interact with post"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "interactWithPostLabel",
+          "dpOn": [],
+          "id": "b_otYWH",
+          "parentId": "b_CWBif",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_pawOe": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-num",
+                "value": "1"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-primary",
+              "variant": "text-lg",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ ((func_FUuEt['value'] || {})['counts'] || {})['Interact with post'] || 0 }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "interactWithPostCount",
+          "dpOn": [
+            {
+              "id": "func_FUuEt",
+              "p": [
+                "func_FUuEt['value']"
+              ]
+            }
+          ],
+          "id": "b_pawOe",
+          "parentId": "b_CWBif",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_qN0Yj": {
+          "additional": {
+            "customCSS": "[data-block-id='b_qN0Yj'] {\n  height: 36px !important;\n  min-height: 36px !important;\n  padding: 0 14px !important;\n  border-radius: 8px !important;\n  background-color: #D97757 !important;\n  color: #FFFFFF !important;\n  font-size: 14px !important;\n  font-weight: 500 !important;\n  transition: background-color 160ms ease-out;\n}\n\n[data-block-id='b_qN0Yj']:hover {\n  background-color: #CE562F !important;\n}\n\n[data-block-id='b_qN0Yj']:focus-visible {\n  outline: 2px solid #CE562F;\n  outline-offset: 2px;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "color": "brand",
+              "size": "lg",
+              "startDecorator": "Plus",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "solid"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "Task"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "addTaskButton",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlModal",
+                "id": "act_3WIcU",
+                "payload": {
+                  "modalId": "b_b2F7S",
+                  "operation": "show"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_DswdO"
+            }
+          ],
+          "id": "b_qN0Yj",
+          "parentId": "b_rucXd",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_rucXd": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "8px"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_qN0Yj",
+                "b_Awwy9",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "pageActions",
+          "dpOn": [],
+          "id": "b_rucXd",
+          "parentId": "b_RBMJu",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_sAI6F": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "gray",
+              "shape": "rounded",
+              "size": "xs",
+              "variant": "soft"
+            },
+            "componentType": "Tag",
+            "content": {
+              "label": "hidden column"
+            }
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "visibility.conditions.payload.filters[1].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "hiddenColumnTagOwner",
+          "dpOn": [
+            {
+              "id": "var_lhhuD",
+              "p": [
+                "var_lhhuD['value']"
+              ]
+            },
+            {
+              "id": "var_YzarW",
+              "p": [
+                "var_YzarW['value']"
+              ]
+            }
+          ],
+          "id": "b_sAI6F",
+          "parentId": "b_WhKWK",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "true"
+                    },
+                    "property": "{{ (var_lhhuD['value'] || []).length > 0 ? 'true' : 'false' }}"
+                  },
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "true"
+                    },
+                    "property": "{{ (var_YzarW['value'] || {})['col_owner'] !== true ? 'true' : 'false' }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_sMNWL": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "column",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-lightest",
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "margin": {
+                  "x": "mx-0"
+                },
+                "minHeight": "min-h-[200px]",
+                "padding": {
+                  "all": "p-5xl"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_T9pS6",
+                "b_WQ0G7",
+                "b_dD87u",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "emptyState",
+          "dpOn": [],
+          "id": "b_sMNWL",
+          "parentId": "b_dHpUt",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_t1RP7": {
+          "component": {
+            "appearance": {
+              "color": "text-primary",
+              "variant": "text-md",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Add LinkedIn task"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "text20",
+          "dpOn": [],
+          "id": "b_t1RP7",
+          "parentId": "b_npjho",
+          "v": 0
+        },
+        "b_ulpby": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-chip",
+                "value": "today"
+              },
+              {
+                "key": "data-active",
+                "value": "{{ (var_3pT4q['value'] || 'ALL') === 'today' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "aria-pressed",
+                "value": "{{ (var_3pT4q['value'] || 'ALL') === 'today' ? 'true' : 'false' }}"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "sm",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "ghost"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "Due today"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "additional.htmlAttributes[1].value"
+            },
+            {
+              "p": "additional.htmlAttributes[2].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "dueTodayChip",
+          "dpOn": [
+            {
+              "id": "var_3pT4q",
+              "p": [
+                "var_3pT4q['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_J04gL",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "today"
+                  },
+                  "variableId": "var_3pT4q"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_DJtSC"
+            }
+          ],
+          "id": "b_ulpby",
+          "parentId": "b_esnJ9",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vWZF3": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-tile",
+                "value": "ALL"
+              },
+              {
+                "key": "data-active",
+                "value": "{{ (var_XMuoy['value'] || 'ALL') === 'ALL' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "role",
+                "value": "button"
+              },
+              {
+                "key": "tabindex",
+                "value": "0"
+              },
+              {
+                "key": "aria-pressed",
+                "value": "{{ (var_XMuoy['value'] || 'ALL') === 'ALL' ? 'true' : 'false' }}"
+              },
+              {
+                "key": "aria-label",
+                "value": "Show open tasks"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "4px"
+                },
+                "minWidth": {
+                  "custom": "104px"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "12px",
+                    "l": "16px",
+                    "r": "16px",
+                    "t": "12px"
+                  }
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_clqxG",
+                "b_7L1kt",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "additional.htmlAttributes[1].value"
+            },
+            {
+              "p": "additional.htmlAttributes[4].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "openTile",
+          "dpOn": [
+            {
+              "id": "var_XMuoy",
+              "p": [
+                "var_XMuoy['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_nLD7b",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "ALL"
+                  },
+                  "variableId": "var_XMuoy"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_tKENd"
+            }
+          ],
+          "id": "b_vWZF3",
+          "parentId": "b_Xq8fU",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_x3N8j": {
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "margin": {
+                  "all": "m-0"
+                },
+                "overflow": {
+                  "all": "overflow-auto"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_HXwCQ",
+                "b_MRSpq",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body12",
+          "dpOn": [],
+          "id": "b_x3N8j",
+          "parentId": "b_6KqrZ",
+          "v": 0
+        },
+        "b_zyod7": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "data-li-foot",
+                "value": "1"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-tertiary",
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ (func_FUuEt['value'] || {})['resultLabel'] || '0 results' }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "text6",
+          "dpOn": [
+            {
+              "id": "func_FUuEt",
+              "p": [
+                "func_FUuEt['value']"
+              ]
+            }
+          ],
+          "id": "b_zyod7",
+          "parentId": "b_L3BYP",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "footer_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-xl"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "footer",
+          "dpOn": [],
+          "id": "footer_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "header_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "padding": {
+                  "all": "p-xl"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "header",
+          "dpOn": [],
+          "id": "header_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "root_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-workspace",
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "20px"
+                },
+                "height": "h-full",
+                "padding": {
+                  "custom": {
+                    "b": "32px",
+                    "l": "32px",
+                    "r": "32px",
+                    "t": "24px"
+                  }
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_RBMJu",
+                "b_Xq8fU",
+                "b_JGUak",
+                "b_b2F7S",
+                "b_5kZ9d",
+                "b_6KqrZ",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body",
+          "dpOn": [],
+          "id": "root_id",
+          "visibility": {
+            "value": true
+          }
+        }
+      },
+      "componentType": "PAGE",
+      "dataSources": {},
+      "dependencies": {
+        "documentTitle": {
+          "dpOn": []
+        }
+      },
+      "documentTitle": "LinkedIn Tasks \u00b7 Ai SDR",
+      "flags": {
+        "shouldUseBuiltDependencies": true
+      },
+      "interfaceId": "ai-sdr",
+      "interfaceType": "application",
+      "layout": {
+        "body": "root_id",
+        "footer": "footer_id",
+        "header": "header_id"
+      },
+      "metadata": {
+        "_blockCounter": {
+          "Button": 17,
+          "ContextualDialog": 2,
+          "Form": 3,
+          "Icon": 3,
+          "IconButton": 1,
+          "Modal": 1,
+          "Module": 2,
+          "SingleSelect": 2,
+          "Stack": 34,
+          "StatCard": 5,
+          "Table": 1,
+          "Tag": 7,
+          "TextInput": 1,
+          "Typography": 23
+        },
+        "_version": 2
+      },
+      "name": "LinkedIn Tasks",
+      "pageFunctions": {
+        "func_0yu8b": {
+          "createdTime": 1795728275167,
+          "dataSourceIds": [],
+          "dpOn": [
+            {
+              "id": "var_4AmaF",
+              "p": [
+                "var_4AmaF['value']"
+              ]
+            },
+            {
+              "id": "b_FB4f0",
+              "p": [
+                "b_FB4f0['data']"
+              ]
+            }
+          ],
+          "functionBody": "var tz = {{ var_4AmaF['value'] }} || 'America/New_York';\nvar raw = {{ b_FB4f0['data'] }}?.dueAt;\nif (!raw) {\n  return { day: '', month: '', year: '', time: '', dueTimeString: '', utcTimeEpoch: null };\n}\nvar inst = new Date(raw);\nvar utcTimeEpoch = inst.getTime();\nvar fmt = new Intl.DateTimeFormat('en-US', {\n  timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit',\n  hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'\n});\nvar parts = {};\nfmt.formatToParts(inst).forEach(function (p) { parts[p.type] = p.value; });\nvar hh = parseInt(parts.hour, 10);\nvar ampm = hh >= 12 ? 'PM' : 'AM';\nvar hour12 = hh % 12;\nif (hour12 === 0) { hour12 = 12; }\nreturn {\n  day: parts.day,\n  month: parts.month,\n  year: parts.year,\n  time: parts.hour + ':' + parts.minute + ':' + parts.second + '.000',\n  dueTimeString: hour12 + ':' + parts.minute + ' ' + ampm,\n  utcTimeEpoch: utcTimeEpoch\n};",
+          "id": "func_0yu8b",
+          "name": "linkedInDueParts",
+          "runBehaviour": "automatic"
+        },
+        "func_FUuEt": {
+          "createdTime": 1795728104235,
+          "dataSourceIds": [
+            "e_6b08851ff778261c3917825a",
+            "e_6b08a279dfeb7c2b38010714",
+            "e_6b08a279dfeb7c2b38010712"
+          ],
+          "dpOn": [
+            {
+              "id": "e_6b08851ff778261c3917825a",
+              "p": [
+                "e_6b08851ff778261c3917825a['data']"
+              ]
+            },
+            {
+              "id": "e_6b08a279dfeb7c2b38010714",
+              "p": [
+                "e_6b08a279dfeb7c2b38010714['data']"
+              ]
+            },
+            {
+              "id": "e_6b08a279dfeb7c2b38010712",
+              "p": [
+                "e_6b08a279dfeb7c2b38010712['data']"
+              ]
+            },
+            {
+              "id": "var_XMuoy",
+              "p": [
+                "var_XMuoy['value']"
+              ]
+            },
+            {
+              "id": "var_lhhuD",
+              "p": [
+                "var_lhhuD['value']"
+              ]
+            },
+            {
+              "id": "var_VLHUL",
+              "p": [
+                "var_VLHUL['value']"
+              ]
+            },
+            {
+              "id": "var_3pT4q",
+              "p": [
+                "var_3pT4q['value']"
+              ]
+            },
+            {
+              "id": "var_coezB",
+              "p": [
+                "var_coezB['value']"
+              ]
+            }
+          ],
+          "functionBody": "const rows = {{ e_6b08851ff778261c3917825a['data'] }}?.objects || [];\nconst sequences = {{ e_6b08a279dfeb7c2b38010714['data'] }}?.objects || [];\nconst steps = {{ e_6b08a279dfeb7c2b38010712['data'] }}?.objects || [];\nconst actionFilter = {{ var_XMuoy['value'] }} || 'ALL';\nconst ownerFilter = [].concat({{ var_lhhuD['value'] }} || []).filter(function (v) {\n  return v && v !== 'ALL';\n});\nconst sequenceFilter = [].concat({{ var_VLHUL['value'] }} || []).filter(function (v) {\n  return v && v !== 'ALL';\n});\nconst dueFilter = {{ var_3pT4q['value'] }} || 'ALL';\nconst query = String({{ var_coezB['value'] }} || '').trim().toLowerCase();\n\nconst MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];\nconst now = Date.now();\nconst today = new Date();\ntoday.setHours(0, 0, 0, 0);\nconst startOfToday = today.getTime();\nconst dayMs = 24 * 60 * 60 * 1000;\n\nfunction classify(p) {\n  const title = ((p.stepTitle || '') + ' ' + ((p.generic && p.generic.taskName) || '')).toLowerCase();\n  const desc = String(p.description || '').toLowerCase();\n  function pick(s) {\n    if (s.indexOf('connect') > -1 || s.indexOf('invite') > -1) return 'Connection request';\n    if (s.indexOf('message') > -1 || s.indexOf('follow-up') > -1 || s.indexOf('followup') > -1 || s.indexOf('inmail') > -1 || s.indexOf(' dm') > -1) return 'Send message';\n    if (s.indexOf('view') > -1 || s.indexOf('profile') > -1) return 'View profile';\n    if (s.indexOf('comment') > -1 || s.indexOf('interact') > -1 || s.indexOf('post') > -1 || s.indexOf('like') > -1) return 'Interact with post';\n    return '';\n  }\n  return pick(title) || pick(desc) || 'Connection request';\n}\n\nfunction ownerOf(p) {\n  if (p.ownerName) return String(p.ownerName);\n  if (p.userEmail) {\n    return String(p.userEmail).split('@')[0].split('.').map(function (w) {\n      return w.charAt(0).toUpperCase() + w.slice(1);\n    }).join(' ');\n  }\n  return 'Unassigned';\n}\n\nfunction initialsOf(name) {\n  const parts = String(name).split(' ').filter(Boolean);\n  if (parts.length > 1) return (parts[0].charAt(0) + parts[parts.length - 1].charAt(0)).toUpperCase();\n  return String(name).slice(0, 2).toUpperCase();\n}\n\nfunction clock(d) {\n  const h = d.getHours();\n  const m = String(d.getMinutes()).padStart(2, '0');\n  return (h % 12 === 0 ? 12 : h % 12) + ':' + m + ' ' + (h >= 12 ? 'PM' : 'AM');\n}\n\nfunction dueInfo(p) {\n  const t = Number(p.dueTime || p.utcTimeEpoch || 0);\n  if (!t) return { label: '\u2014', bucket: 'none', overdue: false, sort: Number.MAX_SAFE_INTEGER };\n  const d = new Date(t);\n  if (t < now) {\n    const mins = Math.round((now - t) / 60000);\n    let label = '';\n    if (mins < 60) label = mins <= 1 ? 'Just now' : mins + ' min ago';\n    else if (mins < 24 * 60) label = Math.round(mins / 60) + (Math.round(mins / 60) === 1 ? ' hour ago' : ' hours ago');\n    else label = Math.round(mins / 1440) + (Math.round(mins / 1440) === 1 ? ' day ago' : ' days ago');\n    return { label: label, bucket: 'overdue', overdue: true, sort: t };\n  }\n  if (t < startOfToday + dayMs) {\n    const minsAhead = Math.round((t - now) / 60000);\n    const label = minsAhead < 60 ? 'in ' + Math.max(minsAhead, 1) + ' min' : 'Today, ' + clock(d);\n    return { label: label, bucket: 'today', overdue: false, sort: t };\n  }\n  if (t < startOfToday + 2 * dayMs) return { label: 'Tomorrow, ' + clock(d), bucket: 'upcoming', overdue: false, sort: t };\n  return { label: MONTHS[d.getMonth()] + ' ' + d.getDate(), bucket: 'upcoming', overdue: false, sort: t };\n}\n\nconst seqById = {};\nsequences.forEach(function (s) {\n  seqById[s.id] = (s && s.properties) || {};\n});\nconst stepsBySeq = {};\nsteps.forEach(function (s) {\n  const f = (s && s.properties) || {};\n  const sid = String(f.seqId || '');\n  if (!stepsBySeq[sid]) stepsBySeq[sid] = [];\n  stepsBySeq[sid].push(f);\n});\n\nfunction stepLineOf(p) {\n  const sid = String(p.sequenceId || '').trim();\n  if (!sid || sid === '-') return 'Added by hand';\n  const seq = seqById[sid];\n  const dayRaw = parseInt(String(p.dayOfSequence || ''), 10);\n  if (!seq || !seq.title) return isNaN(dayRaw) ? 'Sequence unavailable' : 'Day ' + dayRaw + ' \u00b7 sequence unavailable';\n  const name = String(seq.title);\n  const title = String(p.stepTitle || '').trim().toLowerCase();\n  const day = parseInt(String(p.dayOfSequence || ''), 10);\n  const type = String(p.taskType || '').trim().toLowerCase();\n  const candidates = stepsBySeq[sid] || [];\n  let match = null;\n  candidates.forEach(function (c) {\n    if (!match && title && String(c.title || '').trim().toLowerCase() === title) match = c;\n  });\n  candidates.forEach(function (c) {\n    if (!match && !isNaN(day) && parseInt(String(c.dayNumber), 10) === day && String(c.taskType || '').trim().toLowerCase() === type) match = c;\n  });\n  if (match && match.stepNumber !== undefined && match.stepNumber !== null && match.stepNumber !== '') return 'Step ' + match.stepNumber + ' of ' + name;\n  if (!isNaN(day)) return 'Day ' + day + ' of ' + name;\n  return name;\n}\n\nfunction profileUrlOf(p) {\n  const raw = String(p.linkedinId || p.linkedinUrl || '').trim();\n  if (/^https?:\\/\\//i.test(raw) && raw.indexOf('/in/') > -1) return raw;\n  return 'https://www.linkedin.com/search/results/people/?keywords=' + encodeURIComponent(p.prospectName || '');\n}\n\nconst counts = { 'Connection request': 0, 'Send message': 0, 'View profile': 0, 'Interact with post': 0 };\nconst ownerNames = [];\nconst sequenceIds = [];\n\nconst shaped = rows.map(function (r) {\n  const p = (r && r.properties) || {};\n  const actionType = classify(p);\n  const owner = ownerOf(p);\n  const due = dueInfo(p);\n  counts[actionType] = (counts[actionType] || 0) + 1;\n  if (ownerNames.indexOf(owner) === -1) ownerNames.push(owner);\n  const sid = String(p.sequenceId || '').trim();\n  if (sid && seqById[sid] && seqById[sid].title && sequenceIds.indexOf(sid) === -1) sequenceIds.push(sid);\n  const sub = [p.prospectDesignation, p.accountName].filter(Boolean).join(', ');\n  return Object.assign({}, r, {\n    taskId: r.id,\n    ui: {\n      contactName: p.prospectName || 'Unknown prospect',\n      contactSub: sub || '\u2014',\n      actionType: actionType,\n      details: p.stepTitle || (p.generic && p.generic.taskName) || p.description || 'LinkedIn touch',\n      stepLine: stepLineOf(p),\n      ownerName: owner,\n      initials: initialsOf(owner),\n      dueLabel: due.label,\n      dueBucket: due.bucket,\n      isOverdue: due.overdue ? 'yes' : 'no',\n      dueSort: due.sort,\n      sequenceId: sid,\n      profileUrl: profileUrlOf(p)\n    }\n  });\n});\n\nconst filtered = shaped.filter(function (row) {\n  const u = row.ui;\n  if (actionFilter !== 'ALL' && u.actionType !== actionFilter) return false;\n  if (ownerFilter.length && ownerFilter.indexOf(u.ownerName) === -1) return false;\n  if (sequenceFilter.length && sequenceFilter.indexOf(u.sequenceId) === -1) return false;\n  if (dueFilter !== 'ALL' && u.dueBucket !== dueFilter) return false;\n  if (query) {\n    const hay = (u.contactName + ' ' + u.contactSub + ' ' + u.details + ' ' + u.stepLine).toLowerCase();\n    if (hay.indexOf(query) === -1) return false;\n  }\n  return true;\n}).sort(function (a, b) {\n  return a.ui.dueSort - b.ui.dueSort;\n});\n\nconst ownerOptions = ownerNames.sort().map(function (n) {\n  return { value: n, label: n };\n});\nconst sequenceOptions = sequenceIds.map(function (id) {\n  return { value: id, label: String(seqById[id].title) };\n}).sort(function (a, b) {\n  return a.label.localeCompare(b.label);\n});\n\nreturn {\n  rows: filtered,\n  emptyMessage: shaped.length === 0 ? 'No open LinkedIn tasks right now. Add one with + Task.' : 'No LinkedIn tasks match these filters. Clear a filter to see more.',\n  resultLabel: filtered.length === 1 ? '1 result' : filtered.length + ' results',\n  totalOpen: shaped.length,\n  counts: counts,\n  ownerOptions: ownerOptions,\n  sequenceOptions: sequenceOptions\n};\n\n",
+          "id": "func_FUuEt",
+          "name": "linkedInTaskView",
+          "runBehaviour": "automatic"
+        },
+        "func_LpdLU": {
+          "createdTime": 1795728275224,
+          "dataSourceIds": [
+            "e_6b08a279dfeb7c2b38010716"
+          ],
+          "dpOn": [
+            {
+              "id": "b_FB4f0",
+              "p": [
+                "b_FB4f0['data']"
+              ]
+            },
+            {
+              "id": "e_6b08a279dfeb7c2b38010716",
+              "p": [
+                "e_6b08a279dfeb7c2b38010716['data']"
+              ]
+            }
+          ],
+          "functionBody": "var pid = {{ b_FB4f0['data'] }}?.prospect;\nvar prospects = {{ e_6b08a279dfeb7c2b38010716['data'] }}?.objects || [];\nif (!pid) {\n  return { prospectId: '', prospectName: '', accountId: '', accountName: '' };\n}\nvar prospect = prospects.find(function (r) { return r && r.id === pid; });\nvar pf = (prospect && prospect.properties) || {};\nreturn {\n  prospectId: pid,\n  prospectName: pf.prospectName || '',\n  accountId: pf.accountNumber || '',\n  accountName: pf.accountName || ''\n};",
+          "id": "func_LpdLU",
+          "name": "linkedInSelectedProspect",
+          "runBehaviour": "automatic"
+        },
+        "func_mXgst": {
+          "createdTime": 1795727952493,
+          "dataSourceIds": [
+            "e_6b08851ff778261c3917825a"
+          ],
+          "dpOn": [
+            {
+              "id": "e_6b08851ff778261c3917825a",
+              "p": [
+                "e_6b08851ff778261c3917825a['data']"
+              ]
+            }
+          ],
+          "functionBody": "const rows = {{ e_6b08851ff778261c3917825a['data'] }}?.objects || [];\nconst ids = [];\nrows.forEach(function (r) {\n  const id = String((r && r.properties && r.properties.sequenceId) || '').trim();\n  if (id && ids.indexOf(id) === -1) {\n    ids.push(id);\n  }\n});\nreturn ids.length ? ids : ['none'];",
+          "id": "func_mXgst",
+          "name": "linkedInSequenceIds",
+          "runBehaviour": "automatic"
+        },
+        "func_tCOnq": {
+          "createdTime": 1795727952528,
+          "dataSourceIds": [],
+          "dpOn": [],
+          "functionBody": "var now = new Date();\nvar ms = 30 * 60 * 1000;\nreturn new Date(Math.ceil((now.getTime() + 1) / ms) * ms).toISOString();",
+          "id": "func_tCOnq",
+          "name": "linkedInDefaultDueAt",
+          "runBehaviour": "automatic"
+        }
+      },
+      "pageVariables": {
+        "var_3pT4q": {
+          "createdTime": 1795727952421,
+          "id": "var_3pT4q",
+          "initialValue": "ALL",
+          "name": "linkedInDueFilter",
+          "type": "string"
+        },
+        "var_4AmaF": {
+          "createdTime": 1795727952457,
+          "id": "var_4AmaF",
+          "initialValue": "{{ (function () { try { var z = Intl.DateTimeFormat().resolvedOptions().timeZone; return (z && z.length) ? z : 'America/New_York'; } catch (e) { return 'America/New_York'; } })() }}",
+          "name": "linkedInViewerTimeZone",
+          "type": "string"
+        },
+        "var_VLHUL": {
+          "createdTime": 1795720728955,
+          "id": "var_VLHUL",
+          "initialValue": "[]",
+          "name": "linkedInSequenceFilter",
+          "type": "array"
+        },
+        "var_XMuoy": {
+          "createdTime": 1795720728893,
+          "id": "var_XMuoy",
+          "initialValue": "ALL",
+          "name": "linkedInChipFilter",
+          "type": "string"
+        },
+        "var_YzarW": {
+          "createdTime": 1795791658915,
+          "id": "var_YzarW",
+          "initialValue": "{\"col_prospect\":true,\"lnAccount\":true,\"col_owner\":true,\"col_due\":true,\"lnType\":false,\"lnStatus\":false,\"lnCreated\":false,\"lnCompletedOn\":false}",
+          "name": "columnVisibility",
+          "type": "object"
+        },
+        "var_coezB": {
+          "createdTime": 1795720728986,
+          "id": "var_coezB",
+          "initialValue": "",
+          "name": "linkedInSearchText",
+          "type": "string"
+        },
+        "var_lhhuD": {
+          "createdTime": 1795720728924,
+          "id": "var_lhhuD",
+          "initialValue": "[]",
+          "name": "linkedInOwnerFilter",
+          "type": "array"
+        }
+      },
+      "slug": "linkedin-tasks"
+    },
+    "standard": false,
+    "version": 124
+  },
+  "entityType": "e_component",
+  "id": "e_6b088473f778261c3917742f",
+  "key": "e_component:e_6b088473f778261c3917742f",
+  "schemaVersion": 1,
+  "version": 124
+}

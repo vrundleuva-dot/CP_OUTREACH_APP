@@ -1,0 +1,205 @@
+{
+  "entity": {
+    "createdTime": 1793135513310,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327785,
+      "deployedBy": 3,
+      "entityVersion": 160,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfc3a1fe800f2db82cd99e",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327792,
+    "modifiedTime": 1796129327792,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_XN3Ct",
+              "payload": {
+                "description": "{{ (e_6adfc3a1fe800f2db82cd99e['error'] && (e_6adfc3a1fe800f2db82cd99e['error']['message'] || String(e_6adfc3a1fe800f2db82cd99e['error']))) || 'Please try again.' }}",
+                "title": "Couldn't save the exit rules",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_yVp2Q"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_HbP2y",
+              "payload": {
+                "operationDetails": {
+                  "operation": "MERGE",
+                  "value": "{{ { \"exitOpp\": !!(var_6JLgx['value'] || {})['exitOpp'], \"acctExitScope\": (!!(var_6JLgx['value'] || {})['exitOpp'] && (var_6JLgx['value'] || {})['acctExitScope'] === 'exit') ? 'exit' : 'do_nothing', \"exitMeeting\": !!(var_6JLgx['value'] || {})['exitMeeting'], \"exitLeft\": !!(var_6JLgx['value'] || {})['exitLeft'], \"exitReplied\": !!(var_6JLgx['value'] || {})['exitReplied'], \"exitBounce\": !!(var_6JLgx['value'] || {})['exitBounce'] } }}"
+                },
+                "variableId": "var_MQ8vj"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_XMUJe"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_YW5nb",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "Saved."
+                },
+                "variableId": "var_c4APA"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_igdrQ"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_1xkh7",
+              "payload": {
+                "dataSourceId": "e_6adfb9da33138b70ed663cfc",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (String(var_l37TP['value'] || '') !== 'both' || !String((var_6JLgx['value'] || {})['footer'] || '').trim()) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_zWVme"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_upsert_record",
+        "resourceVersion": 16421
+      },
+      "dP": [
+        {
+          "p": "inputs.updateFields[2].setValue"
+        },
+        {
+          "p": "inputs.updateFields[3].setValue"
+        },
+        {
+          "p": "inputs.updateFields[4].setValue"
+        },
+        {
+          "p": "inputs.updateFields[5].setValue"
+        },
+        {
+          "p": "inputs.updateFields[6].setValue"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6adfc3a1b373722e3caf90a4",
+          "p": [
+            "e_6adfc3a1b373722e3caf90a4['data']['objects'][0]['properties']['value']"
+          ]
+        },
+        {
+          "id": "var_6JLgx",
+          "p": [
+            "var_6JLgx['value']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "id": "org_exit_rules",
+        "object_type": "sdr_sync_settings",
+        "skipIfBlank": false,
+        "skipSchemaValidation": true,
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.settingKey",
+            "setValue": "org_exit_rules"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.scope",
+            "setValue": "org"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.syncContacts",
+            "setValue": "{{ false }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.syncLeads",
+            "setValue": "{{ false }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.value",
+            "setValue": "{{ Object.assign({}, ((v) => (v && typeof v === 'object' && !Array.isArray(v)) ? v : {})(e_6adfc3a1b373722e3caf90a4['data']?.['objects']?.[0]?.['properties']?.['value']), { \"opportunity_created\": !!(var_6JLgx['value'] || {})['exitOpp'], \"meeting_booked\": !!(var_6JLgx['value'] || {})['exitMeeting'], \"left_company\": !!(var_6JLgx['value'] || {})['exitLeft'], \"reply\": !!(var_6JLgx['value'] || {})['exitReplied'], \"hard_bounce\": !!(var_6JLgx['value'] || {})['exitBounce'], \"account_wide_exit_scope\": (!!(var_6JLgx['value'] || {})['exitOpp'] && (var_6JLgx['value'] || {})['acctExitScope'] === 'exit') ? 'exit' : 'do_nothing' }) }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.updatedById",
+            "setValue": "{{ String(userContext['id'] || '') }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.updatedAt",
+            "setValue": "{{ Date.now() }}"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "saveExitRules",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 160
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfc3a1fe800f2db82cd99e",
+  "key": "e_data_source:e_6adfc3a1fe800f2db82cd99e",
+  "schemaVersion": 1,
+  "version": 160
+}

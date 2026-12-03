@@ -1,0 +1,242 @@
+{
+  "entity": {
+    "createdTime": 1794432604879,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324232,
+      "deployedBy": 3,
+      "entityVersion": 51,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af4b70fa6554636e77bb2f5",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324239,
+    "modifiedTime": 1796129324239,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_4Q31O",
+              "payload": {
+                "title": "Couldn't save the view. Please try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_oiHAY"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_8iNVo",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6af4b70fa6554636e77bb2f5['data']['id'] }}"
+                },
+                "variableId": "var_2ZGDq"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_draeD"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_CjtF5",
+              "payload": {
+                "dataSourceId": "e_6af4b708a6554636e77bb265",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ViWNh"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_KCSqF",
+              "payload": {
+                "modalId": "b_Wy4c1",
+                "operation": "hide"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Wd1uh"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_zMyBc",
+              "payload": {
+                "title": "View saved",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_rOFSK"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_create_record",
+        "resourceVersion": 16515
+      },
+      "dP": [
+        {
+          "p": "inputs.record.name"
+        },
+        {
+          "p": "inputs.record.scope"
+        },
+        {
+          "p": "inputs.record.ownerId"
+        },
+        {
+          "p": "inputs.record.ownerName"
+        },
+        {
+          "p": "inputs.record.searchText"
+        },
+        {
+          "p": "inputs.record.activityFilterValue"
+        },
+        {
+          "p": "inputs.record.sortOrder"
+        },
+        {
+          "p": "inputs.record.createdAt"
+        },
+        {
+          "p": "inputs.record.filterJson"
+        },
+        {
+          "p": "inputs.record.seqStatusFilter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_33GqZ",
+          "p": [
+            "b_33GqZ['data']['viewName']",
+            "b_33GqZ['data']['scope']"
+          ]
+        },
+        {
+          "id": "func_8eVQj",
+          "p": [
+            "func_8eVQj['value']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['email']",
+            "userContext['name']"
+          ]
+        },
+        {
+          "id": "b_fytKF",
+          "p": [
+            "b_fytKF['state']",
+            "b_fytKF['state']['search']"
+          ]
+        },
+        {
+          "id": "var_Flt97",
+          "p": [
+            "var_Flt97['value']"
+          ]
+        },
+        {
+          "id": "e_6af4b708a6554636e77bb265",
+          "p": [
+            "e_6af4b708a6554636e77bb265['data']"
+          ]
+        },
+        {
+          "id": "func_CMMdk",
+          "p": [
+            "func_CMMdk['value']"
+          ]
+        },
+        {
+          "id": "var_Ubwj1",
+          "p": [
+            "var_Ubwj1['value']"
+          ]
+        },
+        {
+          "id": "var_2HpcJ",
+          "p": [
+            "var_2HpcJ['value']"
+          ]
+        },
+        {
+          "id": "var_UGl9Q",
+          "p": [
+            "var_UGl9Q['value']"
+          ]
+        },
+        {
+          "id": "var_XLPje",
+          "p": [
+            "var_XLPje['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "batching": false,
+        "inlineRefresh": false,
+        "object_type": "sdr_saved_views",
+        "record": {
+          "activityFilterValue": "{{ var_Flt97['value'] || '' }}",
+          "createdAt": "{{ Date.now() }}",
+          "filterJson": "{{ JSON.stringify((function(){ var vals = []; var base = func_CMMdk['value']; if (base) { vals.push(base); } var owners = var_Ubwj1['value'] || []; if (owners.length) { vals.push({ field: 'properties_prospectOwnerEmail', op: 'IN', values: owners }); } var stages = var_2HpcJ['value'] || []; if (stages.length) { vals.push({ field: 'properties_prospectRelationStage', op: 'IN', values: stages }); } var tags = var_UGl9Q['value'] || []; if (tags.length) { vals.push({ field: 'properties_tags', op: 'IN', values: tags }); } if (!vals.length) { return null; } if (vals.length === 1) { return vals[0]; } return { op: 'AND', values: vals }; })()) }}",
+          "name": "{{ b_33GqZ['data']['viewName'] }}",
+          "ownerId": "{{ ((func_8eVQj['value'] || {})['isActing'] && (func_8eVQj['value'] || {})['ownerEmail']) ? (func_8eVQj['value'] || {})['ownerEmail'] : ((userContext && userContext['email']) || '') }}",
+          "ownerName": "{{ ((func_8eVQj['value'] || {})['isActing'] && (func_8eVQj['value'] || {})['ownerEmail']) ? ((func_8eVQj['value'] || {})['ownerName'] || (func_8eVQj['value'] || {})['ownerEmail']) : ((userContext && userContext['name']) || '') }}",
+          "scope": "{{ b_33GqZ['data']['scope'] }}",
+          "searchText": "{{ (b_fytKF['state'] && b_fytKF['state']['search']) || '' }}",
+          "seqStatusFilter": "{{ JSON.stringify(var_XLPje['value'] || []) }}",
+          "sortOrder": "{{ (Math.max.apply(null, [0].concat((((e_6af4b708a6554636e77bb265['data']||{})['objects'])||[]).map(function(o){ return (o && o.properties && o.properties.sortOrder) || 0; }))) + 1) }}",
+          "viewCode": "custom"
+        },
+        "skipIfBlank": false,
+        "useRawPayload": false,
+        "useUuid": false,
+        "writeThroughSessionVariables": false
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "createSavedView",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 51
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af4b70fa6554636e77bb2f5",
+  "key": "e_data_source:e_6af4b70fa6554636e77bb2f5",
+  "schemaVersion": 1,
+  "version": 51
+}

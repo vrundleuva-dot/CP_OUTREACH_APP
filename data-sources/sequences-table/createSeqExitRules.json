@@ -1,0 +1,74 @@
+{
+  "entity": {
+    "createdTime": 1793135515695,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331038,
+      "deployedBy": 3,
+      "entityVersion": 162,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ad93e12db112605d1277c12",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331043,
+    "modifiedTime": 1796129331043,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_bulk_create_records",
+        "resourceVersion": 16450
+      },
+      "dP": [
+        {
+          "p": "inputs.records"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_udke0",
+          "p": [
+            "b_udke0['data']['exitConditions']"
+          ]
+        },
+        {
+          "id": "e_6a528f2c95c542323d28248b",
+          "p": [
+            "e_6a528f2c95c542323d28248b['data']['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "sdr_sequence_exit_conditions",
+        "records": "{{ (b_udke0['data']['exitConditions'] || []).map((c, i) => ({ sequenceId: e_6a528f2c95c542323d28248b['data']['id'], rule: ({ emailReplied: 'no_reply', emailNotReplied: 'reply', emailOpened: 'email_not_opened', emailNotOpened: 'email_opened', healthScore: 'health_threshold' })[c], stepKey: '', enabled: true, action: 'exit', isDefault: false, sortOrder: i })).filter((r) => r.rule) }}",
+        "skipIfBlank": false,
+        "skipUpdate": false,
+        "useRawPayload": false
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "createSeqExitRules",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 162
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ad93e12db112605d1277c12",
+  "key": "e_data_source:e_6ad93e12db112605d1277c12",
+  "schemaVersion": 1,
+  "version": 162
+}

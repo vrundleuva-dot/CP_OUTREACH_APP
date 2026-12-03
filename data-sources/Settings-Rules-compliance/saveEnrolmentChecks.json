@@ -1,0 +1,175 @@
+{
+  "entity": {
+    "createdTime": 1793135513279,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327744,
+      "deployedBy": 3,
+      "entityVersion": 157,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfc80bfe800f2db82ed880",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327751,
+    "modifiedTime": 1796129327751,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_7TTSi",
+              "payload": {
+                "description": "{{ (e_6adfc80bfe800f2db82ed880['error'] && (e_6adfc80bfe800f2db82ed880['error']['message'] || String(e_6adfc80bfe800f2db82ed880['error']))) || 'Please try again.' }}",
+                "title": "Couldn't save the enrolment checks",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_RkTRJ"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_TC28z",
+              "payload": {
+                "operationDetails": {
+                  "operation": "MERGE",
+                  "value": "{{ { \"chkOtherSeq\": (var_6JLgx['value'] || {})['chkOtherSeq'], \"chkOtherRep\": (var_6JLgx['value'] || {})['chkOtherRep'], \"chkOpenOpp\": (var_6JLgx['value'] || {})['chkOpenOpp'], \"maxSeq\": (var_6JLgx['value'] || {})['maxSeq'], \"allowReenrolment\": (var_6JLgx['value'] || {})['allowReenrolment'] !== false, \"cooldown\": (var_6JLgx['value'] || {})['cooldown'] } }}"
+                },
+                "variableId": "var_MQ8vj"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_tHxZ2"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_695eq",
+              "payload": {
+                "title": "Saved. Applies to every new enrolment.",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_I14kG"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_upsert_record",
+        "resourceVersion": 16421
+      },
+      "dP": [
+        {
+          "p": "inputs.updateFields[2].setValue"
+        },
+        {
+          "p": "inputs.updateFields[3].setValue"
+        },
+        {
+          "p": "inputs.updateFields[4].setValue"
+        },
+        {
+          "p": "inputs.updateFields[5].setValue"
+        },
+        {
+          "p": "inputs.updateFields[6].setValue"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6adfc80bb373722e3cb04618",
+          "p": [
+            "e_6adfc80bb373722e3cb04618['data']['objects'][0]['properties']['value']"
+          ]
+        },
+        {
+          "id": "var_6JLgx",
+          "p": [
+            "var_6JLgx['value']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "id": "org_enrolment",
+        "object_type": "sdr_sync_settings",
+        "skipIfBlank": false,
+        "skipSchemaValidation": true,
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.settingKey",
+            "setValue": "org_enrolment"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.scope",
+            "setValue": "org"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.syncContacts",
+            "setValue": "{{ false }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.syncLeads",
+            "setValue": "{{ false }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.value",
+            "setValue": "{{ Object.assign({}, ((v) => (v && typeof v === 'object' && !Array.isArray(v)) ? v : {})(e_6adfc80bb373722e3cb04618['data']?.['objects']?.[0]?.['properties']?.['value']), { \"activeSequence\": (var_6JLgx['value'] || {})['chkOtherSeq'] === 'block' ? 'block' : 'decide', \"otherOwner\": (var_6JLgx['value'] || {})['chkOtherRep'] === 'block' ? 'block' : 'decide', \"openOpportunity\": (var_6JLgx['value'] || {})['chkOpenOpp'] === 'block' ? 'block' : 'decide', \"maxActiveSequences\": (Number.isInteger((var_6JLgx['value'] || {})['maxSeq']) && (var_6JLgx['value'] || {})['maxSeq'] >= 1) ? (var_6JLgx['value'] || {})['maxSeq'] : null, \"allowReenrolment\": (var_6JLgx['value'] || {})['allowReenrolment'] !== false, \"reenrolCooldownDays\": (Number.isInteger((var_6JLgx['value'] || {})['cooldown']) && (var_6JLgx['value'] || {})['cooldown'] >= 1) ? (var_6JLgx['value'] || {})['cooldown'] : null }) }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.updatedById",
+            "setValue": "{{ String(userContext['id'] || '') }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.updatedAt",
+            "setValue": "{{ Date.now() }}"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "saveEnrolmentChecks",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 157
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfc80bfe800f2db82ed880",
+  "key": "e_data_source:e_6adfc80bfe800f2db82ed880",
+  "schemaVersion": 1,
+  "version": 157
+}

@@ -1,0 +1,308 @@
+{
+  "entity": {
+    "createdTime": 1794518812700,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323270,
+      "deployedBy": 3,
+      "entityVersion": 36,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af61eef746b8e003d02478e",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323276,
+    "modifiedTime": 1796129323276,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_4dLoK",
+              "payload": {
+                "description": "{{ e_6af61eef746b8e003d02478e['error']?.['message'] || 'Nothing was scheduled. Please try again.' }}",
+                "title": "Couldn't schedule the email",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_jWjel"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_HCoNO",
+              "payload": {
+                "modalId": "b_fWQ08",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "scheduled"
+                      },
+                      "property": "{{ String(e_6af61eef746b8e003d02478e['data']?.['result'] ?? '').trim().toLowerCase() }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ogK86"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_KhBAF",
+              "payload": {
+                "dataSourceId": "e_6a509cb995c542323d18ac42",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "scheduled"
+                      },
+                      "property": "{{ String(e_6af61eef746b8e003d02478e['data']?.['result'] ?? '').trim().toLowerCase() }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_WWflI"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Ies82",
+              "payload": {
+                "description": "It will send {{ new Date(Number(e_6af61eef746b8e003d02478e['data']?.['scheduledAt'] || 0)).toLocaleString('en-US', { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) }}. Cancel or reschedule any time before then.",
+                "title": "Email scheduled",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "scheduled"
+                      },
+                      "property": "{{ String(e_6af61eef746b8e003d02478e['data']?.['result'] ?? '').trim().toLowerCase() }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_jL58X"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_LDmy1",
+              "payload": {
+                "description": "{{ e_6af61eef746b8e003d02478e['data']?.['message'] || 'Nothing was scheduled. Pick a time at least a minute from now and try again.' }}",
+                "title": "Couldn't schedule the email",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "scheduled"
+                      },
+                      "property": "{{ String(e_6af61eef746b8e003d02478e['data']?.['result'] ?? '').trim().toLowerCase() }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_qFrdz"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_a4Uls",
+              "payload": {
+                "dataSourceId": "e_6ad91c83f74f296705c5910a",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "scheduled"
+                      },
+                      "property": "{{ String(e_6af61eef746b8e003d02478e['data']?.['result'] ?? '').trim().toLowerCase() }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_YydRN"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3232
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskId"
+        },
+        {
+          "p": "inputs.parameters.scheduledAt"
+        },
+        {
+          "p": "inputs.parameters.subject"
+        },
+        {
+          "p": "inputs.parameters.body"
+        },
+        {
+          "p": "inputs.parameters.ccList"
+        },
+        {
+          "p": "inputs.parameters.bccList"
+        },
+        {
+          "p": "inputs.parameters.toList"
+        },
+        {
+          "p": "inputs.parameters.enableOpenTracking"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['emails']['subject']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['emails']['emailContent']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['emails']['cc']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['emails']['bcc']"
+          ]
+        },
+        {
+          "id": "b_z95FZ",
+          "p": [
+            "b_z95FZ['data']['scheduledAt']"
+          ]
+        },
+        {
+          "id": "b_wJKRK",
+          "p": [
+            "b_wJKRK['value']"
+          ]
+        },
+        {
+          "id": "b_uFHEg",
+          "p": [
+            "b_uFHEg['plainText']"
+          ]
+        },
+        {
+          "id": "e_6ad91c83f74f296705c5910a",
+          "p": [
+            "e_6ad91c83f74f296705c5910a['data']['properties']['emails']['cc']",
+            "e_6ad91c83f74f296705c5910a['data']['properties']['emails']['bcc']"
+          ]
+        },
+        {
+          "id": "func_qTjfc",
+          "p": [
+            "func_qTjfc['value']",
+            "func_qTjfc['value']['list']"
+          ]
+        },
+        {
+          "id": "b_PXBVM",
+          "p": [
+            "b_PXBVM['value']"
+          ]
+        },
+        {
+          "id": "b_cMUC2",
+          "p": [
+            "b_cMUC2['value']"
+          ]
+        },
+        {
+          "id": "func_xJcT5",
+          "p": [
+            "func_xJcT5['value']['trackingEnabled']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af5ed11cbdeda40544c9cdd",
+        "executeOnSameVM": false,
+        "parameters": {
+          "bccList": "{{ (e_6ad91c83f74f296705c5910a['data']?.['properties']?.['emails']?.['bcc'] || e_6a509cb995c542323d18ac42['data']['object']['properties']['emails']?.['bcc'] || []).join(',') }}",
+          "body": "{{ (typeof b_uFHEg['plainText'] === 'string' && b_uFHEg['plainText'].trim() !== '') ? b_uFHEg['plainText'] : (e_6a509cb995c542323d18ac42['data']['object']['properties']['emails']?.['emailContent'] || '') }}",
+          "ccList": "{{ (e_6ad91c83f74f296705c5910a['data']?.['properties']?.['emails']?.['cc'] || e_6a509cb995c542323d18ac42['data']['object']['properties']['emails']?.['cc'] || []).join(',') }}",
+          "enableOpenTracking": "{{ b_cMUC2['value'] === undefined || b_cMUC2['value'] === null ? func_xJcT5['value']['trackingEnabled'] : b_cMUC2['value'] !== false }}",
+          "scheduledAt": "{{ new Date(b_z95FZ['data']['scheduledAt']).getTime() }}",
+          "subject": "{{ (typeof b_wJKRK['value'] === 'string' && b_wJKRK['value'].trim() !== '') ? b_wJKRK['value'] : (e_6a509cb995c542323d18ac42['data']['object']['properties']['emails']?.['subject'] || '') }}",
+          "taskId": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}",
+          "toList": "{{ Array.from(new Set([...((func_qTjfc['value'] && func_qTjfc['value']['list']) || []).map(function (x) { return String(x).trim().toLowerCase(); }), ...String(b_PXBVM['value'] || '').split(/[,;\\s]+/).map(function (s) { return s.trim().toLowerCase(); }).filter(function (s) { return s && /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(s); })].filter(Boolean))).join(',') }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "scheduleTaskEmail",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 36
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af61eef746b8e003d02478e",
+  "key": "e_data_source:e_6af61eef746b8e003d02478e",
+  "schemaVersion": 1,
+  "version": 36
+}

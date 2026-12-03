@@ -1,0 +1,198 @@
+{
+  "entity": {
+    "createdTime": 1793135513882,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328757,
+      "deployedBy": 3,
+      "entityVersion": 156,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6addcd6b0881d2257a562e0d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328764,
+    "modifiedTime": 1796129328764,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_4ow6v",
+              "payload": {
+                "description": "{{ e_6addcd6b0881d2257a562e0d['error']['message'] }}",
+                "title": "Could not clone the sequence",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_jUsWt"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_QyjYC",
+              "payload": {
+                "title": "Sequence cloned as {{ e_6addcd6b0881d2257a562e0d['data']['title'] }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "OK"
+                      },
+                      "property": "{{ e_6addcd6b0881d2257a562e0d['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_glNI4"
+          },
+          {
+            "action": {
+              "actionType": "navigateToPage",
+              "id": "act_0uZCU",
+              "payload": {
+                "history": "push",
+                "overridePageAnimation": false,
+                "pageId": "e_6a4cca1b2dae9d196020c5e1",
+                "pageInputs": {
+                  "seqId": "{{ e_6addcd6b0881d2257a562e0d['data']['newSequenceId'] }}"
+                },
+                "target": "_self"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "OK"
+                      },
+                      "property": "{{ e_6addcd6b0881d2257a562e0d['data']['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EXISTS"
+                      },
+                      "property": "{{ e_6addcd6b0881d2257a562e0d['data']['newSequenceId'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_UJzRc"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_gjZAz",
+              "payload": {
+                "title": "{{ e_6addcd6b0881d2257a562e0d['data']['message'] || 'Could not clone the sequence' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "OK"
+                      },
+                      "property": "{{ e_6addcd6b0881d2257a562e0d['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ESCFZ"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3170
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.sequenceId"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_OC5y5",
+          "p": [
+            "var_OC5y5['value']"
+          ]
+        },
+        {
+          "id": "b_oBLE6",
+          "p": [
+            "b_oBLE6['selectedRow']"
+          ]
+        },
+        {
+          "id": "func_gz1k6",
+          "p": [
+            "func_gz1k6['value']",
+            "func_gz1k6['value']['ownerEmail']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6addcc5692718f6a64f4ecd8",
+        "executeOnSameVM": false,
+        "parameters": {
+          "sequenceId": "{{ var_OC5y5['value'] || (b_oBLE6['selectedRow'] || {})['id'] }}",
+          "viewAs": "{{ (func_gz1k6['value'] || {})['isActing'] ? func_gz1k6['value']['ownerEmail'] : '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "cloneSequenceRow",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 156
+  },
+  "entityType": "e_data_source",
+  "id": "e_6addcd6b0881d2257a562e0d",
+  "key": "e_data_source:e_6addcd6b0881d2257a562e0d",
+  "schemaVersion": 1,
+  "version": 156
+}

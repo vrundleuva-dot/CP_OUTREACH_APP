@@ -1,0 +1,147 @@
+{
+  "entity": {
+    "createdTime": 1794512744493,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323527,
+      "deployedBy": 3,
+      "entityVersion": 37,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af5efae746b8e003dff678f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323532,
+    "modifiedTime": 1796129323532,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_pdgOT",
+              "payload": {
+                "title": "Could not create the snippet",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_25QWY"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_FwDA6",
+              "payload": {
+                "modalId": "b_sM5Vr",
+                "operation": "hide"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_yhyeP"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_b997J",
+              "payload": {
+                "dataSourceId": "e_6af5ef9a178a66120f738410",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_RxaJ5"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_epKLX",
+              "payload": {
+                "autoHideDuration": 2500,
+                "title": "Snippet created",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_mxGzF"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_create_record",
+        "resourceVersion": 16518
+      },
+      "dP": [
+        {
+          "p": "inputs.record.name"
+        },
+        {
+          "p": "inputs.record.category"
+        },
+        {
+          "p": "inputs.record.body"
+        },
+        {
+          "p": "inputs.record.sharing"
+        },
+        {
+          "p": "inputs.record.ownerId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_ChlQT",
+          "p": [
+            "b_ChlQT['data']['name']",
+            "b_ChlQT['data']['category']",
+            "b_ChlQT['data']['body']",
+            "b_ChlQT['data']['sharing']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "cp_snippets_for_templates",
+        "record": {
+          "body": "{{ b_ChlQT['data']['body'] }}",
+          "category": "{{ b_ChlQT['data']['category'] }}",
+          "name": "{{ b_ChlQT['data']['name'] }}",
+          "ownerId": "{{ userContext['id'] }}",
+          "sharing": "{{ b_ChlQT['data']['sharing'] }}"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5ca",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "createSnippetTab",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 37
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af5efae746b8e003dff678f",
+  "key": "e_data_source:e_6af5efae746b8e003dff678f",
+  "schemaVersion": 1,
+  "version": 37
+}

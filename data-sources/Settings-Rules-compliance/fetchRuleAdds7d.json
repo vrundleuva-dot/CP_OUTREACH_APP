@@ -1,0 +1,116 @@
+{
+  "entity": {
+    "createdTime": 1793135513055,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327480,
+      "deployedBy": 3,
+      "entityVersion": 156,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfd14ffe800f2db8300f09",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327487,
+    "modifiedTime": 1796129327487,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_niGWj",
+              "payload": {
+                "description": "{{ (e_6adfd14ffe800f2db8300f09['error'] && (e_6adfd14ffe800f2db8300f09['error']['message'] || String(e_6adfd14ffe800f2db8300f09['error']))) || 'Please reload the page to try again.' }}",
+                "title": "Couldn't load how many prospects each rule added this week",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_F37oA"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_aggregate_records",
+        "resourceVersion": 2784
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[1].filter.value"
+        }
+      ],
+      "dpOn": [],
+      "inputs": {
+        "object_type": "sdr_sequence_wise_prospects",
+        "page": {
+          "limit": 1000,
+          "offset": 0
+        },
+        "projections": [
+          {
+            "aggregationFunction": "GROUP",
+            "alias": "ruleId",
+            "name": "properties_ruleId"
+          },
+          {
+            "aggregationFunction": "DISTINCT_COUNT",
+            "alias": "added",
+            "name": "properties_prospectId"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EXISTS",
+                "value": true
+              },
+              "property": "properties_ruleId"
+            },
+            {
+              "filter": {
+                "operator": "GTE",
+                "value": "{{ new Date(new Date().setHours(0, 0, 0, 0)).getTime() - 518400000 }}"
+              },
+              "property": "cTm"
+            },
+            {
+              "filter": {
+                "operator": "NOT_EQUAL",
+                "value": "FAILED"
+              },
+              "property": "properties_status"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchRuleAdds7d",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 156
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfd14ffe800f2db8300f09",
+  "key": "e_data_source:e_6adfd14ffe800f2db8300f09",
+  "schemaVersion": 1,
+  "version": 156
+}

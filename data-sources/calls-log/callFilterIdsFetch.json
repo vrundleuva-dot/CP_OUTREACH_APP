@@ -1,0 +1,103 @@
+{
+  "entity": {
+    "createdTime": 1795799594697,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321074,
+      "deployedBy": 3,
+      "entityVersion": 8,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0924e3466277122d5f68ae",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321079,
+    "modifiedTime": 1796129321079,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16561
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_3IJI5",
+          "p": [
+            "var_3IJI5['value']"
+          ]
+        },
+        {
+          "id": "var_KeXVw",
+          "p": [
+            "var_KeXVw['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "properties.taskId",
+          "properties.callOutcomeCode",
+          "properties.callPurpose"
+        ],
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_activity_latest",
+        "page": {
+          "limit": 500,
+          "paginateBy": "OFFSET"
+        },
+        "sortBy": [
+          {
+            "field": "cTm",
+            "order": "DESC"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "Call"
+              },
+              "property": "properties_taskType"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ op: 'AND', values: [{ field: 'properties_taskType', op: 'EQUAL', values: ['Call'] }].concat((var_3IJI5['value'] || []).length ? [{ field: 'properties_callOutcomeCode', op: 'IN', values: var_3IJI5['value'] }] : []).concat((var_KeXVw['value'] || []).length ? [{ field: 'properties_callPurpose', op: 'IN', values: var_KeXVw['value'] }] : []) }) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b088555f778261c391789bb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "callFilterIdsFetch",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 8
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0924e3466277122d5f68ae",
+  "key": "e_data_source:e_6b0924e3466277122d5f68ae",
+  "schemaVersion": 1,
+  "version": 8
+}

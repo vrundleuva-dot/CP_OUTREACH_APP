@@ -1,0 +1,61 @@
+{
+  "entity": {
+    "createdTime": 1795807590771,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335473,
+      "deployedBy": 3,
+      "entityVersion": 1,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6b09d3b9dfeb7c2b3836d97c",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335478,
+    "modifiedTime": 1796129335478,
+    "ownerUserId": 795,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6b097c5e466277122d7afab8",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_4MXEe['component']['content']['value']": {
+          "value": "{{ e_6b097c8c466277122d7afc90['isLoading'] ? 'Loading\u2026' : (func_f0FRf['value'] + ' of ' + (var_sVnjg['value']||[]).length + ' columns shown') }}"
+        },
+        "b_D9Vyv['component']['content']['value']": {
+          "value": "{{ func_B6dz9['value'] ? func_B6dz9['value']['label'] : '' }}"
+        },
+        "b_JQcWZ['component']['content']['value']": {
+          "value": "No fields match your search."
+        },
+        "b_QvEj4['component']['content']['value']": {
+          "value": "Reset to default"
+        },
+        "b_WH23p['component']['content']['placeholder']": {
+          "value": "Search fields"
+        },
+        "b_gisHC['component']['content']['help']": {
+          "value": "{{ (func_f0FRf['value'] === var_YnTf2['value'] && b_k6RCM['context']['item']['visible']) ? 'Minimum reached' : '' }}"
+        },
+        "b_kFg9c['component']['content']['value']": {
+          "value": "Columns"
+        },
+        "b_owpqo['component']['content']['value']": {
+          "value": "Columns"
+        },
+        "b_pw2XS['component']['content']['value']": {
+          "value": "Always shown \u00b7 first column"
+        }
+      }
+    },
+    "standard": false,
+    "version": 1
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6b09d3b9dfeb7c2b3836d97c",
+  "key": "e_i18n_namespace:e_6b09d3b9dfeb7c2b3836d97c",
+  "schemaVersion": 1,
+  "version": 1
+}

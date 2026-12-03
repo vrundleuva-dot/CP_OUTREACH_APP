@@ -1,0 +1,305 @@
+{
+  "entity": {
+    "createdTime": 1792148220203,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129336359,
+      "deployedBy": 3,
+      "entityVersion": 82,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6ace65af70b66f5702f85144",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129336367,
+    "modifiedTime": 1796129336367,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {
+        "desktop": {
+          "translations": {}
+        },
+        "mobile": {
+          "translations": {}
+        },
+        "tablet": {
+          "translations": {}
+        }
+      },
+      "interfaceComponentId": "e_6a4cc5e6d97cb61ead55cc0f",
+      "interfaceId": "ai-sdr",
+      "locale": "ar-AE",
+      "translations": {
+        "b_1SFM1['component']['content']['value']": {
+          "value": "\u0627\u0631\u062a\u062f"
+        },
+        "b_3hMBw['component']['content']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['replied'] }}%"
+        },
+        "b_7lqih['component']['content']['value']": {
+          "value": "\u062a\u0645 \u0625\u064a\u0642\u0627\u0641\u0647"
+        },
+        "b_CDtMV['component']['content']['value']": {
+          "value": "\u0627\u0631\u062a\u062f"
+        },
+        "b_CwySu['component']['content']['value']": {
+          "value": "\u0645\u0633\u0631\u062d\u064a\u0627\u062a \u0627\u0644\u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0622\u0644\u064a \u0645\u062a\u0639\u062f\u062f \u0627\u0644\u0644\u0645\u0633"
+        },
+        "b_E0WAJ['component']['content']['value']": {
+          "value": "{{ Math.round((b_tii7Q['context']['currentRow']['properties']['replied'] * (b_tii7Q['context']['currentRow']['properties']['activeCount'] + b_tii7Q['context']['currentRow']['properties']['pausedCount'] + b_tii7Q['context']['currentRow']['properties']['failedCount'] + b_tii7Q['context']['currentRow']['properties']['bouncedCount'] + b_tii7Q['context']['currentRow']['properties']['pendingCount'])) / 100) }}"
+        },
+        "b_GOyve['component']['content']['value']": {
+          "value": "\u0646\u0634\u064a\u0637"
+        },
+        "b_I8hH5['component']['content']['value']": {
+          "value": "\u062a\u0645 \u0625\u064a\u0642\u0627\u0641\u0647"
+        },
+        "b_IKCQh['component']['content']['value']": {
+          "value": "{{ b_PUBeA['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_LjoU1['component']['content']['value']": {
+          "value": "{{ Math.round((b_tii7Q['context']['currentRow']['properties']['opened'] * (b_tii7Q['context']['currentRow']['properties']['activeCount'] + b_tii7Q['context']['currentRow']['properties']['pausedCount'] + b_tii7Q['context']['currentRow']['properties']['failedCount'] + b_tii7Q['context']['currentRow']['properties']['bouncedCount'] + b_tii7Q['context']['currentRow']['properties']['pendingCount'])) / 100) }}"
+        },
+        "b_M3rr4['component']['content']['value']": {
+          "value": "{{ Math.round((b_PUBeA['context']['currentRow']['properties']['replied'] * (b_PUBeA['context']['currentRow']['properties']['activeCount'] + b_PUBeA['context']['currentRow']['properties']['pausedCount'] + b_PUBeA['context']['currentRow']['properties']['failedCount'] + b_PUBeA['context']['currentRow']['properties']['bouncedCount'] + b_PUBeA['context']['currentRow']['properties']['pendingCount'])) / 100) }}"
+        },
+        "b_OnEX3['component']['content']['schema']['layout']['field1']['ui:placeholder']": {
+          "value": "\u0623\u062f\u062e\u0644 \u0627\u0633\u0645 \u0627\u0644\u062a\u0633\u0644\u0633\u0644"
+        },
+        "b_OnEX3['component']['content']['schema']['layout']['field2']['ui:placeholder']": {
+          "value": "\u062d\u062f\u062f \u0646\u0648\u0639 \u0627\u0644\u062d\u0645\u0644\u0629"
+        },
+        "b_OnEX3['component']['content']['schema']['layout']['field3']['ui:placeholder']": {
+          "value": "\u0639\u0644\u0649 \u0633\u0628\u064a\u0644 \u0627\u0644\u0645\u062b\u0627\u0644: \u062d\u0645\u0644\u0629 \u0639\u0645\u0644\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062c\u0631"
+        },
+        "b_OnEX3['component']['content']['schema']['layout']['field4']['ui:placeholder']": {
+          "value": "\u062d\u062f\u062f \u0634\u0631\u0648\u0637 \u0627\u0644\u062e\u0631\u0648\u062c"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field1']['title']": {
+          "value": "\u0627\u0633\u0645 \u0627\u0644\u062a\u0633\u0644\u0633\u0644"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field2']['oneOf']['0']['title']": {
+          "value": "\u0627\u0644\u0635\u0627\u062f\u0631\u0629"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field2']['oneOf']['1']['title']": {
+          "value": "\u0648\u0627\u0631\u062f\u0629"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field2']['oneOf']['2']['title']": {
+          "value": "\u0627\u0644\u062a\u0646\u0634\u0626\u0629"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field2']['oneOf']['3']['title']": {
+          "value": "\u0625\u0639\u0627\u062f\u0629 \u0627\u0644\u0645\u0634\u0627\u0631\u0643\u0629"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field2']['title']": {
+          "value": "\u0646\u0648\u0639 \u0627\u0644\u062d\u0645\u0644\u0629"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field3']['title']": {
+          "value": "\u0627\u0644\u062d\u0645\u0644\u0629/\u0627\u0644\u0647\u062f\u0641"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field4']['items']['oneOf']['0']['title']": {
+          "value": "\u0627\u0644\u062e\u064a\u0627\u0631 1"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field4']['items']['oneOf']['1']['title']": {
+          "value": "\u0627\u0644\u062e\u064a\u0627\u0631 2"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field4']['items']['oneOf']['2']['title']": {
+          "value": "\u0627\u0644\u062e\u064a\u0627\u0631 3"
+        },
+        "b_OnEX3['component']['content']['schema']['schema']['properties']['field4']['title']": {
+          "value": "\u0634\u0631\u0648\u0637 \u0627\u0644\u062e\u0631\u0648\u062c"
+        },
+        "b_PUBeA['component']['content']['addOns']['topToolbar']['primaryActions']['0']['label']": {
+          "value": "\u0639\u0627\u0645\u0644 \u0627\u0644\u062a\u0635\u0641\u064a\u0629"
+        },
+        "b_PUBeA['component']['content']['addOns']['topToolbar']['primaryActions']['1']['label']": {
+          "value": "\u0628\u062d\u062b \u0628\u0643\u0644\u0645\u0629 \u0645\u0641\u062a\u0627\u062d\u064a\u0629"
+        },
+        "b_PUBeA['component']['content']['addOns']['topToolbar']['primaryActions']['2']['label']": {
+          "value": "\u0641\u0631\u0632"
+        },
+        "b_PUBeA['component']['content']['columns']['0']['label']": {
+          "value": "\u0627\u0633\u0645"
+        },
+        "b_PUBeA['component']['content']['columns']['1']['label']": {
+          "value": "\u0645\u0646\u0632\u0644\u0629"
+        },
+        "b_PUBeA['component']['content']['columns']['10']['label']": {
+          "value": "\u062a\u0645 \u0627\u0644\u0631\u062f"
+        },
+        "b_PUBeA['component']['content']['columns']['11']['label']": {
+          "value": "\u0627\u062c\u062a\u0645\u0627\u0639\u0627\u062a"
+        },
+        "b_PUBeA['component']['content']['columns']['11']['value']": {
+          "value": "2%"
+        },
+        "b_PUBeA['component']['content']['columns']['12']['label']": {
+          "value": "\u0627\u0644\u062c\u0648\u0644\u0629 \u0627\u0644\u0623\u062e\u064a\u0631\u0629"
+        },
+        "b_PUBeA['component']['content']['columns']['12']['value']": {
+          "value": "{{ Math.floor((Date.now() - b_PUBeA['context']['currentRow']['createdTime']) / 60000) < 60 ? Math.floor((Date.now() - b_PUBeA['context']['currentRow']['createdTime']) / 60000) + 'min ago' : Math.floor((Date.now() - b_PUBeA['context']['currentRow']['createdTime']) / 3600000) + 'hr ago' }}"
+        },
+        "b_PUBeA['component']['content']['columns']['13']['label']": {
+          "value": "\u0635\u0627\u062d\u0628"
+        },
+        "b_PUBeA['component']['content']['columns']['2']['label']": {
+          "value": "\u0627\u0644\u0646\u062a\u064a\u062c\u0629"
+        },
+        "b_PUBeA['component']['content']['columns']['3']['label']": {
+          "value": "\u0646\u0634\u064a\u0637"
+        },
+        "b_PUBeA['component']['content']['columns']['4']['label']": {
+          "value": "\u062a\u0648\u0642\u0641"
+        },
+        "b_PUBeA['component']['content']['columns']['5']['label']": {
+          "value": "\u0641\u0634\u0644"
+        },
+        "b_PUBeA['component']['content']['columns']['6']['label']": {
+          "value": "\u0627\u0631\u062a\u062f"
+        },
+        "b_PUBeA['component']['content']['columns']['7']['label']": {
+          "value": "\u0645\u0639\u0644\u0642"
+        },
+        "b_PUBeA['component']['content']['columns']['8']['addOns']['description']": {
+          "value": "BBB"
+        },
+        "b_PUBeA['component']['content']['columns']['8']['label']": {
+          "value": "\u0643\u0644\u064a"
+        },
+        "b_PUBeA['component']['content']['columns']['9']['label']": {
+          "value": "\u062a\u0645 \u0641\u062a\u062d\u0647"
+        },
+        "b_PUBeA['component']['content']['columns']['9']['value']": {
+          "value": "{{ b_PUBeA['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_QkJDA['component']['content']['value']": {
+          "value": "\u0642\u064a\u062f \u0627\u0644\u0627\u0646\u062a\u0638\u0627\u0631"
+        },
+        "b_UDBle['component']['content']['value']": {
+          "value": "\u0645\u062a\u0648\u0627\u0644\u064a\u0627\u062a"
+        },
+        "b_Z3Zxx['component']['content']['value']": {
+          "value": "{{ Math.round((b_PUBeA['context']['currentRow']['properties']['opened'] * (b_PUBeA['context']['currentRow']['properties']['activeCount'] + b_PUBeA['context']['currentRow']['properties']['pausedCount'] + b_PUBeA['context']['currentRow']['properties']['failedCount'] + b_PUBeA['context']['currentRow']['properties']['bouncedCount'] + b_PUBeA['context']['currentRow']['properties']['pendingCount'])) / 100) }}"
+        },
+        "b_a04yW['component']['content']['value']": {
+          "value": "\u0646\u0634\u064a\u0637"
+        },
+        "b_dxXqk['component']['content']['value']": {
+          "value": "{{ b_PUBeA['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_eB4k7['component']['content']['value']": {
+          "value": "{{ b_PUBeA['context']['currentRow']['properties']['replied'] }}%"
+        },
+        "b_fTsQ4['component']['content']['value']": {
+          "value": "{{ Math.round((b_PUBeA['context']['currentRow']['properties']['opened'] * (b_PUBeA['context']['currentRow']['properties']['activeCount'] + b_PUBeA['context']['currentRow']['properties']['pausedCount'] + b_PUBeA['context']['currentRow']['properties']['failedCount'] + b_PUBeA['context']['currentRow']['properties']['bouncedCount'] + b_PUBeA['context']['currentRow']['properties']['pendingCount'])) / 100) }}"
+        },
+        "b_gYChk['component']['content']['value']": {
+          "value": "\u062e\u0637\u0648\u0627\u062a {{ b_tii7Q['context']['currentRow']['properties']['noOfSteps'] }} \u00b7 {{ b_tii7Q['context']['currentRow']['properties']['noOfDays'] }} \u062f"
+        },
+        "b_iWAp9['component']['content']['value']": {
+          "value": "\u0641\u0634\u0644\u062a"
+        },
+        "b_joLEC['component']['content']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_n6RhL['component']['content']['value']": {
+          "value": "\u0642\u064a\u062f \u0627\u0644\u0627\u0646\u062a\u0638\u0627\u0631"
+        },
+        "b_p3dBK['component']['content']['value']": {
+          "value": "\u0625\u0646\u0634\u0627\u0621 \u062a\u0633\u0644\u0633\u0644 \u062c\u062f\u064a\u062f"
+        },
+        "b_r3JBG['component']['content']['value']": {
+          "value": "+ \u0625\u0646\u0634\u0627\u0621 \u062a\u0633\u0644\u0633\u0644"
+        },
+        "b_tii7Q['component']['content']['addOns']['topToolbar']['primaryActions']['0']['label']": {
+          "value": "\u0639\u0627\u0645\u0644 \u0627\u0644\u062a\u0635\u0641\u064a\u0629"
+        },
+        "b_tii7Q['component']['content']['addOns']['topToolbar']['primaryActions']['1']['label']": {
+          "value": "\u0628\u062d\u062b \u0628\u0643\u0644\u0645\u0629 \u0645\u0641\u062a\u0627\u062d\u064a\u0629"
+        },
+        "b_tii7Q['component']['content']['addOns']['topToolbar']['primaryActions']['2']['label']": {
+          "value": "\u0641\u0631\u0632"
+        },
+        "b_tii7Q['component']['content']['columns']['0']['label']": {
+          "value": "\u0627\u0633\u0645"
+        },
+        "b_tii7Q['component']['content']['columns']['1']['label']": {
+          "value": "\u0645\u0646\u0632\u0644\u0629"
+        },
+        "b_tii7Q['component']['content']['columns']['10']['label']": {
+          "value": "\u062a\u0645 \u0627\u0644\u0631\u062f"
+        },
+        "b_tii7Q['component']['content']['columns']['11']['label']": {
+          "value": "\u0627\u062c\u062a\u0645\u0627\u0639\u0627\u062a"
+        },
+        "b_tii7Q['component']['content']['columns']['11']['value']": {
+          "value": "2%"
+        },
+        "b_tii7Q['component']['content']['columns']['12']['label']": {
+          "value": "\u0627\u0644\u062c\u0648\u0644\u0629 \u0627\u0644\u0623\u062e\u064a\u0631\u0629"
+        },
+        "b_tii7Q['component']['content']['columns']['12']['value']": {
+          "value": "{{ Math.floor((Date.now() - b_tii7Q['context']['currentRow']['createdTime']) / 60000) < 60 ? Math.floor((Date.now() - b_tii7Q['context']['currentRow']['createdTime']) / 60000) + 'min ago' : Math.floor((Date.now() - b_tii7Q['context']['currentRow']['createdTime']) / 3600000) + 'hr ago' }}"
+        },
+        "b_tii7Q['component']['content']['columns']['13']['label']": {
+          "value": "\u0635\u0627\u062d\u0628"
+        },
+        "b_tii7Q['component']['content']['columns']['2']['label']": {
+          "value": "\u0627\u0644\u0646\u062a\u064a\u062c\u0629"
+        },
+        "b_tii7Q['component']['content']['columns']['3']['label']": {
+          "value": "\u0646\u0634\u064a\u0637"
+        },
+        "b_tii7Q['component']['content']['columns']['4']['label']": {
+          "value": "\u062a\u0648\u0642\u0641"
+        },
+        "b_tii7Q['component']['content']['columns']['5']['label']": {
+          "value": "\u0641\u0634\u0644"
+        },
+        "b_tii7Q['component']['content']['columns']['6']['label']": {
+          "value": "\u0627\u0631\u062a\u062f"
+        },
+        "b_tii7Q['component']['content']['columns']['7']['label']": {
+          "value": "\u0645\u0639\u0644\u0642"
+        },
+        "b_tii7Q['component']['content']['columns']['8']['addOns']['description']": {
+          "value": "BBB"
+        },
+        "b_tii7Q['component']['content']['columns']['8']['label']": {
+          "value": "\u0643\u0644\u064a"
+        },
+        "b_tii7Q['component']['content']['columns']['9']['label']": {
+          "value": "\u062a\u0645 \u0641\u062a\u062d\u0647"
+        },
+        "b_tii7Q['component']['content']['columns']['9']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_uZonN['component']['content']['value']": {
+          "value": "\u062e\u0637\u0648\u0627\u062a {{ b_PUBeA['context']['currentRow']['properties']['noOfSteps'] }} \u00b7 {{ b_PUBeA['context']['currentRow']['properties']['noOfDays'] }} \u062f"
+        },
+        "b_vhMgV['component']['content']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['opened'] }}%"
+        },
+        "b_wdoZl['component']['content']['value']": {
+          "value": "\u0627\u0633\u062a\u0645\u0631"
+        },
+        "b_wr4qa['component']['content']['value']": {
+          "value": "\u0641\u0634\u0644\u062a"
+        },
+        "b_x2ijm['component']['content']['value']": {
+          "value": "\u0625\u0644\u063a\u0627\u0621"
+        },
+        "b_zuL0S['component']['content']['value']": {
+          "value": "{{ Math.round((b_tii7Q['context']['currentRow']['properties']['opened'] * (b_tii7Q['context']['currentRow']['properties']['activeCount'] + b_tii7Q['context']['currentRow']['properties']['pausedCount'] + b_tii7Q['context']['currentRow']['properties']['failedCount'] + b_tii7Q['context']['currentRow']['properties']['bouncedCount'] + b_tii7Q['context']['currentRow']['properties']['pendingCount'])) / 100) }}"
+        }
+      }
+    },
+    "standard": false,
+    "version": 82
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6ace65af70b66f5702f85144",
+  "key": "e_i18n_namespace:e_6ace65af70b66f5702f85144",
+  "schemaVersion": 1,
+  "version": 82
+}

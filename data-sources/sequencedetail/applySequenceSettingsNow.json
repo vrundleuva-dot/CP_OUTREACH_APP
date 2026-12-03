@@ -1,0 +1,183 @@
+{
+  "entity": {
+    "createdTime": 1793135513930,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328815,
+      "deployedBy": 3,
+      "entityVersion": 156,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6addbf40925d282255266cef",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328821,
+    "modifiedTime": 1796129328821,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_clNdm",
+              "payload": {
+                "title": "Settings saved, but applying them to active prospects failed: {{(e_6addbf40925d282255266cef['error'] && e_6addbf40925d282255266cef['error']['message']) || 'the request failed'}}",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_9cbBZ"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_duiOd",
+              "payload": {
+                "title": "Settings saved. Applied to {{e_6addbf40925d282255266cef['data']['woken']}} active prospect(s); their next steps are rescheduled within about a minute.",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{e_6addbf40925d282255266cef['data']['status']}}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "GT",
+                        "value": "0"
+                      },
+                      "property": "{{e_6addbf40925d282255266cef['data']['woken']}}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_lrMw7"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_hWRRs",
+              "payload": {
+                "title": "Settings saved. No active prospects to update.",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{e_6addbf40925d282255266cef['data']['status']}}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "LTE",
+                        "value": "0"
+                      },
+                      "property": "{{e_6addbf40925d282255266cef['data']['woken']}}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_YDMLn"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_R6qu5",
+              "payload": {
+                "title": "Settings saved, but applying them to active prospects failed: {{e_6addbf40925d282255266cef['data']['message'] || 'no result'}}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{e_6addbf40925d282255266cef['data']['status']}}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_NU589"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3170
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.sequenceId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6addbdd992718f6a64dd2725",
+        "executeOnSameVM": false,
+        "parameters": {
+          "sequenceId": "{{pageInputs['seqId']}}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "applySequenceSettingsNow",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 156
+  },
+  "entityType": "e_data_source",
+  "id": "e_6addbf40925d282255266cef",
+  "key": "e_data_source:e_6addbf40925d282255266cef",
+  "schemaVersion": 1,
+  "version": 156
+}

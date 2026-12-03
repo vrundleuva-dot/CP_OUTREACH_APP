@@ -1,0 +1,380 @@
+{
+  "entity": {
+    "createdTime": 1792148220429,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129336782,
+      "deployedBy": 3,
+      "entityVersion": 82,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6ace656f70b66f5702f84d46",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129336789,
+    "modifiedTime": 1796129336789,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {
+        "desktop": {},
+        "mobile": {},
+        "tablet": {}
+      },
+      "interfaceComponentId": "e_6a4cca1b2dae9d196020c5ca",
+      "interfaceId": "ai-sdr",
+      "locale": "ar-AE",
+      "translations": {
+        "b_0Wpg0['component']['content']['value']": {
+          "value": ""
+        },
+        "b_19GBA['component']['content']['options']['data']['0']['label']": {
+          "value": ""
+        },
+        "b_19GBA['component']['content']['options']['data']['1']['label']": {
+          "value": ""
+        },
+        "b_2CNJk['component']['content']['value']": {
+          "value": ""
+        },
+        "b_2HC9u['component']['content']['value']": {
+          "value": ""
+        },
+        "b_2KSJp['component']['content']['value']": {
+          "value": "{{ (t => { if (!t) return ''; if (t < 1e11) t = t * 1000; const h = Math.max(0, Math.floor((Date.now() - t) / 3600000)); const d = Math.floor(h / 24); return d > 0 ? 'Last edited ' + d + (d === 1 ? ' day' : ' days') + ' ago' : 'Last edited ' + h + (h === 1 ? ' hour' : ' hours') + ' ago'; })(Number(b_mPoHB?.['context']?.['item']?.['properties']?.['lastEditedTimeEpoch'])) }}"
+        },
+        "b_3EG1S['component']['content']['value']": {
+          "value": ""
+        },
+        "b_3rJYr['component']['content']['label']": {
+          "value": "V {{ b_hiyte['context']['item']['properties']['currentVersion'] }}"
+        },
+        "b_3weFh['component']['content']['value']": {
+          "value": ""
+        },
+        "b_4YFa2['component']['content']['value']": {
+          "value": "\u062a\u062d\u0631\u064a\u0631"
+        },
+        "b_4cU5f['component']['content']['value']": {
+          "value": "\u062a\u0645 \u0627\u0644\u062a\u0639\u062f\u064a\u0644 \u0627\u0644\u0623\u062e\u064a\u0631"
+        },
+        "b_4ti3y['component']['content']['value']": {
+          "value": "\u0645\u0643\u0631\u0631"
+        },
+        "b_5n77r['component']['content']['value']": {
+          "value": "{{ (t => { if (!t) return ''; if (t < 1e11) t = t * 1000; const h = Math.max(0, Math.floor((Date.now() - t) / 3600000)); const d = Math.floor(h / 24); return d > 0 ? 'Last edited ' + d + (d === 1 ? ' day' : ' days') + ' ago' : 'Last edited ' + h + (h === 1 ? ' hour' : ' hours') + ' ago'; })(Number(b_AyLdg?.['context']?.['item']?.['properties']?.['lastEditedTimeEpoch'])) }}"
+        },
+        "b_5pWwP['component']['content']['value']": {
+          "value": ""
+        },
+        "b_66gQl['component']['content']['value']": {
+          "value": "\u0627\u0644\u0645\u0648\u0636\u0648\u0639: "
+        },
+        "b_67o6s['component']['content']['value']": {
+          "value": ""
+        },
+        "b_6Bhlr['component']['content']['label']": {
+          "value": "\u00b7 \u0645\u0628\u0627\u0634\u0631"
+        },
+        "b_6HcCJ['component']['content']['value']": {
+          "value": "\u062c\u0645\u064a\u0639 \u0627\u0644\u0642\u0648\u0627\u0644\u0628"
+        },
+        "b_6IhLU['component']['content']['value']": {
+          "value": ""
+        },
+        "b_83TzP['component']['content']['value']": {
+          "value": "\u0627\u0644\u0645\u0648\u0636\u0648\u0639: "
+        },
+        "b_8NzUU['component']['content']['value']": {
+          "value": "Se"
+        },
+        "b_8UrYd['component']['content']['value']": {
+          "value": "\u062a\u062d\u0631\u064a\u0631"
+        },
+        "b_8YECW['component']['content']['value']": {
+          "value": "{{ (t => { if (!t) return ''; if (t < 1e11) t = t * 1000; const h = Math.max(0, Math.floor((Date.now() - t) / 3600000)); const d = Math.floor(h / 24); return d > 0 ? 'Last edited ' + d + (d === 1 ? ' day' : ' days') + ' ago' : 'Last edited ' + h + (h === 1 ? ' hour' : ' hours') + ' ago'; })(Number(b_hiyte?.['context']?.['item']?.['properties']?.['lastEditedTimeEpoch'])) }}"
+        },
+        "b_9vc7m['component']['content']['value']": {
+          "value": "\u062d\u0630\u0641"
+        },
+        "b_Amg4t['component']['content']['addOns']['tooltip']['content']": {
+          "value": "\u0623\u063a\u0644\u0642"
+        },
+        "b_BuNNm['component']['content']['label']": {
+          "value": "V {{ b_sF4XI['context']['item']['properties']['currentVersion'] }}"
+        },
+        "b_DRPVq['component']['content']['value']": {
+          "value": "\u062d\u0630\u0641"
+        },
+        "b_DWDSC['component']['content']['value']": {
+          "value": "\u0625\u0646\u0634\u0627\u0621 \u062e\u0637 \u0623\u0633\u0627\u0633 \u0645\u0646 \u0627\u0644\u0627\u062a\u0641\u0627\u0642\u064a\u0627\u062a \u0627\u0644\u062d\u0627\u0644\u064a\u0629"
+        },
+        "b_DzeQA['component']['content']['value']": {
+          "value": "\u0642\u0645 \u0628\u062a\u0639\u064a\u064a\u0646\u0647 \u0643\u0645\u062b\u0628\u062a"
+        },
+        "b_Ek6vv['component']['content']['value']": {
+          "value": "\u0645\u0646 \u0627\u0644\u0623\u0644\u0641 \u0625\u0644\u0649 \u0627\u0644\u064a\u0627\u0621"
+        },
+        "b_FIi9x['component']['content']['value']": {
+          "value": ""
+        },
+        "b_FQIuE['component']['content']['value']": {
+          "value": "\u0639\u0631\u0636"
+        },
+        "b_HprQD['component']['content']['value']": {
+          "value": "\u0627\u0628\u062a\u0643\u0631 \u0645\u0646 \u0627\u0644\u0623\u0645\u062b\u0644\u0629"
+        },
+        "b_Ju6Zd['component']['content']['value']": {
+          "value": ""
+        },
+        "b_KOoKt['component']['content']['value']": {
+          "value": "\u062a\u062d\u0631\u064a\u0631"
+        },
+        "b_L8WxK['component']['content']['label']": {
+          "value": "V {{ b_mPoHB['context']['item']['properties']['currentVersion'] }}"
+        },
+        "b_OZmh8['component']['content']['value']": {
+          "value": ""
+        },
+        "b_PntB3['component']['content']['value']": {
+          "value": "\u0625\u0646\u0634\u0627\u0621 \u0642\u0627\u0644\u0628"
+        },
+        "b_QKmKx['component']['content']['value']": {
+          "value": "\u062a\u0645"
+        },
+        "b_RBFno['component']['content']['addOns']['topToolbar']['primaryActions']['0']['label']": {
+          "value": ""
+        },
+        "b_RBFno['component']['content']['addOns']['topToolbar']['primaryActions']['1']['label']": {
+          "value": ""
+        },
+        "b_RBFno['component']['content']['addOns']['topToolbar']['primaryActions']['2']['label']": {
+          "value": ""
+        },
+        "b_RBFno['component']['content']['addOns']['topToolbar']['primaryActions']['3']['label']": {
+          "value": ""
+        },
+        "b_RBFno['component']['content']['addOns']['topToolbar']['primaryActions']['4']['label']": {
+          "value": ""
+        },
+        "b_RBFno['component']['content']['columns']['2']['label']": {
+          "value": ""
+        },
+        "b_RBFno['component']['content']['columns']['3']['addOns']['fallbackValue']": {
+          "value": ""
+        },
+        "b_RBFno['component']['content']['columns']['3']['label']": {
+          "value": ""
+        },
+        "b_RBFno['component']['content']['columns']['4']['label']": {
+          "value": ""
+        },
+        "b_RBFno['component']['content']['columns']['5']['addOns']['fallbackValue']": {
+          "value": ""
+        },
+        "b_RBFno['component']['content']['columns']['5']['label']": {
+          "value": ""
+        },
+        "b_RBFno['component']['content']['rowActions']['0']['label']": {
+          "value": ""
+        },
+        "b_SmFl4['component']['content']['value']": {
+          "value": ""
+        },
+        "b_TMpHH['component']['content']['value']": {
+          "value": "\u0627\u0644\u0645\u0648\u0633\u0627\u062f \u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645"
+        },
+        "b_Tmrr3['component']['content']['value']": {
+          "value": "\u0645\u0639\u062f\u0644 \u0627\u0644\u0627\u062c\u062a\u0645\u0627\u0639"
+        },
+        "b_To8hc['component']['content']['label']": {
+          "value": "V {{ b_AyLdg['context']['item']['properties']['currentVersion'] }}"
+        },
+        "b_VVPur['component']['content']['value']": {
+          "value": "\u0645\u0643\u0631\u0631"
+        },
+        "b_XZEtn['component']['content']['value']": {
+          "value": "\u0639\u0631\u0636"
+        },
+        "b_YQyUn['component']['content']['value']": {
+          "value": ""
+        },
+        "b_YVHvi['component']['content']['value']": {
+          "value": "\u0625\u0646\u0634\u0627\u0621 \u0642\u0627\u0644\u0628"
+        },
+        "b_ZH2HL['component']['content']['value']": {
+          "value": "\u062d\u0630\u0641 \u0646\u0645\u0648\u0630\u062c \u0627\u0644\u0627\u062a\u0641\u0627\u0642\u064a\u0629 \u0623\u0648 \u0627\u062e\u062a\u064a\u0627\u0631\u0647 (.docx)"
+        },
+        "b_ZlhH8['component']['content']['value']": {
+          "value": "\u0623\u0639\u0644\u0649 \u0645\u0639\u062f\u0644 \u0631\u062f"
+        },
+        "b_aQLi5['component']['content']['inputs']['templateId']": {
+          "value": "e_6a4ca1c095c542323dfac10d"
+        },
+        "b_adcBm['component']['content']['items']['0']['label']": {
+          "value": ""
+        },
+        "b_adcBm['component']['content']['items']['1']['label']": {
+          "value": ""
+        },
+        "b_adcBm['component']['content']['items']['2']['label']": {
+          "value": ""
+        },
+        "b_adcBm['component']['content']['items']['3']['label']": {
+          "value": ""
+        },
+        "b_atFu9['component']['content']['value']": {
+          "value": "\u062a\u062d\u0631\u064a\u0631"
+        },
+        "b_bqiJr['component']['content']['placeholder']": {
+          "value": "\u0642\u0648\u0627\u0644\u0628 \u0627\u0644\u0628\u062d\u062b..."
+        },
+        "b_btn_edit['component']['content']['value']": {
+          "value": "\u062a\u062d\u0631\u064a\u0631"
+        },
+        "b_btn_improve['component']['content']['value']": {
+          "value": "\u0639\u0631\u0636"
+        },
+        "b_cJxzS['component']['content']['value']": {
+          "value": ""
+        },
+        "b_crv1u['component']['content']['value']": {
+          "value": ""
+        },
+        "b_eE5xX['component']['content']['value']": {
+          "value": ""
+        },
+        "b_fCqSb['component']['content']['schema']['layout']['field4']['ui:placeholder']": {
+          "value": ""
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field1']['oneOf']['0']['title']": {
+          "value": "\u062c\u0645\u064a\u0639 \u0627\u0644\u0645\u0627\u0644\u0643\u064a\u0646"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field1']['oneOf']['1']['title']": {
+          "value": ""
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field1']['oneOf']['2']['title']": {
+          "value": ""
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field1']['oneOf']['3']['title']": {
+          "value": ""
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field1']['title']": {
+          "value": "\u0645\u0627\u0644\u0643/\u0641\u0631\u064a\u0642"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field2']['oneOf']['0']['title']": {
+          "value": "\u062c\u0645\u064a\u0639 \u0627\u0644\u062d\u0627\u0644\u0627\u062a"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field2']['oneOf']['1']['title']": {
+          "value": "\u0646\u0634\u064a\u0637"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field2']['oneOf']['2']['title']": {
+          "value": "\u0645\u0633\u0648\u062f\u0629"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field2']['oneOf']['3']['title']": {
+          "value": "\u0645\u0624\u0631\u0634\u0641"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field2']['title']": {
+          "value": "\u0627\u0644\u062d\u0627\u0644\u0629"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field3']['oneOf']['0']['title']": {
+          "value": "\u062c\u0645\u064a\u0639 \u0627\u0644\u0627\u0633\u062a\u062e\u062f\u0627\u0645\u0627\u062a"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field3']['oneOf']['1']['title']": {
+          "value": "\u0641\u064a \u0627\u0644\u062a\u0633\u0644\u0633\u0644\u0627\u062a"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field3']['oneOf']['2']['title']": {
+          "value": "\u0644\u064a\u0633 \u0628\u0627\u0644\u062a\u0633\u0644\u0633\u0644\u0627\u062a"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field3']['title']": {
+          "value": "\u0627\u0644\u0627\u0633\u062a\u062e\u062f\u0627\u0645"
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field4']['oneOf']['0']['title']": {
+          "value": ""
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field4']['oneOf']['1']['title']": {
+          "value": ""
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field4']['oneOf']['2']['title']": {
+          "value": ""
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field4']['oneOf']['3']['title']": {
+          "value": ""
+        },
+        "b_fCqSb['component']['content']['schema']['schema']['properties']['field4']['title']": {
+          "value": "\u0627\u0644\u0623\u062f\u0627\u0621"
+        },
+        "b_fCqSb['events']['0']['action']['payload']['title']": {
+          "value": ""
+        },
+        "b_fPqrY['component']['content']['value']": {
+          "value": "\u0639\u0631\u0636"
+        },
+        "b_gf19x['component']['content']['value']": {
+          "value": "\u0645\u0639\u062f\u0644 \u0627\u0644\u0631\u062f"
+        },
+        "b_i2Ni2['component']['content']['value']": {
+          "value": ""
+        },
+        "b_krtSA['component']['content']['value']": {
+          "value": ""
+        },
+        "b_pF0zF['component']['content']['primaryActions']['0']['label']": {
+          "value": "\u0639\u0627\u0645\u0644 \u0627\u0644\u062a\u0635\u0641\u064a\u0629"
+        },
+        "b_pIH1I['component']['content']['value']": {
+          "value": "{{ (t => { if (!t) return ''; if (t < 1e11) t = t * 1000; const h = Math.max(0, Math.floor((Date.now() - t) / 3600000)); const d = Math.floor(h / 24); return d > 0 ? 'Last edited ' + d + (d === 1 ? ' day' : ' days') + ' ago' : 'Last edited ' + h + (h === 1 ? ' hour' : ' hours') + ' ago'; })(Number(b_sF4XI?.['context']?.['item']?.['properties']?.['lastEditedTimeEpoch'])) }}"
+        },
+        "b_preview_subject_row['component']['content']['value']": {
+          "value": "\u0627\u0644\u0645\u0648\u0636\u0648\u0639: "
+        },
+        "b_q3qX8['component']['content']['label']": {
+          "value": "\u0642\u0645 \u0628\u0627\u0644\u0625\u0641\u0644\u0627\u062a \u0623\u0648 \u0627\u0644\u0646\u0642\u0631 \u0644\u062a\u062d\u0645\u064a\u0644.docx"
+        },
+        "b_sNh6M['component']['content']['value']": {
+          "value": ""
+        },
+        "b_swmJY['component']['content']['value']": {
+          "value": "\u0642\u0645 \u0628\u0641\u0643"
+        },
+        "b_tCyCN['component']['content']['value']": {
+          "value": ""
+        },
+        "b_tNfZR['component']['content']['value']": {
+          "value": "\u0645\u0639\u062f\u0644 \u0627\u0644\u0641\u062a\u062d"
+        },
+        "b_tztQu['component']['content']['value']": {
+          "value": "\u0627\u0644\u0645\u0648\u0636\u0648\u0639: "
+        },
+        "b_uGer2['component']['content']['value']": {
+          "value": ""
+        },
+        "b_w8OFX['component']['content']['value']": {
+          "value": ""
+        },
+        "b_wKYt6['component']['content']['value']": {
+          "value": "\u062a\u0645 \u0627\u0633\u062a\u062e\u062f\u0627\u0645\u0647 \u0645\u0624\u062e\u0631\u064b\u0627"
+        },
+        "b_wbmSh['component']['content']['value']": {
+          "value": ""
+        },
+        "b_x7mp2['component']['content']['value']": {
+          "value": "\u062a\u062d\u0645\u064a\u0644 \u0627\u0644\u0642\u0627\u0644\u0628"
+        },
+        "b_xRdGq['component']['content']['value']": {
+          "value": ""
+        },
+        "b_ztaW5['component']['content']['label']": {
+          "value": "V {{ e_6a4d431fac1c9e65047e0ce8['data']['properties']['currentVersion'] }}"
+        }
+      }
+    },
+    "standard": false,
+    "version": 82
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6ace656f70b66f5702f84d46",
+  "key": "e_i18n_namespace:e_6ace656f70b66f5702f84d46",
+  "schemaVersion": 1,
+  "version": 82
+}

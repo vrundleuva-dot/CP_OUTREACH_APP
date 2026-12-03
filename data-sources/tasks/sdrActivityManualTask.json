@@ -1,0 +1,89 @@
+{
+  "entity": {
+    "createdTime": 1792148215408,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331922,
+      "deployedBy": 3,
+      "entityVersion": 175,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a59f51b87cd3b7aa8d98f1f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331928,
+    "modifiedTime": 1796129331928,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_739Jg",
+              "payload": {
+                "description": "{{ e_6a59f51b87cd3b7aa8d98f1f['error']?.['message'] || 'Please try again.' }}",
+                "title": "Couldn't log the manual task activity",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_AMiIj"
+          }
+        ],
+        "successEvents": []
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 417
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.id"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a59e82778da0d19828f0cef",
+        "distributeLoad": false,
+        "parameters": {
+          "id": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": false,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "sdrActivityManualTask",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 175
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a59f51b87cd3b7aa8d98f1f",
+  "key": "e_data_source:e_6a59f51b87cd3b7aa8d98f1f",
+  "schemaVersion": 1,
+  "version": 175
+}

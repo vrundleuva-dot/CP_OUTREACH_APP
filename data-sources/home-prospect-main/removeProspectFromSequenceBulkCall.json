@@ -1,0 +1,673 @@
+{
+  "entity": {
+    "createdTime": 1794822446906,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322847,
+      "deployedBy": 3,
+      "entityVersion": 16,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6afab9818483d94941b557ff",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322854,
+    "modifiedTime": 1796129322854,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_ZB9BT",
+              "payload": {
+                "operationDetails": {
+                  "operation": "APPEND",
+                  "value": "{{ [{\"name\": (var_aV9JJ['value']||{})['name'] || 'this prospect', \"ok\": false, \"reason\": (e_6afab9818483d94941b557ff['error']['message'] || 'Could not remove')}] }}"
+                },
+                "variableId": "var_HA24D"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_n6RIs"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_mWGSp",
+              "payload": {
+                "operationDetails": {
+                  "operation": "INCREMENT_BY",
+                  "value": 1
+                },
+                "variableId": "var_bto3p"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Bunps"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_gZT81",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (func_SDHuo['value']['removable']||[])[var_bto3p['value']] || {} }}"
+                },
+                "variableId": "var_aV9JJ"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "LT",
+                        "value": "{{ (func_SDHuo['value']['removable']||[]).length }}"
+                      },
+                      "property": "{{ var_bto3p['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_ma3cY"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_3Cpxp",
+              "payload": {
+                "dataSourceId": "e_6afab9818483d94941b557ff",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "LT",
+                        "value": "{{ (func_SDHuo['value']['removable']||[]).length }}"
+                      },
+                      "property": "{{ var_bto3p['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_09JBZ"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_NC63D",
+              "payload": {
+                "functionId": "func_25NBd"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GTE",
+                        "value": "{{ (func_SDHuo['value']['removable']||[]).length }}"
+                      },
+                      "property": "{{ var_bto3p['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_vi3HV"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_oHtax",
+              "payload": {
+                "title": "{{ func_25NBd['value']['title'] }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GTE",
+                        "value": "{{ (func_SDHuo['value']['removable']||[]).length }}"
+                      },
+                      "property": "{{ var_bto3p['value'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ func_25NBd['value']['allGood'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_N628Q"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_0IJHV",
+              "payload": {
+                "title": "{{ func_25NBd['value']['title'] }}",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GTE",
+                        "value": "{{ (func_SDHuo['value']['removable']||[]).length }}"
+                      },
+                      "property": "{{ var_bto3p['value'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ func_25NBd['value']['allGood'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_CsiU7"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_MNZX7",
+              "payload": {
+                "modalId": "b_sqVMF",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GTE",
+                        "value": "{{ (func_SDHuo['value']['removable']||[]).length }}"
+                      },
+                      "property": "{{ var_bto3p['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_bNW58"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_BCuq3",
+              "payload": {
+                "dataSourceId": "e_6ade0f185236864dd83ca99e",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GTE",
+                        "value": "{{ (func_SDHuo['value']['removable']||[]).length }}"
+                      },
+                      "property": "{{ var_bto3p['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_jk0fq"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_9PLuI",
+              "payload": {
+                "dataSourceId": "e_6adc78fc5236864dd81158ff",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GTE",
+                        "value": "{{ (func_SDHuo['value']['removable']||[]).length }}"
+                      },
+                      "property": "{{ var_bto3p['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_GGGRn"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_wf18i",
+              "payload": {
+                "operationDetails": {
+                  "operation": "APPEND",
+                  "value": "{{ [{\"name\": (var_aV9JJ['value']||{})['name'] || 'this prospect', \"ok\": (e_6afab9818483d94941b557ff['data']||{})['ok'] === true, \"reason\": (e_6afab9818483d94941b557ff['data']||{})['ok'] === true ? '' : (((e_6afab9818483d94941b557ff['data']||{})['message']) || (((((e_6afab9818483d94941b557ff['data']||{})['results']) || [])[0] || {})['error']) || 'Could not remove')}] }}"
+                },
+                "variableId": "var_HA24D"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ZnMmR"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_dC5MU",
+              "payload": {
+                "operationDetails": {
+                  "operation": "INCREMENT_BY",
+                  "value": 1
+                },
+                "variableId": "var_bto3p"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ryvcz"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_mEG4F",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (func_SDHuo['value']['removable']||[])[var_bto3p['value']] || {} }}"
+                },
+                "variableId": "var_aV9JJ"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "LT",
+                        "value": "{{ (func_SDHuo['value']['removable']||[]).length }}"
+                      },
+                      "property": "{{ var_bto3p['value'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "go"
+                      },
+                      "property": "{{ ['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6afab9818483d94941b557ff['data'] || {})['code']) === -1 ? 'go' : 'stop' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_u0gNC"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_oXcuu",
+              "payload": {
+                "dataSourceId": "e_6afab9818483d94941b557ff",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "LT",
+                        "value": "{{ (func_SDHuo['value']['removable']||[]).length }}"
+                      },
+                      "property": "{{ var_bto3p['value'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "go"
+                      },
+                      "property": "{{ ['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6afab9818483d94941b557ff['data'] || {})['code']) === -1 ? 'go' : 'stop' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_xfDK7"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_qlg4l",
+              "payload": {
+                "functionId": "func_25NBd"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GTE",
+                        "value": "{{ (func_SDHuo['value']['removable']||[]).length }}"
+                      },
+                      "property": "{{ var_bto3p['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Ta95S"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_UO9Yc",
+              "payload": {
+                "title": "{{ func_25NBd['value']['title'] }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GTE",
+                        "value": "{{ (func_SDHuo['value']['removable']||[]).length }}"
+                      },
+                      "property": "{{ var_bto3p['value'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ func_25NBd['value']['allGood'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_roWQB"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_HSk3f",
+              "payload": {
+                "title": "{{ func_25NBd['value']['title'] }}",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GTE",
+                        "value": "{{ (func_SDHuo['value']['removable']||[]).length }}"
+                      },
+                      "property": "{{ var_bto3p['value'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ func_25NBd['value']['allGood'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_tX9ox"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_Zad9W",
+              "payload": {
+                "modalId": "b_sqVMF",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GTE",
+                        "value": "{{ (func_SDHuo['value']['removable']||[]).length }}"
+                      },
+                      "property": "{{ var_bto3p['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_O6OcR"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_1GtUE",
+              "payload": {
+                "dataSourceId": "e_6ade0f185236864dd83ca99e",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GTE",
+                        "value": "{{ (func_SDHuo['value']['removable']||[]).length }}"
+                      },
+                      "property": "{{ var_bto3p['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_C4j7i"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_weiE6",
+              "payload": {
+                "dataSourceId": "e_6adc78fc5236864dd81158ff",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "GTE",
+                        "value": "{{ (func_SDHuo['value']['removable']||[]).length }}"
+                      },
+                      "property": "{{ var_bto3p['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Bfd31"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_x8sJ1",
+              "onSuccessActions": [
+                {
+                  "actionType": "setInterfaceSessionStorage",
+                  "id": "act_jbBuM",
+                  "payload": {
+                    "operation": "REMOVE",
+                    "path": "sdrActingAs"
+                  }
+                },
+                {
+                  "actionType": "executeScript",
+                  "id": "act_Cf7BM",
+                  "payload": {
+                    "script": "setTimeout(function () {\n  e_6ade0f185236864dd83ca99e.trigger();\n  e_6adcba870881d2257a38a851.trigger();\n  e_6adcba58925d282255f85817.trigger();\n  e_6af4b708a6554636e77bb265.trigger();\n}, 500);"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "Your access to {{ sessionStorage['sdrActingAs']?.['ownerName'] || 'your colleague' }}'s work has ended",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((func_8eVQj['value'] || {})['isActing'] && (['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6afab9818483d94941b557ff['data'] || {})['code']) !== -1 || ['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6afab9818483d94941b557ff['data'] || {})['reasonCode']) !== -1)) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_w8dOj"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 397
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.prospectIds"
+        },
+        {
+          "p": "inputs.parameters.sequenceId"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_aV9JJ",
+          "p": [
+            "var_aV9JJ['value']"
+          ]
+        },
+        {
+          "id": "func_8eVQj",
+          "p": [
+            "func_8eVQj['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af4a3155add295706026920",
+        "parameters": {
+          "action": "remove_from_sequence",
+          "prospectIds": "{{ [(var_aV9JJ['value'] || {})['prospectId']].filter(Boolean) }}",
+          "sequenceId": "{{ (var_aV9JJ['value'] || {})['seqId'] || '' }}",
+          "viewAs": "{{ (func_8eVQj['value'] || {})['isActing'] ? ((func_8eVQj['value'] || {})['ownerEmail'] || '') : '' }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "removeProspectFromSequenceBulkCall",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 16
+  },
+  "entityType": "e_data_source",
+  "id": "e_6afab9818483d94941b557ff",
+  "key": "e_data_source:e_6afab9818483d94941b557ff",
+  "schemaVersion": 1,
+  "version": 16
+}

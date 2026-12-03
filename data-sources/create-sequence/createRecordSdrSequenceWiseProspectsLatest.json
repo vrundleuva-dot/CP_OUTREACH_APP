@@ -1,0 +1,111 @@
+{
+  "entity": {
+    "createdTime": 1792148215952,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333152,
+      "deployedBy": 3,
+      "entityVersion": 174,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a564c0fe37aa80dd4ab9c5a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333157,
+    "modifiedTime": 1796129333157,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_sO1xi",
+              "payload": {
+                "title": "Failed to create record",
+                "type": "success"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_TZr2I"
+          }
+        ],
+        "successEvents": []
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_create_record",
+        "resourceVersion": 810
+      },
+      "dP": [
+        {
+          "p": "inputs.record.prospectId"
+        },
+        {
+          "p": "inputs.record.sequenceId"
+        },
+        {
+          "p": "inputs.record.status"
+        },
+        {
+          "p": "inputs.record.currentStep"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_4eWPg",
+          "p": [
+            "b_4eWPg['selectedRow']['properties']['prospectId']",
+            "b_4eWPg['selectedRow']['properties']['status']",
+            "b_4eWPg['selectedRow']['properties']['currentStep']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "batching": false,
+        "object_type": "sdr_sequence_wise_prospects",
+        "record": {
+          "cur_step": 0,
+          "currentStep": "{{ b_4eWPg['selectedRow']['properties']['currentStep'] }}",
+          "prospectId": "{{ b_4eWPg['selectedRow']['properties']['prospectId'] }}",
+          "sequenceId": "{{ pageInputs['seqId'] }}",
+          "status": "{{ b_4eWPg['selectedRow']['properties']['status'] }}"
+        },
+        "skipIfBlank": false,
+        "useRawPayload": false,
+        "useUuid": false,
+        "writeThroughSessionVariables": false
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a564c0fe37aa80dd4ab9c54",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "createRecordSdrSequenceWiseProspectsLatest",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 174
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a564c0fe37aa80dd4ab9c5a",
+  "key": "e_data_source:e_6a564c0fe37aa80dd4ab9c5a",
+  "schemaVersion": 1,
+  "version": 174
+}

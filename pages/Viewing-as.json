@@ -1,0 +1,488 @@
+{
+  "entity": {
+    "createdTime": 1793465234284,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129300919,
+      "deployedBy": 3,
+      "entityVersion": 60,
+      "version": 122
+    },
+    "entityType": "e_component",
+    "id": "e_6ae6125d7a5baa53a9b7389a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129300926,
+    "modifiedTime": 1796129300926,
+    "ownerUserId": 3,
+    "properties": {
+      "blocks": {
+        "b_HrTdS": {
+          "additional": {
+            "customCSS": "[data-block-id='b_HrTdS'] {\n  background-color: #FBEEE8 !important;\n  border-color: #EDC3B2 !important;\n}\n\n[data-block-id='b_HrTdS'], [data-block-id='b_HrTdS'] * {\n  color: #B4532F !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "color": "brand",
+              "decorators": {
+                "startDecorator": "SvgEye"
+              },
+              "shape": "rounded",
+              "size": "sm",
+              "variant": "soft"
+            },
+            "componentType": "Tag",
+            "content": {
+              "label": "{{ func_We5gv['value']['bannerText'] }}"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.label"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "viewAsTag",
+          "dpOn": [
+            {
+              "id": "func_We5gv",
+              "p": [
+                "func_We5gv['value']['bannerText']"
+              ]
+            }
+          ],
+          "id": "b_HrTdS",
+          "parentId": "b_d6ZoN",
+          "v": 0,
+          "visibility": {
+            "value": false
+          }
+        },
+        "b_d6ZoN": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": true
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_woE2c",
+                "b_HrTdS",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "viewAsBar",
+          "dpOn": [
+            {
+              "id": "func_We5gv",
+              "p": [
+                "func_We5gv['value']['hasGrantors']"
+              ]
+            }
+          ],
+          "id": "b_d6ZoN",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "true"
+                    },
+                    "property": "{{ func_We5gv['value']['hasGrantors'] }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_woE2c": {
+          "additional": {
+            "customCSS": "[data-block-id='b_woE2c'] {\n  max-width: 170px !important;\n  overflow: hidden !important;\n  flex-shrink: 0 !important;\n}\n\n[data-block-id='b_woE2c'] .MuiAutocomplete-root {\n  max-width: 100% !important;\n  width: 100% !important;\n}\n\n[data-block-id='b_woE2c'] input {\n  max-width: 100% !important;\n  width: 100% !important;\n  box-sizing: border-box !important;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n  overflow: hidden;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "size": "sm",
+              "startDecorator": "SvgUsers01",
+              "styles": {
+                "maxWidth": {
+                  "custom": "170px"
+                },
+                "minWidth": {
+                  "custom": "120px"
+                }
+              }
+            },
+            "componentType": "SingleSelect",
+            "content": {
+              "defaultValue": "{{ func_We5gv['value']['selected'] }}",
+              "foreignKeyReference": {
+                "dataSource": "{{ func_We5gv['value']['options'] }}",
+                "lookupOptions": {
+                  "mappedLabel": {
+                    "key": "label",
+                    "originalKey": "label",
+                    "originalPath": "label",
+                    "path": "label"
+                  },
+                  "mappedValue": {
+                    "key": "value",
+                    "originalKey": "value",
+                    "originalPath": "value",
+                    "path": "value"
+                  }
+                }
+              },
+              "label": "",
+              "options": [
+                {
+                  "label": "Me",
+                  "value": "me"
+                }
+              ],
+              "optionsType": "LOOKUP",
+              "placeholder": "Me"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.foreignKeyReference.dataSource"
+            },
+            {
+              "p": "content.defaultValue"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "viewAsSelect",
+          "dpOn": [
+            {
+              "id": "func_We5gv",
+              "p": [
+                "func_We5gv['value']['options']",
+                "func_We5gv['value']['selected']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setInterfaceSessionStorage",
+                "id": "act_8DDU2",
+                "payload": {
+                  "operation": "SET_IN",
+                  "path": "sdrViewAs",
+                  "value": "{{ b_woE2c['value'] }}"
+                }
+              },
+              "eventType": "onChange",
+              "id": "evt_IrI8B"
+            },
+            {
+              "action": {
+                "actionType": "triggerFunction",
+                "id": "act_V1fiM",
+                "payload": {
+                  "functionId": "func_We5gv"
+                }
+              },
+              "eventType": "onChange",
+              "id": "evt_aLvzE"
+            },
+            {
+              "action": {
+                "actionType": "emitPageEvent",
+                "id": "act_qhkxl",
+                "payload": {
+                  "eventPayload": {
+                    "accessMode": "{{ func_We5gv['value']['accessMode'] }}",
+                    "scope": "{{ func_We5gv['value']['scope'] }}",
+                    "viewAs": "{{ func_We5gv['value']['viewAs'] }}",
+                    "viewAsName": "{{ func_We5gv['value']['viewAsName'] }}"
+                  },
+                  "eventType": "viewAsChanged"
+                }
+              },
+              "eventType": "onChange",
+              "id": "evt_t0hk0"
+            }
+          ],
+          "id": "b_woE2c",
+          "parentId": "b_d6ZoN",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "footer_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "footer",
+          "dpOn": [],
+          "id": "footer_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "header_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "header",
+          "dpOn": [],
+          "id": "header_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "root_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-workspace",
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "height": "h-full",
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_d6ZoN",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body",
+          "dpOn": [],
+          "id": "root_id",
+          "visibility": {
+            "value": true
+          }
+        }
+      },
+      "componentType": "MODULE",
+      "dataSources": {},
+      "events": [
+        {
+          "description": "Fired when the rep picks another owner. Payload: viewAs (email, '' for Me), accessMode (owner|view|edit), viewAsName, scope.",
+          "eventType": "viewAsChanged",
+          "label": "View as changed",
+          "payload": {
+            "properties": {
+              "accessMode": {
+                "type": "string"
+              },
+              "scope": {
+                "type": "string"
+              },
+              "viewAs": {
+                "type": "string"
+              },
+              "viewAsName": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        }
+      ],
+      "flags": {
+        "shouldUseBuiltDependencies": true
+      },
+      "inboundEvents": [],
+      "inputSchema": {
+        "schema": {
+          "properties": {
+            "scope": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "scope"
+          ]
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfaceType": "application",
+      "layout": {
+        "body": "root_id",
+        "footer": "footer_id",
+        "header": "header_id"
+      },
+      "metadata": {
+        "_blockCounter": {
+          "Avatar": 1,
+          "SingleSelect": 1,
+          "Stack": 1,
+          "Tag": 1,
+          "Typography": 1
+        },
+        "_pageEventCounter": 1,
+        "_version": 2
+      },
+      "name": "Viewing as",
+      "output": {
+        "accessMode": "{{ func_We5gv['value']['accessMode'] }}",
+        "viewAs": "{{ func_We5gv['value']['viewAs'] }}",
+        "viewAsName": "{{ func_We5gv['value']['viewAsName'] }}"
+      },
+      "outputSchema": {
+        "schema": {
+          "properties": {
+            "accessMode": {
+              "type": "string"
+            },
+            "viewAs": {
+              "type": "string"
+            },
+            "viewAsName": {
+              "type": "string"
+            }
+          },
+          "required": []
+        }
+      },
+      "pageFunctions": {
+        "func_We5gv": {
+          "createdTime": 1793462939894,
+          "dataSourceIds": [],
+          "dpOn": [
+            {
+              "id": "sessionStorage",
+              "p": [
+                "sessionStorage['sdrViewAs']"
+              ]
+            },
+            {
+              "id": "e_6ae6126ab4f0d14b27b7cab1",
+              "p": [
+                "e_6ae6126ab4f0d14b27b7cab1"
+              ]
+            },
+            {
+              "id": "pageInputs",
+              "p": [
+                "pageInputs"
+              ]
+            }
+          ],
+          "functionBody": "const ds = {{ e_6ae6126ab4f0d14b27b7cab1 }};\nconst data = (ds && ds.data) || {};\nconst inputs = {{ pageInputs }} || {};\nconst scope = String(inputs.scope || 'tasks').toLowerCase();\nconst storedRaw = {{ sessionStorage['sdrViewAs'] }};\nconst stored = typeof storedRaw === 'string' ? storedRaw : '';\nconst lower = function (value) {\n  return String(value || '').trim().toLowerCase();\n};\nconst ownerEmails = Array.isArray(data.ownerEmails) ? data.ownerEmails : [];\nconst me = String(data.me || ownerEmails[0] || '').trim();\nconst meKey = lower(me);\nconst listKeys = {\n  tasks: ['taskOwners', 'taskEditOwners'],\n  sequences: ['sequenceOwners', 'sequenceEditOwners'],\n  meetings: ['meetingOwners', 'meetingEditOwners'],\n  prospects: ['prospectOwners', 'prospectEditOwners'],\n  accounts: ['accountOwners', 'accountEditOwners'],\n  opportunities: ['opportunityOwners', 'opportunityEditOwners'],\n};\nconst keys = listKeys[scope] || listKeys.tasks;\nconst asList = function (value) {\n  return Array.isArray(value) ? value.filter(function (item) { return !!item; }) : [];\n};\nconst viewList = asList(data[keys[0]]);\nconst editList = asList(data[keys[1]]);\nconst editKeys = editList.map(lower);\nconst names = {};\nasList(data.owners).forEach(function (owner) {\n  if (owner && owner.email) {\n    names[lower(owner.email)] = owner.name || '';\n  }\n});\nasList(data.grants).forEach(function (grant) {\n  const key = lower(grant && grant.grantorEmail);\n  if (key && !names[key]) {\n    names[key] = grant.grantorName || '';\n  }\n});\nconst seen = {};\nconst grantors = [];\nviewList.concat(editList).forEach(function (email) {\n  const key = lower(email);\n  if (!key || key === meKey || seen[key]) {\n    return;\n  }\n  seen[key] = true;\n  grantors.push({\n    key: key,\n    email: String(email).trim(),\n    name: names[key] || String(email).trim(),\n    mode: editKeys.indexOf(key) >= 0 ? 'edit' : 'view',\n  });\n});\nconst nouns = {\n  tasks: 'tasks',\n  sequences: 'sequences',\n  meetings: 'meetings',\n  prospects: 'prospects',\n  accounts: 'accounts',\n  opportunities: 'opportunities',\n};\nconst noun = nouns[scope] || 'records';\nconst storedKey = lower(stored);\nlet picked = null;\ngrantors.forEach(function (grantor) {\n  if (grantor.key === storedKey) {\n    picked = grantor;\n  }\n});\nconst meValue = me || 'me';\nconst options = [{ value: meValue, label: 'Me' }].concat(grantors.map(function (grantor) {\n  return {\n    value: grantor.email,\n    label: grantor.name + (grantor.mode === 'edit' ? ' \u00b7 Can edit' : ' \u00b7 View only'),\n  };\n}));\nconst modeLabel = picked && picked.mode === 'edit' ? 'Can edit' : 'View only';\n\nreturn {\n  hasGrantors: grantors.length > 0,\n  isOther: !!picked,\n  options: options,\n  selected: picked ? picked.email : meValue,\n  viewAs: picked ? picked.email : '',\n  accessMode: picked ? picked.mode : 'owner',\n  viewAsName: picked ? picked.name : '',\n  bannerText: picked ? 'Viewing ' + picked.name + \"'s \" + noun + ' \u00b7 ' + modeLabel : '',\n  me: me,\n  scope: scope,\n};\n",
+          "id": "func_We5gv",
+          "name": "viewAsModel",
+          "runBehaviour": "automatic"
+        }
+      },
+      "pageVariables": {}
+    },
+    "standard": false,
+    "version": 60
+  },
+  "entityType": "e_component",
+  "id": "e_6ae6125d7a5baa53a9b7389a",
+  "key": "e_component:e_6ae6125d7a5baa53a9b7389a",
+  "schemaVersion": 1,
+  "version": 60
+}

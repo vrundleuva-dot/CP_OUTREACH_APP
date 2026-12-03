@@ -1,0 +1,1815 @@
+{
+  "entity": {
+    "createdTime": 1795799586847,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129298932,
+      "deployedBy": 3,
+      "entityVersion": 29,
+      "version": 122
+    },
+    "entityType": "e_component",
+    "id": "e_6b097c5e466277122d7afab8",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129298947,
+    "modifiedTime": 1796129298947,
+    "ownerUserId": 795,
+    "properties": {
+      "blocks": {
+        "b_3J4M5": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#FAF9F7FF"
+                },
+                "borderRadius": {
+                  "all": "rounded-sm"
+                },
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "padding": {
+                  "x": "px-0",
+                  "y": "py-xs"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_eak0R",
+                "b_WKzbH",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "columnsLockedRow",
+          "dpOn": [],
+          "id": "b_3J4M5",
+          "parentId": "b_RQq3M",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_46Ydu": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_QvEj4",
+                "b_rXjtk",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "columnsFooterRow",
+          "dpOn": [],
+          "id": "b_46Ydu",
+          "parentId": "b_Env7C",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_4MXEe": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#6B6B6B"
+              },
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ e_6b097c8c466277122d7afc90['isLoading'] ? 'Loading\u2026' : (func_f0FRf['value'] + ' of ' + (var_sVnjg['value']||[]).length + ' columns shown') }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6b097c8c466277122d7afc90"
+          ],
+          "displayName": "columnsHeaderCount",
+          "dpOn": [
+            {
+              "id": "e_6b097c8c466277122d7afc90",
+              "p": [
+                "e_6b097c8c466277122d7afc90['isLoading']"
+              ]
+            },
+            {
+              "id": "func_f0FRf",
+              "p": [
+                "func_f0FRf['value']"
+              ]
+            },
+            {
+              "id": "var_sVnjg",
+              "p": [
+                "var_sVnjg['value']"
+              ]
+            }
+          ],
+          "id": "b_4MXEe",
+          "parentId": "b_TrWkm",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_4xtnS": {
+          "additional": {
+            "customCSS": "[data-block-id='b_4xtnS'] {\n\n}\n\n@media (max-width: 640px) {\n  [data-block-id='b_4xtnS'] {\n    width: 100% !important;\n    max-width: 100vw !important;\n  }\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "alignment": "start",
+              "offset": 8,
+              "side": "bottom",
+              "styles": {
+                "backgroundColor": "bg-primary",
+                "borderColor": {
+                  "all": {
+                    "custom": "#F0EDE8FF"
+                  }
+                },
+                "borderRadius": {
+                  "all": "12px"
+                },
+                "borderStyle": {
+                  "all": "border-solid"
+                },
+                "borderWidth": {
+                  "all": "border"
+                },
+                "height": "h-auto",
+                "minHeight": "none",
+                "minWidth": "none",
+                "padding": {
+                  "all": "p-lg"
+                },
+                "width": {
+                  "custom": "320px"
+                }
+              }
+            },
+            "componentType": "ContextualDialog",
+            "content": {
+              "pageId": "",
+              "variant": "card"
+            },
+            "slots": {
+              "body": {
+                "blockId": "b_fh3Vf",
+                "wrappedInLayout": true
+              }
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "columnsDialog",
+          "dpOn": [],
+          "id": "b_4xtnS",
+          "parentId": "root_id",
+          "v": 1
+        },
+        "b_D9Vyv": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#A0A0A0"
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ func_B6dz9['value'] ? func_B6dz9['value']['label'] : '' }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "columnsLockedLabel",
+          "dpOn": [
+            {
+              "id": "func_B6dz9",
+              "p": [
+                "func_B6dz9['value']",
+                "func_B6dz9['value']['label']"
+              ]
+            }
+          ],
+          "id": "b_D9Vyv",
+          "parentId": "b_WKzbH",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_Env7C": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_46Ydu",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "columnsFooter",
+          "dpOn": [],
+          "id": "b_Env7C",
+          "parentId": "b_J5Hy4",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_J5Hy4": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-lg"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_TrWkm",
+                "b_WH23p",
+                "b_RQq3M",
+                "b_zmbdI",
+                "b_Env7C",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "panelContent",
+          "dpOn": [],
+          "id": "b_J5Hy4",
+          "parentId": "b_fh3Vf",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_JQcWZ": {
+          "cP": [
+            {
+              "p": "visibility.conditions"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-tertiary",
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "No fields match your search."
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "visibility.conditions.payload.filters[0].property"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "columnsEmptyState",
+          "dpOn": [
+            {
+              "id": "func_ekPf7",
+              "p": [
+                "func_ekPf7['value']"
+              ]
+            }
+          ],
+          "id": "b_JQcWZ",
+          "parentId": "b_RQq3M",
+          "v": 0,
+          "visibility": {
+            "conditions": {
+              "payload": {
+                "filters": [
+                  {
+                    "filter": {
+                      "operator": "EQUAL",
+                      "value": "0"
+                    },
+                    "property": "{{ (func_ekPf7['value']||[]).length }}"
+                  }
+                ],
+                "operator": "AND"
+              },
+              "type": "filter"
+            },
+            "value": "conditions"
+          }
+        },
+        "b_QvEj4": {
+          "additional": {
+            "customCSS": "[data-block-id='b_QvEj4'] {\n  text-decoration: none !important;\n}\n\n[data-block-id='b_QvEj4']:hover {\n  background-color: var(--bg-secondary) !important;\n  text-decoration: none !important;\n}\n\n[data-block-id='b_QvEj4']:focus,\n[data-block-id='b_QvEj4']:focus-visible,\n[data-block-id='b_QvEj4']:active {\n  text-decoration: none !important;\n}",
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "content.addOns.tooltip.appearance.visibility.conditions"
+            },
+            {
+              "p": "appearance.loading"
+            },
+            {
+              "p": "appearance.disabled"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "disabled": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6b097c8c466277122d7afc8e['isLoading'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "view"
+                      },
+                      "property": "{{ (func_IITIi['value'] || {})['isView'] ? 'view' : 'owner' }}"
+                    }
+                  ],
+                  "operator": "OR"
+                },
+                "type": "filter"
+              },
+              "loading": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6b097c8cf778261c392e7ead['isLoading'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              },
+              "size": "md",
+              "startDecorator": "RefreshCcw01",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "addOns": {
+                "tooltip": {
+                  "appearance": {
+                    "visibility": {
+                      "conditions": {
+                        "payload": {
+                          "filters": [
+                            {
+                              "filter": {
+                                "operator": "EQUAL",
+                                "value": "view"
+                              },
+                              "property": "{{ (func_IITIi['value'] || {})['isView'] ? 'view' : 'owner' }}"
+                            }
+                          ],
+                          "operator": "AND"
+                        },
+                        "type": "filter"
+                      },
+                      "value": "conditions"
+                    }
+                  },
+                  "content": "{{ (func_IITIi['value'] || {})['isView'] ? 'View only access' : '' }}",
+                  "placementBehavior": "auto",
+                  "type": "text"
+                }
+              },
+              "type": "default",
+              "value": "Reset to default"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.addOns.tooltip.content"
+            },
+            {
+              "p": "content.addOns.tooltip.appearance.visibility.conditions.payload.filters[0].property"
+            },
+            {
+              "p": "appearance.loading.payload.filters[0].property"
+            },
+            {
+              "p": "appearance.disabled.payload.filters[0].property"
+            },
+            {
+              "p": "appearance.disabled.payload.filters[1].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6b097c8cf778261c392e7ead",
+            "e_6b097c8c466277122d7afc8e"
+          ],
+          "displayName": "columnsResetButton",
+          "dpOn": [
+            {
+              "id": "func_IITIi",
+              "p": [
+                "func_IITIi['value']"
+              ]
+            },
+            {
+              "id": "e_6b097c8cf778261c392e7ead",
+              "p": [
+                "e_6b097c8cf778261c392e7ead['isLoading']"
+              ]
+            },
+            {
+              "id": "e_6b097c8c466277122d7afc8e",
+              "p": [
+                "e_6b097c8c466277122d7afc8e['isLoading']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "id": "act_vwi9S",
+                "payload": {
+                  "dataSourceId": "e_6b097c8cf778261c392e7ead",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_SIEEI"
+            }
+          ],
+          "id": "b_QvEj4",
+          "parentId": "b_46Ydu",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_RQq3M": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-xs"
+                },
+                "maxHeight": {
+                  "custom": "280px"
+                },
+                "overflow": {
+                  "y": "overflow-y-auto"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_3J4M5",
+                "b_k6RCM",
+                "b_JQcWZ",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "columnsList",
+          "dpOn": [],
+          "id": "b_RQq3M",
+          "parentId": "b_J5Hy4",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_TrWkm": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_owpqo",
+                "b_4MXEe",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "columnsHeader",
+          "dpOn": [],
+          "id": "b_TrWkm",
+          "parentId": "b_J5Hy4",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_U8R93": {
+          "additional": {
+            "customCSS": "[data-block-id='b_U8R93'] {\n  cursor: grab;\n  flex-shrink: 0;\n}",
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "featured": {
+                "color": "white"
+              },
+              "size": "sm",
+              "transparent": {
+                "color": "text-tertiary"
+              },
+              "variant": "transparent"
+            },
+            "componentType": "Icon",
+            "content": {
+              "icon": "DotsVertical"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "columnsDragHandle",
+          "dpOn": [],
+          "id": "b_U8R93",
+          "parentId": "b_nrpSH",
+          "v": 0,
+          "visibility": {
+            "value": false
+          }
+        },
+        "b_WH23p": {
+          "additional": {
+            "customCSS": "[data-block-id='b_WH23p'] input {\n  height: 36px;\n  border-color: #E5E1DA;\n}",
+            "htmlAttributes": [
+              {
+                "key": "aria-label",
+                "value": "Search fields"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "size": "md",
+              "styles": {
+                "borderRadius": {
+                  "all": "8px"
+                },
+                "width": "w-full"
+              },
+              "variant": "outlined"
+            },
+            "componentType": "TextInput",
+            "content": {
+              "addOns": {},
+              "placeholder": "Search"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "columnsSearchInput",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_jfJwu",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "{{ value }}"
+                  },
+                  "variableId": "var_PWsZc"
+                }
+              },
+              "eventType": "onChange",
+              "id": "evt_QuacV"
+            }
+          ],
+          "id": "b_WH23p",
+          "parentId": "b_J5Hy4",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_WKzbH": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-0"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_D9Vyv",
+                "b_pw2XS",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "columnsLockedTextStack",
+          "dpOn": [],
+          "id": "b_WKzbH",
+          "parentId": "b_3J4M5",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_eak0R": {
+          "additional": {
+            "htmlAttributes": [
+              {
+                "key": "aria-hidden",
+                "value": "true"
+              }
+            ]
+          },
+          "component": {
+            "appearance": {
+              "featured": {
+                "color": "white"
+              },
+              "size": "sm",
+              "transparent": {
+                "color": {
+                  "custom": "#A0A0A0"
+                }
+              },
+              "variant": "transparent"
+            },
+            "componentType": "Icon",
+            "content": {
+              "icon": "SvgLock01"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "columnsLockIcon",
+          "dpOn": [],
+          "id": "b_eak0R",
+          "parentId": "b_3J4M5",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_fh3Vf": {
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "margin": {
+                  "all": "m-0"
+                },
+                "overflow": {
+                  "all": "overflow-auto"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_J5Hy4",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body1",
+          "dpOn": [],
+          "id": "b_fh3Vf",
+          "parentId": "b_4xtnS",
+          "v": 0
+        },
+        "b_gisHC": {
+          "additional": {
+            "customCSS": "[data-block-id='b_gisHC'] {\n  width: 100%;\n  box-sizing: border-box;\n  padding: 4px 0;\n  border-radius: 6px;\n}\n\n[data-block-id='b_gisHC']:hover {\n  background-color: var(--bg-secondary);\n}",
+            "isCustomCSSValid": true
+          },
+          "cP": [
+            {
+              "p": "appearance.disabled"
+            }
+          ],
+          "component": {
+            "appearance": {
+              "disabled": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filters": [
+                        {
+                          "filter": {
+                            "operator": "EQUAL",
+                            "value": "{{ var_YnTf2['value'] }}"
+                          },
+                          "property": "{{ func_f0FRf['value'] }}"
+                        },
+                        {
+                          "filter": {
+                            "operator": "EQUAL",
+                            "value": "true"
+                          },
+                          "property": "{{ b_k6RCM['context']['item']['visible'] }}"
+                        }
+                      ],
+                      "operator": "AND"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ e_6b097c8c466277122d7afc8e['isLoading'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "view"
+                      },
+                      "property": "{{ (func_IITIi['value'] || {})['isView'] ? 'view' : 'owner' }}"
+                    }
+                  ],
+                  "operator": "OR"
+                },
+                "type": "filter"
+              },
+              "size": "md"
+            },
+            "componentType": "Checkbox",
+            "content": {
+              "addOns": {
+                "label": {
+                  "appearance": {
+                    "color": {
+                      "custom": "#1A1A1A"
+                    },
+                    "variant": "text-sm",
+                    "weight": "regular"
+                  }
+                }
+              },
+              "defaultValue": "{{ b_k6RCM['context']['item']['visible'] ? 'true' : 'false' }}",
+              "help": "{{ (func_f0FRf['value'] === var_YnTf2['value'] && b_k6RCM['context']['item']['visible']) ? 'Minimum reached' : '' }}",
+              "indeterminate": false,
+              "label": "{{ b_k6RCM['context']['item']['label'] }}"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.label"
+            },
+            {
+              "p": "content.defaultValue"
+            },
+            {
+              "p": "content.help"
+            },
+            {
+              "p": "appearance.disabled.payload.filters[0].filters[0].property"
+            },
+            {
+              "p": "appearance.disabled.payload.filters[0].filters[0].filter.value"
+            },
+            {
+              "p": "appearance.disabled.payload.filters[0].filters[1].property"
+            },
+            {
+              "p": "appearance.disabled.payload.filters[1].property"
+            },
+            {
+              "p": "appearance.disabled.payload.filters[2].property"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6b097c8c466277122d7afc8e"
+          ],
+          "displayName": "columnsRowCheckbox",
+          "dpOn": [
+            {
+              "id": "b_k6RCM",
+              "p": [
+                "b_k6RCM['context']['item']['label']",
+                "b_k6RCM['context']['item']['visible']"
+              ]
+            },
+            {
+              "id": "func_f0FRf",
+              "p": [
+                "func_f0FRf['value']"
+              ]
+            },
+            {
+              "id": "var_YnTf2",
+              "p": [
+                "var_YnTf2['value']"
+              ]
+            },
+            {
+              "id": "e_6b097c8c466277122d7afc8e",
+              "p": [
+                "e_6b097c8c466277122d7afc8e['isLoading']"
+              ]
+            },
+            {
+              "id": "func_IITIi",
+              "p": [
+                "func_IITIi['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_UFuDm",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "{{ var_sVnjg['value'] }}"
+                  },
+                  "variableId": "var_sMvyR"
+                }
+              },
+              "eventType": "onCheckChange",
+              "id": "evt_WjXnc"
+            },
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_41ZM3",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "{{ (var_sVnjg['value']||[]).map(function (c) { return c.field === b_k6RCM['context']['item']['field'] ? Object.assign({}, c, { visible: (value === true || value === 'true') }) : c; }) }}"
+                  },
+                  "variableId": "var_sVnjg"
+                }
+              },
+              "eventType": "onCheckChange",
+              "id": "evt_7kltA"
+            },
+            {
+              "action": {
+                "actionType": "triggerFunction",
+                "id": "act_vtpbM",
+                "payload": {
+                  "functionId": "func_JFLyF"
+                }
+              },
+              "eventType": "onCheckChange",
+              "id": "evt_XOO2p"
+            },
+            {
+              "action": {
+                "actionType": "triggerFunction",
+                "id": "act_v1o8a",
+                "payload": {
+                  "functionId": "func_ONxeR"
+                }
+              },
+              "eventType": "onCheckChange",
+              "id": "evt_TW1Ro"
+            },
+            {
+              "action": {
+                "actionType": "emitPageEvent",
+                "id": "act_FmLcV",
+                "payload": {
+                  "eventPayload": {
+                    "visibleMap": "{{ func_JFLyF['value'] }}",
+                    "visibleOrder": "{{ func_ONxeR['value'] }}"
+                  },
+                  "eventType": "columnsChanged"
+                }
+              },
+              "eventType": "onCheckChange",
+              "id": "evt_tPdi7"
+            },
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "id": "act_RGxAV",
+                "payload": {
+                  "dataSourceId": "e_6b097c8c466277122d7afc8e",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onCheckChange",
+              "id": "evt_ts7Pn"
+            }
+          ],
+          "id": "b_gisHC",
+          "parentId": "b_nrpSH",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_k6RCM": {
+          "component": {
+            "appearance": {
+              "direction": "vertical",
+              "layout": "list",
+              "separator": {
+                "appearance": {
+                  "styles": {
+                    "backgroundColor": "bg-quaternary",
+                    "width": {
+                      "custom": "1px"
+                    }
+                  }
+                },
+                "enabled": false
+              },
+              "styles": {
+                "gap": {
+                  "all": "gap-lg"
+                }
+              }
+            },
+            "componentType": "Repeatable",
+            "content": {
+              "addOns": {},
+              "autoSelect": "none",
+              "blockId": "b_nrpSH",
+              "data": "{{ func_ekPf7['value'] }}",
+              "dragHandleBlockId": "b_U8R93",
+              "primaryKey": {
+                "key": "field",
+                "path": "field"
+              },
+              "scrollable": false,
+              "sortable": "{{ !((func_IITIi['value'] || {})['isView']) }}"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.data"
+            },
+            {
+              "p": "content.sortable"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "columnsRowsRepeatable",
+          "dpOn": [
+            {
+              "id": "func_ekPf7",
+              "p": [
+                "func_ekPf7['value']"
+              ]
+            },
+            {
+              "id": "func_IITIi",
+              "p": [
+                "func_IITIi['value']"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_d3qzN",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "{{ var_sVnjg['value'] }}"
+                  },
+                  "variableId": "var_sMvyR"
+                }
+              },
+              "eventType": "onOrderChange",
+              "id": "evt_ak3E1"
+            },
+            {
+              "action": {
+                "actionType": "triggerFunction",
+                "id": "act_bleBV",
+                "payload": {
+                  "functionId": "func_3afhE"
+                }
+              },
+              "eventType": "onOrderChange",
+              "id": "evt_N2cwx"
+            },
+            {
+              "action": {
+                "actionType": "setPageVariable",
+                "id": "act_zLqCU",
+                "payload": {
+                  "operationDetails": {
+                    "operation": "SET",
+                    "value": "{{ func_3afhE['value'] }}"
+                  },
+                  "variableId": "var_sVnjg"
+                }
+              },
+              "eventType": "onOrderChange",
+              "id": "evt_ubAc0"
+            },
+            {
+              "action": {
+                "actionType": "triggerFunction",
+                "id": "act_8uE5G",
+                "payload": {
+                  "functionId": "func_JFLyF"
+                }
+              },
+              "eventType": "onOrderChange",
+              "id": "evt_io4DV"
+            },
+            {
+              "action": {
+                "actionType": "triggerFunction",
+                "id": "act_6biuC",
+                "payload": {
+                  "functionId": "func_ONxeR"
+                }
+              },
+              "eventType": "onOrderChange",
+              "id": "evt_KrP3l"
+            },
+            {
+              "action": {
+                "actionType": "emitPageEvent",
+                "id": "act_9saKR",
+                "payload": {
+                  "eventPayload": {
+                    "visibleMap": "{{ func_JFLyF['value'] }}",
+                    "visibleOrder": "{{ func_ONxeR['value'] }}"
+                  },
+                  "eventType": "columnsChanged"
+                }
+              },
+              "eventType": "onOrderChange",
+              "id": "evt_G4GfY"
+            },
+            {
+              "action": {
+                "actionType": "controlDataSource",
+                "id": "act_wU1B1",
+                "payload": {
+                  "dataSourceId": "e_6b097c8c466277122d7afc8e",
+                  "method": "trigger"
+                }
+              },
+              "eventType": "onOrderChange",
+              "id": "evt_Vw1ha"
+            }
+          ],
+          "id": "b_k6RCM",
+          "parentId": "b_RQq3M",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kFg9c": {
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "sm",
+              "startDecorator": "SvgGear",
+              "styles": {
+                "borderRadius": {
+                  "all": "8px"
+                },
+                "width": "w-fit"
+              },
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "contentMode": "text",
+              "type": "default",
+              "value": "Columns"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "columnsButton",
+          "dpOn": [],
+          "events": [
+            {
+              "action": {
+                "actionType": "controlBlockMethod",
+                "id": "act_6ESv8",
+                "payload": {
+                  "blockId": "b_4xtnS",
+                  "methodName": "toggleContextualDialog"
+                }
+              },
+              "eventType": "onClick",
+              "id": "evt_oimqE"
+            }
+          ],
+          "id": "b_kFg9c",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_nrpSH": {
+          "additional": {
+            "customCSS": "[data-block-id='b_nrpSH'] {\n  cursor: grab;\n}\n\n[data-block-id='b_nrpSH'][data-saving='true'] {\n  opacity: 0.5;\n  pointer-events: none;\n}",
+            "htmlAttributes": [
+              {
+                "key": "data-saving",
+                "value": "{{ e_6b097c8c466277122d7afc8e['isLoading'] ? 'true' : 'false' }}"
+              },
+              {
+                "key": "title",
+                "value": "{{ (func_IITIi['value'] || {})['isView'] ? 'View only access' : '' }}"
+              }
+            ],
+            "isCustomCSSValid": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_U8R93",
+                "b_gisHC",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dP": [
+            {
+              "p": "additional.htmlAttributes[0].value"
+            },
+            {
+              "p": "additional.htmlAttributes[1].value"
+            }
+          ],
+          "dataSourceIds": [
+            "e_6b097c8c466277122d7afc8e"
+          ],
+          "displayName": "columnsRowWrapper",
+          "dpOn": [
+            {
+              "id": "e_6b097c8c466277122d7afc8e",
+              "p": [
+                "e_6b097c8c466277122d7afc8e['isLoading']"
+              ]
+            },
+            {
+              "id": "func_IITIi",
+              "p": [
+                "func_IITIi['value']"
+              ]
+            }
+          ],
+          "id": "b_nrpSH",
+          "parentId": "b_k6RCM",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_owpqo": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#1A1A1A"
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Columns"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "columnsHeaderTitle",
+          "dpOn": [],
+          "id": "b_owpqo",
+          "parentId": "b_TrWkm",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_pw2XS": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#A0A0A0"
+              },
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Always shown \u00b7 first column"
+            },
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "columnsLockedCaption",
+          "dpOn": [],
+          "id": "b_pw2XS",
+          "parentId": "b_WKzbH",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_rXjtk": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": {
+                "custom": "#A0A0A0"
+              },
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ var_upR4Q['value'] }}"
+            },
+            "slots": {}
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "columnsStatusText",
+          "dpOn": [
+            {
+              "id": "var_upR4Q",
+              "p": [
+                "var_upR4Q['value']"
+              ]
+            }
+          ],
+          "id": "b_rXjtk",
+          "parentId": "b_46Ydu",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_zmbdI": {
+          "component": {
+            "appearance": {
+              "dividerStyle": "solid",
+              "height": "h-[1px]",
+              "orientation": "horizontal",
+              "styles": {
+                "borderColor": {
+                  "all": "border-secondary"
+                }
+              },
+              "theme": "inherit",
+              "width": "w-[1px]"
+            },
+            "componentType": "Divider",
+            "content": {},
+            "slots": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "columnsDivider",
+          "dpOn": [],
+          "id": "b_zmbdI",
+          "parentId": "b_J5Hy4",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "footer_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "footer",
+          "dpOn": [],
+          "id": "footer_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "header_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "header",
+          "dpOn": [],
+          "id": "header_id",
+          "visibility": {
+            "value": false
+          }
+        },
+        "root_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-workspace",
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "height": "h-full",
+                "padding": {
+                  "all": "p-0"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_kFg9c",
+                "b_4xtnS",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body",
+          "dpOn": [],
+          "id": "root_id",
+          "visibility": {
+            "value": true
+          }
+        }
+      },
+      "componentType": "MODULE",
+      "dataSources": {},
+      "dependencies": {
+        "documentTitle": {
+          "dpOn": []
+        }
+      },
+      "documentTitle": "Column Chooser",
+      "events": [
+        {
+          "eventType": "columnsChanged",
+          "label": "Columns changed",
+          "payload": {}
+        }
+      ],
+      "flags": {
+        "shouldUseBuiltDependencies": true
+      },
+      "inboundEvents": [],
+      "inputSchema": {
+        "schema": {
+          "properties": {
+            "pageKey": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "pageKey"
+          ]
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfaceType": "application",
+      "layout": {
+        "body": "root_id",
+        "footer": "footer_id",
+        "header": "header_id"
+      },
+      "metadata": {
+        "_blockCounter": {
+          "Button": 2,
+          "Checkbox": 1,
+          "ContextualDialog": 1,
+          "Divider": 1,
+          "Icon": 2,
+          "Repeatable": 1,
+          "Stack": 9,
+          "TextInput": 1,
+          "Typography": 7
+        },
+        "_pageEventCounter": 1,
+        "_version": 2
+      },
+      "name": "Column Chooser",
+      "outputSchema": {
+        "schema": {
+          "properties": {},
+          "required": []
+        }
+      },
+      "pageFunctions": {
+        "func_3afhE": {
+          "createdTime": 1795794609214,
+          "dataSourceIds": [],
+          "dpOn": [
+            {
+              "id": "var_sVnjg",
+              "p": [
+                "var_sVnjg['value']"
+              ]
+            },
+            {
+              "id": "b_k6RCM",
+              "p": [
+                "b_k6RCM['order']"
+              ]
+            }
+          ],
+          "functionBody": "var cols = {{ var_sVnjg['value'] }} || [];\nvar newOrder = {{ b_k6RCM['order'] }} || [];\nif (!newOrder.length) return cols;\nvar byField = {};\ncols.forEach(function (c) { byField[c.field] = c; });\nvar moved = newOrder.map(function (f) { return byField[f]; }).filter(Boolean);\nvar movedSet = {};\nmoved.forEach(function (c) { movedSet[c.field] = true; });\nvar result = [];\nvar movedIdx = 0;\ncols.forEach(function (c) {\n  if (movedSet[c.field]) {\n    result.push(moved[movedIdx]);\n    movedIdx++;\n  } else {\n    result.push(c);\n  }\n});\nreturn result;",
+          "id": "func_3afhE",
+          "name": "reorderedColumns",
+          "runBehaviour": "manual"
+        },
+        "func_B6dz9": {
+          "createdTime": 1795783858123,
+          "dataSourceIds": [],
+          "dpOn": [
+            {
+              "id": "var_sVnjg",
+              "p": [
+                "var_sVnjg['value']"
+              ]
+            }
+          ],
+          "functionBody": "var cols = {{ var_sVnjg['value'] }} || [];\nvar found = null;\nfor (var i = 0; i < cols.length; i++) {\n  if (cols[i].locked) {\n    found = cols[i];\n    break;\n  }\n}\nreturn found;",
+          "id": "func_B6dz9",
+          "name": "lockedColumn",
+          "runBehaviour": "automatic"
+        },
+        "func_IITIi": {
+          "createdTime": 1795887516327,
+          "dataSourceIds": [],
+          "dpOn": [
+            {
+              "id": "sessionStorage",
+              "p": [
+                "sessionStorage['sdrActingAs']"
+              ]
+            }
+          ],
+          "functionBody": "const raw = {{ sessionStorage['sdrActingAs'] }};\nlet acting = raw;\nif (typeof raw === 'string') {\n  try {\n    acting = raw.trim().charCodeAt(0) === 123 ? JSON.parse(raw) : null;\n  } catch (e) {\n    acting = null;\n  }\n}\nif (!acting || typeof acting !== 'object') {\n  acting = null;\n}\nconst ownerEmail = String((acting && acting['ownerEmail']) || '').trim();\nconst isActing = ownerEmail !== '';\nconst mode = isActing ? String(acting['mode'] || 'view').trim().toLowerCase() : '';\n\nreturn {\n  isActing: isActing,\n  isView: isActing && mode === 'view',\n  mode: mode,\n  ownerEmail: ownerEmail,\n};",
+          "id": "func_IITIi",
+          "name": "actingCtx",
+          "runBehaviour": "automatic"
+        },
+        "func_JFLyF": {
+          "createdTime": 1795783858015,
+          "dataSourceIds": [],
+          "dpOn": [
+            {
+              "id": "var_sVnjg",
+              "p": [
+                "var_sVnjg['value']"
+              ]
+            }
+          ],
+          "functionBody": "var cols = {{ var_sVnjg['value'] }} || [];\nvar map = {};\ncols.forEach(function (c) {\n  map[c.field] = !!c.visible;\n});\nreturn map;",
+          "id": "func_JFLyF",
+          "name": "visibleMap",
+          "runBehaviour": "manual"
+        },
+        "func_ONxeR": {
+          "createdTime": 1795798828567,
+          "dataSourceIds": [],
+          "dpOn": [
+            {
+              "id": "var_sVnjg",
+              "p": [
+                "var_sVnjg['value']"
+              ]
+            }
+          ],
+          "functionBody": "var cols = {{ var_sVnjg['value'] }} || [];\nreturn cols\n  .filter(function (c) { return !!c.visible; })\n  .map(function (c) { return c.field; });",
+          "id": "func_ONxeR",
+          "name": "visibleOrder",
+          "runBehaviour": "manual"
+        },
+        "func_ekPf7": {
+          "createdTime": 1795783858089,
+          "dataSourceIds": [],
+          "dpOn": [
+            {
+              "id": "var_sVnjg",
+              "p": [
+                "var_sVnjg['value']"
+              ]
+            },
+            {
+              "id": "var_PWsZc",
+              "p": [
+                "var_PWsZc['value']"
+              ]
+            }
+          ],
+          "functionBody": "var cols = {{ var_sVnjg['value'] }} || [];\nvar term = ({{ var_PWsZc['value'] }} || '').toLowerCase();\nreturn cols.filter(function (c) {\n  if (c.locked) return false;\n  if (!term) return true;\n  return String(c.label || '').toLowerCase().indexOf(term) !== -1;\n});",
+          "id": "func_ekPf7",
+          "name": "filteredColumns",
+          "runBehaviour": "automatic"
+        },
+        "func_f0FRf": {
+          "createdTime": 1795783858052,
+          "dataSourceIds": [],
+          "dpOn": [
+            {
+              "id": "var_sVnjg",
+              "p": [
+                "var_sVnjg['value']"
+              ]
+            }
+          ],
+          "functionBody": "var cols = {{ var_sVnjg['value'] }} || [];\nreturn cols.filter(function (c) { return !!c.visible; }).length;",
+          "id": "func_f0FRf",
+          "name": "visibleCount",
+          "runBehaviour": "automatic"
+        }
+      },
+      "pageVariables": {
+        "var_2Uzz7": {
+          "createdTime": 1795783805837,
+          "id": "var_2Uzz7",
+          "initialValue": "",
+          "name": "lockedField",
+          "type": "string"
+        },
+        "var_PWsZc": {
+          "createdTime": 1795783805870,
+          "id": "var_PWsZc",
+          "initialValue": "",
+          "name": "searchText",
+          "type": "string"
+        },
+        "var_YnTf2": {
+          "createdTime": 1795783805804,
+          "id": "var_YnTf2",
+          "initialValue": "{{ 5 }}",
+          "name": "minVisible",
+          "type": "number"
+        },
+        "var_sMvyR": {
+          "createdTime": 1795783805771,
+          "id": "var_sMvyR",
+          "initialValue": "{{ [] }}",
+          "name": "previousColumns",
+          "type": "array"
+        },
+        "var_sVnjg": {
+          "createdTime": 1795783805736,
+          "id": "var_sVnjg",
+          "initialValue": "{{ [] }}",
+          "name": "columns",
+          "type": "array"
+        },
+        "var_upR4Q": {
+          "createdTime": 1795783805903,
+          "id": "var_upR4Q",
+          "initialValue": "",
+          "name": "statusText",
+          "type": "string"
+        }
+      }
+    },
+    "standard": false,
+    "version": 29
+  },
+  "entityType": "e_component",
+  "id": "e_6b097c5e466277122d7afab8",
+  "key": "e_component:e_6b097c5e466277122d7afab8",
+  "schemaVersion": 1,
+  "version": 29
+}

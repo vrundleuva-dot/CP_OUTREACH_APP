@@ -1,0 +1,193 @@
+{
+  "entity": {
+    "createdTime": 1795376438578,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322314,
+      "deployedBy": 3,
+      "entityVersion": 10,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b016cdbb8650556602ee1fb",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322319,
+    "modifiedTime": 1796129322319,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_kl17a",
+              "payload": {
+                "description": "Check your connection and try again.",
+                "title": "Couldn't end access",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_5AlvW"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_Bs75h",
+              "payload": {
+                "modalId": "b_KB1wJ",
+                "operation": "hide"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_UAnDM"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_jkVKk",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlModal",
+                  "id": "act_z5gQ3",
+                  "payload": {
+                    "modalId": "b_KB1wJ",
+                    "operation": "hide"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_84neE",
+                  "payload": {
+                    "dataSourceId": "e_6ae05e6933138b70edce68ab",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "{{ 'Access to ' + ((var_CUc4E['value'] || {})['name'] || 'their work') + ' ended' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (e_6b016cdbb8650556602ee1fb['data'] || {})['ok'] === true ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_R6YUt"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_EiaOk",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlModal",
+                  "id": "act_CRzWH",
+                  "payload": {
+                    "modalId": "b_KB1wJ",
+                    "operation": "hide"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_LftVS",
+                  "payload": {
+                    "dataSourceId": "e_6ae05e6933138b70edce68ab",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "description": "{{ (e_6b016cdbb8650556602ee1fb['data'] || {})['message'] || 'Please try again.' }}",
+                "title": "Couldn't end access",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ (e_6b016cdbb8650556602ee1fb['data'] || {})['ok'] === true ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_k1hMp"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3260
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.grantId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_CUc4E",
+          "p": [
+            "var_CUc4E['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6b01656080d33e4285f49eb0",
+        "executeOnSameVM": false,
+        "inheritParentRuntimeConnections": false,
+        "parameters": {
+          "grantId": "{{ (var_CUc4E['value'] || {})['id'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf6441dc07493166d132b1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "tmpAccessEndEarly",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 10
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b016cdbb8650556602ee1fb",
+  "key": "e_data_source:e_6b016cdbb8650556602ee1fb",
+  "schemaVersion": 1,
+  "version": 10
+}

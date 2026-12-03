@@ -1,0 +1,77 @@
+{
+  "entity": {
+    "createdTime": 1793472141941,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326242,
+      "deployedBy": 3,
+      "entityVersion": 107,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae617797a5baa53a9b7a6ff",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326249,
+    "modifiedTime": 1796129326249,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_uPv0x",
+              "payload": {
+                "description": "Try again in a moment, or switch back to your own sequences.",
+                "title": "Couldn't load these sequences",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_x5Lyv"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3197
+      },
+      "dpOn": [],
+      "inputs": {
+        "automationId": "6ae613d56db84f2d7521c608",
+        "executeOnSameVM": false,
+        "parameters": {
+          "limit": 500,
+          "offset": 0,
+          "viewAs": ""
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "listSequencesViewAs",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 107
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae617797a5baa53a9b7a6ff",
+  "key": "e_data_source:e_6ae617797a5baa53a9b7a6ff",
+  "schemaVersion": 1,
+  "version": 107
+}

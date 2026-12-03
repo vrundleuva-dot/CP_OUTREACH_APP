@@ -1,0 +1,5978 @@
+{
+  "entity": {
+    "createdTime": 1792148213962,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129308534,
+      "deployedBy": 3,
+      "entityVersion": 112,
+      "version": 122
+    },
+    "entityType": "e_component",
+    "id": "e_6a4cca1b2dae9d196020c5e3",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129308551,
+    "modifiedTime": 1796129308551,
+    "ownerUserId": 3,
+    "properties": {
+      "blocks": {
+        "b_6lddy": {
+          "component": {
+            "appearance": {
+              "dividerStyle": "solid",
+              "height": "h-[1px]",
+              "orientation": "horizontal",
+              "styles": {
+                "borderColor": "border-tertiary"
+              },
+              "theme": "inherit",
+              "width": "w-[1px]"
+            },
+            "componentType": "Divider",
+            "content": {}
+          },
+          "dataSourceIds": [],
+          "displayName": "divider1",
+          "dpOn": [],
+          "id": "b_6lddy",
+          "parentId": "header_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_9i2ry": {
+          "component": {
+            "appearance": {
+              "styles": {}
+            },
+            "componentType": "Module",
+            "content": {
+              "moduleId": "e_6a5a6c4d6454dc4d22ff7bfa",
+              "moduleInterfaceRecordId": "ai-sdr"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "module4",
+          "dpOn": [],
+          "id": "b_9i2ry",
+          "parentId": "b_SkOCp",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_SkOCp": {
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-transparent",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-0"
+                }
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_bfJO8",
+                "b_9i2ry",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stack37",
+          "dpOn": [],
+          "id": "b_SkOCp",
+          "parentId": "b_fnWaZ",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_ai_insight_banner": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#fdf5ee"
+                },
+                "borderColor": {
+                  "custom": "#e8d5c0"
+                },
+                "borderRadius": {
+                  "all": "rounded-5xl"
+                },
+                "borderStyle": "border-solid",
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "pb-2xl",
+                    "l": "ps-3xl",
+                    "r": "pe-3xl",
+                    "t": "pt-2xl"
+                  }
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_ai_insight_header",
+                "b_ai_insight_text",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_ai_insight_banner",
+          "dpOn": [],
+          "events": [],
+          "id": "b_ai_insight_banner",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_ai_insight_header": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_ai_insight_header\"] { letter-spacing: 0.08em; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#c17a5a"
+              },
+              "variant": "text-xs",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "\u2728 AI INSIGHT"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_ai_insight_header",
+          "dpOn": [],
+          "events": [],
+          "id": "b_ai_insight_header",
+          "parentId": "b_ai_insight_banner",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_ai_insight_text": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_ai_insight_text\"] { line-height: 1.6; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#4a3f38"
+              },
+              "variant": "text-md",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Your no-show rate is 11%. Consider sending a value-add email 24hrs before each meeting. Prospects who receive pre-meeting prep show up at 40% higher rates."
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_ai_insight_text",
+          "dpOn": [],
+          "events": [],
+          "id": "b_ai_insight_text",
+          "parentId": "b_ai_insight_banner",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_bfJO8": {
+          "component": {
+            "appearance": {
+              "color": "brand",
+              "size": "md",
+              "startDecorator": "SvgLcCopilot",
+              "styles": {
+                "width": "w-fit"
+              },
+              "variant": "solid"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "Copilot"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "button1",
+          "dpOn": [],
+          "id": "b_bfJO8",
+          "parentId": "b_SkOCp",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_ai_btn": {
+          "additional": {
+            "customCSS": ".ua-button[data-variant][data-size].ua-button[data-variant][data-size].ua-button[data-variant][data-size][data-block-id=\"b_cov_ai_btn\"] button { border-color: #c17a5a; color: #c17a5a; background: transparent; width: 100%; } .ua-button[data-variant][data-size].ua-button[data-variant][data-size].ua-button[data-variant][data-size][data-block-id=\"b_cov_ai_btn\"] button:hover { background: #fdeee4; } @media (prefers-reduced-motion: no-preference) { .ua-button[data-variant][data-size].ua-button[data-variant][data-size].ua-button[data-variant][data-size][data-block-id=\"b_cov_ai_btn\"] button { transition: background 0.15s ease; }}"
+          },
+          "component": {
+            "appearance": {
+              "color": "neutral",
+              "size": "sm",
+              "styles": {},
+              "variant": "outline"
+            },
+            "componentType": "Button",
+            "content": {
+              "type": "default",
+              "value": "Enroll leads \u2192"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_ai_btn",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_ai_btn",
+          "parentId": "b_cov_ai_rec",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_ai_header": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_cov_ai_header\"] { letter-spacing: 0.06em; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#c17a5a"
+              },
+              "variant": "text-xs",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "\u2728 AI RECOMMENDATION"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_ai_header",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_ai_header",
+          "parentId": "b_cov_ai_rec",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_ai_rec": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#fdf5ee"
+                },
+                "borderColor": {
+                  "custom": "#e8d5c0"
+                },
+                "borderRadius": {
+                  "all": "rounded-3xl"
+                },
+                "borderStyle": "border-solid",
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "custom": {
+                    "x": "10px",
+                    "y": "10px"
+                  }
+                },
+                "maxWidth": {
+                  "custom": "320px"
+                },
+                "minWidth": {
+                  "custom": "280px"
+                },
+                "padding": {
+                  "all": "p-xl"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_cov_ai_header",
+                "b_cov_ai_text",
+                "b_cov_ai_btn",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_ai_rec",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_ai_rec",
+          "parentId": "b_cov_body",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_ai_text": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_cov_ai_text\"] { line-height: 1.5; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#4a3f38"
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "To reach 3x coverage you need 4 more qualified meetings. At your current reply rate of 6.8% on Mid-Market CFO, you need to enroll 58 more leads."
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_ai_text",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_ai_text",
+          "parentId": "b_cov_ai_rec",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_bar_labels": {
+          "additional": {
+            "customCSS": ""
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "reverseOrder": false,
+              "styles": {},
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_cov_bar_left_lbl",
+                "b_cov_bar_right_lbl",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_bar_labels",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_bar_labels",
+          "parentId": "b_cov_center",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_bar_left_lbl": {
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Existing pipeline"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_bar_left_lbl",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_bar_left_lbl",
+          "parentId": "b_cov_bar_labels",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_bar_right_lbl": {
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "variant": "text-xs",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Target $2.1M"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_bar_right_lbl",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_bar_right_lbl",
+          "parentId": "b_cov_bar_labels",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_body": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-4xl"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_cov_left",
+                "b_cov_center",
+                "b_cov_ai_rec",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_body",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_body",
+          "parentId": "b_coverage_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_center": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_cov_center\"] { flex: 1; }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "center",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-sm"
+                },
+                "padding": {
+                  "custom": {
+                    "b": "pb-0",
+                    "l": "ps-0",
+                    "r": "pe-0",
+                    "t": "pt-md"
+                  }
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_cov_progress_bar",
+                "b_cov_bar_labels",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_center",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_center",
+          "parentId": "b_cov_body",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_curr_label": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_cov_curr_label\"] { letter-spacing: 0.06em; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "variant": "text-xs",
+              "weight": "medium"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "CURRENT COVERAGE"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_curr_label",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_curr_label",
+          "parentId": "b_cov_left",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_curr_val": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_cov_curr_val\"] { font-size: 36px; line-height: 1.1; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "variant": "display-md",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "2.4x"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_curr_val",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_curr_val",
+          "parentId": "b_cov_left",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_gap_label": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_cov_gap_label\"] { letter-spacing: 0.06em; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-0",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-lg"
+                  }
+                }
+              },
+              "variant": "text-xs",
+              "weight": "medium"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "GAP"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_gap_label",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_gap_label",
+          "parentId": "b_cov_left",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_gap_val": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#c17a5a"
+              },
+              "variant": "text-md",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Need $580K more"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_gap_val",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_gap_val",
+          "parentId": "b_cov_left",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_left": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-xs"
+                },
+                "minWidth": {
+                  "custom": "140px"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_cov_curr_label",
+                "b_cov_curr_val",
+                "b_cov_target_label",
+                "b_cov_target_val",
+                "b_cov_gap_label",
+                "b_cov_gap_val",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_left",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_left",
+          "parentId": "b_cov_body",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_progress_bar": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_cov_progress_bar\"] .MuiLinearProgress-root { border-radius: 6px; height: 32px; } [data-block-id=\"b_cov_progress_bar\"] .MuiLinearProgress-bar { border-radius: 6px; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#c17a5a"
+              },
+              "hideLabel": false,
+              "labelPosition": "right",
+              "showValueMarker": false,
+              "size": "xl",
+              "styles": {
+                "width": "w-full"
+              },
+              "trackColor": {
+                "custom": "#e8e3dc"
+              }
+            },
+            "componentType": "ProgressBar",
+            "content": {
+              "label": "$1.6M of $2.1M needed",
+              "max": 100,
+              "min": 0,
+              "progress": "76",
+              "type": "Bar"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_progress_bar",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_progress_bar",
+          "parentId": "b_cov_center",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_subtitle": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-md",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-0"
+                  }
+                }
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "How much pipeline you need to hit quota"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_subtitle",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_subtitle",
+          "parentId": "b_coverage_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_target_label": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_cov_target_label\"] { letter-spacing: 0.06em; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-0",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-lg"
+                  }
+                }
+              },
+              "variant": "text-xs",
+              "weight": "medium"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "TARGET NEEDED"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_target_label",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_target_label",
+          "parentId": "b_cov_left",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_target_val": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_cov_target_val\"] { font-size: 36px; line-height: 1.1; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "variant": "display-md",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "3.0x"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_target_val",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_target_val",
+          "parentId": "b_cov_left",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_cov_title": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "variant": "display-xs",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Pipeline coverage"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_cov_title",
+          "dpOn": [],
+          "events": [],
+          "id": "b_cov_title",
+          "parentId": "b_coverage_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_coverage_card": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_coverage_card\"] { box-shadow: 0 1px 3px rgba(0,0,0,0.06); }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#ffffff"
+                },
+                "borderColor": {
+                  "custom": "#e8e3dc"
+                },
+                "borderRadius": {
+                  "all": "rounded-5xl"
+                },
+                "borderStyle": "border-solid",
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-3xl"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_cov_title",
+                "b_cov_subtitle",
+                "b_cov_body",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_coverage_card",
+          "dpOn": [],
+          "events": [],
+          "id": "b_coverage_card",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_deals_pacing_card": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_deals_pacing_card\"] { box-shadow: 0 1px 3px rgba(0,0,0,0.06); }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#ffffff"
+                },
+                "borderColor": {
+                  "custom": "#e8e3dc"
+                },
+                "borderRadius": {
+                  "all": "rounded-5xl"
+                },
+                "borderStyle": "border-solid",
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-3xl"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_dp_title",
+                "b_dp_subtitle",
+                "b_dp_pills",
+                "b_dp_chart",
+                "b_dp_legend",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_deals_pacing_card",
+          "dpOn": [],
+          "events": [],
+          "id": "b_deals_pacing_card",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_dp_chart": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "barWidth": {
+                "value": "md"
+              },
+              "chartColours": {
+                "colourBy": "SERIES",
+                "colourMapping": {
+                  "Off pace": "#d0ccc6",
+                  "On pace": "#c17a5a"
+                }
+              },
+              "legends": {
+                "position": "top"
+              },
+              "styles": {
+                "height": {
+                  "custom": "320px"
+                },
+                "width": "w-full"
+              },
+              "xAxis": {
+                "axisLine": {
+                  "enabled": true
+                },
+                "gridLines": {
+                  "enabled": false
+                },
+                "labelsOrientation": "horizontal",
+                "ticks": {
+                  "enabled": true,
+                  "position": "outsideBar"
+                }
+              },
+              "yAxis": {
+                "axisLine": {
+                  "enabled": true
+                },
+                "gridLines": {
+                  "enabled": true
+                },
+                "ticks": {
+                  "enabled": true
+                }
+              }
+            },
+            "componentType": "Chart",
+            "content": {
+              "chartType": "COLUMN",
+              "data": "{{ func_qS4tm['value'] }}",
+              "summary": {
+                "items": []
+              },
+              "xAxis": {
+                "label": "Stage",
+                "plotPeriodicValues": false,
+                "scale": "category",
+                "tickLabels": {},
+                "xAxisValue": {
+                  "key": "stage",
+                  "originalKey": "stage",
+                  "originalPath": "stage",
+                  "path": "stage"
+                }
+              },
+              "yAxis": {
+                "label": "Value",
+                "series": [
+                  {
+                    "appearance": {
+                      "visibility": {
+                        "value": true
+                      }
+                    },
+                    "dataLabels": {
+                      "appearance": {
+                        "position": "outsideEnd",
+                        "variant": "text-xxxs",
+                        "weight": "regular"
+                      },
+                      "enabled": false
+                    },
+                    "id": "series_onpace",
+                    "label": "On pace",
+                    "value": {
+                      "key": "onPace",
+                      "originalKey": "onPace",
+                      "originalPath": "onPace",
+                      "path": "onPace"
+                    }
+                  },
+                  {
+                    "appearance": {
+                      "visibility": {
+                        "value": true
+                      }
+                    },
+                    "dataLabels": {
+                      "appearance": {
+                        "position": "outsideEnd",
+                        "variant": "text-xxxs",
+                        "weight": "regular"
+                      },
+                      "enabled": false
+                    },
+                    "id": "series_offpace",
+                    "label": "Off pace",
+                    "value": {
+                      "key": "offPace",
+                      "originalKey": "offPace",
+                      "originalPath": "offPace",
+                      "path": "offPace"
+                    }
+                  }
+                ],
+                "seriesMode": "MANUAL",
+                "tickLabels": {
+                  "decimalPlaces": 0,
+                  "notation": "compact",
+                  "type": "NUMBER"
+                }
+              }
+            }
+          },
+          "dP": [
+            {
+              "p": "content.data"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "b_dp_chart",
+          "dpOn": [
+            {
+              "id": "func_qS4tm",
+              "p": [
+                "func_qS4tm['value']"
+              ]
+            }
+          ],
+          "events": [],
+          "id": "b_dp_chart",
+          "parentId": "b_deals_pacing_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_dp_leg_off_dot": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#d0ccc6"
+                },
+                "borderRadius": {
+                  "custom": {
+                    "bl": "50%",
+                    "br": "50%",
+                    "tl": "50%",
+                    "tr": "50%"
+                  }
+                },
+                "height": {
+                  "custom": "10px"
+                },
+                "layout": "flex-shrink-0",
+                "width": {
+                  "custom": "10px"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_dp_leg_off_dot",
+          "dpOn": [],
+          "events": [],
+          "id": "b_dp_leg_off_dot",
+          "parentId": "b_dp_leg_offpace",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_dp_leg_off_label": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#5a5550"
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Off pace"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_dp_leg_off_label",
+          "dpOn": [],
+          "events": [],
+          "id": "b_dp_leg_off_label",
+          "parentId": "b_dp_leg_offpace",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_dp_leg_offpace": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-sm"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_dp_leg_off_dot",
+                "b_dp_leg_off_label",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_dp_leg_offpace",
+          "dpOn": [],
+          "events": [],
+          "id": "b_dp_leg_offpace",
+          "parentId": "b_dp_legend",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_dp_leg_onpace": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-sm"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_dp_leg_op_dot",
+                "b_dp_leg_op_label",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_dp_leg_onpace",
+          "dpOn": [],
+          "events": [],
+          "id": "b_dp_leg_onpace",
+          "parentId": "b_dp_legend",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_dp_leg_op_dot": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#c17a5a"
+                },
+                "borderRadius": {
+                  "custom": {
+                    "bl": "50%",
+                    "br": "50%",
+                    "tl": "50%",
+                    "tr": "50%"
+                  }
+                },
+                "height": {
+                  "custom": "10px"
+                },
+                "layout": "flex-shrink-0",
+                "width": {
+                  "custom": "10px"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_dp_leg_op_dot",
+          "dpOn": [],
+          "events": [],
+          "id": "b_dp_leg_op_dot",
+          "parentId": "b_dp_leg_onpace",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_dp_leg_op_label": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#5a5550"
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "On pace"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_dp_leg_op_label",
+          "dpOn": [],
+          "events": [],
+          "id": "b_dp_leg_op_label",
+          "parentId": "b_dp_leg_onpace",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_dp_legend": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-2xl"
+                },
+                "margin": {
+                  "custom": {
+                    "b": "mb-0",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-xs"
+                  }
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_dp_leg_onpace",
+                "b_dp_leg_offpace",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_dp_legend",
+          "dpOn": [],
+          "events": [],
+          "id": "b_dp_legend",
+          "parentId": "b_deals_pacing_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_dp_pill_atrisk": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "$575K at risk of slipping"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_dp_pill_atrisk",
+          "dpOn": [],
+          "events": [],
+          "id": "b_dp_pill_atrisk",
+          "parentId": "b_dp_pills",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_dp_pill_onpace": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#c17a5a"
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "$1.01M on pace"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_dp_pill_onpace",
+          "dpOn": [],
+          "events": [],
+          "id": "b_dp_pill_onpace",
+          "parentId": "b_dp_pills",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_dp_pill_sep": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "\u00b7"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_dp_pill_sep",
+          "dpOn": [],
+          "events": [],
+          "id": "b_dp_pill_sep",
+          "parentId": "b_dp_pills",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_dp_pills": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#faf8f5"
+                },
+                "borderColor": {
+                  "custom": "#e8e3dc"
+                },
+                "borderRadius": {
+                  "all": "rounded-md"
+                },
+                "borderStyle": "border-solid",
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "all": "gap-md"
+                },
+                "margin": {
+                  "custom": {
+                    "b": "mb-md",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-0"
+                  }
+                },
+                "padding": {
+                  "custom": {
+                    "b": "pb-lg",
+                    "l": "ps-xl",
+                    "r": "pe-xl",
+                    "t": "pt-lg"
+                  }
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_dp_pill_onpace",
+                "b_dp_pill_sep",
+                "b_dp_pill_atrisk",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_dp_pills",
+          "dpOn": [],
+          "events": [],
+          "id": "b_dp_pills",
+          "parentId": "b_deals_pacing_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_dp_subtitle": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "7 days left in sales period"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_dp_subtitle",
+          "dpOn": [],
+          "events": [],
+          "id": "b_dp_subtitle",
+          "parentId": "b_deals_pacing_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_dp_title": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "variant": "display-xs",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "My deals pacing to close"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_dp_title",
+          "dpOn": [],
+          "events": [],
+          "id": "b_dp_title",
+          "parentId": "b_deals_pacing_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_fnWaZ": {
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-md"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_nFL9B",
+                "b_SkOCp",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "stack10",
+          "dpOn": [],
+          "id": "b_fnWaZ",
+          "parentId": "header_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_funnel_card": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_funnel_card\"] { flex: 1; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#ffffff"
+                },
+                "borderColor": {
+                  "custom": "#e8e3dc"
+                },
+                "borderRadius": {
+                  "all": "rounded-5xl"
+                },
+                "borderStyle": "border-solid",
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-3xl"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_funnel_title",
+                "b_funnel_subtitle",
+                "b_funnel_chart",
+                "b_funnel_note",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_funnel_card",
+          "dpOn": [],
+          "events": [],
+          "id": "b_funnel_card",
+          "parentId": "b_funnel_velocity_row",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_funnel_chart": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "barWidth": {
+                "value": "lg"
+              },
+              "chartColours": {
+                "colourBy": "SERIES",
+                "colourMapping": {
+                  "Pipeline Value": "#c17a5a"
+                }
+              },
+              "legends": {
+                "position": "top"
+              },
+              "styles": {
+                "height": {
+                  "custom": "280px"
+                },
+                "width": "w-full"
+              },
+              "xAxis": {
+                "axisLine": {
+                  "enabled": true
+                },
+                "gridLines": {
+                  "enabled": false
+                },
+                "labelsOrientation": "horizontal",
+                "ticks": {
+                  "enabled": true,
+                  "position": "outsideBar"
+                }
+              },
+              "yAxis": {
+                "axisLine": {
+                  "enabled": true
+                },
+                "gridLines": {
+                  "enabled": true
+                },
+                "ticks": {
+                  "enabled": true
+                }
+              }
+            },
+            "componentType": "Chart",
+            "content": {
+              "chartType": "BAR",
+              "data": "{{ func_TOSBy['value'] }}",
+              "summary": {
+                "items": []
+              },
+              "xAxis": {
+                "label": "Stage",
+                "plotPeriodicValues": false,
+                "scale": "category",
+                "tickLabels": {},
+                "xAxisValue": {
+                  "key": "stage",
+                  "originalKey": "stage",
+                  "originalPath": "stage",
+                  "path": "stage"
+                }
+              },
+              "yAxis": {
+                "label": "Pipeline Value",
+                "series": [
+                  {
+                    "appearance": {
+                      "visibility": {
+                        "value": true
+                      }
+                    },
+                    "dataLabels": {
+                      "appearance": {
+                        "position": "outsideEnd",
+                        "variant": "text-xxxs",
+                        "weight": "regular"
+                      },
+                      "enabled": false
+                    },
+                    "id": "series1",
+                    "label": "Pipeline Value",
+                    "value": {
+                      "key": "value",
+                      "originalKey": "value",
+                      "originalPath": "value",
+                      "path": "value"
+                    }
+                  }
+                ],
+                "seriesMode": "MANUAL",
+                "tickLabels": {
+                  "decimalPlaces": 0,
+                  "notation": "compact",
+                  "type": "NUMBER"
+                }
+              }
+            }
+          },
+          "dP": [
+            {
+              "p": "content.data"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "b_funnel_chart",
+          "dpOn": [
+            {
+              "id": "func_TOSBy",
+              "p": [
+                "func_TOSBy['value']"
+              ]
+            }
+          ],
+          "events": [],
+          "id": "b_funnel_chart",
+          "parentId": "b_funnel_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_funnel_note": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#fdf8ee"
+                },
+                "borderColor": {
+                  "custom": "#d4a853"
+                },
+                "borderRadius": {
+                  "all": "rounded-md"
+                },
+                "borderStyle": "border-dashed",
+                "borderWidth": {
+                  "all": "1.5px"
+                },
+                "margin": {
+                  "custom": {
+                    "b": "mb-0",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-md"
+                  }
+                },
+                "padding": {
+                  "custom": {
+                    "b": "10px",
+                    "l": "ps-xl",
+                    "r": "pe-xl",
+                    "t": "10px"
+                  }
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_funnel_note_text",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_funnel_note",
+          "dpOn": [],
+          "events": [],
+          "id": "b_funnel_note",
+          "parentId": "b_funnel_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_funnel_note_text": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#b07d2a"
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "\ud83d\udfe0 SDR handoff \u00b7 Past Qualified, deals are owned by AE"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_funnel_note_text",
+          "dpOn": [],
+          "events": [],
+          "id": "b_funnel_note_text",
+          "parentId": "b_funnel_note",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_funnel_subtitle": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-md",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-0"
+                  }
+                }
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Value and deal count by stage"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_funnel_subtitle",
+          "dpOn": [],
+          "events": [],
+          "id": "b_funnel_subtitle",
+          "parentId": "b_funnel_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_funnel_title": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "variant": "display-xs",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "My pipeline funnel"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_funnel_title",
+          "dpOn": [],
+          "events": [],
+          "id": "b_funnel_title",
+          "parentId": "b_funnel_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_funnel_velocity_row": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "width": "w-full"
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_funnel_card",
+                "b_velocity_card",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_funnel_velocity_row",
+          "dpOn": [],
+          "events": [],
+          "id": "b_funnel_velocity_row",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_active_pipeline": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_kpi_active_pipeline\"] { flex: 1; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#ffffff"
+                },
+                "borderColor": {
+                  "custom": "#e8e3dc"
+                },
+                "borderRadius": {
+                  "all": "rounded-5xl"
+                },
+                "borderStyle": "border-solid",
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "all": "gap-xs"
+                },
+                "padding": {
+                  "all": "p-2xl"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_kpi_ap_label",
+                "b_kpi_ap_value",
+                "b_kpi_ap_sub",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_active_pipeline",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_active_pipeline",
+          "parentId": "b_kpi_row",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_ad_label": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_kpi_ad_label\"] { letter-spacing: 0.06em; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "variant": "text-xs",
+              "weight": "medium"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "AVG DEAL SIZE"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_ad_label",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_ad_label",
+          "parentId": "b_kpi_avg_deal",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_ad_sub": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-0",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-xxs"
+                  }
+                }
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "From your sourced deals"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_ad_sub",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_ad_sub",
+          "parentId": "b_kpi_avg_deal",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_ad_value": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_kpi_ad_value\"] { font-size: 28px; line-height: 1.2; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-0",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-xs"
+                  }
+                }
+              },
+              "variant": "display-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "$183K"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_ad_value",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_ad_value",
+          "parentId": "b_kpi_avg_deal",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_ap_label": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_kpi_ap_label\"] { letter-spacing: 0.06em; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "variant": "text-xs",
+              "weight": "medium"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "ACTIVE PIPELINE"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_ap_label",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_ap_label",
+          "parentId": "b_kpi_active_pipeline",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_ap_sub": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-0",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-xxs"
+                  }
+                }
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Meetings \u2192 opps"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_ap_sub",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_ap_sub",
+          "parentId": "b_kpi_active_pipeline",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_ap_value": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_kpi_ap_value\"] { font-size: 28px; line-height: 1.2; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-0",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-xs"
+                  }
+                }
+              },
+              "variant": "display-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "$1.6M"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_ap_value",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_ap_value",
+          "parentId": "b_kpi_active_pipeline",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_avg_deal": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_kpi_avg_deal\"] { flex: 1; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#ffffff"
+                },
+                "borderColor": {
+                  "custom": "#e8e3dc"
+                },
+                "borderRadius": {
+                  "all": "rounded-5xl"
+                },
+                "borderStyle": "border-solid",
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "all": "gap-xs"
+                },
+                "padding": {
+                  "all": "p-2xl"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_kpi_ad_label",
+                "b_kpi_ad_value",
+                "b_kpi_ad_sub",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_avg_deal",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_avg_deal",
+          "parentId": "b_kpi_row",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_coverage_ratio": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_kpi_coverage_ratio\"] { flex: 1; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#ffffff"
+                },
+                "borderColor": {
+                  "custom": "#e8e3dc"
+                },
+                "borderRadius": {
+                  "all": "rounded-5xl"
+                },
+                "borderStyle": "border-solid",
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "all": "gap-xs"
+                },
+                "padding": {
+                  "all": "p-2xl"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_kpi_cr_label",
+                "b_kpi_cr_value",
+                "b_kpi_cr_sub",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_coverage_ratio",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_coverage_ratio",
+          "parentId": "b_kpi_row",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_cr_label": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_kpi_cr_label\"] { letter-spacing: 0.06em; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "variant": "text-xs",
+              "weight": "medium"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "MY COVERAGE RATIO"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_cr_label",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_cr_label",
+          "parentId": "b_kpi_coverage_ratio",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_cr_sub": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-0",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-xxs"
+                  }
+                }
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Need 3x \u00b7 add 4 meetings"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_cr_sub",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_cr_sub",
+          "parentId": "b_kpi_coverage_ratio",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_cr_value": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_kpi_cr_value\"] { font-size: 28px; line-height: 1.2; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-0",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-xs"
+                  }
+                }
+              },
+              "variant": "display-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "2.4x"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_cr_value",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_cr_value",
+          "parentId": "b_kpi_coverage_ratio",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_deals_risk": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_kpi_deals_risk\"] { flex: 1; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#ffffff"
+                },
+                "borderColor": {
+                  "custom": "#e8e3dc"
+                },
+                "borderRadius": {
+                  "all": "rounded-5xl"
+                },
+                "borderStyle": "border-solid",
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "all": "gap-xs"
+                },
+                "padding": {
+                  "all": "p-2xl"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_kpi_dr_label",
+                "b_kpi_dr_value",
+                "b_kpi_dr_sub",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_deals_risk",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_deals_risk",
+          "parentId": "b_kpi_row",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_dr_label": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_kpi_dr_label\"] { letter-spacing: 0.06em; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "variant": "text-xs",
+              "weight": "medium"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "DEALS AT RISK"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_dr_label",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_dr_label",
+          "parentId": "b_kpi_deals_risk",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_dr_sub": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-0",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-xxs"
+                  }
+                }
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Health score < 50"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_dr_sub",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_dr_sub",
+          "parentId": "b_kpi_deals_risk",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_dr_value": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_kpi_dr_value\"] { font-size: 28px; line-height: 1.2; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#c0392b"
+              },
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-0",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-xs"
+                  }
+                }
+              },
+              "variant": "display-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "2"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_dr_value",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_dr_value",
+          "parentId": "b_kpi_deals_risk",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_meetings_opps": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_kpi_meetings_opps\"] { flex: 1; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "flex-start",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#ffffff"
+                },
+                "borderColor": {
+                  "custom": "#e8e3dc"
+                },
+                "borderRadius": {
+                  "all": "rounded-5xl"
+                },
+                "borderStyle": "border-solid",
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "all": "gap-xs"
+                },
+                "padding": {
+                  "all": "p-2xl"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_kpi_mo_label",
+                "b_kpi_mo_value",
+                "b_kpi_mo_sub",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_meetings_opps",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_meetings_opps",
+          "parentId": "b_kpi_row",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_mo_label": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_kpi_mo_label\"] { letter-spacing: 0.06em; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "variant": "text-xs",
+              "weight": "medium"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "MEETINGS \u2192 OPPS"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_mo_label",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_mo_label",
+          "parentId": "b_kpi_meetings_opps",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_mo_sub": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-0",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-xxs"
+                  }
+                }
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "67% conversion"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_mo_sub",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_mo_sub",
+          "parentId": "b_kpi_meetings_opps",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_mo_value": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_kpi_mo_value\"] { font-size: 28px; line-height: 1.2; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-0",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-xs"
+                  }
+                }
+              },
+              "variant": "display-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "6 of 9"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_mo_value",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_mo_value",
+          "parentId": "b_kpi_meetings_opps",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_kpi_row": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-lg"
+                },
+                "width": "w-full"
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_kpi_active_pipeline",
+                "b_kpi_meetings_opps",
+                "b_kpi_avg_deal",
+                "b_kpi_deals_risk",
+                "b_kpi_coverage_ratio",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_kpi_row",
+          "dpOn": [],
+          "events": [],
+          "id": "b_kpi_row",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_lost_card": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_lost_card\"] { flex: 1; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#ffffff"
+                },
+                "borderColor": {
+                  "custom": "#e8e3dc"
+                },
+                "borderRadius": {
+                  "all": "rounded-5xl"
+                },
+                "borderStyle": "border-solid",
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "all": "gap-0"
+                },
+                "padding": {
+                  "all": "p-3xl"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_lost_title",
+                "b_lost_subtitle",
+                "b_lost_tbl_hdr",
+                "b_lost_repeater",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_lost_card",
+          "dpOn": [],
+          "events": [],
+          "id": "b_lost_card",
+          "parentId": "b_meeting_lost_row",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_lost_repeater": {
+          "component": {
+            "appearance": {
+              "direction": "vertical",
+              "layout": "list"
+            },
+            "componentType": "Repeatable",
+            "content": {
+              "blockId": "b_lost_row_tpl",
+              "data": "{{ [{\"id\":\"1\",\"reason\":\"No-show\",\"count\":\"1\",\"avg\":\"$95K\"},{\"id\":\"2\",\"reason\":\"Budget misaligned\",\"count\":\"1\",\"avg\":\"$140K\"},{\"id\":\"3\",\"reason\":\"Wrong seniority\",\"count\":\"0\",\"avg\":\"\u2014\"},{\"id\":\"4\",\"reason\":\"Timing not right\",\"count\":\"0\",\"avg\":\"\u2014\"}] }}",
+              "primaryKey": {
+                "key": "id",
+                "path": "id"
+              }
+            }
+          },
+          "dP": [
+            {
+              "p": "content.data"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "b_lost_repeater",
+          "dpOn": [],
+          "events": [],
+          "id": "b_lost_repeater",
+          "parentId": "b_lost_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_lost_row_tpl": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_lost_row_tpl\"] { border-bottom-style: solid; border-bottom-color: #f3f4f6; } [data-block-id=\"b_lost_row_tpl\"]:hover { background-color: #f9fafb !important; }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "borderWidth": {
+                  "custom": {
+                    "b": "border-b",
+                    "l": "border-s-0",
+                    "r": "border-e-0",
+                    "t": "border-t-0"
+                  }
+                },
+                "padding": {
+                  "custom": {
+                    "b": "13px",
+                    "l": "ps-2xl",
+                    "r": "pe-2xl",
+                    "t": "13px"
+                  }
+                },
+                "width": "w-full"
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_lost_rt_reason",
+                "b_lost_rt_count",
+                "b_lost_rt_avg",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_lost_row_tpl",
+          "dpOn": [],
+          "events": [],
+          "id": "b_lost_row_tpl",
+          "parentId": "b_lost_repeater",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_lost_rt_avg": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_lost_rt_avg\"] { font-size: 13px; }"
+          },
+          "component": {
+            "appearance": {
+              "align": "right",
+              "color": {
+                "custom": "#2c2420"
+              },
+              "styles": {
+                "minWidth": {
+                  "custom": "120px"
+                },
+                "width": {
+                  "custom": "120px"
+                }
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_lost_repeater['context']['item']['avg'] }}"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "b_lost_rt_avg",
+          "dpOn": [
+            {
+              "id": "b_lost_repeater",
+              "p": [
+                "b_lost_repeater['context']['item']['avg']"
+              ]
+            }
+          ],
+          "events": [],
+          "id": "b_lost_rt_avg",
+          "parentId": "b_lost_row_tpl",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_lost_rt_count": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_lost_rt_count\"] { font-size: 13px; }"
+          },
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": {
+                "custom": "#2c2420"
+              },
+              "styles": {
+                "minWidth": {
+                  "custom": "60px"
+                },
+                "width": {
+                  "custom": "60px"
+                }
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_lost_repeater['context']['item']['count'] }}"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "b_lost_rt_count",
+          "dpOn": [
+            {
+              "id": "b_lost_repeater",
+              "p": [
+                "b_lost_repeater['context']['item']['count']"
+              ]
+            }
+          ],
+          "events": [],
+          "id": "b_lost_rt_count",
+          "parentId": "b_lost_row_tpl",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_lost_rt_reason": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_lost_rt_reason\"] { font-size: 13px; flex: 2; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "styles": {
+                "minWidth": {
+                  "custom": "0"
+                }
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_lost_repeater['context']['item']['reason'] }}"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "b_lost_rt_reason",
+          "dpOn": [
+            {
+              "id": "b_lost_repeater",
+              "p": [
+                "b_lost_repeater['context']['item']['reason']"
+              ]
+            }
+          ],
+          "events": [],
+          "id": "b_lost_rt_reason",
+          "parentId": "b_lost_row_tpl",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_lost_subtitle": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-xl",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-0"
+                  }
+                }
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Why meetings didn't convert this period"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_lost_subtitle",
+          "dpOn": [],
+          "events": [],
+          "id": "b_lost_subtitle",
+          "parentId": "b_lost_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_lost_tbl_hdr": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_lost_tbl_hdr\"] { border-top-style: solid; border-top-color: #f3f4f6; border-bottom-style: solid; border-bottom-color: #f3f4f6; }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#f9fafb"
+                },
+                "borderWidth": {
+                  "custom": {
+                    "b": "border-b",
+                    "l": "border-s-0",
+                    "r": "border-e-0",
+                    "t": "border-t"
+                  }
+                },
+                "margin": {
+                  "custom": {
+                    "b": "mb-0",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-xl"
+                  }
+                },
+                "padding": {
+                  "custom": {
+                    "b": "pb-md",
+                    "l": "ps-2xl",
+                    "r": "pe-2xl",
+                    "t": "pt-md"
+                  }
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_lost_th_reason",
+                "b_lost_th_count",
+                "b_lost_th_avg",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_lost_tbl_hdr",
+          "dpOn": [],
+          "events": [],
+          "id": "b_lost_tbl_hdr",
+          "parentId": "b_lost_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_lost_th_avg": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_lost_th_avg\"] { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; }"
+          },
+          "component": {
+            "appearance": {
+              "align": "right",
+              "color": {
+                "custom": "#9ca3af"
+              },
+              "styles": {
+                "minWidth": {
+                  "custom": "120px"
+                },
+                "width": {
+                  "custom": "120px"
+                }
+              },
+              "variant": "text-xs",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "AVG DEAL SIZE LOST"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_lost_th_avg",
+          "dpOn": [],
+          "events": [],
+          "id": "b_lost_th_avg",
+          "parentId": "b_lost_tbl_hdr",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_lost_th_count": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_lost_th_count\"] { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; }"
+          },
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": {
+                "custom": "#9ca3af"
+              },
+              "styles": {
+                "minWidth": {
+                  "custom": "60px"
+                },
+                "width": {
+                  "custom": "60px"
+                }
+              },
+              "variant": "text-xs",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "COUNT"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_lost_th_count",
+          "dpOn": [],
+          "events": [],
+          "id": "b_lost_th_count",
+          "parentId": "b_lost_tbl_hdr",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_lost_th_reason": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_lost_th_reason\"] { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; flex: 2; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#9ca3af"
+              },
+              "styles": {
+                "minWidth": {
+                  "custom": "0"
+                }
+              },
+              "variant": "text-xs",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "REASON"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_lost_th_reason",
+          "dpOn": [],
+          "events": [],
+          "id": "b_lost_th_reason",
+          "parentId": "b_lost_tbl_hdr",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_lost_title": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "variant": "display-xs",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Lost / unconverted reasons"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_lost_title",
+          "dpOn": [],
+          "events": [],
+          "id": "b_lost_title",
+          "parentId": "b_lost_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_meet_body": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-3xl"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_meet_chart",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_meet_body",
+          "dpOn": [],
+          "events": [],
+          "id": "b_meet_body",
+          "parentId": "b_meeting_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_meet_chart": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "angle": {
+                "endAngle": 360,
+                "startAngle": 0
+              },
+              "chartColours": {
+                "colourBy": "X_AXIS_VALUES",
+                "colourMapping": {
+                  "Converted to opp": "#3d7a3d",
+                  "No-show": "#c0392b",
+                  "Not qualified": "#c17a1a",
+                  "Still pending": "#c8c2ba"
+                }
+              },
+              "legends": {
+                "position": "none"
+              },
+              "showTotal": false,
+              "sliceWidth": {
+                "0": "m",
+                "1": "d",
+                "isDirty": true,
+                "value": "md"
+              },
+              "styles": {
+                "chartActiveColor": "",
+                "chartHoverColor": "",
+                "height": "h-[200px]",
+                "layout": "flex-shrink-0",
+                "width": "w-[540px]"
+              }
+            },
+            "componentType": "Chart",
+            "content": {
+              "chartType": "PIE",
+              "data": "{{ func_PF7ot['value'] }}",
+              "summary": {
+                "items": [
+                  {
+                    "id": "summary1",
+                    "name": "OPPORTUNITIES",
+                    "type": "STRING",
+                    "value": "{{ func_KUbhV['value'] }}"
+                  }
+                ]
+              },
+              "xAxis": {
+                "label": "Label",
+                "plotPeriodicValues": false,
+                "scale": "category",
+                "tickLabels": {},
+                "xAxisValue": {
+                  "key": "label",
+                  "originalKey": "label",
+                  "originalPath": "label",
+                  "path": "label"
+                }
+              },
+              "yAxis": {
+                "label": "Count",
+                "series": [
+                  {
+                    "appearance": {
+                      "visibility": {
+                        "value": true
+                      }
+                    },
+                    "dataLabels": {
+                      "appearance": {
+                        "position": "outsideEnd",
+                        "variant": "text-xxxs",
+                        "weight": "regular"
+                      },
+                      "enabled": false
+                    },
+                    "id": "series1",
+                    "label": "Count",
+                    "value": {
+                      "key": "count",
+                      "originalKey": "count",
+                      "originalPath": "count",
+                      "path": "count"
+                    }
+                  }
+                ],
+                "tickLabels": {
+                  "decimalPlaces": 0,
+                  "notation": "standard",
+                  "type": "NUMBER"
+                }
+              }
+            }
+          },
+          "dP": [
+            {
+              "p": "content.data"
+            },
+            {
+              "p": "content.summary.items[0].value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "b_meet_chart",
+          "dpOn": [
+            {
+              "id": "func_PF7ot",
+              "p": [
+                "func_PF7ot['value']"
+              ]
+            },
+            {
+              "id": "func_KUbhV",
+              "p": [
+                "func_KUbhV['value']"
+              ]
+            }
+          ],
+          "events": [],
+          "id": "b_meet_chart",
+          "parentId": "b_meet_body",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_meet_subtitle": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-md",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-0"
+                  }
+                }
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Of 9 meetings booked this period"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_meet_subtitle",
+          "dpOn": [],
+          "events": [],
+          "id": "b_meet_subtitle",
+          "parentId": "b_meeting_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_meet_title": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "variant": "display-xs",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Meeting conversion breakdown"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_meet_title",
+          "dpOn": [],
+          "events": [],
+          "id": "b_meet_title",
+          "parentId": "b_meeting_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_meeting_card": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_meeting_card\"] { flex: 1; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#ffffff"
+                },
+                "borderColor": {
+                  "custom": "#e8e3dc"
+                },
+                "borderRadius": {
+                  "all": "rounded-5xl"
+                },
+                "borderStyle": "border-solid",
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-3xl"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_meet_title",
+                "b_meet_subtitle",
+                "b_meet_body",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_meeting_card",
+          "dpOn": [],
+          "events": [],
+          "id": "b_meeting_card",
+          "parentId": "b_meeting_lost_row",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_meeting_lost_row": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "width": "w-full"
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_meeting_card",
+                "b_lost_card",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_meeting_lost_row",
+          "dpOn": [],
+          "events": [],
+          "id": "b_meeting_lost_row",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_nFL9B": {
+          "component": {
+            "appearance": {
+              "align": "left",
+              "color": "text-primary",
+              "variant": "display-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_HTML",
+              "value": "Pipeline analytics"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "text1",
+          "dpOn": [],
+          "id": "b_nFL9B",
+          "parentId": "b_fnWaZ",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_seq_repeater": {
+          "component": {
+            "appearance": {
+              "direction": "vertical",
+              "layout": "list"
+            },
+            "componentType": "Repeatable",
+            "content": {
+              "blockId": "b_seq_row_tpl",
+              "data": "{{ [{\"id\":\"1\",\"sequence\":\"Inbound Demo Request\",\"badge\":\"\ud83d\udd25 TOP\",\"deals\":\"3\",\"value\":\"$680K\",\"barPct\":\"100%\",\"barColor\":\"#2d6a2d\",\"winRate\":\"71%\"},{\"id\":\"2\",\"sequence\":\"Mid-Market CFO\",\"badge\":\"\",\"deals\":\"2\",\"value\":\"$480K\",\"barPct\":\"71%\",\"barColor\":\"#c17a5a\",\"winRate\":\"45%\"},{\"id\":\"3\",\"sequence\":\"Event Follow-up SaaStr\",\"badge\":\"\",\"deals\":\"1\",\"value\":\"$320K\",\"barPct\":\"47%\",\"barColor\":\"#c17a5a\",\"winRate\":\"38%\"},{\"id\":\"4\",\"sequence\":\"FY26 Enterprise Outbound\",\"badge\":\"\",\"deals\":\"1\",\"value\":\"$120K\",\"barPct\":\"18%\",\"barColor\":\"#c17a5a\",\"winRate\":\"22%\"},{\"id\":\"5\",\"sequence\":\"PROS C+C Manual Round1\",\"badge\":\"\",\"deals\":\"\u2014\",\"value\":\"\u2014\",\"barPct\":\"0%\",\"barColor\":\"transparent\",\"winRate\":\"\u2014\"}] }}",
+              "primaryKey": {
+                "key": "id",
+                "path": "id"
+              }
+            }
+          },
+          "dP": [
+            {
+              "p": "content.data"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "b_seq_repeater",
+          "dpOn": [],
+          "events": [],
+          "id": "b_seq_repeater",
+          "parentId": "b_sequence_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_seq_row_tpl": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_seq_row_tpl\"] { border-bottom-style: solid; border-bottom-color: #f3f4f6; } [data-block-id=\"b_seq_row_tpl\"]:hover { background-color: #f9fafb !important; }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "borderWidth": {
+                  "custom": {
+                    "b": "border-b",
+                    "l": "border-s-0",
+                    "r": "border-e-0",
+                    "t": "border-t-0"
+                  }
+                },
+                "padding": {
+                  "custom": {
+                    "b": "13px",
+                    "l": "ps-2xl",
+                    "r": "pe-2xl",
+                    "t": "13px"
+                  }
+                },
+                "width": "w-full"
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_seq_rt_name_col",
+                "b_seq_rt_deals",
+                "b_seq_rt_value_col",
+                "b_seq_rt_winrate",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_seq_row_tpl",
+          "dpOn": [],
+          "events": [],
+          "id": "b_seq_row_tpl",
+          "parentId": "b_seq_repeater",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_seq_rt_badge": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2d6a2d"
+              },
+              "variant": "text-xs",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_seq_repeater['context']['item']['badge'] }}"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "b_seq_rt_badge",
+          "dpOn": [
+            {
+              "id": "b_seq_repeater",
+              "p": [
+                "b_seq_repeater['context']['item']['badge']"
+              ]
+            }
+          ],
+          "events": [],
+          "id": "b_seq_rt_badge",
+          "parentId": "b_seq_rt_name_col",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_seq_rt_bar_fill": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "borderRadius": {
+                  "all": "rounded-xs"
+                },
+                "height": {
+                  "custom": "8px"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_seq_rt_bar_fill",
+          "dpOn": [],
+          "events": [],
+          "id": "b_seq_rt_bar_fill",
+          "parentId": "b_seq_rt_bar_track",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_seq_rt_bar_track": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_seq_rt_bar_track\"] { flex: 1; }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#e8e3dc"
+                },
+                "borderRadius": {
+                  "all": "rounded-xs"
+                },
+                "height": {
+                  "custom": "8px"
+                },
+                "overflow": {
+                  "all": "overflow-hidden"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_seq_rt_bar_fill",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_seq_rt_bar_track",
+          "dpOn": [],
+          "events": [],
+          "id": "b_seq_rt_bar_track",
+          "parentId": "b_seq_rt_value_col",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_seq_rt_deals": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_seq_rt_deals\"] { font-size: 13px; }"
+          },
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": {
+                "custom": "#2c2420"
+              },
+              "styles": {
+                "minWidth": {
+                  "custom": "60px"
+                },
+                "width": {
+                  "custom": "60px"
+                }
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_seq_repeater['context']['item']['deals'] }}"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "b_seq_rt_deals",
+          "dpOn": [
+            {
+              "id": "b_seq_repeater",
+              "p": [
+                "b_seq_repeater['context']['item']['deals']"
+              ]
+            }
+          ],
+          "events": [],
+          "id": "b_seq_rt_deals",
+          "parentId": "b_seq_row_tpl",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_seq_rt_name": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_seq_rt_name\"] { font-size: 13px; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_seq_repeater['context']['item']['sequence'] }}"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "b_seq_rt_name",
+          "dpOn": [
+            {
+              "id": "b_seq_repeater",
+              "p": [
+                "b_seq_repeater['context']['item']['sequence']"
+              ]
+            }
+          ],
+          "events": [],
+          "id": "b_seq_rt_name",
+          "parentId": "b_seq_rt_name_col",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_seq_rt_name_col": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_seq_rt_name_col\"] { flex: 3; }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-md"
+                },
+                "minWidth": {
+                  "custom": "0"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_seq_rt_name",
+                "b_seq_rt_badge",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_seq_rt_name_col",
+          "dpOn": [],
+          "events": [],
+          "id": "b_seq_rt_name_col",
+          "parentId": "b_seq_row_tpl",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_seq_rt_val_text": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_seq_rt_val_text\"] { font-size: 13px; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "styles": {
+                "minWidth": {
+                  "custom": "48px"
+                }
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_seq_repeater['context']['item']['value'] }}"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "b_seq_rt_val_text",
+          "dpOn": [
+            {
+              "id": "b_seq_repeater",
+              "p": [
+                "b_seq_repeater['context']['item']['value']"
+              ]
+            }
+          ],
+          "events": [],
+          "id": "b_seq_rt_val_text",
+          "parentId": "b_seq_rt_value_col",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_seq_rt_value_col": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_seq_rt_value_col\"] { flex: 2; }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-lg"
+                },
+                "minWidth": {
+                  "custom": "0"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_seq_rt_val_text",
+                "b_seq_rt_bar_track",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_seq_rt_value_col",
+          "dpOn": [],
+          "events": [],
+          "id": "b_seq_rt_value_col",
+          "parentId": "b_seq_row_tpl",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_seq_rt_winrate": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_seq_rt_winrate\"] { font-size: 13px; }"
+          },
+          "component": {
+            "appearance": {
+              "align": "right",
+              "color": {
+                "custom": "#2c2420"
+              },
+              "styles": {
+                "minWidth": {
+                  "custom": "80px"
+                },
+                "width": {
+                  "custom": "80px"
+                }
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "{{ b_seq_repeater['context']['item']['winRate'] }}"
+            }
+          },
+          "dP": [
+            {
+              "p": "content.value"
+            }
+          ],
+          "dataSourceIds": [],
+          "displayName": "b_seq_rt_winrate",
+          "dpOn": [
+            {
+              "id": "b_seq_repeater",
+              "p": [
+                "b_seq_repeater['context']['item']['winRate']"
+              ]
+            }
+          ],
+          "events": [],
+          "id": "b_seq_rt_winrate",
+          "parentId": "b_seq_row_tpl",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_seq_subtitle": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-xl",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-0"
+                  }
+                }
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Which of your sequences generated the most pipeline"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_seq_subtitle",
+          "dpOn": [],
+          "events": [],
+          "id": "b_seq_subtitle",
+          "parentId": "b_sequence_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_seq_tbl_hdr": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_seq_tbl_hdr\"] { border-top-style: solid; border-top-color: #f3f4f6; border-bottom-style: solid; border-bottom-color: #f3f4f6; }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#f9fafb"
+                },
+                "borderWidth": {
+                  "custom": {
+                    "b": "border-b",
+                    "l": "border-s-0",
+                    "r": "border-e-0",
+                    "t": "border-t"
+                  }
+                },
+                "margin": {
+                  "custom": {
+                    "b": "mb-0",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-xl"
+                  }
+                },
+                "padding": {
+                  "custom": {
+                    "b": "pb-md",
+                    "l": "ps-2xl",
+                    "r": "pe-2xl",
+                    "t": "pt-md"
+                  }
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_seq_th_sequence",
+                "b_seq_th_deals",
+                "b_seq_th_value",
+                "b_seq_th_winrate",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_seq_tbl_hdr",
+          "dpOn": [],
+          "events": [],
+          "id": "b_seq_tbl_hdr",
+          "parentId": "b_sequence_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_seq_th_deals": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_seq_th_deals\"] { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; }"
+          },
+          "component": {
+            "appearance": {
+              "align": "center",
+              "color": {
+                "custom": "#9ca3af"
+              },
+              "styles": {
+                "minWidth": {
+                  "custom": "60px"
+                },
+                "width": {
+                  "custom": "60px"
+                }
+              },
+              "variant": "text-xs",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "DEALS"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_seq_th_deals",
+          "dpOn": [],
+          "events": [],
+          "id": "b_seq_th_deals",
+          "parentId": "b_seq_tbl_hdr",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_seq_th_sequence": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_seq_th_sequence\"] { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; flex: 3; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#9ca3af"
+              },
+              "styles": {
+                "minWidth": {
+                  "custom": "0"
+                }
+              },
+              "variant": "text-xs",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "SEQUENCE"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_seq_th_sequence",
+          "dpOn": [],
+          "events": [],
+          "id": "b_seq_th_sequence",
+          "parentId": "b_seq_tbl_hdr",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_seq_th_value": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_seq_th_value\"] { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; flex: 2; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#9ca3af"
+              },
+              "styles": {
+                "minWidth": {
+                  "custom": "0"
+                }
+              },
+              "variant": "text-xs",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "PIPELINE VALUE"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_seq_th_value",
+          "dpOn": [],
+          "events": [],
+          "id": "b_seq_th_value",
+          "parentId": "b_seq_tbl_hdr",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_seq_th_winrate": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_seq_th_winrate\"] { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; }"
+          },
+          "component": {
+            "appearance": {
+              "align": "right",
+              "color": {
+                "custom": "#9ca3af"
+              },
+              "styles": {
+                "minWidth": {
+                  "custom": "80px"
+                },
+                "width": {
+                  "custom": "80px"
+                }
+              },
+              "variant": "text-xs",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "WIN RATE (EST.)"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_seq_th_winrate",
+          "dpOn": [],
+          "events": [],
+          "id": "b_seq_th_winrate",
+          "parentId": "b_seq_tbl_hdr",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_seq_title": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "variant": "display-xs",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Pipeline by sequence source"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_seq_title",
+          "dpOn": [],
+          "events": [],
+          "id": "b_seq_title",
+          "parentId": "b_sequence_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_sequence_card": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_sequence_card\"] { box-shadow: 0 1px 3px rgba(0,0,0,0.06); }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#ffffff"
+                },
+                "borderColor": {
+                  "custom": "#e8e3dc"
+                },
+                "borderRadius": {
+                  "all": "rounded-5xl"
+                },
+                "borderStyle": "border-solid",
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "all": "gap-0"
+                },
+                "padding": {
+                  "all": "p-3xl"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_seq_title",
+                "b_seq_subtitle",
+                "b_seq_tbl_hdr",
+                "b_seq_repeater",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_sequence_card",
+          "dpOn": [],
+          "events": [],
+          "id": "b_sequence_card",
+          "parentId": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_disc_actual_pb": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2d6a2d"
+              },
+              "hideLabel": true,
+              "showValueMarker": false,
+              "size": "sm",
+              "styles": {
+                "width": "w-full"
+              },
+              "trackColor": {
+                "custom": "#e8e3dc"
+              }
+            },
+            "componentType": "ProgressBar",
+            "content": {
+              "max": 100,
+              "min": 0,
+              "progress": "36",
+              "type": "Bar"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_disc_actual_pb",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_disc_actual_pb",
+          "parentId": "b_vel_discovery",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_disc_bench_pb": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#c8c2ba"
+              },
+              "hideLabel": true,
+              "showValueMarker": false,
+              "size": "sm",
+              "styles": {
+                "width": "w-full"
+              },
+              "trackColor": {
+                "custom": "#e8e3dc"
+              }
+            },
+            "componentType": "ProgressBar",
+            "content": {
+              "max": 100,
+              "min": 0,
+              "progress": "100",
+              "type": "Bar"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_disc_bench_pb",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_disc_bench_pb",
+          "parentId": "b_vel_discovery",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_disc_days": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_vel_disc_days\"] { font-size: 12px; letter-spacing: 0.02em; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2d6a2d"
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "5d / 14d  UNDER"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_disc_days",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_disc_days",
+          "parentId": "b_vel_disc_header",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_disc_header": {
+          "additional": {
+            "customCSS": ""
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "reverseOrder": false,
+              "styles": {},
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_vel_disc_name",
+                "b_vel_disc_days",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_disc_header",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_disc_header",
+          "parentId": "b_vel_discovery",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_disc_name": {
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Discovery"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_disc_name",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_disc_name",
+          "parentId": "b_vel_disc_header",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_discovery": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "custom": {
+                    "x": "5px",
+                    "y": "5px"
+                  }
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_vel_disc_header",
+                "b_vel_disc_actual_pb",
+                "b_vel_disc_bench_pb",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_discovery",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_discovery",
+          "parentId": "b_vel_stages",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_leg_actual": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-sm"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_vel_leg_actual_dot",
+                "b_vel_leg_actual_label",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_leg_actual",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_leg_actual",
+          "parentId": "b_vel_legend",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_leg_actual_dot": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#2d6a2d"
+                },
+                "borderRadius": {
+                  "custom": {
+                    "bl": "50%",
+                    "br": "50%",
+                    "tl": "50%",
+                    "tr": "50%"
+                  }
+                },
+                "height": {
+                  "custom": "10px"
+                },
+                "layout": "flex-shrink-0",
+                "width": {
+                  "custom": "10px"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_leg_actual_dot",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_leg_actual_dot",
+          "parentId": "b_vel_leg_actual",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_leg_actual_label": {
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#5a5550"
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Actual"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_leg_actual_label",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_leg_actual_label",
+          "parentId": "b_vel_leg_actual",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_leg_bench": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-sm"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_vel_leg_bench_dot",
+                "b_vel_leg_bench_label",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_leg_bench",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_leg_bench",
+          "parentId": "b_vel_legend",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_leg_bench_dot": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#c8c2ba"
+                },
+                "borderRadius": {
+                  "custom": {
+                    "bl": "50%",
+                    "br": "50%",
+                    "tl": "50%",
+                    "tr": "50%"
+                  }
+                },
+                "height": {
+                  "custom": "10px"
+                },
+                "layout": "flex-shrink-0",
+                "width": {
+                  "custom": "10px"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_leg_bench_dot",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_leg_bench_dot",
+          "parentId": "b_vel_leg_bench",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_leg_bench_label": {
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#5a5550"
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Benchmark"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_leg_bench_label",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_leg_bench_label",
+          "parentId": "b_vel_leg_bench",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_legend": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-2xl"
+                },
+                "margin": {
+                  "custom": {
+                    "b": "mb-0",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-lg"
+                  }
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_vel_leg_actual",
+                "b_vel_leg_bench",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_legend",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_legend",
+          "parentId": "b_velocity_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_neg_actual_pb": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2d6a2d"
+              },
+              "hideLabel": true,
+              "showValueMarker": false,
+              "size": "sm",
+              "styles": {
+                "width": "w-full"
+              },
+              "trackColor": {
+                "custom": "#e8e3dc"
+              }
+            },
+            "componentType": "ProgressBar",
+            "content": {
+              "max": 100,
+              "min": 0,
+              "progress": "36",
+              "type": "Bar"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_neg_actual_pb",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_neg_actual_pb",
+          "parentId": "b_vel_negotiation",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_neg_bench_pb": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#c8c2ba"
+              },
+              "hideLabel": true,
+              "showValueMarker": false,
+              "size": "sm",
+              "styles": {
+                "width": "w-full"
+              },
+              "trackColor": {
+                "custom": "#e8e3dc"
+              }
+            },
+            "componentType": "ProgressBar",
+            "content": {
+              "max": 100,
+              "min": 0,
+              "progress": "50",
+              "type": "Bar"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_neg_bench_pb",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_neg_bench_pb",
+          "parentId": "b_vel_negotiation",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_neg_days": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_vel_neg_days\"] { font-size: 12px; letter-spacing: 0.02em; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2d6a2d"
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "5d / 7d  UNDER"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_neg_days",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_neg_days",
+          "parentId": "b_vel_neg_header",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_neg_header": {
+          "additional": {
+            "customCSS": ""
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "reverseOrder": false,
+              "styles": {},
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_vel_neg_name",
+                "b_vel_neg_days",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_neg_header",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_neg_header",
+          "parentId": "b_vel_negotiation",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_neg_name": {
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Negotiation"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_neg_name",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_neg_name",
+          "parentId": "b_vel_neg_header",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_negotiation": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "custom": {
+                    "x": "5px",
+                    "y": "5px"
+                  }
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_vel_neg_header",
+                "b_vel_neg_actual_pb",
+                "b_vel_neg_bench_pb",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_negotiation",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_negotiation",
+          "parentId": "b_vel_stages",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_prop_actual_pb": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#d4a853"
+              },
+              "hideLabel": true,
+              "showValueMarker": false,
+              "size": "sm",
+              "styles": {
+                "width": "w-full"
+              },
+              "trackColor": {
+                "custom": "#e8e3dc"
+              }
+            },
+            "componentType": "ProgressBar",
+            "content": {
+              "max": 100,
+              "min": 0,
+              "progress": "79",
+              "type": "Bar"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_prop_actual_pb",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_prop_actual_pb",
+          "parentId": "b_vel_proposal",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_prop_bench_pb": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#c8c2ba"
+              },
+              "hideLabel": true,
+              "showValueMarker": false,
+              "size": "sm",
+              "styles": {
+                "width": "w-full"
+              },
+              "trackColor": {
+                "custom": "#e8e3dc"
+              }
+            },
+            "componentType": "ProgressBar",
+            "content": {
+              "max": 100,
+              "min": 0,
+              "progress": "71",
+              "type": "Bar"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_prop_bench_pb",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_prop_bench_pb",
+          "parentId": "b_vel_proposal",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_prop_days": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_vel_prop_days\"] { font-size: 12px; letter-spacing: 0.02em; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#c17a1a"
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "11d / 10d  OVER"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_prop_days",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_prop_days",
+          "parentId": "b_vel_prop_header",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_prop_header": {
+          "additional": {
+            "customCSS": ""
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "reverseOrder": false,
+              "styles": {},
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_vel_prop_name",
+                "b_vel_prop_days",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_prop_header",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_prop_header",
+          "parentId": "b_vel_proposal",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_prop_name": {
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "\u26a0\ufe0f Proposal"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_prop_name",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_prop_name",
+          "parentId": "b_vel_prop_header",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_proposal": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "custom": {
+                    "x": "5px",
+                    "y": "5px"
+                  }
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_vel_prop_header",
+                "b_vel_prop_actual_pb",
+                "b_vel_prop_bench_pb",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_proposal",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_proposal",
+          "parentId": "b_vel_stages",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_qual_actual_pb": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2d6a2d"
+              },
+              "hideLabel": true,
+              "showValueMarker": false,
+              "size": "sm",
+              "styles": {
+                "width": "w-full"
+              },
+              "trackColor": {
+                "custom": "#e8e3dc"
+              }
+            },
+            "componentType": "ProgressBar",
+            "content": {
+              "max": 100,
+              "min": 0,
+              "progress": "50",
+              "type": "Bar"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_qual_actual_pb",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_qual_actual_pb",
+          "parentId": "b_vel_qualified",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_qual_bench_pb": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#c8c2ba"
+              },
+              "hideLabel": true,
+              "showValueMarker": false,
+              "size": "sm",
+              "styles": {
+                "width": "w-full"
+              },
+              "trackColor": {
+                "custom": "#e8e3dc"
+              }
+            },
+            "componentType": "ProgressBar",
+            "content": {
+              "max": 100,
+              "min": 0,
+              "progress": "86",
+              "type": "Bar"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_qual_bench_pb",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_qual_bench_pb",
+          "parentId": "b_vel_qualified",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_qual_days": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_vel_qual_days\"] { font-size: 12px; letter-spacing: 0.02em; }"
+          },
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2d6a2d"
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "7d / 12d  UNDER"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_qual_days",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_qual_days",
+          "parentId": "b_vel_qual_header",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_qual_header": {
+          "additional": {
+            "customCSS": ""
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "center",
+              "direction": "row",
+              "justifyContent": "space-between",
+              "reverseOrder": false,
+              "styles": {},
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_vel_qual_name",
+                "b_vel_qual_days",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_qual_header",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_qual_header",
+          "parentId": "b_vel_qualified",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_qual_name": {
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "variant": "text-sm",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Qualified"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_qual_name",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_qual_name",
+          "parentId": "b_vel_qual_header",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_qualified": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "custom": {
+                    "x": "5px",
+                    "y": "5px"
+                  }
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_vel_qual_header",
+                "b_vel_qual_actual_pb",
+                "b_vel_qual_bench_pb",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_qualified",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_qualified",
+          "parentId": "b_vel_stages",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_stages": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "gap": {
+                  "all": "gap-2xl"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_vel_discovery",
+                "b_vel_qualified",
+                "b_vel_proposal",
+                "b_vel_negotiation",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_stages",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_stages",
+          "parentId": "b_velocity_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_subtitle": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#8a8278"
+              },
+              "preserveNewline": true,
+              "styles": {
+                "margin": {
+                  "custom": {
+                    "b": "mb-xl",
+                    "l": "ms-0",
+                    "r": "me-0",
+                    "t": "mt-0"
+                  }
+                }
+              },
+              "variant": "text-sm",
+              "weight": "regular"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "How long your sourced deals spend vs benchmark"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_subtitle",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_subtitle",
+          "parentId": "b_velocity_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_vel_title": {
+          "additional": {},
+          "component": {
+            "appearance": {
+              "color": {
+                "custom": "#2c2420"
+              },
+              "variant": "display-xs",
+              "weight": "semi-bold"
+            },
+            "componentType": "Typography",
+            "content": {
+              "type": "PLAIN_TEXT",
+              "value": "Stage velocity"
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_vel_title",
+          "dpOn": [],
+          "events": [],
+          "id": "b_vel_title",
+          "parentId": "b_velocity_card",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "b_velocity_card": {
+          "additional": {
+            "customCSS": "[data-block-id=\"b_velocity_card\"] { flex: 1; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }"
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": {
+                  "custom": "#ffffff"
+                },
+                "borderColor": {
+                  "custom": "#e8e3dc"
+                },
+                "borderRadius": {
+                  "all": "rounded-5xl"
+                },
+                "borderStyle": "border-solid",
+                "borderWidth": {
+                  "all": "border"
+                },
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-3xl"
+                }
+              },
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_vel_title",
+                "b_vel_subtitle",
+                "b_vel_stages",
+                "b_vel_legend",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "b_velocity_card",
+          "dpOn": [],
+          "events": [],
+          "id": "b_velocity_card",
+          "parentId": "b_funnel_velocity_row",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "footer_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-md"
+                },
+                "padding": {
+                  "all": "p-xl"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit"
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "footer",
+          "dpOn": [],
+          "events": [],
+          "id": "footer_id",
+          "v": 0,
+          "visibility": {
+            "value": false
+          }
+        },
+        "header_id": {
+          "additional": {
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "row",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "flexWrap": "flex-nowrap",
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "padding": {
+                  "all": "p-xl"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_fnWaZ",
+                "b_6lddy",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "header",
+          "dpOn": [],
+          "events": [],
+          "id": "header_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        },
+        "root_id": {
+          "additional": {
+            "customCSS": "/* layoutRootBlockHeightPlugin */\n\n/* layoutRootBlockHeightPlugin */\n\n/* layoutRootBlockHeightPlugin */",
+            "isRootBlock": true
+          },
+          "component": {
+            "appearance": {
+              "alignItems": "stretch",
+              "direction": "column",
+              "justifyContent": "flex-start",
+              "reverseOrder": false,
+              "styles": {
+                "backgroundColor": "bg-workspace",
+                "gap": {
+                  "all": "gap-xl"
+                },
+                "minHeight": "min-h-full",
+                "overflow": {
+                  "all": "overflow-auto"
+                },
+                "padding": {
+                  "all": "p-2xl"
+                },
+                "width": "w-full"
+              },
+              "theme": "inherit",
+              "wrapContent": false
+            },
+            "componentType": "Stack",
+            "content": {
+              "blockIds": [
+                "b_kpi_row",
+                "b_funnel_velocity_row",
+                "b_sequence_card",
+                "b_coverage_card",
+                "b_meeting_lost_row",
+                "b_ai_insight_banner",
+                "b_deals_pacing_card",
+                "__PLACEHOLDER__"
+              ]
+            }
+          },
+          "dataSourceIds": [],
+          "displayName": "body",
+          "dpOn": [],
+          "events": [],
+          "id": "root_id",
+          "v": 0,
+          "visibility": {
+            "value": true
+          }
+        }
+      },
+      "componentType": "PAGE",
+      "dataSources": {},
+      "flags": {
+        "shouldUseBuiltDependencies": true
+      },
+      "interfaceId": "ai-sdr",
+      "interfaceType": "application",
+      "layout": {
+        "body": "root_id",
+        "footer": "footer_id",
+        "header": "header_id"
+      },
+      "metadata": {
+        "_blockCounter": {
+          "Button": 1,
+          "Card": 8,
+          "Chart": 2,
+          "Container": 1,
+          "Divider": 3,
+          "Module": 1,
+          "ProgressBar": 4,
+          "Stack": 37,
+          "Table": 1,
+          "Typography": 23
+        },
+        "_blockPropertyCounters": {
+          "b_QN52y": {
+            "columnActions": 1
+          }
+        },
+        "_version": 2
+      },
+      "name": "Pipeline",
+      "pageFunctions": {
+        "func_KUbhV": {
+          "createdTime": 1796035863695,
+          "dataSourceIds": [],
+          "dpOn": [
+            {
+              "id": "func_PF7ot",
+              "p": [
+                "func_PF7ot['value']"
+              ]
+            }
+          ],
+          "functionBody": "const rows = {{ func_PF7ot['value'] }} || [];\nreturn rows.reduce(function (sum, row) { return sum + row.count; }, 0);",
+          "id": "func_KUbhV",
+          "name": "pipelineSourceBreakdownTotal",
+          "runBehaviour": "manual"
+        },
+        "func_PF7ot": {
+          "createdTime": 1796035097157,
+          "dataSourceIds": [
+            "e_6b0d51d0308c2f23b304274a"
+          ],
+          "dpOn": [
+            {
+              "id": "e_6b0d51d0308c2f23b304274a",
+              "p": [
+                "e_6b0d51d0308c2f23b304274a['data']['objects']"
+              ]
+            }
+          ],
+          "functionBody": "const rows = {{ e_6b0d51d0308c2f23b304274a['data']['objects'] }} || [];\nlet meeting = 0;\nlet task = 0;\nlet step = 0;\nlet owner = 0;\nlet none = 0;\nrows.forEach(function (row) {\n  const p = row['properties'];\n  if (p['sourceMeetingId']) {\n    meeting += 1;\n  } else if (p['sourceTaskId']) {\n    task += 1;\n  } else if (p['sourceStepId']) {\n    step += 1;\n  } else if (p['sourceOwnerId']) {\n    owner += 1;\n  } else {\n    none += 1;\n  }\n});\nreturn [\n  { label: 'Sourced from meeting', count: meeting },\n  { label: 'Sourced from task', count: task },\n  { label: 'Sourced from step', count: step },\n  { label: 'Owner-assigned only', count: owner },\n  { label: 'No source recorded', count: none },\n].filter(function (row) { return row.count > 0; });",
+          "id": "func_PF7ot",
+          "name": "pipelineSourceBreakdownData",
+          "runBehaviour": "manual"
+        },
+        "func_TOSBy": {
+          "createdTime": 1796035097089,
+          "dataSourceIds": [
+            "e_6b0d51d0308c2f23b304274a"
+          ],
+          "dpOn": [
+            {
+              "id": "e_6b0d51d0308c2f23b304274a",
+              "p": [
+                "e_6b0d51d0308c2f23b304274a['data']['objects']"
+              ]
+            }
+          ],
+          "functionBody": "const rows = {{ e_6b0d51d0308c2f23b304274a['data']['objects'] }} || [];\nconst totals = {};\nrows.forEach(function (row) {\n  const stage = row['properties']['stage'] || 'Unknown';\n  const amount = Number(row['properties']['amount']) || 0;\n  totals[stage] = (totals[stage] || 0) + amount;\n});\nreturn Object.keys(totals)\n  .map(function (stage) { return { stage: stage, value: totals[stage] }; })\n  .sort(function (a, b) { return b.value - a.value; });",
+          "id": "func_TOSBy",
+          "name": "pipelineFunnelData",
+          "runBehaviour": "manual"
+        },
+        "func_qS4tm": {
+          "createdTime": 1796035097229,
+          "dataSourceIds": [
+            "e_6b0d51d0308c2f23b304274a"
+          ],
+          "dpOn": [
+            {
+              "id": "e_6b0d51d0308c2f23b304274a",
+              "p": [
+                "e_6b0d51d0308c2f23b304274a['data']['objects']"
+              ]
+            }
+          ],
+          "functionBody": "const rows = {{ e_6b0d51d0308c2f23b304274a['data']['objects'] }} || [];\nconst totals = {};\nrows.forEach(function (row) {\n  const p = row['properties'];\n  const stage = p['stage'] || 'Unknown';\n  const amount = Number(p['amount']) || 0;\n  if (!totals[stage]) {\n    totals[stage] = { onPace: 0, offPace: 0 };\n  }\n  if (p['sourceOwnerId']) {\n    totals[stage].onPace += amount;\n  } else {\n    totals[stage].offPace += amount;\n  }\n});\nreturn Object.keys(totals)\n  .map(function (stage) {\n    return { stage: stage, onPace: totals[stage].onPace, offPace: totals[stage].offPace };\n  })\n  .sort(function (a, b) { return (b.onPace + b.offPace) - (a.onPace + a.offPace); });",
+          "id": "func_qS4tm",
+          "name": "pipelinePacingData",
+          "runBehaviour": "manual"
+        }
+      },
+      "pageVariables": {},
+      "publicAccess": false,
+      "slug": "pipeline"
+    },
+    "standard": false,
+    "version": 112
+  },
+  "entityType": "e_component",
+  "id": "e_6a4cca1b2dae9d196020c5e3",
+  "key": "e_component:e_6a4cca1b2dae9d196020c5e3",
+  "schemaVersion": 1,
+  "version": 112
+}

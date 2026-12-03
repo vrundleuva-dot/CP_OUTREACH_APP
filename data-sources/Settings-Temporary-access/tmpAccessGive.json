@@ -1,0 +1,296 @@
+{
+  "entity": {
+    "createdTime": 1793135513022,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327438,
+      "deployedBy": 3,
+      "entityVersion": 156,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae05e6933138b70edce68a9",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327444,
+    "modifiedTime": 1796129327444,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_m1hyk",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (e_6ae05e6933138b70edce68a9['data'] || {})['message'] || \"Couldn't give access. Check your connection and try again.\" }}"
+                },
+                "variableId": "var_XR3X8"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Se7pZ"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_14xKc",
+              "onSuccessActions": [
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_ZgDz8",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "false"
+                    },
+                    "variableId": "var_23ubx"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_WgDQP",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": ""
+                    },
+                    "variableId": "var_XR3X8"
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_6GDYp",
+                  "payload": {
+                    "blockId": "b_sxS5R",
+                    "methodName": "resetDropdown",
+                    "methodPayload": {
+                      "resetToDefault": false
+                    }
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_n8YhA",
+                  "payload": {
+                    "blockId": "b_HUy6q",
+                    "methodName": "toggleButton",
+                    "methodPayload": {
+                      "buttonId": "view"
+                    }
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_VMlUH",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "View"
+                    },
+                    "variableId": "var_Dl887"
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_sGgb3",
+                  "payload": {
+                    "blockId": "b_rIYJN",
+                    "methodName": "reset",
+                    "methodPayload": {
+                      "resetToDefault": false
+                    }
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_HpJdW",
+                  "payload": {
+                    "blockId": "b_PZU7t",
+                    "methodName": "reset",
+                    "methodPayload": {
+                      "resetToDefault": false
+                    }
+                  }
+                },
+                {
+                  "actionType": "controlBlockMethod",
+                  "id": "act_PapWZ",
+                  "payload": {
+                    "blockId": "b_uZhD4",
+                    "methodName": "resetTextInput",
+                    "methodPayload": {
+                      "resetToDefault": false
+                    }
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_Cupbe",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ { 'Tasks': true, 'Sequences': true, 'Meetings': true, 'Prospects': true, 'Accounts': true, 'Opportunities': true } }}"
+                    },
+                    "variableId": "var_5vIKk"
+                  }
+                },
+                {
+                  "actionType": "controlModal",
+                  "id": "act_nLIVi",
+                  "payload": {
+                    "modalId": "b_CcDtS",
+                    "operation": "hide"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_JgtoG",
+                  "payload": {
+                    "dataSourceId": "e_6ae05e6933138b70edce68ab",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "{{ 'Access given to ' + ((((e_6ae05e6933138b70edce68a9['data'] || {})['grant'] || {})['granteeName']) || (((func_x3tDc['value'] || {})['payload'] || {})['granteeName']) || 'them') }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((e_6ae05e6933138b70edce68a9['data'] || {})['ok'] === true || ((e_6ae05e6933138b70edce68a9['data'] || {})['ok'] === undefined && ['success','ok','SUCCESS','OK'].indexOf((e_6ae05e6933138b70edce68a9['data'] || {})['status']) >= 0)) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_QD1gx"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_7jkfS",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (e_6ae05e6933138b70edce68a9['data'] || {})['message'] || ((e_6ae05e6933138b70edce68a9['data'] || {})['error'] || {})['message'] || 'Could not give access. Try again.' }}"
+                },
+                "variableId": "var_XR3X8"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ ((e_6ae05e6933138b70edce68a9['data'] || {})['ok'] === true || ((e_6ae05e6933138b70edce68a9['data'] || {})['ok'] === undefined && ['success','ok','SUCCESS','OK'].indexOf((e_6ae05e6933138b70edce68a9['data'] || {})['status']) >= 0)) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_DgiVT"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3184
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.granteeEmail"
+        },
+        {
+          "p": "inputs.parameters.granteeName"
+        },
+        {
+          "p": "inputs.parameters.mode"
+        },
+        {
+          "p": "inputs.parameters.scopes"
+        },
+        {
+          "p": "inputs.parameters.fromDate"
+        },
+        {
+          "p": "inputs.parameters.toDate"
+        },
+        {
+          "p": "inputs.parameters.reason"
+        },
+        {
+          "p": "inputs.parameters.onBehalfOfGrantorEmail"
+        },
+        {
+          "p": "inputs.parameters.scopeMode"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_x3tDc",
+          "p": [
+            "func_x3tDc['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae05c248c08de54d7fb2ff3",
+        "parameters": {
+          "fromDate": "{{ ((func_x3tDc['value'] || {})['payload'] || {})['fromDate'] }}",
+          "granteeEmail": "{{ ((func_x3tDc['value'] || {})['payload'] || {})['granteeEmail'] }}",
+          "granteeName": "{{ ((func_x3tDc['value'] || {})['payload'] || {})['granteeName'] }}",
+          "mode": "{{ ((func_x3tDc['value'] || {})['payload'] || {})['mode'] }}",
+          "onBehalfOfGrantorEmail": "{{ ((func_x3tDc['value'] || {})['payload'] || {})['onBehalfOfGrantorEmail'] }}",
+          "reason": "{{ ((func_x3tDc['value'] || {})['payload'] || {})['reason'] }}",
+          "scopeMode": "{{ ((func_x3tDc['value'] || {})['payload'] || {})['scopeMode'] }}",
+          "scopes": "{{ ((func_x3tDc['value'] || {})['payload'] || {})['scopes'] }}",
+          "toDate": "{{ ((func_x3tDc['value'] || {})['payload'] || {})['toDate'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf6441dc07493166d132b1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "tmpAccessGive",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 156
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae05e6933138b70edce68a9",
+  "key": "e_data_source:e_6ae05e6933138b70edce68a9",
+  "schemaVersion": 1,
+  "version": 156
+}

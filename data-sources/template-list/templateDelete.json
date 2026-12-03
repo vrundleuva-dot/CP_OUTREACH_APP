@@ -1,0 +1,241 @@
+{
+  "entity": {
+    "createdTime": 1792148216679,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334446,
+      "deployedBy": 3,
+      "entityVersion": 182,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4e13cb9e17db0d293b93d6",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334452,
+    "modifiedTime": 1796129334452,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_1mbSO",
+              "payload": {
+                "title": "Action failed",
+                "type": "success"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_41X1l"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_Oq2nI",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ { \"action\": \"template_deleted\", \"actionText\": \"Deleted\", \"entityId\": func_TuypN['value']['id'], \"entityName\": func_TuypN['value']['name'] } }}"
+                },
+                "variableId": "var_TK4SP"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Vi7sU"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "debounce",
+              "id": "act_91q6m",
+              "payload": {
+                "dataSourceId": "e_6ade00b70881d2257a5aa5a9",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_REgGU"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_M9py1",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5f3",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "1"
+                      },
+                      "property": "{{ var_WxjHp['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_IV7tW"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_vMK5t",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5fd",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "2"
+                      },
+                      "property": "{{ var_WxjHp['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_d7E5v"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_0eLMC",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5ef",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "3"
+                      },
+                      "property": "{{ var_WxjHp['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_f6Jmb"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_rIeDt",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5f0",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "4"
+                      },
+                      "property": "{{ var_WxjHp['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ww7GW"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_tplTblRefreshDel",
+              "payload": {
+                "blockId": "b_RBFno",
+                "methodName": "refetchData"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_tplTblRefreshDel"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 333
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.id"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_D5faA",
+          "p": [
+            "var_D5faA['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a4e0651429ded42c841f8ea",
+        "parameters": {
+          "id": "{{ var_D5faA['value'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5ca",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "templateDelete",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 182
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4e13cb9e17db0d293b93d6",
+  "key": "e_data_source:e_6a4e13cb9e17db0d293b93d6",
+  "schemaVersion": 1,
+  "version": 182
+}

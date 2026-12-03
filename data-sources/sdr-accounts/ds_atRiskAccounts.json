@@ -1,0 +1,77 @@
+{
+  "entity": {
+    "createdTime": 1792148215237,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331551,
+      "deployedBy": 3,
+      "entityVersion": 166,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6aca18971188472afbae7d2c",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331556,
+    "modifiedTime": 1796129331556,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16440
+      },
+      "dpOn": [],
+      "inputs": {
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "OBJ_sdr_account",
+        "page": {
+          "limit": 1,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "GTE",
+                "value": "50"
+              },
+              "property": "properties_health_score"
+            },
+            {
+              "filter": {
+                "operator": "LT",
+                "value": "75"
+              },
+              "property": "properties_health_score"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6aca0f951188472afba3e5dd",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "ds_atRiskAccounts",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 166
+  },
+  "entityType": "e_data_source",
+  "id": "e_6aca18971188472afbae7d2c",
+  "key": "e_data_source:e_6aca18971188472afbae7d2c",
+  "schemaVersion": 1,
+  "version": 166
+}

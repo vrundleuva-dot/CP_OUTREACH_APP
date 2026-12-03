@@ -1,0 +1,89 @@
+{
+  "entity": {
+    "createdTime": 1795892155799,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129320087,
+      "deployedBy": 3,
+      "entityVersion": 2,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0b23bb308c2f23b3ebcfb6",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129320091,
+    "modifiedTime": 1796129320091,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_JMapG",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "0"
+                },
+                "variableId": "var_ggXoQ"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_ApTug"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_b7z3m",
+              "payload": {
+                "title": "Could not get a Genesys access token",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_DcjW1"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 352
+      },
+      "dpOn": [],
+      "inputs": {
+        "automationId": "6aec7221850e2006408e40cd",
+        "executeOnSameVM": false,
+        "parameters": {},
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "genesysAccessToken",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 2
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0b23bb308c2f23b3ebcfb6",
+  "key": "e_data_source:e_6b0b23bb308c2f23b3ebcfb6",
+  "schemaVersion": 1,
+  "version": 2
+}

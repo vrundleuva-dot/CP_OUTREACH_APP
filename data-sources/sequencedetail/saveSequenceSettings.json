@@ -1,0 +1,832 @@
+{
+  "entity": {
+    "createdTime": 1793135515040,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330097,
+      "deployedBy": 3,
+      "entityVersion": 164,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adb1b2e06a1ec756edde8ab",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330103,
+    "modifiedTime": 1796129330103,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_JTP2N",
+              "payload": {
+                "title": "Couldn't save settings",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_W23Bw"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_vSuPM",
+              "payload": {
+                "title": "{{ e_6adb1b2e06a1ec756edde8ab['data']['message'] || 'Settings not saved' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ e_6adb1b2e06a1ec756edde8ab['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_v3ulC"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_ItRyN",
+              "onSuccessActions": [
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_yKhIB",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['sendWindowEnd'] }}"
+                    },
+                    "variableId": "var_pPzcQ"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_98lN2",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['timeZoneMode'] }}"
+                    },
+                    "variableId": "var_VZRuu"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_UxPDT",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['activeDays'] || [] }}"
+                    },
+                    "variableId": "var_7N1Te"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_88Oyr",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['dayCountMode'] }}"
+                    },
+                    "variableId": "var_EZjdy"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_7O8gx",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['holidaySuppression'] === true }}"
+                    },
+                    "variableId": "var_sFRIH"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_dJI60",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['dailyEmailLimit'] == null ? '' : String(e_6adb1b2e06a1ec756edde8ab['data']['dailyEmailLimit']) }}"
+                    },
+                    "variableId": "var_R1ox2"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_xkys3",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['dailyLinkedinLimit'] == null ? '' : String(e_6adb1b2e06a1ec756edde8ab['data']['dailyLinkedinLimit']) }}"
+                    },
+                    "variableId": "var_zk7Tp"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_V0vQ7",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['dailyCallLimit'] == null ? '' : String(e_6adb1b2e06a1ec756edde8ab['data']['dailyCallLimit']) }}"
+                    },
+                    "variableId": "var_qylhy"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_DhFyN",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['minGapMinutes'] == null ? '' : String(e_6adb1b2e06a1ec756edde8ab['data']['minGapMinutes']) }}"
+                    },
+                    "variableId": "var_8vaJe"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_n5OUj",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['guardActiveSequence'] || 'block' }}"
+                    },
+                    "variableId": "var_A7V9T"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_wn8Y0",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['guardOtherOwner'] || 'allow' }}"
+                    },
+                    "variableId": "var_ZlYU2"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_9EE8s",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['guardOpenOpportunity'] || 'allow' }}"
+                    },
+                    "variableId": "var_zON43"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_0DAYZ",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['allowReenroll'] === true }}"
+                    },
+                    "variableId": "var_wlsAe"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_c7sab",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['reenrollAfterDays'] == null ? '' : String(e_6adb1b2e06a1ec756edde8ab['data']['reenrollAfterDays']) }}"
+                    },
+                    "variableId": "var_rUHu0"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_Buef9",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['autoEnrollEnabled'] === true }}"
+                    },
+                    "variableId": "var_TVFFn"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_fRQIc",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['autoLaunchRuleAdded'] === true }}"
+                    },
+                    "variableId": "var_WztKo"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_15zDx",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['ignoreAutoReplies'] === true }}"
+                    },
+                    "variableId": "var_z71PQ"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_DPmbi",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['oooPauseEnabled'] === true }}"
+                    },
+                    "variableId": "var_PY1LV"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_Yn0B8",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['oooDefaultPauseDays'] == null ? '5' : String(e_6adb1b2e06a1ec756edde8ab['data']['oooDefaultPauseDays']) }}"
+                    },
+                    "variableId": "var_MQG0w"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_PLUGs",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['hardBounceAction'] || 'exit' }}"
+                    },
+                    "variableId": "var_TovbU"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_4T70j",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['softBounceRetries'] == null ? '2' : String(e_6adb1b2e06a1ec756edde8ab['data']['softBounceRetries']) }}"
+                    },
+                    "variableId": "var_b2M7T"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_8LLHP",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['softBounceRetryHours'] == null ? '4' : String(e_6adb1b2e06a1ec756edde8ab['data']['softBounceRetryHours']) }}"
+                    },
+                    "variableId": "var_DQ5jB"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_HaI8L",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['bounceRatePauseThreshold'] == null ? '5' : String(e_6adb1b2e06a1ec756edde8ab['data']['bounceRatePauseThreshold']) }}"
+                    },
+                    "variableId": "var_k1kaQ"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_MXZ9r",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['bounceRateWindowDays'] == null ? '7' : String(e_6adb1b2e06a1ec756edde8ab['data']['bounceRateWindowDays']) }}"
+                    },
+                    "variableId": "var_E3haa"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_PhMRz",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['defaultPriority'] || 'medium' }}"
+                    },
+                    "variableId": "var_o3V2n"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_niUP9",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['taskExpiryDays'] == null ? '3' : String(e_6adb1b2e06a1ec756edde8ab['data']['taskExpiryDays']) }}"
+                    },
+                    "variableId": "var_EBkdh"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_e4TEj",
+                  "payload": {
+                    "dataSourceId": "e_6adb2bfa5236864dd899c10d",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['sendWindowStart'] }}"
+                },
+                "variableId": "var_hE0yL"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6adb1b2e06a1ec756edde8ab['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_z5oe9"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Fd2fO",
+              "payload": {
+                "autoHideDuration": 6000,
+                "description": "{{ [].concat(e_6adb1b2e06a1ec756edde8ab['data']['adminAdjusted'] || []).map(function (a) { return typeof a === 'string' ? a : ((a && (a.message || a.label || a.field)) || JSON.stringify(a)); }).join(' \u00b7 ') }}",
+                "title": "Some settings were adjusted to Admin Settings",
+                "type": "info"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6adb1b2e06a1ec756edde8ab['data']['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ Array.isArray(e_6adb1b2e06a1ec756edde8ab['data']['adminAdjusted']) && e_6adb1b2e06a1ec756edde8ab['data']['adminAdjusted'].length > 0 }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ITlDy"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_uQIhE",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6adb1b2e06a1ec756edde8ab['data']['disabledRuleIds'] }}"
+                },
+                "variableId": "var_cETjt"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6adb1b2e06a1ec756edde8ab['data']['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ Array.isArray(e_6adb1b2e06a1ec756edde8ab['data']['disabledRuleIds']) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_3RAfT"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_HGukF",
+              "onSuccessActions": [
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_TRAlb",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ (((e_6adb1b2e06a1ec756edde8ab['data'] || {})['accountWideExitOverride']) === 'exit_prospect' || (e_6adb1b2e06a1ec756edde8ab['data'] || {})['accountWideExitOverride'] === 'exit_account') ? (e_6adb1b2e06a1ec756edde8ab['data'] || {})['accountWideExitOverride'] : 'do_nothing' }}"
+                    },
+                    "variableId": "var_capWX"
+                  }
+                }
+              ],
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ 'inherit' }}"
+                },
+                "variableId": "var_FWD5S"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6adb1b2e06a1ec756edde8ab['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Q0WYY"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3166
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.sequenceId"
+        },
+        {
+          "p": "inputs.parameters.sendWindowStart"
+        },
+        {
+          "p": "inputs.parameters.sendWindowEnd"
+        },
+        {
+          "p": "inputs.parameters.timeZoneMode"
+        },
+        {
+          "p": "inputs.parameters.activeDays"
+        },
+        {
+          "p": "inputs.parameters.dayCountMode"
+        },
+        {
+          "p": "inputs.parameters.holidaySuppression"
+        },
+        {
+          "p": "inputs.parameters.dailyLinkedinLimit"
+        },
+        {
+          "p": "inputs.parameters.dailyCallLimit"
+        },
+        {
+          "p": "inputs.parameters.clearDailyCallLimit"
+        },
+        {
+          "p": "inputs.parameters.guardActiveSequence"
+        },
+        {
+          "p": "inputs.parameters.guardOtherOwner"
+        },
+        {
+          "p": "inputs.parameters.guardOpenOpportunity"
+        },
+        {
+          "p": "inputs.parameters.allowReenroll"
+        },
+        {
+          "p": "inputs.parameters.reenrollAfterDays"
+        },
+        {
+          "p": "inputs.parameters.clearReenrollAfterDays"
+        },
+        {
+          "p": "inputs.parameters.autoLaunchRuleAdded"
+        },
+        {
+          "p": "inputs.parameters.ignoreAutoReplies"
+        },
+        {
+          "p": "inputs.parameters.oooPauseEnabled"
+        },
+        {
+          "p": "inputs.parameters.oooDefaultPauseDays"
+        },
+        {
+          "p": "inputs.parameters.softBounceRetries"
+        },
+        {
+          "p": "inputs.parameters.softBounceRetryHours"
+        },
+        {
+          "p": "inputs.parameters.bounceRateWindowDays"
+        },
+        {
+          "p": "inputs.parameters.taskExpiryDays"
+        },
+        {
+          "p": "inputs.parameters.bounceRatePauseThreshold"
+        },
+        {
+          "p": "inputs.parameters.hardBounceAction"
+        },
+        {
+          "p": "inputs.parameters.defaultPriority"
+        },
+        {
+          "p": "inputs.parameters.disabledRuleIds"
+        },
+        {
+          "p": "inputs.parameters.accountWideExitOverride"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        },
+        {
+          "id": "var_hE0yL",
+          "p": [
+            "var_hE0yL['value']"
+          ]
+        },
+        {
+          "id": "var_pPzcQ",
+          "p": [
+            "var_pPzcQ['value']"
+          ]
+        },
+        {
+          "id": "var_VZRuu",
+          "p": [
+            "var_VZRuu['value']"
+          ]
+        },
+        {
+          "id": "func_jtmof",
+          "p": [
+            "func_jtmof['value']"
+          ]
+        },
+        {
+          "id": "var_7N1Te",
+          "p": [
+            "var_7N1Te['value']"
+          ]
+        },
+        {
+          "id": "var_EZjdy",
+          "p": [
+            "var_EZjdy['value']"
+          ]
+        },
+        {
+          "id": "var_sFRIH",
+          "p": [
+            "var_sFRIH['value']"
+          ]
+        },
+        {
+          "id": "var_zk7Tp",
+          "p": [
+            "var_zk7Tp['value']"
+          ]
+        },
+        {
+          "id": "var_qylhy",
+          "p": [
+            "var_qylhy['value']"
+          ]
+        },
+        {
+          "id": "var_A7V9T",
+          "p": [
+            "var_A7V9T['value']"
+          ]
+        },
+        {
+          "id": "var_ZlYU2",
+          "p": [
+            "var_ZlYU2['value']"
+          ]
+        },
+        {
+          "id": "var_zON43",
+          "p": [
+            "var_zON43['value']"
+          ]
+        },
+        {
+          "id": "var_wlsAe",
+          "p": [
+            "var_wlsAe['value']"
+          ]
+        },
+        {
+          "id": "var_rUHu0",
+          "p": [
+            "var_rUHu0['value']"
+          ]
+        },
+        {
+          "id": "var_WztKo",
+          "p": [
+            "var_WztKo['value']"
+          ]
+        },
+        {
+          "id": "var_z71PQ",
+          "p": [
+            "var_z71PQ['value']"
+          ]
+        },
+        {
+          "id": "var_PY1LV",
+          "p": [
+            "var_PY1LV['value']"
+          ]
+        },
+        {
+          "id": "var_MQG0w",
+          "p": [
+            "var_MQG0w['value']"
+          ]
+        },
+        {
+          "id": "var_b2M7T",
+          "p": [
+            "var_b2M7T['value']"
+          ]
+        },
+        {
+          "id": "var_DQ5jB",
+          "p": [
+            "var_DQ5jB['value']"
+          ]
+        },
+        {
+          "id": "var_E3haa",
+          "p": [
+            "var_E3haa['value']"
+          ]
+        },
+        {
+          "id": "var_EBkdh",
+          "p": [
+            "var_EBkdh['value']"
+          ]
+        },
+        {
+          "id": "var_k1kaQ",
+          "p": [
+            "var_k1kaQ['value']"
+          ]
+        },
+        {
+          "id": "var_TovbU",
+          "p": [
+            "var_TovbU['value']"
+          ]
+        },
+        {
+          "id": "var_o3V2n",
+          "p": [
+            "var_o3V2n['value']"
+          ]
+        },
+        {
+          "id": "var_cETjt",
+          "p": [
+            "var_cETjt['value']"
+          ]
+        },
+        {
+          "id": "var_capWX",
+          "p": [
+            "var_capWX['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6adb1945b358c85bcc40be86",
+        "executeOnSameVM": false,
+        "parameters": {
+          "accountWideExitOverride": "{{ var_capWX['value'] || 'do_nothing' }}",
+          "activeDays": "{{ (func_jtmof['value'] || {})['daysToSave'] || var_7N1Te['value'] || [] }}",
+          "allowReenroll": "{{ var_wlsAe['value'] === true || var_wlsAe['value'] === 'true' }}",
+          "autoLaunchRuleAdded": "{{ var_WztKo['value'] === true || var_WztKo['value'] === 'true' }}",
+          "bounceRatePauseThreshold": "{{ String(var_k1kaQ['value'] == null ? '' : var_k1kaQ['value']).trim() === '' ? null : Number(String(var_k1kaQ['value']).trim()) }}",
+          "bounceRateWindowDays": "{{ String(var_E3haa['value'] == null ? '' : var_E3haa['value']).trim() === '' ? null : Number(String(var_E3haa['value']).trim()) }}",
+          "clearDailyCallLimit": "{{ String(var_qylhy['value'] == null ? '' : var_qylhy['value']).trim() === '' }}",
+          "clearReenrollAfterDays": "{{ String(var_rUHu0['value'] == null ? '' : var_rUHu0['value']).trim() === '' }}",
+          "dailyCallLimit": "{{ String(var_qylhy['value'] == null ? '' : var_qylhy['value']).trim() === '' ? null : Number(String(var_qylhy['value']).trim()) }}",
+          "dailyLinkedinLimit": "{{ String(var_zk7Tp['value'] == null ? '' : var_zk7Tp['value']).trim() === '' ? null : Number(String(var_zk7Tp['value']).trim()) }}",
+          "dayCountMode": "{{ var_EZjdy['value'] }}",
+          "defaultPriority": "{{ var_o3V2n['value'] }}",
+          "disabledRuleIds": "{{ Array.isArray(var_cETjt['value']) ? var_cETjt['value'] : null }}",
+          "guardActiveSequence": "{{ var_A7V9T['value'] }}",
+          "guardOpenOpportunity": "{{ var_zON43['value'] }}",
+          "guardOtherOwner": "{{ var_ZlYU2['value'] }}",
+          "hardBounceAction": "{{ var_TovbU['value'] }}",
+          "holidaySuppression": "{{ var_sFRIH['value'] === true || var_sFRIH['value'] === 'true' }}",
+          "ignoreAutoReplies": "{{ var_z71PQ['value'] === true || var_z71PQ['value'] === 'true' }}",
+          "oooDefaultPauseDays": "{{ String(var_MQG0w['value'] == null ? '' : var_MQG0w['value']).trim() === '' ? null : Number(String(var_MQG0w['value']).trim()) }}",
+          "oooPauseEnabled": "{{ var_PY1LV['value'] === true || var_PY1LV['value'] === 'true' }}",
+          "reenrollAfterDays": "{{ String(var_rUHu0['value'] == null ? '' : var_rUHu0['value']).trim() === '' ? null : Number(String(var_rUHu0['value']).trim()) }}",
+          "sendWindowEnd": "{{ var_pPzcQ['value'] }}",
+          "sendWindowStart": "{{ var_hE0yL['value'] }}",
+          "sequenceId": "{{ pageInputs['seqId'] }}",
+          "softBounceRetries": "{{ String(var_b2M7T['value'] == null ? '' : var_b2M7T['value']).trim() === '' ? null : Number(String(var_b2M7T['value']).trim()) }}",
+          "softBounceRetryHours": "{{ String(var_DQ5jB['value'] == null ? '' : var_DQ5jB['value']).trim() === '' ? null : Number(String(var_DQ5jB['value']).trim()) }}",
+          "taskExpiryDays": "{{ String(var_EBkdh['value'] == null ? '' : var_EBkdh['value']).trim() === '' ? null : Number(String(var_EBkdh['value']).trim()) }}",
+          "timeZoneMode": "{{ var_VZRuu['value'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "saveSequenceSettings",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 164
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adb1b2e06a1ec756edde8ab",
+  "key": "e_data_source:e_6adb1b2e06a1ec756edde8ab",
+  "schemaVersion": 1,
+  "version": 164
+}

@@ -1,0 +1,214 @@
+{
+  "entity": {
+    "createdTime": 1792148215736,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332667,
+      "deployedBy": 3,
+      "entityVersion": 178,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a578bf687cd3b7aa8ccd0d3",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332673,
+    "modifiedTime": 1796129332673,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "executionType": "delay",
+              "id": "act_BDG5O",
+              "payload": {
+                "method": "setPageVariable"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_bYHIV"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_3BE1v",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "error"
+                },
+                "variableId": "var_K8g4o"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_OHx7W"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_uXYqU",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "saved"
+                },
+                "variableId": "var_K8g4o"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_bFeQl"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_cLmoo",
+              "payload": {
+                "title": "{{ e_6a578bf687cd3b7aa8ccd0d3['data']?.['message'] || 'You do not have access to change this task.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6a578bf687cd3b7aa8ccd0d3['data']?.['ok'] === false || e_6a578bf687cd3b7aa8ccd0d3['data']?.['result'] === '403 ACCESS_DENIED') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_MlqiR"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 415
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.id"
+        },
+        {
+          "p": "inputs.parameters.epochStart"
+        },
+        {
+          "p": "inputs.parameters.duration"
+        },
+        {
+          "p": "inputs.parameters.title"
+        },
+        {
+          "p": "inputs.parameters.agenda"
+        },
+        {
+          "p": "inputs.parameters.attendeesList"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        },
+        {
+          "id": "b_0387D",
+          "p": [
+            "b_0387D['data']['meetingAt']"
+          ]
+        },
+        {
+          "id": "b_OpUGN",
+          "p": [
+            "b_OpUGN['value']"
+          ]
+        },
+        {
+          "id": "b_Nm5Vq",
+          "p": [
+            "b_Nm5Vq['value']"
+          ]
+        },
+        {
+          "id": "var_Hu3f3",
+          "p": [
+            "var_Hu3f3['value']"
+          ]
+        },
+        {
+          "id": "b_9n7Eh",
+          "p": [
+            "b_9n7Eh['value']"
+          ]
+        },
+        {
+          "id": "var_bnswJ",
+          "p": [
+            "var_bnswJ['value']"
+          ]
+        },
+        {
+          "id": "func_Bzofr",
+          "p": [
+            "func_Bzofr['value']['email']"
+          ]
+        },
+        {
+          "id": "b_G15ab",
+          "p": [
+            "b_G15ab['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a5624d33e134e5497aa66f1",
+        "parameters": {
+          "agenda": "{{ b_9n7Eh['value'] || var_bnswJ['value'] }}",
+          "attendeesList": "{{ [func_Bzofr['value']['email'], String(b_G15ab['value'] || '').trim()].filter(Boolean).join(', ') }}",
+          "duration": "{{ b_OpUGN['value'] }}",
+          "epochStart": "{{ b_0387D['data']['meetingAt'] ? new Date(b_0387D['data']['meetingAt']).getTime() : undefined }}",
+          "id": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}",
+          "location": "Microsoft Teams",
+          "title": "{{ b_Nm5Vq['value'] || var_Hu3f3['value'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "sdrMeetingFieldsUpdater",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 178
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a578bf687cd3b7aa8ccd0d3",
+  "key": "e_data_source:e_6a578bf687cd3b7aa8ccd0d3",
+  "schemaVersion": 1,
+  "version": 178
+}

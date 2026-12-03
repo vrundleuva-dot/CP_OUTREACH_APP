@@ -1,0 +1,160 @@
+{
+  "entity": {
+    "createdTime": 1793135515106,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129330193,
+      "deployedBy": 3,
+      "entityVersion": 162,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adab3b360be2b6a71abed18",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129330198,
+    "modifiedTime": 1796129330198,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_CEZI3",
+              "payload": {
+                "title": "Could not save this change. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_td5uj"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_Gz0fI",
+              "payload": {
+                "dataSourceId": "e_6a509cb995c542323d18ac42",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6adab3b360be2b6a71abed18['data']?.['ok'] === true) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_nuaIZ"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Tr739",
+              "payload": {
+                "title": "{{ e_6adab3b360be2b6a71abed18['data']?.['message'] || 'You do not have access to change this task.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6adab3b360be2b6a71abed18['data']?.['ok'] !== true) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_j5Beu"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 413
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskId"
+        },
+        {
+          "p": "inputs.parameters.patch"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['genericTasks']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['generic']"
+          ]
+        },
+        {
+          "id": "b_M3tkp",
+          "p": [
+            "b_M3tkp['value']"
+          ]
+        },
+        {
+          "id": "b_BZFYc",
+          "p": [
+            "b_BZFYc['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6eaf3f3af8b4e47544e99",
+        "parameters": {
+          "patch": "{{ { generic: { stepsToComplete: ([...((((e_6a509cb995c542323d18ac42['data']['object']['properties']['genericTasks'] || e_6a509cb995c542323d18ac42['data']['object']['properties']['generic'] || {})['stepsToComplete']) || [])), {id: 'step_' + Date.now(), stepname: b_M3tkp['value'], stepDesc: String(b_BZFYc['value'] || '').trim(), stepStatus: false}]) } } }}",
+          "taskId": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "genericStepsAdd",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 162
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adab3b360be2b6a71abed18",
+  "key": "e_data_source:e_6adab3b360be2b6a71abed18",
+  "schemaVersion": 1,
+  "version": 162
+}

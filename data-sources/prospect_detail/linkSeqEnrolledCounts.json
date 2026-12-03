@@ -1,0 +1,125 @@
+{
+  "entity": {
+    "createdTime": 1795079233427,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322645,
+      "deployedBy": 3,
+      "entityVersion": 15,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6afcde84c0465237528cd9c8",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322650,
+    "modifiedTime": 1796129322650,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_6ZvAb",
+              "payload": {
+                "description": "{{ e_6afcde84c0465237528cd9c8['error']['message'] || 'Please try again.' }}",
+                "title": "Couldn't load enrollment counts",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_4DKzg"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_rPcAQ",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (function(){ var rows=(e_6a58c87c271a1b5f9e3e33dc['data']||{})['objects']||[]; var enr=(e_6afcde84c0465237528cd9c8['data']||{})['objects']||[]; var counts={}; enr.forEach(function(r){var sid=r&&r.properties?r.properties.sequenceId:null; if(sid){counts[sid]=(counts[sid]||0)+1;} }); var isTest=function(t){var tl=String(t||'').trim().toLowerCase(); return tl.indexOf('qa')===0||tl.indexOf('zz')===0||tl.indexOf('copy of')===0||tl.indexOf('a/b test')!==-1;}; return rows.filter(function(row){var p=(row&&row.properties)?row.properties:{}; return !isTest(p.title);}).map(function(row){return Object.assign({}, row, {enrolled: counts[row.id]||0});}).sort(function(a,b){return (b.enrolled||0)-(a.enrolled||0);}); })()[0]['id'] }}"
+                },
+                "variableId": "var_k3hTQ"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": ""
+                      },
+                      "property": "{{ var_k3hTQ['value'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EXISTS"
+                      },
+                      "property": "{{ e_6a58c87c271a1b5f9e3e33dc['data'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EXISTS"
+                      },
+                      "property": "{{ e_6afcde84c0465237528cd9c8['data'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "GT",
+                        "value": "0"
+                      },
+                      "property": "{{ (function(){ var rows=(e_6a58c87c271a1b5f9e3e33dc['data']||{})['objects']||[]; var enr=(e_6afcde84c0465237528cd9c8['data']||{})['objects']||[]; var counts={}; enr.forEach(function(r){var sid=r&&r.properties?r.properties.sequenceId:null; if(sid){counts[sid]=(counts[sid]||0)+1;} }); var isTest=function(t){var tl=String(t||'').trim().toLowerCase(); return tl.indexOf('qa')===0||tl.indexOf('zz')===0||tl.indexOf('copy of')===0||tl.indexOf('a/b test')!==-1;}; return rows.filter(function(row){var p=(row&&row.properties)?row.properties:{}; return !isTest(p.title);}); })().length }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_cdK1X"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16524
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequence_wise_prospects",
+        "page": {
+          "limit": 2000,
+          "paginateBy": "OFFSET"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "linkSeqEnrolledCounts",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 15
+  },
+  "entityType": "e_data_source",
+  "id": "e_6afcde84c0465237528cd9c8",
+  "key": "e_data_source:e_6afcde84c0465237528cd9c8",
+  "schemaVersion": 1,
+  "version": 15
+}

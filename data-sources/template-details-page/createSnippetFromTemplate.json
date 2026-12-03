@@ -1,0 +1,159 @@
+{
+  "entity": {
+    "createdTime": 1794683226377,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322904,
+      "deployedBy": 3,
+      "entityVersion": 25,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af85d262d46782e062f6df1",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322909,
+    "modifiedTime": 1796129322909,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_pQXnp",
+              "payload": {
+                "title": "Could not create the snippet",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Ec6Nd"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_nvxyU",
+              "payload": {
+                "modalId": "b_AcxpR",
+                "operation": "hide"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_eZ2G4"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_05Twb",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5ee",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_oEka1"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_n9JoO",
+              "payload": {
+                "dataSourceId": "e_6a4d22f19e17db0d293467ee",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ZY7AG"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_rqbYM",
+              "payload": {
+                "autoHideDuration": 2500,
+                "title": "Snippet created",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_kyilw"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_create_record",
+        "resourceVersion": 16518
+      },
+      "dP": [
+        {
+          "p": "inputs.record.name"
+        },
+        {
+          "p": "inputs.record.category"
+        },
+        {
+          "p": "inputs.record.body"
+        },
+        {
+          "p": "inputs.record.sharing"
+        },
+        {
+          "p": "inputs.record.ownerId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_S4xQ9",
+          "p": [
+            "b_S4xQ9['data']['name']",
+            "b_S4xQ9['data']['category']",
+            "b_S4xQ9['data']['body']",
+            "b_S4xQ9['data']['sharing']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "cp_snippets_for_templates",
+        "record": {
+          "body": "{{ b_S4xQ9['data']['body'] }}",
+          "category": "{{ b_S4xQ9['data']['category'] }}",
+          "name": "{{ b_S4xQ9['data']['name'] }}",
+          "ownerId": "{{ userContext['id'] }}",
+          "sharing": "{{ b_S4xQ9['data']['sharing'] }}"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5c0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "createSnippetFromTemplate",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 25
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af85d262d46782e062f6df1",
+  "key": "e_data_source:e_6af85d262d46782e062f6df1",
+  "schemaVersion": 1,
+  "version": 25
+}

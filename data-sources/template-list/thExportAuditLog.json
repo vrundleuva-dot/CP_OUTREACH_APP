@@ -1,0 +1,230 @@
+{
+  "entity": {
+    "createdTime": 1793135513846,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328639,
+      "deployedBy": 3,
+      "entityVersion": 158,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ade00b70881d2257a5aa5a7",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328645,
+    "modifiedTime": 1796129328645,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_JHLyg",
+              "payload": {
+                "title": "Could not export history",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_SZj3G"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_4O6cu",
+              "payload": {
+                "description": "{{ e_6ade00b70881d2257a5aa5a7['data']['fileName'] }}",
+                "title": "CSV ready \u00b7 Download",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ade00b70881d2257a5aa5a7['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_UN8Gx"
+          },
+          {
+            "action": {
+              "actionType": "downloadFile",
+              "id": "act_ymzJO",
+              "payload": {
+                "fileName": "{{ e_6ade00b70881d2257a5aa5a7['data']['fileName'] }}",
+                "url": "{{ e_6ade00b70881d2257a5aa5a7['data']['file']['url'] || (e_6ade00b70881d2257a5aa5a7['data']['file']['source'] ? '/api/file/download/' + encodeURIComponent(e_6ade00b70881d2257a5aa5a7['data']['file']['source']) : '') }}"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ade00b70881d2257a5aa5a7['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_93Pil"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_91MvX",
+              "payload": {
+                "description": "{{ e_6ade00b70881d2257a5aa5a7['data']['message'] || '' }}",
+                "title": "Could not export history",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ade00b70881d2257a5aa5a7['data']['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_dMAle"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3171
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.entityId"
+        },
+        {
+          "p": "inputs.parameters.datePreset"
+        },
+        {
+          "p": "inputs.parameters.fromDate"
+        },
+        {
+          "p": "inputs.parameters.toDate"
+        },
+        {
+          "p": "inputs.parameters.search"
+        },
+        {
+          "p": "inputs.parameters.timeZone"
+        },
+        {
+          "p": "inputs.parameters.userIds"
+        },
+        {
+          "p": "inputs.parameters.actions"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_JpKNs",
+          "p": [
+            "var_JpKNs['value']"
+          ]
+        },
+        {
+          "id": "var_MEvIM",
+          "p": [
+            "var_MEvIM['value']"
+          ]
+        },
+        {
+          "id": "var_RIWF0",
+          "p": [
+            "var_RIWF0['value']"
+          ]
+        },
+        {
+          "id": "var_Gp8IO",
+          "p": [
+            "var_Gp8IO['value']"
+          ]
+        },
+        {
+          "id": "var_SDJx1",
+          "p": [
+            "var_SDJx1['value']"
+          ]
+        },
+        {
+          "id": "var_z8tJ7",
+          "p": [
+            "var_z8tJ7['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6addfec66112da3e23a57d63",
+        "executeOnSameVM": false,
+        "parameters": {
+          "actions": "{{ var_z8tJ7['value'] || [] }}",
+          "datePreset": "{{ String(var_RIWF0['value'] || '').indexOf('|') > 0 ? 'CUSTOM' : 'LAST_30' }}",
+          "entityId": "{{ var_JpKNs['value'] === 'modal' ? (var_MEvIM['value'] || '') : '' }}",
+          "entityType": "template",
+          "fromDate": "{{ String(var_RIWF0['value'] || '').indexOf('|') > 0 ? new Date(String(var_RIWF0['value']).split('|')[0] + 'T00:00:00').getTime() : null }}",
+          "search": "{{ var_JpKNs['value'] === 'modal' ? '' : (var_Gp8IO['value'] || '') }}",
+          "timeZone": "{{ Intl.DateTimeFormat().resolvedOptions().timeZone || 'America/New_York' }}",
+          "toDate": "{{ String(var_RIWF0['value'] || '').indexOf('|') > 0 ? new Date(String(var_RIWF0['value']).split('|')[1] + 'T23:59:59.999').getTime() : null }}",
+          "userIds": "{{ var_SDJx1['value'] || [] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5ca",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "thExportAuditLog",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 158
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ade00b70881d2257a5aa5a7",
+  "key": "e_data_source:e_6ade00b70881d2257a5aa5a7",
+  "schemaVersion": 1,
+  "version": 158
+}

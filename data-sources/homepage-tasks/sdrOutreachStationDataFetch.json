@@ -1,0 +1,284 @@
+{
+  "entity": {
+    "createdTime": 1792148216445,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334048,
+      "deployedBy": 3,
+      "entityVersion": 195,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4f7c9dd92545720039a9fc",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334054,
+    "modifiedTime": 1796129334054,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodInterval": 180000,
+          "runQueryPeriodically": true
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_LbF2E",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ true }}"
+                },
+                "variableId": "var_TLlLR"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "{{ e_6a4f7c9dd92545720039a9fc['data'] ? [e_6a4f7c9dd92545720039a9fc['data']['total'], e_6a4f7c9dd92545720039a9fc['data']['totalTaskOfDay'], e_6a4f7c9dd92545720039a9fc['data']['skippedTotal'], e_6a4f7c9dd92545720039a9fc['data']['activeTask'], (e_6a4f7c9dd92545720039a9fc['data']['objects'] || []).length, ((e_6a4f7c9dd92545720039a9fc['data']['objects'] || [])[0] || {})['id'] || '', ((e_6a4f7c9dd92545720039a9fc['data']['objects'] || [])[(e_6a4f7c9dd92545720039a9fc['data']['objects'] || []).length - 1] || {})['id'] || ''].join('|') : '' }}"
+                      },
+                      "property": "{{ func_0YXBj['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_vhH9Z"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "delayDuration": 450,
+              "id": "act_00WCS",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ false }}"
+                },
+                "variableId": "var_TLlLR"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_b0UdQ"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_0T7OD",
+              "onSuccessActions": [
+                {
+                  "actionType": "setInterfaceSessionStorage",
+                  "id": "act_AujKn",
+                  "payload": {
+                    "operation": "REMOVE",
+                    "path": "sdrActingAs"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_uqfxL",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ [] }}"
+                    },
+                    "variableId": "var_IMYN8"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_6oswU",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ {} }}"
+                    },
+                    "variableId": "var_9mY28"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_3eXfC",
+                  "payload": {
+                    "dataSourceId": "e_6a4f7c9dd92545720039a9fc",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_K04mR",
+                  "payload": {
+                    "dataSourceId": "e_6ace46e070b66f5702f6448b",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_UeegV",
+                  "payload": {
+                    "dataSourceId": "e_6a4f9d8e95c542323d0fbfb7",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_NkTrq",
+                  "payload": {
+                    "dataSourceId": "e_6adcfda80881d2257a421243",
+                    "method": "trigger"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "Your access to {{ sessionStorage['sdrActingAs']?.['ownerName'] || 'your colleague' }}'s work has ended",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ACCESS_DENIED"
+                      },
+                      "property": "{{ String(((e_6a4f7c9dd92545720039a9fc['data'] || {})['code']) || ((e_6a4f7c9dd92545720039a9fc['rawData'] || {})['code']) || '').toUpperCase() }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EXISTS"
+                      },
+                      "property": "{{ sessionStorage['sdrActingAs']?.['ownerEmail'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_K9lS5"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 336
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.dayOfMonth"
+        },
+        {
+          "p": "inputs.parameters.month"
+        },
+        {
+          "p": "inputs.parameters.year"
+        },
+        {
+          "p": "inputs.parameters.taskType"
+        },
+        {
+          "p": "inputs.parameters.skipped"
+        },
+        {
+          "p": "inputs.parameters.autoExec"
+        },
+        {
+          "p": "inputs.parameters.taskStatus"
+        },
+        {
+          "p": "inputs.parameters.startTime"
+        },
+        {
+          "p": "inputs.parameters.endTime"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_3BWMN",
+          "p": [
+            "func_3BWMN['value']['dayOfMonth']",
+            "func_3BWMN['value']['month']",
+            "func_3BWMN['value']['year']",
+            "func_3BWMN['value']['taskType']",
+            "func_3BWMN['value']['skipped']",
+            "func_3BWMN['value']['autoExec']",
+            "func_3BWMN['value']['taskStatus']",
+            "func_3BWMN['value']['startTime']",
+            "func_3BWMN['value']['endTime']"
+          ]
+        },
+        {
+          "id": "func_CXg6p",
+          "p": [
+            "func_CXg6p['value']",
+            "func_CXg6p['value']['ownerEmail']"
+          ]
+        },
+        {
+          "id": "sessionStorage",
+          "p": [
+            "sessionStorage['sdrActingAs']['ownerEmail']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a4f75bb49701d62275d500f",
+        "executeOnSameVM": false,
+        "parameters": {
+          "autoExec": "{{ func_3BWMN['value']['autoExec'] }}",
+          "dayOfMonth": "{{ func_3BWMN['value']['dayOfMonth'] }}",
+          "endTime": "{{ func_3BWMN['value']['endTime'] }}",
+          "month": "{{ func_3BWMN['value']['month'] }}",
+          "skipped": "{{ func_3BWMN['value']['skipped'] }}",
+          "startTime": "{{ func_3BWMN['value']['startTime'] }}",
+          "taskStatus": "{{ func_3BWMN['value']['taskStatus'] }}",
+          "taskType": "{{ func_3BWMN['value']['taskType'] }}",
+          "viewAs": "{{ (func_CXg6p['value'] ? func_CXg6p['value']['ownerEmail'] : sessionStorage['sdrActingAs']?.['ownerEmail']) || '' }}",
+          "visibility": 1,
+          "year": "{{ func_3BWMN['value']['year'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e4",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "sdrOutreachStationDataFetch",
+      "options": {
+        "cacheConfig": {}
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 195
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4f7c9dd92545720039a9fc",
+  "key": "e_data_source:e_6a4f7c9dd92545720039a9fc",
+  "schemaVersion": 1,
+  "version": 195
+}

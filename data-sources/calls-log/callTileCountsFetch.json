@@ -1,0 +1,130 @@
+{
+  "entity": {
+    "createdTime": 1795799594681,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321035,
+      "deployedBy": 3,
+      "entityVersion": 6,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b092cd8dfeb7c2b380b2ead",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321040,
+    "modifiedTime": 1796129321040,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16561,
+        "type": "APPLICATION"
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_t2D6c",
+          "p": [
+            "var_t2D6c['value']"
+          ]
+        },
+        {
+          "id": "var_tjR58",
+          "p": [
+            "var_tjR58['value']"
+          ]
+        },
+        {
+          "id": "var_3IJI5",
+          "p": [
+            "var_3IJI5['value']"
+          ]
+        },
+        {
+          "id": "var_KeXVw",
+          "p": [
+            "var_KeXVw['value']"
+          ]
+        },
+        {
+          "id": "e_6b0924e3466277122d5f68ae",
+          "p": [
+            "e_6b0924e3466277122d5f68ae['data']",
+            "e_6b0924e3466277122d5f68ae['data']['objects']"
+          ]
+        },
+        {
+          "id": "b_dvhaV",
+          "p": [
+            "b_dvhaV['value']"
+          ]
+        },
+        {
+          "id": "e_6b08a1c3466277122d50f9c4",
+          "p": [
+            "e_6b08a1c3466277122d50f9c4['data']",
+            "e_6b08a1c3466277122d50f9c4['data']['objects']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "properties.userEmail"
+        ],
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 1000,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "Call"
+              },
+              "property": "properties_taskType"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ op: 'AND', values: [{ field: 'properties_taskType', op: 'EQUAL', values: ['Call'] }].concat((var_t2D6c['value'] || []).length ? [{ field: 'properties_userEmail', op: 'IN', values: var_t2D6c['value'] }] : []).concat((var_tjR58['value'] || []).length ? [{ field: 'properties_taskStatus', op: 'IN', values: [].concat.apply([], var_tjR58['value'].map(function (s) { return ({ completed: ['completed'], no_answer: ['skipped', 'failed'], cancelled: ['cancelled'], pending: ['pending'] })[s] || [s]; })) }] : []).concat(((var_3IJI5['value'] || []).length || (var_KeXVw['value'] || []).length) ? [{ field: 'id', op: 'IN', values: ((e_6b0924e3466277122d5f68ae['data'] && e_6b0924e3466277122d5f68ae['data']['objects']) || []).map(function (o) { return (o['properties'] || {})['taskId']; }).filter(Boolean).concat(['__none__']) }] : []).concat(String(b_dvhaV['value'] || '').trim() ? [{ op: 'OR', values: ['properties_prospectName', 'properties_ownerName', 'properties_phoneNum', 'properties_userEmail'].map(function (f) { return { field: f, op: 'ICONTAINS', values: [String(b_dvhaV['value'] || '').trim()] }; }) }] : []).concat([{ field: 'id', op: 'IN', values: ((e_6b08a1c3466277122d50f9c4['data'] && e_6b08a1c3466277122d50f9c4['data']['objects']) || []).map(function (o) { return (o['properties'] || {})['taskId']; }).filter(Boolean).concat(['__none__']) }]) .concat([{ op: 'OR', values: [{ op: 'AND', values: [{ field: 'properties_taskStatus', op: 'EQUAL', values: ['completed'] }, { field: 'properties_completedAt', op: 'GTE', values: [(function(){ var d = new Date(); d.setHours(0,0,0,0); return d.getTime() - 7*24*60*60*1000; })()] }] }, { op: 'AND', values: [{ field: 'properties_taskStatus', op: 'NOT_EQUAL', values: ['completed'] }, { field: 'mTm', op: 'GTE', values: [(function(){ var d = new Date(); d.setHours(0,0,0,0); return d.getTime() - 7*24*60*60*1000; })()] }] }] }])}) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b088555f778261c391789bb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "callTileCountsFetch",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 6
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b092cd8dfeb7c2b380b2ead",
+  "key": "e_data_source:e_6b092cd8dfeb7c2b380b2ead",
+  "schemaVersion": 1,
+  "version": 6
+}

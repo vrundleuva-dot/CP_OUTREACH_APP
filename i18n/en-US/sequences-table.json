@@ -1,0 +1,331 @@
+{
+  "entity": {
+    "createdTime": 1792148221016,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129338061,
+      "deployedBy": 3,
+      "entityVersion": 2165,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6a4cca1b2dae9d196020c647",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129338068,
+    "modifiedTime": 1796129338068,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6a4cca1b2dae9d196020c5e0",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_0aELh['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_0ibNH['component']['content']['value']": {
+          "value": "Sequence details"
+        },
+        "b_3Eok5['component']['content']['value']": {
+          "value": "Start from scratch, use a proven blueprint, or let AI build one for you."
+        },
+        "b_BuMhw['component']['content']['value']": {
+          "value": "{{ b_GJrSW['context']['item']['properties']['noOfSteps'] }} Steps\u2022 {{ b_GJrSW['context']['item']['properties']['noOfDays'] }} Days"
+        },
+        "b_CwySu['component']['content']['value']": {
+          "value": "Automated multi-touch outreach plays"
+        },
+        "b_FXwDE['component']['content']['value']": {
+          "value": "Submit"
+        },
+        "b_FcOdl['component']['content']['value']": {
+          "value": "Create sequence"
+        },
+        "b_Fzkb6['component']['content']['value']": {
+          "value": "Start with a proven sequence structure"
+        },
+        "b_HtyAs['component']['content']['value']": {
+          "value": "Blueprint"
+        },
+        "b_J6BrX['component']['content']['options']['0']['label']": {
+          "value": "Outbound"
+        },
+        "b_J6BrX['component']['content']['options']['1']['label']": {
+          "value": "Inbound"
+        },
+        "b_J6BrX['component']['content']['options']['2']['label']": {
+          "value": "Re-engagement"
+        },
+        "b_J6BrX['component']['content']['options']['3']['label']": {
+          "value": "Nurture"
+        },
+        "b_J6BrX['component']['content']['placeholder']": {
+          "value": "Select Campaign Type"
+        },
+        "b_JLIF7['component']['content']['value']": {
+          "value": "{{ 'Campaign Goal' + (/^[0-9]/.test(b_ehebI['value'] || '') ? ' <span style=\"color:#dc2626;font-size:11px;font-weight:400\">(can\\'t start with a number)</span>' : '') }}"
+        },
+        "b_Jb9ZV['component']['content']['value']": {
+          "value": "Start from scratch and manually add steps"
+        },
+        "b_U5uL6['component']['content']['value']": {
+          "value": "{{var_X7ZX9['value'] === 'clone' ? 'Clone Sequence' : 'Blueprint Sequence'}}"
+        },
+        "b_UDBle['component']['content']['value']": {
+          "value": "Sequences"
+        },
+        "b_Vo2rO['component']['content']['value']": {
+          "value": "{{ b_U4WNm['context']['item']['properties']['campaignGoal'] || '-'}}"
+        },
+        "b_Y7EtC['component']['content']['value']": {
+          "value": "{{ b_U4WNm['context']['item']['properties']['noOfSteps'] }} Steps \u2022 {{ b_U4WNm['context']['item']['properties']['noOfDays'] }} Days \u2022 \n"
+        },
+        "b_ehebI['component']['content']['placeholder']": {
+          "value": "Enter Campaign Goal"
+        },
+        "b_fazlF['component']['content']['value']": {
+          "value": "Best For - {{ b_GJrSW['context']['item']['properties']['targetAudience'] }}"
+        },
+        "b_hAzLS['component']['content']['value']": {
+          "value": "Form"
+        },
+        "b_iRSPG['component']['content']['value']": {
+          "value": "Add the finishing details and open in the builder."
+        },
+        "b_kAnDM['component']['content']['value']": {
+          "value": "Copy an existing sequence and customize it."
+        },
+        "b_lrNcg['component']['content']['value']": {
+          "value": "{{ 'Sequence Name <span style=\"color:#dc2626\">*</span>' + (/^[0-9]/.test(b_vIaMT['value'] || '') ? ' <span style=\"color:#dc2626;font-size:11px;font-weight:400\">(can\\'t start with a number)</span>' : '') }}"
+        },
+        "b_oITTi['component']['content']['value']": {
+          "value": "Pick a pre-built structure that fits your motion."
+        },
+        "b_p3dBK['component']['content']['value']": {
+          "value": "Create a Sequence\n"
+        },
+        "b_p4j6y['component']['content']['value']": {
+          "value": "Clone Sequence"
+        },
+        "b_r3JBG['component']['content']['value']": {
+          "value": "Create Sequence"
+        },
+        "b_rQLcP['component']['content']['placeholder']": {
+          "value": "Search"
+        },
+        "b_sOCaz['component']['content']['value']": {
+          "value": "Blank"
+        },
+        "b_tC43l['component']['content']['value']": {
+          "value": "Blueprint Gallery"
+        },
+        "b_tii7Q['component']['content']['addOns']['topToolbar']['primaryActions']['0']['label']": {
+          "value": "Filter"
+        },
+        "b_tii7Q['component']['content']['addOns']['topToolbar']['primaryActions']['1']['label']": {
+          "value": "Keyword Search"
+        },
+        "b_tii7Q['component']['content']['addOns']['topToolbar']['primaryActions']['2']['label']": {
+          "value": "Sort"
+        },
+        "b_tii7Q['component']['content']['columns']['0']['label']": {
+          "value": "TITLE"
+        },
+        "b_tii7Q['component']['content']['columns']['1']['label']": {
+          "value": "STATUS"
+        },
+        "b_tii7Q['component']['content']['columns']['10']['label']": {
+          "value": "REPLIED"
+        },
+        "b_tii7Q['component']['content']['columns']['11']['label']": {
+          "value": "MEETINGS"
+        },
+        "b_tii7Q['component']['content']['columns']['12']['addOns']['fallbackValue']": {
+          "value": "Not Started"
+        },
+        "b_tii7Q['component']['content']['columns']['12']['label']": {
+          "value": "LAST RUN"
+        },
+        "b_tii7Q['component']['content']['columns']['12']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['lastRun'] ? new Date(b_tii7Q['context']['currentRow']['properties']['lastRun']).toLocaleString('en-IN', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true }) : '-' }}"
+        },
+        "b_tii7Q['component']['content']['columns']['13']['addOns']['fallbackValue']": {
+          "value": "-"
+        },
+        "b_tii7Q['component']['content']['columns']['13']['label']": {
+          "value": "OWNER"
+        },
+        "b_tii7Q['component']['content']['columns']['14']['addOns']['fallbackValue']": {
+          "value": "-"
+        },
+        "b_tii7Q['component']['content']['columns']['14']['label']": {
+          "value": "DESCRIPTION"
+        },
+        "b_tii7Q['component']['content']['columns']['15']['label']": {
+          "value": "PRIORITY"
+        },
+        "b_tii7Q['component']['content']['columns']['16']['label']": {
+          "value": "CAMPAIGN TYPE"
+        },
+        "b_tii7Q['component']['content']['columns']['17']['addOns']['fallbackValue']": {
+          "value": "-"
+        },
+        "b_tii7Q['component']['content']['columns']['17']['label']": {
+          "value": "CAMPAIGN GOAL"
+        },
+        "b_tii7Q['component']['content']['columns']['18']['addOns']['fallbackValue']": {
+          "value": "-"
+        },
+        "b_tii7Q['component']['content']['columns']['18']['label']": {
+          "value": "TARGET AUDIENCE"
+        },
+        "b_tii7Q['component']['content']['columns']['19']['label']": {
+          "value": "DAYS"
+        },
+        "b_tii7Q['component']['content']['columns']['2']['label']": {
+          "value": "SCORE"
+        },
+        "b_tii7Q['component']['content']['columns']['20']['label']": {
+          "value": "SHARING"
+        },
+        "b_tii7Q['component']['content']['columns']['21']['addOns']['fallbackValue']": {
+          "value": "-"
+        },
+        "b_tii7Q['component']['content']['columns']['21']['label']": {
+          "value": "TAGS"
+        },
+        "b_tii7Q['component']['content']['columns']['22']['addOns']['fallbackValue']": {
+          "value": "-"
+        },
+        "b_tii7Q['component']['content']['columns']['22']['label']": {
+          "value": "TEAM"
+        },
+        "b_tii7Q['component']['content']['columns']['23']['label']": {
+          "value": "AI SDR"
+        },
+        "b_tii7Q['component']['content']['columns']['23']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['isAiSdr'] ? 'Yes' : 'No' }}"
+        },
+        "b_tii7Q['component']['content']['columns']['24']['label']": {
+          "value": "VERSION"
+        },
+        "b_tii7Q['component']['content']['columns']['25']['addOns']['fallbackValue']": {
+          "value": "-"
+        },
+        "b_tii7Q['component']['content']['columns']['25']['label']": {
+          "value": "PUBLISHED AT"
+        },
+        "b_tii7Q['component']['content']['columns']['25']['value']": {
+          "value": "{{ b_tii7Q['context']['currentRow']['properties']['lastPublishedAt'] ? new Date(b_tii7Q['context']['currentRow']['properties']['lastPublishedAt']).toLocaleDateString('en-IN', {day:'2-digit',month:'short',year:'numeric'}) : '-' }}"
+        },
+        "b_tii7Q['component']['content']['columns']['26']['addOns']['fallbackValue']": {
+          "value": "-"
+        },
+        "b_tii7Q['component']['content']['columns']['26']['label']": {
+          "value": "DATE LIMIT"
+        },
+        "b_tii7Q['component']['content']['columns']['27']['label']": {
+          "value": "FINISHED"
+        },
+        "b_tii7Q['component']['content']['columns']['28']['label']": {
+          "value": "FIN. REPLIED"
+        },
+        "b_tii7Q['component']['content']['columns']['29']['label']": {
+          "value": "FIN. NO REPLY"
+        },
+        "b_tii7Q['component']['content']['columns']['3']['label']": {
+          "value": "ACTIVE"
+        },
+        "b_tii7Q['component']['content']['columns']['30']['label']": {
+          "value": "OPTED OUT"
+        },
+        "b_tii7Q['component']['content']['columns']['31']['label']": {
+          "value": "CONTACTED"
+        },
+        "b_tii7Q['component']['content']['columns']['32']['label']": {
+          "value": "CLICKED"
+        },
+        "b_tii7Q['component']['content']['columns']['33']['label']": {
+          "value": "DELIVERED"
+        },
+        "b_tii7Q['component']['content']['columns']['34']['label']": {
+          "value": "AUTO REPLY"
+        },
+        "b_tii7Q['component']['content']['columns']['4']['label']": {
+          "value": "PAUSED"
+        },
+        "b_tii7Q['component']['content']['columns']['5']['label']": {
+          "value": "FAILED"
+        },
+        "b_tii7Q['component']['content']['columns']['6']['label']": {
+          "value": "BOUNCED"
+        },
+        "b_tii7Q['component']['content']['columns']['7']['label']": {
+          "value": "PENDING"
+        },
+        "b_tii7Q['component']['content']['columns']['8']['label']": {
+          "value": "TOTAL"
+        },
+        "b_tii7Q['component']['content']['columns']['9']['label']": {
+          "value": "OPENED"
+        },
+        "b_tii7Q['component']['content']['rowActions']['0']['label']": {
+          "value": "Clone"
+        },
+        "b_tii7Q['component']['content']['rowActions']['1']['label']": {
+          "value": "Unarchive"
+        },
+        "b_tii7Q['component']['content']['rowActions']['2']['label']": {
+          "value": "Archive"
+        },
+        "b_tii7Q['component']['content']['rowActions']['3']['label']": {
+          "value": "Delete"
+        },
+        "b_txhfV['component']['content']['value']": {
+          "value": "{{ b_GJrSW['context']['item']['properties']['title'] }} \u2022 "
+        },
+        "b_udke0['component']['content']['schema']['layout']['exitConditions']['ui:placeholder']": {
+          "value": "Select Exit Conditions"
+        },
+        "b_udke0['component']['content']['schema']['schema']['properties']['exitConditions']['items']['oneOf']['0']['title']": {
+          "value": "Email Replied"
+        },
+        "b_udke0['component']['content']['schema']['schema']['properties']['exitConditions']['items']['oneOf']['1']['title']": {
+          "value": "Email Not Replied"
+        },
+        "b_udke0['component']['content']['schema']['schema']['properties']['exitConditions']['items']['oneOf']['2']['title']": {
+          "value": "Health Score"
+        },
+        "b_udke0['component']['content']['schema']['schema']['properties']['exitConditions']['items']['oneOf']['3']['title']": {
+          "value": "Email Not Opened"
+        },
+        "b_udke0['component']['content']['schema']['schema']['properties']['exitConditions']['items']['oneOf']['4']['title']": {
+          "value": "Email Opened"
+        },
+        "b_udke0['component']['content']['schema']['schema']['properties']['exitConditions']['title']": {
+          "value": "Exit Conditions"
+        },
+        "b_udke0['events']['0']['action']['payload']['title']": {
+          "value": "Form submitted successfully"
+        },
+        "b_vIaMT['component']['content']['placeholder']": {
+          "value": "eg: FY26 Enterprise Outbound"
+        },
+        "b_wd6Hu['component']['content']['value']": {
+          "value": "Reset"
+        },
+        "b_xIBVd['component']['content']['value']": {
+          "value": "Campaign Type <span style=\"color:#dc2626\">*</span>"
+        }
+      }
+    },
+    "standard": false,
+    "version": 2165
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6a4cca1b2dae9d196020c647",
+  "key": "e_i18n_namespace:e_6a4cca1b2dae9d196020c647",
+  "schemaVersion": 1,
+  "version": 2165
+}

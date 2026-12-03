@@ -1,0 +1,192 @@
+{
+  "entity": {
+    "createdTime": 1794355240138,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324962,
+      "deployedBy": 3,
+      "entityVersion": 55,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af32c1058206354bd1d4b23",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324966,
+    "modifiedTime": 1796129324966,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_LiG36",
+              "payload": {
+                "description": "{{ e_6af32c1058206354bd1d4b23['error']['message'] || 'Please try again.' }}",
+                "title": "Couldn't load sequences",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_RvvPt"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_d0VUg",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (function () { var rows = (e_6af32c1058206354bd1d4b23['data'] || { } )['objects'] || []; var enr = (e_6afd580e11cbb41f95aeecba['data'] || { } )['objects'] || []; var counts = { }; enr.forEach(function (r) { var sid = r && r.properties ? r.properties.sequenceId : null; if (sid) { counts[sid] = (counts[sid] || 0) + 1; } } ); var isTest = function (t) { var tl = String(t || '').trim().toLowerCase(); return tl.indexOf('qa') === 0 || tl.indexOf('zz') === 0 || tl.indexOf('copy of') === 0 || tl.indexOf('a/b test') !== -1; }; return rows.filter(function (row) { var p = (row && row.properties) ? row.properties : { }; return !isTest(p.title); } ).map(function (row) { return Object.assign({ }, row, { enrolled: counts[row.id] || 0 } ); } ).sort(function (a, b) { return (b.enrolled || 0) - (a.enrolled || 0); } ); } )()[0]['id'] }}"
+                },
+                "variableId": "var_CFZBf"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": ""
+                      },
+                      "property": "{{ var_CFZBf['value'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EXISTS"
+                      },
+                      "property": "{{ e_6af32c1058206354bd1d4b23['data'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EXISTS"
+                      },
+                      "property": "{{ e_6afd580e11cbb41f95aeecba['data'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "GT",
+                        "value": "0"
+                      },
+                      "property": "{{ (function () { var rows = (e_6af32c1058206354bd1d4b23['data'] || { } )['objects'] || []; var enr = (e_6afd580e11cbb41f95aeecba['data'] || { } )['objects'] || []; var counts = { }; enr.forEach(function (r) { var sid = r && r.properties ? r.properties.sequenceId : null; if (sid) { counts[sid] = (counts[sid] || 0) + 1; } } ); var isTest = function (t) { var tl = String(t || '').trim().toLowerCase(); return tl.indexOf('qa') === 0 || tl.indexOf('zz') === 0 || tl.indexOf('copy of') === 0 || tl.indexOf('a/b test') !== -1; }; return rows.filter(function (row) { var p = (row && row.properties) ? row.properties : { }; return !isTest(p.title); } ).map(function (row) { return Object.assign({ }, row, { enrolled: counts[row.id] || 0 } ); } ).sort(function (a, b) { return (b.enrolled || 0) - (a.enrolled || 0); } ); } )().length }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_2Vm5k"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 819
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[3].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6af32aea49de75340f3a5f63",
+          "p": [
+            "e_6af32aea49de75340f3a5f63['data']"
+          ]
+        },
+        {
+          "id": "func_8eVQj",
+          "p": [
+            "func_8eVQj['value']"
+          ]
+        },
+        {
+          "id": "b_9TsYT",
+          "p": [
+            "b_9TsYT['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequences",
+        "page": {
+          "limit": 2000,
+          "paginateBy": "OFFSET"
+        },
+        "searchField": {
+          "expression": "{{ b_9TsYT['value'] || '' }}",
+          "fields": [
+            "properties_title"
+          ]
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "NOT_IN",
+                "value": "{{ [...new Set(((e_6af32aea49de75340f3a5f63['data'] || {})['objects'] || []).map(item => item.properties.sequenceId).filter(Boolean))] }}"
+              },
+              "property": "id"
+            },
+            {
+              "filter": {
+                "operator": "EXISTS"
+              },
+              "property": "properties_currentVersionId"
+            },
+            {
+              "filter": {
+                "operator": "NOT_EQUAL",
+                "value": "Archived"
+              },
+              "property": "properties_status"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ (func_8eVQj['value'] || {})['isActing'] && (func_8eVQj['value'] || {})['ownerEmail'] ? { op: 'OR', values: [ { field: 'properties_owner', op: 'EQUAL', values: [String((func_8eVQj['value'] || {})['ownerEmail']).toLowerCase()] }, { field: 'properties_accessList_userId', op: 'IN', values: [(func_8eVQj['value'] || {})['ownerEmail'], String((func_8eVQj['value'] || {})['ownerEmail']).toLowerCase(), (func_8eVQj['value'] || {})['ownerId']].filter(Boolean) } ] } : null }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "rowLinkSeqSequences",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 55
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af32c1058206354bd1d4b23",
+  "key": "e_data_source:e_6af32c1058206354bd1d4b23",
+  "schemaVersion": 1,
+  "version": 55
+}

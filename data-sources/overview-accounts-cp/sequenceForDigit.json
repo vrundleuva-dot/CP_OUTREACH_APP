@@ -1,0 +1,87 @@
+{
+  "entity": {
+    "createdTime": 1792148215684,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332539,
+      "deployedBy": 3,
+      "entityVersion": 177,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a587f8d87cd3b7aa8d15510",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332545,
+    "modifiedTime": 1796129332545,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 826
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a56292a87cd3b7aa8c490c8",
+          "p": [
+            "e_6a56292a87cd3b7aa8c490c8['data']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequence_wise_prospects",
+        "page": {
+          "limit": 20,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ e_6a56292a87cd3b7aa8c490c8['data'] }}"
+              },
+              "property": "properties_prospectId"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "sequenceForDigit",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 177
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a587f8d87cd3b7aa8d15510",
+  "key": "e_data_source:e_6a587f8d87cd3b7aa8d15510",
+  "schemaVersion": 1,
+  "version": 177
+}

@@ -1,0 +1,185 @@
+{
+  "entity": {
+    "createdTime": 1793135513456,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328030,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfb1ccb373722e3c95fc58",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328036,
+    "modifiedTime": 1796129328036,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Sq5Hd",
+              "payload": {
+                "description": "{{ (e_6adfb1ccb373722e3c95fc58['error'] && (e_6adfb1ccb373722e3c95fc58['error']['message'] || String(e_6adfb1ccb373722e3c95fc58['error']))) || 'Please try again.' }}",
+                "title": "Couldn't resume the mailbox",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_FwjxA"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_oLBtd",
+              "payload": {
+                "title": "{{ (b_RlMUV['selectedRow'] || {})['email'] + ' is active again. Its sequences continue within about a minute.' }}",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_gE15Y"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_w7KyU",
+              "payload": {
+                "dataSourceId": "e_6adfb12d33138b70ed6472cc",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_PhvbB"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_4Rg9n",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "mailbox_resumed"
+                },
+                "variableId": "var_zDHhq"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_aL8dC"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_vKsso",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (b_RlMUV['selectedRow'] || {})['id'] || '' }}"
+                },
+                "variableId": "var_YUl39"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_58Nwq"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_iIiZi",
+              "payload": {
+                "dataSourceId": "e_6adfb12dfe800f2db80dbfeb",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_i7Vtz"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_upsert_record",
+        "resourceVersion": 16421
+      },
+      "dP": [
+        {
+          "p": "inputs.id"
+        },
+        {
+          "p": "inputs.updateFields[0].setValue"
+        },
+        {
+          "p": "inputs.updateFields[1].setValue"
+        },
+        {
+          "p": "inputs.updateFields[3].setValue"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_RlMUV",
+          "p": [
+            "b_RlMUV['selectedRow']['id']",
+            "b_RlMUV['selectedRow']['ownerEmail']"
+          ]
+        }
+      ],
+      "inputs": {
+        "id": "{{ b_RlMUV['selectedRow']['id'] }}",
+        "object_type": "OBJ_sdr_mailbox_status",
+        "skipIfBlank": false,
+        "skipSchemaValidation": true,
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.mailboxId",
+            "setValue": "{{ b_RlMUV['selectedRow']['id'] }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.ownerEmail",
+            "setValue": "{{ String(b_RlMUV['selectedRow']['ownerEmail'] || '').toLowerCase() }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.status",
+            "setValue": "active"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.resumedAt",
+            "setValue": "{{ Date.now() }}"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf6441dc07493166d132aa",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "resumeMailbox",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfb1ccb373722e3c95fc58",
+  "key": "e_data_source:e_6adfb1ccb373722e3c95fc58",
+  "schemaVersion": 1,
+  "version": 155
+}

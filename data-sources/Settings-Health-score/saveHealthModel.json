@@ -1,0 +1,167 @@
+{
+  "entity": {
+    "createdTime": 1793537496683,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326042,
+      "deployedBy": 3,
+      "entityVersion": 102,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae7233a417713780e49e5b0",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326046,
+    "modifiedTime": 1796129326046,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_U4Rui",
+              "payload": {
+                "description": "{{ ((e_6ae7233a417713780e49e5b0['error'] && (e_6ae7233a417713780e49e5b0['error']['message'] || String(e_6ae7233a417713780e49e5b0['error']))) || 'Something went wrong.') + ' Your changes are still here \u2014 select Save changes to try again.' }}",
+                "title": "Couldn\u2019t save the health score settings",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_M7DPd"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Zo2RL",
+              "payload": {
+                "title": "Health score settings saved \u2014 scores update on each record\u2019s next refresh",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_MywL5"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_gYXeu",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ var_KIFtB['value'] }}"
+                },
+                "variableId": "var_FIwrp"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_6iqLi"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_xTmF4",
+              "payload": {
+                "dataSourceId": "e_6ae722d4b4f0d14b27d837bb",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_lBpey"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_upsert_record",
+        "resourceVersion": 16434
+      },
+      "dP": [
+        {
+          "p": "inputs.updateFields[2].setValue"
+        },
+        {
+          "p": "inputs.updateFields[3].setValue"
+        },
+        {
+          "p": "inputs.updateFields[4].setValue"
+        },
+        {
+          "p": "inputs.updateFields[5].setValue"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_hSvw5",
+          "p": [
+            "func_hSvw5['value']['savePayload']"
+          ]
+        }
+      ],
+      "inputs": {
+        "id": "health_model",
+        "object_type": "sdr_sync_settings",
+        "skipIfBlank": false,
+        "skipSchemaValidation": true,
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.settingKey",
+            "setValue": "health_model"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.scope",
+            "setValue": "org"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.syncContacts",
+            "setValue": "{{ false }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.syncLeads",
+            "setValue": "{{ false }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.value",
+            "setValue": "{{ func_hSvw5['value']['savePayload'] }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.updatedAt",
+            "setValue": "{{ Date.now() }}"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6ae722a6b4f0d14b27d8364e",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "saveHealthModel",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 102
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae7233a417713780e49e5b0",
+  "key": "e_data_source:e_6ae7233a417713780e49e5b0",
+  "schemaVersion": 1,
+  "version": 102
+}

@@ -1,0 +1,180 @@
+{
+  "entity": {
+    "createdTime": 1793461307186,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326322,
+      "deployedBy": 3,
+      "entityVersion": 112,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae5f1db7a5baa53a9a8f252",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326327,
+    "modifiedTime": 1796129326327,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_81kib",
+              "payload": {
+                "description": "Nothing was downloaded. Please try again.",
+                "title": "Couldn't export the history",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_BjPk8"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "downloadFile",
+              "id": "act_j04wv",
+              "payload": {
+                "fileName": "{{ (e_6ae5f1db7a5baa53a9a8f252['data'] || {})['fileName'] || 'admin-settings-history.csv' }}",
+                "url": "{{ (e_6ae5f1db7a5baa53a9a8f252['data'] || {})['downloadUrl'] || (((e_6ae5f1db7a5baa53a9a8f252['data'] || {})['file']) || {})['url'] || (((e_6ae5f1db7a5baa53a9a8f252['data'] || {})['file']) || {})['downloadUrl'] || '' }}"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ (e_6ae5f1db7a5baa53a9a8f252['data'] || {})['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "MIN_LENGTH",
+                        "value": "1"
+                      },
+                      "property": "{{ (e_6ae5f1db7a5baa53a9a8f252['data'] || {})['downloadUrl'] || (((e_6ae5f1db7a5baa53a9a8f252['data'] || {})['file']) || {})['url'] || (((e_6ae5f1db7a5baa53a9a8f252['data'] || {})['file']) || {})['downloadUrl'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Efhl2"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_33naq",
+              "payload": {
+                "description": "{{ (e_6ae5f1db7a5baa53a9a8f252['data'] || {})['message'] || 'Please try again.' }}",
+                "title": "Couldn't export the history",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ (e_6ae5f1db7a5baa53a9a8f252['data'] || {})['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "MAX_LENGTH",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6ae5f1db7a5baa53a9a8f252['data'] || {})['downloadUrl'] || (((e_6ae5f1db7a5baa53a9a8f252['data'] || {})['file']) || {})['url'] || (((e_6ae5f1db7a5baa53a9a8f252['data'] || {})['file']) || {})['downloadUrl'] || '' }}"
+                    }
+                  ],
+                  "operator": "OR"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_X1yxh"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3197
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.category"
+        },
+        {
+          "p": "inputs.parameters.userIds"
+        },
+        {
+          "p": "inputs.parameters.actions"
+        },
+        {
+          "p": "inputs.parameters.timeZone"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_rdwpB",
+          "p": [
+            "var_rdwpB['value']"
+          ]
+        },
+        {
+          "id": "var_Hghwv",
+          "p": [
+            "var_Hghwv['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6addfec66112da3e23a57d63",
+        "executeOnSameVM": false,
+        "parameters": {
+          "actions": "{{ [] }}",
+          "category": "{{ var_rdwpB['value'] && var_rdwpB['value'] !== 'All' ? var_rdwpB['value'] : '' }}",
+          "datePreset": "LAST_30",
+          "entityId": "",
+          "entityType": "admin_settings",
+          "search": "",
+          "timeZone": "{{ Intl.DateTimeFormat().resolvedOptions().timeZone || 'America/New_York' }}",
+          "userIds": "{{ Array.isArray(var_Hghwv['value']) ? var_Hghwv['value'] : [] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf643d08f9657954457a6f",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "adminHistoryExport",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 112
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae5f1db7a5baa53a9a8f252",
+  "key": "e_data_source:e_6ae5f1db7a5baa53a9a8f252",
+  "schemaVersion": 1,
+  "version": 112
+}

@@ -1,0 +1,316 @@
+{
+  "entity": {
+    "createdTime": 1793319974275,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326690,
+      "deployedBy": 3,
+      "entityVersion": 127,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae3ddf6417713780eb06a2b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326696,
+    "modifiedTime": 1796129326696,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_b9xFC",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "Could not reschedule the meeting. Check your connection and try again."
+                },
+                "variableId": "var_paJdy"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_d1Hvo"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_2jOyx",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "false"
+                },
+                "variableId": "var_DMjKj"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_grmB8"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_4NXBG",
+              "payload": {
+                "description": "Check your connection and try again.",
+                "title": "Could not reschedule the meeting",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_xGqcj"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "executeScript",
+              "id": "act_h0QjO",
+              "payload": {
+                "script": "const sfSwitchRow = (((e_6b06a0b8dfeb7c2b38bdb01e.data || {}).objects || [])[0] || {});\nconst sfOn = ((sfSwitchRow.properties || {}).salesforceEnabled) === true;\nconst sfAnswer = e_6ae3ddf6417713780eb06a2b.data || {};\nconst sfLines = {\n  pending: 'Saved; syncing to Salesforce',\n  disabled: 'Saved in the app (Salesforce not connected)',\n  refused: String(sfAnswer.sfMessage || ''),\n};\nconst sfLine = sfOn ? (sfLines[String(sfAnswer.sfStatus || '')] || '') : 'Saved in the app (Salesforce not connected)';\nactions.showNotification({ title: 'Meeting rescheduled', type: 'success', description: sfLine });\ne_6a509cb995c542323d18ac42.trigger();\ne_6ad91c83f74f296705c5910a.trigger();"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae3ddf6417713780eb06a2b['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_n2cSu"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_x9f14",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ e_6ae3ddf6417713780eb06a2b['data']['errorMessage'] || 'Could not reschedule the meeting. Please try again.' }}"
+                },
+                "variableId": "var_paJdy"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ e_6ae3ddf6417713780eb06a2b['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_sslko"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_3QMW1",
+              "payload": {
+                "modalId": "b_AiuvW",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae3ddf6417713780eb06a2b['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_9wHcp"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_4snix",
+              "payload": {
+                "blockId": "b_kNrZz",
+                "methodName": "resetForm",
+                "methodPayload": {
+                  "resetToDefault": true
+                }
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae3ddf6417713780eb06a2b['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_F75cI"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_Ddxm7",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "false"
+                },
+                "variableId": "var_DMjKj"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_I2T3F"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_IKwp8",
+              "payload": {
+                "title": "{{ e_6ae3ddf6417713780eb06a2b['data']['errorMessage'] || 'Could not reschedule the meeting. Please try again.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ e_6ae3ddf6417713780eb06a2b['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_VWYrF"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_mmISa",
+              "payload": {
+                "dataSourceId": "e_6aff0928b55068176a59ba9b",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae3ddf6417713780eb06a2b['data']['result'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_DTIpf"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3193
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.meetingId"
+        },
+        {
+          "p": "inputs.parameters.newStartEpoch"
+        },
+        {
+          "p": "inputs.parameters.newEndEpoch"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_zX42l",
+          "p": [
+            "func_zX42l['value']"
+          ]
+        },
+        {
+          "id": "func_r2enx",
+          "p": [
+            "func_r2enx['value']['startEpoch']",
+            "func_r2enx['value']['endEpoch']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae3d30b6c50a7193ce92b20",
+        "parameters": {
+          "action": "reschedule",
+          "meetingId": "{{ func_zX42l['value'] }}",
+          "newEndEpoch": "{{ func_r2enx['value']['endEpoch'] }}",
+          "newStartEpoch": "{{ func_r2enx['value']['startEpoch'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "sdrRescheduleMeetingTask",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 127
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae3ddf6417713780eb06a2b",
+  "key": "e_data_source:e_6ae3ddf6417713780eb06a2b",
+  "schemaVersion": 1,
+  "version": 127
+}

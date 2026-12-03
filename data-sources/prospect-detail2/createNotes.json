@@ -1,0 +1,238 @@
+{
+  "entity": {
+    "createdTime": 1792148215510,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332149,
+      "deployedBy": 3,
+      "entityVersion": 189,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a58f4ff87cd3b7aa8d2c844",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332155,
+    "modifiedTime": 1796129332155,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_aFKxE",
+              "payload": {
+                "dataSourceId": "e_6a58f5b7e37aa80dd4b9b485",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_4Wiu6"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_2T1Ks",
+              "payload": {
+                "description": "{{ ((((((e_6b06a04ff778261c39db1c54['data'] || {})['objects'] || [])[0] || {})['properties'] || {})['salesforceEnabled']) === true) !== true ? 'Saved in the app (Salesforce not connected)' : '' }}",
+                "position": "top-right",
+                "title": "Your note has been added successfully.",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((e_6a58f4ff87cd3b7aa8d2c844['data'] || {})['ok'] === true || (e_6a58f4ff87cd3b7aa8d2c844['data'] || {})['ok'] === 'true') ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_1h6HB"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "delayDuration": 0,
+              "executionType": "delay",
+              "id": "act_sfweT",
+              "payload": {
+                "dataSourceId": "e_6a58f5b7e37aa80dd4b9b485",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_3zIbo"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "executionType": "delay",
+              "id": "act_Q4NWs",
+              "payload": {
+                "blockId": "b_sGjGs",
+                "methodName": "resetTextArea"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((e_6a58f4ff87cd3b7aa8d2c844['data'] || {})['ok'] === true || (e_6a58f4ff87cd3b7aa8d2c844['data'] || {})['ok'] === 'true') ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_5AC2B"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_PV3EB",
+              "payload": {
+                "description": "{{ (e_6a58f4ff87cd3b7aa8d2c844['data'] || {})['message'] || 'You do not have edit access for this record.' }}",
+                "title": "Could not add the note",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ ((e_6a58f4ff87cd3b7aa8d2c844['data'] || {})['ok'] === true || (e_6a58f4ff87cd3b7aa8d2c844['data'] || {})['ok'] === 'true') ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_q9rJk"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3229
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.content"
+        },
+        {
+          "p": "inputs.parameters.category"
+        },
+        {
+          "p": "inputs.parameters.timestamp"
+        },
+        {
+          "p": "inputs.parameters.opportunityId"
+        },
+        {
+          "p": "inputs.parameters.opportunityName"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        },
+        {
+          "p": "inputs.parameters.authorName"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_sGjGs",
+          "p": [
+            "b_sGjGs['value']"
+          ]
+        },
+        {
+          "id": "var_CZIok",
+          "p": [
+            "var_CZIok['value']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['opportunityId']",
+            "pageInputs['opportunityName']"
+          ]
+        },
+        {
+          "id": "func_4g5tC",
+          "p": [
+            "func_4g5tC['value']"
+          ]
+        },
+        {
+          "id": "var_5aChB",
+          "p": [
+            "var_5aChB['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6edd73f29a2164a036908",
+        "parameters": {
+          "authorName": "{{ ((func_4g5tC['value'] || {})['isActing'] ? ((func_4g5tC['value'] || {})['ownerName'] || var_5aChB['value']) : var_5aChB['value']) }}",
+          "category": "{{ var_CZIok['value'] }}",
+          "content": "{{ b_sGjGs['value'] }}",
+          "opportunityId": "{{ pageInputs['opportunityId'] }}",
+          "opportunityName": "{{ pageInputs['opportunityName'] }}",
+          "parentType": "opportunity",
+          "timestamp": "{{ Number(utils['dateTime']['values']['startOfTodayTimestamp']) }}",
+          "viewAs": "{{ (func_4g5tC['value'] || {})['ownerEmail'] || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "createNotes",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 189
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a58f4ff87cd3b7aa8d2c844",
+  "key": "e_data_source:e_6a58f4ff87cd3b7aa8d2c844",
+  "schemaVersion": 1,
+  "version": 189
+}

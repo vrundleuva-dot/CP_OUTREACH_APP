@@ -1,0 +1,72 @@
+{
+  "entity": {
+    "createdTime": 1793714260934,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325983,
+      "deployedBy": 3,
+      "entityVersion": 76,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae9c9f05d720460d9779874",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325988,
+    "modifiedTime": 1796129325988,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_oE8CW",
+              "payload": {
+                "functionId": "func_i77L3"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_LqMUS"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16490
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_variable_for_templates",
+        "page": {
+          "limit": 2000,
+          "paginateBy": "OFFSET"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5c0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetch_variables_catalog_full",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 76
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae9c9f05d720460d9779874",
+  "key": "e_data_source:e_6ae9c9f05d720460d9779874",
+  "schemaVersion": 1,
+  "version": 76
+}

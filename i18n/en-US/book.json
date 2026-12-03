@@ -1,0 +1,664 @@
+{
+  "entity": {
+    "createdTime": 1793567197640,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335592,
+      "deployedBy": 3,
+      "entityVersion": 59,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6ae79ed2417713780e5ad7ef",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335598,
+    "modifiedTime": 1796129335598,
+    "ownerUserId": 3,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6ae258ed95bd7673ce58a366",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_0XyNG['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][12] || {}).label || '' }}"
+        },
+        "b_0vt6m['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][16] || {}).label || '' }}"
+        },
+        "b_1TWE4['component']['content']['value']": {
+          "value": "This booking page isn't available."
+        },
+        "b_2VOfc['component']['content']['value']": {
+          "value": "Where"
+        },
+        "b_3P1he['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][7] || {}).label || '' }}"
+        },
+        "b_4zeyQ['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][11] || {}).label || '' }}"
+        },
+        "b_55KN6['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][19] || {}).label || '' }}"
+        },
+        "b_7MJBj['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][41] || {}).label || '' }}"
+        },
+        "b_7WW00['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][29] || {}).label || '' }}"
+        },
+        "b_7YtJO['component']['content']['value']": {
+          "value": "{{ (e_6ae25d7b18c68d63d6f49bb1['data']['roleTitle'] || '').replace(', ', '<br>') }}"
+        },
+        "b_7a27y['component']['content']['value']": {
+          "value": "Schedule Meeting"
+        },
+        "b_8Tc8z['component']['content']['value']": {
+          "value": "Meeting link sent after booking"
+        },
+        "b_9dMpk['component']['content']['value']": {
+          "value": "Done"
+        },
+        "b_AFVgq['component']['content']['value']": {
+          "value": "We'll validate this and send your invite here"
+        },
+        "b_BHRlQ['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][21] || {}).label || '' }}"
+        },
+        "b_BXf4S['component']['content']['value']": {
+          "value": "When"
+        },
+        "b_BewqD['component']['content']['value']": {
+          "value": "T"
+        },
+        "b_Ci1c4['component']['content']['value']": {
+          "value": "End time must be after start time."
+        },
+        "b_DK0wt['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][30] || {}).label || '' }}"
+        },
+        "b_Dkl8w['component']['content']['addOns']['label']['value']": {
+          "value": "Full name"
+        },
+        "b_Dkl8w['component']['content']['placeholder']": {
+          "value": "Alex Johnson"
+        },
+        "b_DmZ9O['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][0] || {}).label || '' }}"
+        },
+        "b_DzyZK['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][37] || {}).label || '' }}"
+        },
+        "b_EP8Bx['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][32] || {}).label || '' }}"
+        },
+        "b_G4I7W['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][25] || {}).label || '' }}"
+        },
+        "b_GMkGL['component']['content']['value']": {
+          "value": "Loading booking page\u2026"
+        },
+        "b_GkINh['component']['content']['value']": {
+          "value": "Agenda"
+        },
+        "b_HqoZc['component']['content']['addOns']['label']['value']": {
+          "value": "Agenda \u2014 what would you like to discuss?"
+        },
+        "b_HqoZc['component']['content']['placeholder']": {
+          "value": "e.g. Evaluating our product for your outbound sales workflow"
+        },
+        "b_I48Dk['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][31] || {}).label || '' }}"
+        },
+        "b_I7mn6['component']['content']['value']": {
+          "value": "F"
+        },
+        "b_IDhCj['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][14] || {}).label || '' }}"
+        },
+        "b_JGuNH['component']['content']['value']": {
+          "value": "Microsoft Teams meeting"
+        },
+        "b_JmsB2['component']['content']['label']": {
+          "value": "Start time"
+        },
+        "b_JmsB2['component']['content']['options']['0']['label']": {
+          "value": "12:00 AM"
+        },
+        "b_JmsB2['component']['content']['options']['1']['label']": {
+          "value": "12:30 AM"
+        },
+        "b_JmsB2['component']['content']['options']['10']['label']": {
+          "value": "5:00 AM"
+        },
+        "b_JmsB2['component']['content']['options']['11']['label']": {
+          "value": "5:30 AM"
+        },
+        "b_JmsB2['component']['content']['options']['12']['label']": {
+          "value": "6:00 AM"
+        },
+        "b_JmsB2['component']['content']['options']['13']['label']": {
+          "value": "6:30 AM"
+        },
+        "b_JmsB2['component']['content']['options']['14']['label']": {
+          "value": "7:00 AM"
+        },
+        "b_JmsB2['component']['content']['options']['15']['label']": {
+          "value": "7:30 AM"
+        },
+        "b_JmsB2['component']['content']['options']['16']['label']": {
+          "value": "8:00 AM"
+        },
+        "b_JmsB2['component']['content']['options']['17']['label']": {
+          "value": "8:30 AM"
+        },
+        "b_JmsB2['component']['content']['options']['18']['label']": {
+          "value": "9:00 AM"
+        },
+        "b_JmsB2['component']['content']['options']['19']['label']": {
+          "value": "9:30 AM"
+        },
+        "b_JmsB2['component']['content']['options']['2']['label']": {
+          "value": "1:00 AM"
+        },
+        "b_JmsB2['component']['content']['options']['20']['label']": {
+          "value": "10:00 AM"
+        },
+        "b_JmsB2['component']['content']['options']['21']['label']": {
+          "value": "10:30 AM"
+        },
+        "b_JmsB2['component']['content']['options']['22']['label']": {
+          "value": "11:00 AM"
+        },
+        "b_JmsB2['component']['content']['options']['23']['label']": {
+          "value": "11:30 AM"
+        },
+        "b_JmsB2['component']['content']['options']['24']['label']": {
+          "value": "12:00 PM"
+        },
+        "b_JmsB2['component']['content']['options']['25']['label']": {
+          "value": "12:30 PM"
+        },
+        "b_JmsB2['component']['content']['options']['26']['label']": {
+          "value": "1:00 PM"
+        },
+        "b_JmsB2['component']['content']['options']['27']['label']": {
+          "value": "1:30 PM"
+        },
+        "b_JmsB2['component']['content']['options']['28']['label']": {
+          "value": "2:00 PM"
+        },
+        "b_JmsB2['component']['content']['options']['29']['label']": {
+          "value": "2:30 PM"
+        },
+        "b_JmsB2['component']['content']['options']['3']['label']": {
+          "value": "1:30 AM"
+        },
+        "b_JmsB2['component']['content']['options']['30']['label']": {
+          "value": "3:00 PM"
+        },
+        "b_JmsB2['component']['content']['options']['31']['label']": {
+          "value": "3:30 PM"
+        },
+        "b_JmsB2['component']['content']['options']['32']['label']": {
+          "value": "4:00 PM"
+        },
+        "b_JmsB2['component']['content']['options']['33']['label']": {
+          "value": "4:30 PM"
+        },
+        "b_JmsB2['component']['content']['options']['34']['label']": {
+          "value": "5:00 PM"
+        },
+        "b_JmsB2['component']['content']['options']['35']['label']": {
+          "value": "5:30 PM"
+        },
+        "b_JmsB2['component']['content']['options']['36']['label']": {
+          "value": "6:00 PM"
+        },
+        "b_JmsB2['component']['content']['options']['37']['label']": {
+          "value": "6:30 PM"
+        },
+        "b_JmsB2['component']['content']['options']['38']['label']": {
+          "value": "7:00 PM"
+        },
+        "b_JmsB2['component']['content']['options']['39']['label']": {
+          "value": "7:30 PM"
+        },
+        "b_JmsB2['component']['content']['options']['4']['label']": {
+          "value": "2:00 AM"
+        },
+        "b_JmsB2['component']['content']['options']['40']['label']": {
+          "value": "8:00 PM"
+        },
+        "b_JmsB2['component']['content']['options']['41']['label']": {
+          "value": "8:30 PM"
+        },
+        "b_JmsB2['component']['content']['options']['42']['label']": {
+          "value": "9:00 PM"
+        },
+        "b_JmsB2['component']['content']['options']['43']['label']": {
+          "value": "9:30 PM"
+        },
+        "b_JmsB2['component']['content']['options']['44']['label']": {
+          "value": "10:00 PM"
+        },
+        "b_JmsB2['component']['content']['options']['45']['label']": {
+          "value": "10:30 PM"
+        },
+        "b_JmsB2['component']['content']['options']['46']['label']": {
+          "value": "11:00 PM"
+        },
+        "b_JmsB2['component']['content']['options']['47']['label']": {
+          "value": "11:30 PM"
+        },
+        "b_JmsB2['component']['content']['options']['5']['label']": {
+          "value": "2:30 AM"
+        },
+        "b_JmsB2['component']['content']['options']['6']['label']": {
+          "value": "3:00 AM"
+        },
+        "b_JmsB2['component']['content']['options']['7']['label']": {
+          "value": "3:30 AM"
+        },
+        "b_JmsB2['component']['content']['options']['8']['label']": {
+          "value": "4:00 AM"
+        },
+        "b_JmsB2['component']['content']['options']['9']['label']": {
+          "value": "4:30 AM"
+        },
+        "b_JmsB2['component']['content']['placeholder']": {
+          "value": "Select an option"
+        },
+        "b_JvajZ['component']['content']['value']": {
+          "value": "Meeting with {{ e_6ae25d7b18c68d63d6f49bb1['data']['displayName'] }}"
+        },
+        "b_KTSsH['component']['content']['value']": {
+          "value": "Need to make a change?"
+        },
+        "b_LsJQ3['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][18] || {}).label || '' }}"
+        },
+        "b_LtdxD['component']['content']['value']": {
+          "value": "S"
+        },
+        "b_M1o4y['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][15] || {}).label || '' }}"
+        },
+        "b_M9bAR['component']['content']['value']": {
+          "value": "W"
+        },
+        "b_MMAt4['component']['content']['value']": {
+          "value": "Copy"
+        },
+        "b_MMAt4['events']['0']['action']['onSuccessActions']['0']['payload']['title']": {
+          "value": "Link copied"
+        },
+        "b_NI1f2['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][23] || {}).label || '' }}"
+        },
+        "b_PmkQW['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][8] || {}).label || '' }}"
+        },
+        "b_Pq0Qd['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][34] || {}).label || '' }}"
+        },
+        "b_Prjb7['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][22] || {}).label || '' }}"
+        },
+        "b_PxgA6['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][28] || {}).label || '' }}"
+        },
+        "b_Qz4aF['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][13] || {}).label || '' }}"
+        },
+        "b_S3fZt['component']['content']['value']": {
+          "value": "No times available for this date -- try another day or use a custom time."
+        },
+        "b_Uoex1['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][24] || {}).label || '' }}"
+        },
+        "b_Us7oF['component']['content']['label']": {
+          "value": "Join meeting \u2197"
+        },
+        "b_VkmZ2['component']['content']['value']": {
+          "value": "\u00b7"
+        },
+        "b_XLu3q['component']['content']['label']": {
+          "value": "End time"
+        },
+        "b_XLu3q['component']['content']['options']['0']['label']": {
+          "value": "12:00 AM"
+        },
+        "b_XLu3q['component']['content']['options']['1']['label']": {
+          "value": "12:30 AM"
+        },
+        "b_XLu3q['component']['content']['options']['10']['label']": {
+          "value": "5:00 AM"
+        },
+        "b_XLu3q['component']['content']['options']['11']['label']": {
+          "value": "5:30 AM"
+        },
+        "b_XLu3q['component']['content']['options']['12']['label']": {
+          "value": "6:00 AM"
+        },
+        "b_XLu3q['component']['content']['options']['13']['label']": {
+          "value": "6:30 AM"
+        },
+        "b_XLu3q['component']['content']['options']['14']['label']": {
+          "value": "7:00 AM"
+        },
+        "b_XLu3q['component']['content']['options']['15']['label']": {
+          "value": "7:30 AM"
+        },
+        "b_XLu3q['component']['content']['options']['16']['label']": {
+          "value": "8:00 AM"
+        },
+        "b_XLu3q['component']['content']['options']['17']['label']": {
+          "value": "8:30 AM"
+        },
+        "b_XLu3q['component']['content']['options']['18']['label']": {
+          "value": "9:00 AM"
+        },
+        "b_XLu3q['component']['content']['options']['19']['label']": {
+          "value": "9:30 AM"
+        },
+        "b_XLu3q['component']['content']['options']['2']['label']": {
+          "value": "1:00 AM"
+        },
+        "b_XLu3q['component']['content']['options']['20']['label']": {
+          "value": "10:00 AM"
+        },
+        "b_XLu3q['component']['content']['options']['21']['label']": {
+          "value": "10:30 AM"
+        },
+        "b_XLu3q['component']['content']['options']['22']['label']": {
+          "value": "11:00 AM"
+        },
+        "b_XLu3q['component']['content']['options']['23']['label']": {
+          "value": "11:30 AM"
+        },
+        "b_XLu3q['component']['content']['options']['24']['label']": {
+          "value": "12:00 PM"
+        },
+        "b_XLu3q['component']['content']['options']['25']['label']": {
+          "value": "12:30 PM"
+        },
+        "b_XLu3q['component']['content']['options']['26']['label']": {
+          "value": "1:00 PM"
+        },
+        "b_XLu3q['component']['content']['options']['27']['label']": {
+          "value": "1:30 PM"
+        },
+        "b_XLu3q['component']['content']['options']['28']['label']": {
+          "value": "2:00 PM"
+        },
+        "b_XLu3q['component']['content']['options']['29']['label']": {
+          "value": "2:30 PM"
+        },
+        "b_XLu3q['component']['content']['options']['3']['label']": {
+          "value": "1:30 AM"
+        },
+        "b_XLu3q['component']['content']['options']['30']['label']": {
+          "value": "3:00 PM"
+        },
+        "b_XLu3q['component']['content']['options']['31']['label']": {
+          "value": "3:30 PM"
+        },
+        "b_XLu3q['component']['content']['options']['32']['label']": {
+          "value": "4:00 PM"
+        },
+        "b_XLu3q['component']['content']['options']['33']['label']": {
+          "value": "4:30 PM"
+        },
+        "b_XLu3q['component']['content']['options']['34']['label']": {
+          "value": "5:00 PM"
+        },
+        "b_XLu3q['component']['content']['options']['35']['label']": {
+          "value": "5:30 PM"
+        },
+        "b_XLu3q['component']['content']['options']['36']['label']": {
+          "value": "6:00 PM"
+        },
+        "b_XLu3q['component']['content']['options']['37']['label']": {
+          "value": "6:30 PM"
+        },
+        "b_XLu3q['component']['content']['options']['38']['label']": {
+          "value": "7:00 PM"
+        },
+        "b_XLu3q['component']['content']['options']['39']['label']": {
+          "value": "7:30 PM"
+        },
+        "b_XLu3q['component']['content']['options']['4']['label']": {
+          "value": "2:00 AM"
+        },
+        "b_XLu3q['component']['content']['options']['40']['label']": {
+          "value": "8:00 PM"
+        },
+        "b_XLu3q['component']['content']['options']['41']['label']": {
+          "value": "8:30 PM"
+        },
+        "b_XLu3q['component']['content']['options']['42']['label']": {
+          "value": "9:00 PM"
+        },
+        "b_XLu3q['component']['content']['options']['43']['label']": {
+          "value": "9:30 PM"
+        },
+        "b_XLu3q['component']['content']['options']['44']['label']": {
+          "value": "10:00 PM"
+        },
+        "b_XLu3q['component']['content']['options']['45']['label']": {
+          "value": "10:30 PM"
+        },
+        "b_XLu3q['component']['content']['options']['46']['label']": {
+          "value": "11:00 PM"
+        },
+        "b_XLu3q['component']['content']['options']['47']['label']": {
+          "value": "11:30 PM"
+        },
+        "b_XLu3q['component']['content']['options']['5']['label']": {
+          "value": "2:30 AM"
+        },
+        "b_XLu3q['component']['content']['options']['6']['label']": {
+          "value": "3:00 AM"
+        },
+        "b_XLu3q['component']['content']['options']['7']['label']": {
+          "value": "3:30 AM"
+        },
+        "b_XLu3q['component']['content']['options']['8']['label']": {
+          "value": "4:00 AM"
+        },
+        "b_XLu3q['component']['content']['options']['9']['label']": {
+          "value": "4:30 AM"
+        },
+        "b_XLu3q['component']['content']['placeholder']": {
+          "value": "Select an option"
+        },
+        "b_XQ7Ix['component']['content']['value']": {
+          "value": "S"
+        },
+        "b_XeaZ1['component']['content']['value']": {
+          "value": "Available times"
+        },
+        "b_XrsQ5['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][9] || {}).label || '' }}"
+        },
+        "b_YHJjp['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][26] || {}).label || '' }}"
+        },
+        "b_Zette['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][40] || {}).label || '' }}"
+        },
+        "b_ZgA9W['component']['content']['value']": {
+          "value": "Or set a custom time"
+        },
+        "b_ZsGN7['component']['content']['value']": {
+          "value": "Selected date"
+        },
+        "b_abIsm['component']['content']['options']['0']['label']": {
+          "value": "{{ (func_oK54f['value'][0] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['1']['label']": {
+          "value": "{{ (func_oK54f['value'][1] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['10']['label']": {
+          "value": "{{ (func_oK54f['value'][10] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['11']['label']": {
+          "value": "{{ (func_oK54f['value'][11] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['12']['label']": {
+          "value": "{{ (func_oK54f['value'][12] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['13']['label']": {
+          "value": "{{ (func_oK54f['value'][13] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['14']['label']": {
+          "value": "{{ (func_oK54f['value'][14] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['15']['label']": {
+          "value": "{{ (func_oK54f['value'][15] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['16']['label']": {
+          "value": "{{ (func_oK54f['value'][16] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['17']['label']": {
+          "value": "{{ (func_oK54f['value'][17] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['18']['label']": {
+          "value": "{{ (func_oK54f['value'][18] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['19']['label']": {
+          "value": "{{ (func_oK54f['value'][19] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['2']['label']": {
+          "value": "{{ (func_oK54f['value'][2] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['20']['label']": {
+          "value": "{{ (func_oK54f['value'][20] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['21']['label']": {
+          "value": "{{ (func_oK54f['value'][21] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['22']['label']": {
+          "value": "{{ (func_oK54f['value'][22] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['23']['label']": {
+          "value": "{{ (func_oK54f['value'][23] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['3']['label']": {
+          "value": "{{ (func_oK54f['value'][3] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['4']['label']": {
+          "value": "{{ (func_oK54f['value'][4] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['5']['label']": {
+          "value": "{{ (func_oK54f['value'][5] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['6']['label']": {
+          "value": "{{ (func_oK54f['value'][6] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['7']['label']": {
+          "value": "{{ (func_oK54f['value'][7] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['8']['label']": {
+          "value": "{{ (func_oK54f['value'][8] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['options']['9']['label']": {
+          "value": "{{ (func_oK54f['value'][9] || {}).label || '' }}"
+        },
+        "b_abIsm['component']['content']['placeholder']": {
+          "value": "Select a time\u2026"
+        },
+        "b_amK8h['component']['content']['value']": {
+          "value": "T"
+        },
+        "b_aumFZ['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][38] || {}).label || '' }}"
+        },
+        "b_bbFQg['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][36] || {}).label || '' }}"
+        },
+        "b_bgFQq['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][3] || {}).label || '' }}"
+        },
+        "b_cmsel['component']['content']['value']": {
+          "value": "{{ e_6ae384ef95bd7673ceabc3d7['data']['agenda'] || '\u2014' }}"
+        },
+        "b_cykGC['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][27] || {}).label || '' }}"
+        },
+        "b_edVh7['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][4] || {}).label || '' }}"
+        },
+        "b_ehPkM['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Previous month"
+        },
+        "b_eqNTm['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][2] || {}).label || '' }}"
+        },
+        "b_gNrVl['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][10] || {}).label || '' }}"
+        },
+        "b_in8qi['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][33] || {}).label || '' }}"
+        },
+        "b_j3IsN['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][35] || {}).label || '' }}"
+        },
+        "b_jgFRz['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][20] || {}).label || '' }}"
+        },
+        "b_kMvZR['component']['content']['addOns']['label']['value']": {
+          "value": "Work email"
+        },
+        "b_kMvZR['component']['content']['placeholder']": {
+          "value": "alex.johnson@acmecorp.com"
+        },
+        "b_nYGre['component']['content']['value']": {
+          "value": "M"
+        },
+        "b_oZ5aw['component']['content']['value']": {
+          "value": "Add to calendar"
+        },
+        "b_pLUT0['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][17] || {}).label || '' }}"
+        },
+        "b_qkfCy['component']['content']['label']": {
+          "value": "Reschedule"
+        },
+        "b_qkfCy['events']['1']['action']['onSuccessActions']['1']['payload']['title']": {
+          "value": "Pick a new time to reschedule."
+        },
+        "b_ruSn9['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Next month"
+        },
+        "b_sC7OH['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][1] || {}).label || '' }}"
+        },
+        "b_uaIcE['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][5] || {}).label || '' }}"
+        },
+        "b_wKnKH['component']['content']['value']": {
+          "value": "This meeting will be added directly to {{ (e_6ae25d7b18c68d63d6f49bb1['data']['displayName'] || '').split(' ')[0] }}'s calendar once confirmed."
+        },
+        "b_wS6RU['component']['content']['label']": {
+          "value": "Cancel"
+        },
+        "b_wjqWX['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][6] || {}).label || '' }}"
+        },
+        "b_xrH9k['component']['content']['value']": {
+          "value": "{{ (func_pf5Wl['value'][39] || {}).label || '' }}"
+        }
+      }
+    },
+    "standard": false,
+    "version": 59
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6ae79ed2417713780e5ad7ef",
+  "key": "e_i18n_namespace:e_6ae79ed2417713780e5ad7ef",
+  "schemaVersion": 1,
+  "version": 59
+}

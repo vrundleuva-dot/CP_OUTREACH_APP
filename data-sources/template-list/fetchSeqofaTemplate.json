@@ -1,0 +1,94 @@
+{
+  "entity": {
+    "createdTime": 1792148216085,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333414,
+      "deployedBy": 3,
+      "entityVersion": 177,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a5618616454dc4d22e83987",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333419,
+    "modifiedTime": 1796129333419,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "MISSING"
+                },
+                "property": "{{ var_zMR7A['value'] }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": true,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 407
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.parameters.template_id"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_zMR7A",
+          "p": [
+            "var_zMR7A['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a561005b75e4008f928a13c",
+        "parameters": {
+          "template_id": "{{ var_zMR7A['value'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5ca",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchSeqofaTemplate",
+      "options": {
+        "cacheConfig": {}
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 177
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a5618616454dc4d22e83987",
+  "key": "e_data_source:e_6a5618616454dc4d22e83987",
+  "schemaVersion": 1,
+  "version": 177
+}

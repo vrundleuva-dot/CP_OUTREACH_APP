@@ -1,0 +1,150 @@
+{
+  "entity": {
+    "createdTime": 1796123793568,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129319819,
+      "deployedBy": 3,
+      "entityVersion": 1,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0eac91308c2f23b30dc55c",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129319823,
+    "modifiedTime": 1796129319823,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ENRxy",
+              "payload": {
+                "description": "{{ (e_6b0eac91308c2f23b30dc55c['error']||{})['message'] || 'Please try again.' }}",
+                "title": "Could not link the prospect to that opportunity",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_UL0E8"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_fw5nv",
+              "payload": {
+                "title": "Prospect linked to the opportunity",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_dTaK8"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation"
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.firstName"
+        },
+        {
+          "p": "inputs.parameters.lastName"
+        },
+        {
+          "p": "inputs.parameters.title"
+        },
+        {
+          "p": "inputs.parameters.accountRecordId"
+        },
+        {
+          "p": "inputs.parameters.email"
+        },
+        {
+          "p": "inputs.parameters.persona"
+        },
+        {
+          "p": "inputs.parameters.stage"
+        },
+        {
+          "p": "inputs.parameters.phone"
+        },
+        {
+          "p": "inputs.parameters.relationships"
+        },
+        {
+          "p": "inputs.parameters.tags"
+        },
+        {
+          "p": "inputs.parameters.opportunityId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_9O9Br",
+          "p": [
+            "var_9O9Br['value']"
+          ]
+        },
+        {
+          "id": "b_Y7YEl",
+          "p": [
+            "b_Y7YEl['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ad0a8986cac1d327e353077",
+        "parameters": {
+          "accountRecordId": "{{ (((var_9O9Br['value']||{})['properties']||{})['accountId']) || '' }}",
+          "email": "{{ (((var_9O9Br['value']||{})['properties']||{})['prospectEmail']) || '' }}",
+          "firstName": "{{ ((((var_9O9Br['value']||{})['properties']||{})['prospectName'])||'').split(' ')[0] || '' }}",
+          "lastName": "{{ ((((var_9O9Br['value']||{})['properties']||{})['prospectName'])||'').split(' ').slice(1).join(' ') || '' }}",
+          "linkedinUrl": "",
+          "location": "",
+          "notes": "",
+          "opportunityId": "{{ b_Y7YEl['value'] || '' }}",
+          "persona": "{{ (((var_9O9Br['value']||{})['properties']||{})['prospectDepartment']) || '' }}",
+          "phone": "{{ (((var_9O9Br['value']||{})['properties']||{})['prospectPhone']) || '' }}",
+          "relationships": "{{ [] }}",
+          "source": "",
+          "stage": "{{ (((var_9O9Br['value']||{})['properties']||{})['prospectRelationStage']) || '' }}",
+          "tags": "{{ [] }}",
+          "title": "{{ (((var_9O9Br['value']||{})['properties']||{})['prospectDesignation']) || '' }}",
+          "viewAs": ""
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "linkProspectToExistingOpportunity",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 1
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0eac91308c2f23b30dc55c",
+  "key": "e_data_source:e_6b0eac91308c2f23b30dc55c",
+  "schemaVersion": 1,
+  "version": 1
+}

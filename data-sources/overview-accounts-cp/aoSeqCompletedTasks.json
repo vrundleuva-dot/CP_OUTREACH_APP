@@ -1,0 +1,126 @@
+{
+  "entity": {
+    "createdTime": 1793135514472,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129329382,
+      "deployedBy": 3,
+      "entityVersion": 154,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adc9e8d0881d2257a29a111",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129329387,
+    "modifiedTime": 1796129329387,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "queryDisabled": {
+          "payload": {
+            "filters": [
+              {
+                "filter": {
+                  "operator": "EQUAL",
+                  "value": "0"
+                },
+                "property": "{{ ((e_6a5637ea6454dc4d22e88ce7['data'] || {})['objects'] || []).length }}"
+              }
+            ],
+            "operator": "AND"
+          },
+          "type": "filter"
+        },
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16457
+      },
+      "dP": [
+        {
+          "p": "advancedOptions.queryDisabled.payload.filters[0].property"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a5637ea6454dc4d22e88ce7",
+          "p": [
+            "e_6a5637ea6454dc4d22e88ce7['data']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "id",
+          "mTm",
+          "cTm",
+          "properties.prospectId",
+          "properties.enrollmentId",
+          "properties.sequenceId",
+          "properties.sequenceVersionId",
+          "properties.blockId",
+          "properties.taskType",
+          "properties.taskStatus",
+          "properties.completedAt",
+          "properties.markedSentAt"
+        ],
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 1000,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": "{{ Array.from(new Set(((e_6a5637ea6454dc4d22e88ce7['data'] || {})['objects'] || []).map((r) => r['properties']['prospectId']).filter(Boolean))) }}"
+              },
+              "property": "properties_prospectId"
+            },
+            {
+              "filter": {
+                "operator": "IN",
+                "value": [
+                  "completed",
+                  "Completed"
+                ]
+              },
+              "property": "properties_taskStatus"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d2",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "aoSeqCompletedTasks",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 154
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adc9e8d0881d2257a29a111",
+  "key": "e_data_source:e_6adc9e8d0881d2257a29a111",
+  "schemaVersion": 1,
+  "version": 154
+}

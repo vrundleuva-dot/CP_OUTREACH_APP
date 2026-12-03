@@ -1,0 +1,110 @@
+{
+  "entity": {
+    "createdTime": 1793135513673,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328387,
+      "deployedBy": 3,
+      "entityVersion": 154,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adeee37bae51e4d7aad0d9f",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328394,
+    "modifiedTime": 1796129328394,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "retryEnabled": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3171
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.entityId"
+        },
+        {
+          "p": "inputs.parameters.entityName"
+        },
+        {
+          "p": "inputs.parameters.actorId"
+        },
+        {
+          "p": "inputs.parameters.actorName"
+        },
+        {
+          "p": "inputs.parameters.versionTo"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a4e3c24ac1c9e6504839184",
+          "p": [
+            "e_6a4e3c24ac1c9e6504839184['data']['newlyCreatedTempId']"
+          ]
+        },
+        {
+          "id": "b_MgCGn",
+          "p": [
+            "b_MgCGn['data']['field1']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        },
+        {
+          "id": "func_5Tf2w",
+          "p": [
+            "func_5Tf2w['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6addfdad6112da3e23a51041",
+        "executeOnSameVM": false,
+        "parameters": {
+          "action": "template_created",
+          "actionText": "Created",
+          "actorId": "{{ String(userContext?.['id'] ?? '') }}",
+          "actorName": "{{ func_5Tf2w['value'] || '' }}",
+          "category": "config",
+          "entityId": "{{ String(e_6a4e3c24ac1c9e6504839184?.['data']?.['newlyCreatedTempId'] ?? '') }}",
+          "entityName": "{{ String(b_MgCGn?.['data']?.['field1'] ?? '').trim() }}",
+          "entityType": "template",
+          "source": "app",
+          "versionTo": "{{ 1 }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5c0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "tdLogTemplateCreated",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 154
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adeee37bae51e4d7aad0d9f",
+  "key": "e_data_source:e_6adeee37bae51e4d7aad0d9f",
+  "schemaVersion": 1,
+  "version": 154
+}

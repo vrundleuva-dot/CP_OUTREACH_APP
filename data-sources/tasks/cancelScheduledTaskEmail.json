@@ -1,0 +1,199 @@
+{
+  "entity": {
+    "createdTime": 1794518812708,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323291,
+      "deployedBy": 3,
+      "entityVersion": 36,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af61eef178a66120f763643",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323297,
+    "modifiedTime": 1796129323297,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_XhUTE",
+              "payload": {
+                "description": "{{ e_6af61eef178a66120f763643['error']?.['message'] || 'The email is still scheduled. Please try again.' }}",
+                "title": "Couldn't cancel the scheduled send",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_k7RSP"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_pXAab",
+              "payload": {
+                "dataSourceId": "e_6a509cb995c542323d18ac42",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "cancelled"
+                      },
+                      "property": "{{ String(e_6af61eef178a66120f763643['data']?.['result'] ?? '').trim().toLowerCase() }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_cfN6j"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_5ok3O",
+              "payload": {
+                "description": "The email is back in your draft. Send it now or schedule a new time.",
+                "title": "Scheduled send cancelled",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "cancelled"
+                      },
+                      "property": "{{ String(e_6af61eef178a66120f763643['data']?.['result'] ?? '').trim().toLowerCase() }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Taksy"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Y0M1J",
+              "payload": {
+                "description": "{{ e_6af61eef178a66120f763643['data']?.['message'] || 'The email is still scheduled. Please try again.' }}",
+                "title": "Couldn't cancel the scheduled send",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "cancelled"
+                      },
+                      "property": "{{ String(e_6af61eef178a66120f763643['data']?.['result'] ?? '').trim().toLowerCase() }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_X6hAp"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_Rdbyf",
+              "payload": {
+                "dataSourceId": "e_6ad91c83f74f296705c5910a",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "cancelled"
+                      },
+                      "property": "{{ String(e_6af61eef178a66120f763643['data']?.['result'] ?? '').trim().toLowerCase() }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_j8HRy"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3232
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskId"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af5ed2d19be8879e9ce2495",
+        "executeOnSameVM": false,
+        "parameters": {
+          "taskId": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "cancelScheduledTaskEmail",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 36
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af61eef178a66120f763643",
+  "key": "e_data_source:e_6af61eef178a66120f763643",
+  "schemaVersion": 1,
+  "version": 36
+}

@@ -1,0 +1,551 @@
+{
+  "entity": {
+    "createdTime": 1793135513987,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328895,
+      "deployedBy": 3,
+      "entityVersion": 161,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6add08a5925d28225517db46",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328901,
+    "modifiedTime": 1796129328901,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_hY5pc",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ false }}"
+                },
+                "variableId": "var_rRAz4"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_7tS1L"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_c0h0k",
+              "payload": {
+                "description": "{{ (e_6add08a5925d28225517db46['error'] || {})['message'] || 'Please try again.' }}",
+                "title": "Couldn't update the tasks",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_z6X69"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_UUcTD",
+              "payload": {
+                "title": "{{ (e_6add08a5925d28225517db46['data'] || {})['message'] }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ var_rRAz4['value'] ? 'true' : 'false' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (e_6add08a5925d28225517db46['data'] || {})['message'] ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_A4CbP"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_gIpYu",
+              "payload": {
+                "description": "{{ ((e_6b06a0caf778261c39db2b26?.['data']?.['objects']?.[0]?.['properties']?.['salesforceEnabled'] !== true) || (e_6add08a5925d28225517db46['data'] || {})['sfStatus'] === 'disabled') ? 'Saved in the app (Salesforce not connected)' : ((e_6add08a5925d28225517db46['data'] || {})['sfStatus'] === 'pending' ? 'Saved; syncing to Salesforce' : '') }}",
+                "title": "{{ ((e_6add08a5925d28225517db46['data'] || {})['succeeded'] || 0) + ((((e_6add08a5925d28225517db46['data'] || {})['succeeded'] || 0) === 1) ? ' task ' : ' tasks ') + ((e_6add08a5925d28225517db46['data'] || {})['action'] === 'skip' ? 'skipped' : ((e_6add08a5925d28225517db46['data'] || {})['action'] === 'reschedule' ? 'rescheduled' : ((e_6add08a5925d28225517db46['data'] || {})['action'] === 'complete' ? 'completed' : ((e_6add08a5925d28225517db46['data'] || {})['action'] === 'unskip' ? 'unskipped' : 'updated')))) }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ var_rRAz4['value'] ? 'true' : 'false' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ (e_6add08a5925d28225517db46['data'] || {})['message'] ? 'yes' : 'no' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6add08a5925d28225517db46['data'] || {})['failed'] || 0 }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_GvfeQ"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_qpD4m",
+              "payload": {
+                "description": "{{ (function () { var d = (e_6add08a5925d28225517db46['data'] || {}); var LABELS = { type_not_supported: 'not supported for bulk complete', already_closed: 'already closed', paused: 'paused', automated: 'automated', not_skipped: 'not skipped', notes_required: 'need call notes' }; var counts = {}; var order = []; (d['results'] || []).forEach(function (r) { if (!r || r['ok']) { return; } var key = r['error'] || 'failed'; var label = LABELS[key] || r['note'] || key; if (!counts[label]) { counts[label] = 0; order.push(label); } counts[label] = counts[label] + 1; }); var parts = order.map(function (l) { return counts[l] + ' ' + l; }); return (d['failed'] || 0) + ' not changed' + (parts.length ? ': ' + parts.join(', ') : ''); })() + (function () { var l = ((e_6b06a0caf778261c39db2b26?.['data']?.['objects']?.[0]?.['properties']?.['salesforceEnabled'] !== true) || (e_6add08a5925d28225517db46['data'] || {})['sfStatus'] === 'disabled') ? 'Saved in the app (Salesforce not connected)' : ((e_6add08a5925d28225517db46['data'] || {})['sfStatus'] === 'pending' ? 'Saved; syncing to Salesforce' : ''); return (((e_6add08a5925d28225517db46['data'] || {})['succeeded'] || 0) > 0 && l) ? ' \u00b7 ' + l : ''; })() }}",
+                "title": "{{ ((e_6add08a5925d28225517db46['data'] || {})['succeeded'] || 0) + ((((e_6add08a5925d28225517db46['data'] || {})['succeeded'] || 0) === 1) ? ' task ' : ' tasks ') + ((e_6add08a5925d28225517db46['data'] || {})['action'] === 'skip' ? 'skipped' : ((e_6add08a5925d28225517db46['data'] || {})['action'] === 'reschedule' ? 'rescheduled' : ((e_6add08a5925d28225517db46['data'] || {})['action'] === 'complete' ? 'completed' : ((e_6add08a5925d28225517db46['data'] || {})['action'] === 'unskip' ? 'unskipped' : 'updated')))) }}",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ var_rRAz4['value'] ? 'true' : 'false' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ (e_6add08a5925d28225517db46['data'] || {})['message'] ? 'yes' : 'no' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "GT",
+                        "value": "0"
+                      },
+                      "property": "{{ (e_6add08a5925d28225517db46['data'] || {})['failed'] || 0 }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_IyWph"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_QLYwv",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ [] }}"
+                },
+                "variableId": "var_IMYN8"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ var_rRAz4['value'] ? 'true' : 'false' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "bulk"
+                      },
+                      "property": "{{ (var_z9UEs['value'] && (var_4Spoo['value'] === 'skip' || var_4Spoo['value'] === 'unskip')) ? 'row' : 'bulk' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_qvOYu"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_rmd8D",
+              "payload": {
+                "blockId": "b_6kuEX",
+                "methodName": "resetForm",
+                "methodPayload": {
+                  "resetToDefault": true
+                }
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ var_rRAz4['value'] ? 'true' : 'false' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "skip"
+                      },
+                      "property": "{{ var_4Spoo['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_0rkge"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_METla",
+              "payload": {
+                "blockId": "b_KybN9",
+                "methodName": "resetForm",
+                "methodPayload": {
+                  "resetToDefault": true
+                }
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ var_rRAz4['value'] ? 'true' : 'false' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "reschedule"
+                      },
+                      "property": "{{ var_4Spoo['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_hcrZU"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_SjCj5",
+              "payload": {
+                "modalId": "b_cl52u",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ var_rRAz4['value'] ? 'true' : 'false' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "skip"
+                      },
+                      "property": "{{ var_4Spoo['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_cVOAF"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_tjXqq",
+              "payload": {
+                "modalId": "b_H9T9q",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ var_rRAz4['value'] ? 'true' : 'false' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "reschedule"
+                      },
+                      "property": "{{ var_4Spoo['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_lW1vo"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_4mRwo",
+              "payload": {
+                "modalId": "b_bDpsD",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ var_rRAz4['value'] ? 'true' : 'false' }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "complete"
+                      },
+                      "property": "{{ var_4Spoo['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_F7GNu"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_5Zunr",
+              "payload": {
+                "dataSourceId": "e_6a4f7c9dd92545720039a9fc",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ var_rRAz4['value'] ? 'true' : 'false' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_uXEzk"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_2uZFU",
+              "payload": {
+                "dataSourceId": "e_6ace46e070b66f5702f6448b",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ var_rRAz4['value'] ? 'true' : 'false' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_uqIlp"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_EpD2k",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ false }}"
+                },
+                "variableId": "var_rRAz4"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Ncd7f"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_4NeSE",
+              "payload": {
+                "description": "{{ (e_6add08a5925d28225517db46['data'] || {})['sfMessage'] || 'The change is saved in the app.' }}",
+                "title": "Salesforce did not accept this change",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "refused"
+                      },
+                      "property": "{{ (e_6add08a5925d28225517db46['data'] || {})['sfStatus'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_PIGno"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3170
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.action"
+        },
+        {
+          "p": "inputs.parameters.taskIds"
+        },
+        {
+          "p": "inputs.parameters.newDueAt"
+        },
+        {
+          "p": "inputs.parameters.timeZone"
+        },
+        {
+          "p": "inputs.parameters.reason"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_fNsP6",
+          "p": [
+            "func_fNsP6['value']['action']",
+            "func_fNsP6['value']['taskIds']",
+            "func_fNsP6['value']['newDueAt']",
+            "func_fNsP6['value']['timeZone']",
+            "func_fNsP6['value']['reason']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6add038d97a3bf334da1e60b",
+        "parameters": {
+          "action": "{{ func_fNsP6['value']['action'] }}",
+          "newDueAt": "{{ func_fNsP6['value']['newDueAt'] }}",
+          "reason": "{{ func_fNsP6['value']['reason'] }}",
+          "taskIds": "{{ func_fNsP6['value']['taskIds'] }}",
+          "timeZone": "{{ func_fNsP6['value']['timeZone'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "bulkTaskAction",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 161
+  },
+  "entityType": "e_data_source",
+  "id": "e_6add08a5925d28225517db46",
+  "key": "e_data_source:e_6add08a5925d28225517db46",
+  "schemaVersion": 1,
+  "version": 161
+}

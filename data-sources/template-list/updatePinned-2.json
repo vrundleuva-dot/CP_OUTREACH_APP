@@ -1,0 +1,202 @@
+{
+  "entity": {
+    "createdTime": 1792148216972,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334853,
+      "deployedBy": 3,
+      "entityVersion": 182,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4cca1b2dae9d196020c5f2",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334858,
+    "modifiedTime": 1796129334858,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_WOHhC",
+              "payload": {
+                "title": "Action failed",
+                "type": "success"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_gbhaD"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_FsjlK",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ { \"action\": \"template_pinned\", \"actionText\": \"Pinned\", \"entityId\": String(var_D5faA['value'] || ''), \"entityName\": ([].concat(e_6a4cca1b2dae9d196020c5fd?.['data']?.['objects'] || [], e_6a4cca1b2dae9d196020c5f3?.['data']?.['objects'] || [], e_6a4cca1b2dae9d196020c5f0?.['data']?.['objects'] || [], e_6a4cca1b2dae9d196020c5ef?.['data']?.['objects'] || []).find(r => r && r.id === String(var_D5faA['value'] || ''))?.['properties']?.['templateHeading'] || 'Untitled template') } }}"
+                },
+                "variableId": "var_TK4SP"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_srerc"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "debounce",
+              "id": "act_qf7Fb",
+              "payload": {
+                "dataSourceId": "e_6ade00b70881d2257a5aa5a9",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_5sz7M"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_LogOe",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5f3",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_tE9kE"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_07iTR",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5fd",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_TGb3W"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_47h8t",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5f0",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_tPGeT"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_PYRVP",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5ef",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_osGl5"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_tplTblRefreshPin",
+              "payload": {
+                "blockId": "b_RBFno",
+                "methodName": "refetchData"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_tplTblRefreshPin"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_update_records",
+        "resourceVersion": 2391
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_D5faA",
+          "p": [
+            "var_D5faA['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToUpdate": "SINGLE",
+        "object_type": "cp_templates",
+        "page": {
+          "limit": 20,
+          "offset": 0
+        },
+        "skipIfBlank": false,
+        "skipSchemaValidation": true,
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ var_D5faA['value'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        },
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.isPinned",
+            "setValue": "true"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5ca",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "updatePinned",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 182
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4cca1b2dae9d196020c5f2",
+  "key": "e_data_source:e_6a4cca1b2dae9d196020c5f2",
+  "schemaVersion": 1,
+  "version": 182
+}

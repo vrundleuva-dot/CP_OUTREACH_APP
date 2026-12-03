@@ -1,0 +1,115 @@
+{
+  "entity": {
+    "createdTime": 1796148936293,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796214000120,
+      "deployedBy": 3,
+      "entityVersion": 4,
+      "version": 132
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0f0ec8308c2f23b310df77",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796214000125,
+    "modifiedTime": 1796214000125,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": []
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 673
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[2].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_gz1k6",
+          "p": [
+            "func_gz1k6['value']",
+            "func_gz1k6['value']['ownerEmail']"
+          ]
+        },
+        {
+          "id": "var_qfX3H",
+          "p": [
+            "var_qfX3H['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "properties.Meetings"
+        ],
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequences",
+        "page": {
+          "limit": 1000,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "IN",
+                "value": [
+                  "Active",
+                  "Live",
+                  "Paused",
+                  "Draft"
+                ]
+              },
+              "property": "properties_status"
+            },
+            {
+              "filter": {
+                "operator": "NOT_EQUAL",
+                "value": true
+              },
+              "property": "properties_isArchive"
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ (func_gz1k6['value'] || {})['isActing'] ? func_gz1k6['value']['ownerEmail'] : var_qfX3H['value'] }}"
+              },
+              "property": "properties_owner"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "seqCardTotalCount",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 4
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0f0ec8308c2f23b310df77",
+  "key": "e_data_source:e_6b0f0ec8308c2f23b310df77",
+  "schemaVersion": 1,
+  "version": 4
+}

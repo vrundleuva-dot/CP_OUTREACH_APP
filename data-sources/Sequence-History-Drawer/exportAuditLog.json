@@ -1,0 +1,261 @@
+{
+  "entity": {
+    "createdTime": 1793135513799,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129328579,
+      "deployedBy": 3,
+      "entityVersion": 157,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ade01070881d2257a5aa829",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129328585,
+    "modifiedTime": 1796129328585,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Ur4nE",
+              "payload": {
+                "description": "Nothing was downloaded. Please try again.",
+                "title": "Couldn't export the history",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_NVFka"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_aJhid",
+              "payload": {
+                "description": "{{ (e_6ade01070881d2257a5aa829['data'] || {})['fileName'] || 'history.csv' }}",
+                "title": "CSV ready \u00b7 Download",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ (e_6ade01070881d2257a5aa829['data'] || {})['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "MIN_LENGTH",
+                        "value": "1"
+                      },
+                      "property": "{{ (((e_6ade01070881d2257a5aa829['data'] || {})['file']) || {})['url'] || (((e_6ade01070881d2257a5aa829['data'] || {})['file']) || {})['downloadUrl'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_AHEPo"
+          },
+          {
+            "action": {
+              "actionType": "downloadFile",
+              "id": "act_mewYB",
+              "payload": {
+                "fileName": "{{ (e_6ade01070881d2257a5aa829['data'] || {})['fileName'] || 'sequence-history.csv' }}",
+                "url": "{{ (((e_6ade01070881d2257a5aa829['data'] || {})['file']) || {})['url'] || (((e_6ade01070881d2257a5aa829['data'] || {})['file']) || {})['downloadUrl'] || '' }}"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ (e_6ade01070881d2257a5aa829['data'] || {})['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "MIN_LENGTH",
+                        "value": "1"
+                      },
+                      "property": "{{ (((e_6ade01070881d2257a5aa829['data'] || {})['file']) || {})['url'] || (((e_6ade01070881d2257a5aa829['data'] || {})['file']) || {})['downloadUrl'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_muPmA"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_r0iL9",
+              "payload": {
+                "description": "{{ (e_6ade01070881d2257a5aa829['data'] || {})['message'] || 'Please try again.' }}",
+                "title": "Couldn't export the history",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ (e_6ade01070881d2257a5aa829['data'] || {})['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_7bZm9"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_MDwv6",
+              "payload": {
+                "description": "{{ ((e_6ade01070881d2257a5aa829['data'] || {})['rowCount'] || 0) + ' rows in ' + ((e_6ade01070881d2257a5aa829['data'] || {})['fileName'] || 'the file') + '. Please try again later.' }}",
+                "title": "CSV built, but no download link came back",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "error"
+                      },
+                      "property": "{{ (e_6ade01070881d2257a5aa829['data'] || {})['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "MAX_LENGTH",
+                        "value": "0"
+                      },
+                      "property": "{{ (((e_6ade01070881d2257a5aa829['data'] || {})['file']) || {})['url'] || (((e_6ade01070881d2257a5aa829['data'] || {})['file']) || {})['downloadUrl'] || '' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_pAJyY"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3171
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.entityId"
+        },
+        {
+          "p": "inputs.parameters.category"
+        },
+        {
+          "p": "inputs.parameters.datePreset"
+        },
+        {
+          "p": "inputs.parameters.fromDate"
+        },
+        {
+          "p": "inputs.parameters.toDate"
+        },
+        {
+          "p": "inputs.parameters.userIds"
+        },
+        {
+          "p": "inputs.parameters.actions"
+        },
+        {
+          "p": "inputs.parameters.search"
+        },
+        {
+          "p": "inputs.parameters.timeZone"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_sbNvw",
+          "p": [
+            "func_sbNvw['value']['query']['entityId']",
+            "func_sbNvw['value']['query']['category']",
+            "func_sbNvw['value']['query']['datePreset']",
+            "func_sbNvw['value']['query']['fromDate']",
+            "func_sbNvw['value']['query']['toDate']",
+            "func_sbNvw['value']['query']['userIds']",
+            "func_sbNvw['value']['query']['actions']",
+            "func_sbNvw['value']['query']['search']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6addfec66112da3e23a57d63",
+        "executeOnSameVM": false,
+        "parameters": {
+          "actions": "{{ func_sbNvw['value']['query']['actions'] }}",
+          "category": "{{ func_sbNvw['value']['query']['category'] }}",
+          "datePreset": "{{ func_sbNvw['value']['query']['datePreset'] }}",
+          "entityId": "{{ func_sbNvw['value']['query']['entityId'] }}",
+          "entityType": "sequence",
+          "fromDate": "{{ func_sbNvw['value']['query']['fromDate'] }}",
+          "search": "{{ func_sbNvw['value']['query']['search'] }}",
+          "timeZone": "{{ Intl.DateTimeFormat().resolvedOptions().timeZone || 'America/New_York' }}",
+          "toDate": "{{ func_sbNvw['value']['query']['toDate'] }}",
+          "userIds": "{{ func_sbNvw['value']['query']['userIds'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6addecd80881d2257a591816",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "exportAuditLog",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 157
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ade01070881d2257a5aa829",
+  "key": "e_data_source:e_6ade01070881d2257a5aa829",
+  "schemaVersion": 1,
+  "version": 157
+}

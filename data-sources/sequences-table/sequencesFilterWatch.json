@@ -1,0 +1,117 @@
+{
+  "entity": {
+    "createdTime": 1794313613499,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325200,
+      "deployedBy": 3,
+      "entityVersion": 62,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af2fb1449de75340f35fb00",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325205,
+    "modifiedTime": 1796129325205,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": []
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16515
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[1].filter.value"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_QU4G7",
+          "p": [
+            "func_QU4G7['value']"
+          ]
+        },
+        {
+          "id": "var_qfX3H",
+          "p": [
+            "var_qfX3H['value']"
+          ]
+        },
+        {
+          "id": "b_oBLE6",
+          "p": [
+            "b_oBLE6['filters']['search']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequences",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "searchField": {
+          "expression": "{{ b_oBLE6['filters']['search'] }}",
+          "fields": [
+            "properties_title",
+            "properties_owner",
+            "properties_description"
+          ]
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ func_QU4G7['value'] }}"
+              }
+            },
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ var_qfX3H['value'] }}"
+              },
+              "property": "properties_owner"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "sequencesFilterWatch",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 62
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af2fb1449de75340f35fb00",
+  "key": "e_data_source:e_6af2fb1449de75340f35fb00",
+  "schemaVersion": 1,
+  "version": 62
+}

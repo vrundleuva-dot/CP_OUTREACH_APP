@@ -1,0 +1,523 @@
+{
+  "entity": {
+    "createdTime": 1795799611477,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129335520,
+      "deployedBy": 3,
+      "entityVersion": 10,
+      "version": 122
+    },
+    "entityType": "e_i18n_namespace",
+    "id": "e_6b0921e7f778261c3923dbfc",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129335527,
+    "modifiedTime": 1796129335527,
+    "ownerUserId": 795,
+    "properties": {
+      "devices": {},
+      "interfaceComponentId": "e_6b088409466277122d4bd59f",
+      "interfaceId": "ai-sdr",
+      "locale": "en-US",
+      "translations": {
+        "b_02qxl['component']['content']['value']": {
+          "value": "Cancel"
+        },
+        "b_0pTji['component']['content']['value']": {
+          "value": "Clear"
+        },
+        "b_2WAiq['component']['content']['value']": {
+          "value": "{{ (function () { var title = (b_O8QlI['data'] || {})['stepTitle']; var isBlankTitle = typeof title === 'string' && title.trim() === ''; var raw = (e_6b08a466466277122d513004['error'] || {})['message'] || (e_6b08a466466277122d513004['data'] || {})['message'] || 'Could not add the task. Try again.'; if (isBlankTitle && typeof raw === 'string' && raw.indexOf('stepTitle') !== -1) { return 'Please enter a task title.'; } return raw; })() }}"
+        },
+        "b_4ToIv['component']['content']['value']": {
+          "value": "Overdue"
+        },
+        "b_5Hytm['component']['content']['placeholder']": {
+          "value": "Search tasks"
+        },
+        "b_6EwZ2['component']['content']['value']": {
+          "value": "Clear"
+        },
+        "b_6MuoJ['component']['content']['value']": {
+          "value": "{{ ((func_xpUEi['value'] || {})[b_Rs3le['context']['currentRow']['id']] || {})['initials'] }}"
+        },
+        "b_6tBMg['component']['content']['value']": {
+          "value": "Open"
+        },
+        "b_8ReLI['component']['content']['value']": {
+          "value": "Activity / Tasks"
+        },
+        "b_ABOT0['component']['content']['value']": {
+          "value": "{{ ((func_xpUEi['value'] || {})[b_Rs3le['context']['currentRow']['id']] || {})['task'] }}"
+        },
+        "b_AkoeR['component']['content']['value']": {
+          "value": "{{ e_6b08898ddfeb7c2b38fd9920['data'] ? (e_6b08898ddfeb7c2b38fd9920['data']['count'] || 0) : '\u2013' }}"
+        },
+        "b_Cxwhc['component']['content']['value']": {
+          "value": "Upcoming"
+        },
+        "b_FKeTv['component']['content']['value']": {
+          "value": "{{ e_6b08898ddfeb7c2b38fd9918['data'] ? (e_6b08898ddfeb7c2b38fd9918['data']['count'] || 0) : '\u2013' }}"
+        },
+        "b_K29wE['component']['content']['addOns']['tooltip']['content']": {
+          "value": "Close"
+        },
+        "b_KKCpr['component']['content']['value']": {
+          "value": "{{ var_4gzx9['value'] === 'completedWeek' ? (((var_JfpNJ['value'] || []).length > 0 || (var_6ZEjM['value'] || []).length > 0 || ((var_rxd3P['value'] || '').trim() !== '')) ? 'No activity matches these filters' : 'No activity in the last 7 days') : 'No open tasks right now.' }}"
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['callScript']['ui:placeholder']": {
+          "value": "Talking points for this call."
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['description']['ui:placeholder']": {
+          "value": "Add any notes for this task\u2026"
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['emailBcc']['ui:placeholder']": {
+          "value": "name@company.com, another@company.com"
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['emailBody']['ui:placeholder']": {
+          "value": "Write the email."
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['emailCc']['ui:placeholder']": {
+          "value": "name@company.com, another@company.com"
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['emailSubject']['ui:placeholder']": {
+          "value": "Email subject"
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['genericSteps']['items']['stepDesc']['ui:placeholder']": {
+          "value": "Description"
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['genericSteps']['items']['stepname']['ui:placeholder']": {
+          "value": "Step name"
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['linkedinMessage']['ui:placeholder']": {
+          "value": "Write the LinkedIn message."
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['meetingAgenda']['ui:placeholder']": {
+          "value": "What you will cover in this meeting"
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['meetingAttendees']['ui:placeholder']": {
+          "value": "name@company.com, another@company.com"
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['meetingDuration']['ui:placeholder']": {
+          "value": "Select duration"
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['meetingTitle']['ui:placeholder']": {
+          "value": "e.g. Intro call with the prospect"
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['meetingType']['ui:placeholder']": {
+          "value": "Select meeting type"
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['prospect']['ua:validationRules']['0']['errorMessage']": {
+          "value": "Pick a prospect for this task type"
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['prospect']['ui:placeholder']": {
+          "value": "{{ e_6b08a414466277122d512a14['data'] ? 'Select a prospect' : 'Loading prospects\u2026' }}"
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['stepTitle']['ui:placeholder']": {
+          "value": "e.g. Follow up on proposal"
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['templateId']['ui:placeholder']": {
+          "value": "Select a template"
+        },
+        "b_O8QlI['component']['content']['schema']['layout']['templateVersionId']['ui:placeholder']": {
+          "value": "{{ b_O8QlI?.['data']?.['templateId'] ? 'Latest version' : 'Pick a template first' }}"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['callScript']['title']": {
+          "value": "Script"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['description']['title']": {
+          "value": "Description"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['dueAt']['title']": {
+          "value": "Due date & time"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['fileType']['title']": {
+          "value": "File Extension"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['id']['title']": {
+          "value": "ID"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['isUploaded']['title']": {
+          "value": "Is Uploaded"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['mimeType']['title']": {
+          "value": "Mime Type"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['name']['title']": {
+          "value": "Name"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['progress']['title']": {
+          "value": "Progress"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['size']['title']": {
+          "value": "Size"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['source']['title']": {
+          "value": "Source"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['sourceType']['title']": {
+          "value": "Source Type"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['emailAttachments']['items']['properties']['url']['title']": {
+          "value": "URL"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['emailAttachments']['title']": {
+          "value": "Attachments"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['emailBcc']['title']": {
+          "value": "Bcc"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['emailBody']['title']": {
+          "value": "Body"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['emailCc']['title']": {
+          "value": "Cc"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['emailSubject']['title']": {
+          "value": "Subject"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['executionMode']['oneOf']['0']['title']": {
+          "value": "Manual"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['executionMode']['oneOf']['1']['title']": {
+          "value": "Automatic"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['executionMode']['title']": {
+          "value": "Execution Mode"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['genericAttachments']['items']['properties']['fileType']['title']": {
+          "value": "File Extension"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['genericAttachments']['items']['properties']['id']['title']": {
+          "value": "ID"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['genericAttachments']['items']['properties']['isUploaded']['title']": {
+          "value": "Is Uploaded"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['genericAttachments']['items']['properties']['mimeType']['title']": {
+          "value": "Mime Type"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['genericAttachments']['items']['properties']['name']['title']": {
+          "value": "Name"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['genericAttachments']['items']['properties']['progress']['title']": {
+          "value": "Progress"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['genericAttachments']['items']['properties']['size']['title']": {
+          "value": "Size"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['genericAttachments']['items']['properties']['source']['title']": {
+          "value": "Source"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['genericAttachments']['items']['properties']['sourceType']['title']": {
+          "value": "Source Type"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['genericAttachments']['items']['properties']['url']['title']": {
+          "value": "URL"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['genericAttachments']['title']": {
+          "value": "Attachments"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['genericLinks']['title']": {
+          "value": "Links"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['genericSteps']['items']['properties']['stepDesc']['title']": {
+          "value": "Description"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['genericSteps']['items']['properties']['stepname']['title']": {
+          "value": "Step"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['genericSteps']['title']": {
+          "value": "Steps to complete"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['linkedinMessage']['title']": {
+          "value": "Message"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingAgenda']['title']": {
+          "value": "Agenda"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingAttendees']['title']": {
+          "value": "Extra attendees"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingDuration']['oneOf']['0']['title']": {
+          "value": "15 min"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingDuration']['oneOf']['1']['title']": {
+          "value": "30 min"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingDuration']['oneOf']['2']['title']": {
+          "value": "45 min"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingDuration']['oneOf']['3']['title']": {
+          "value": "60 min"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingDuration']['oneOf']['4']['title']": {
+          "value": "90 min"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingDuration']['title']": {
+          "value": "Duration"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingTitle']['title']": {
+          "value": "Meeting Title"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['0']['title']": {
+          "value": "Discovery"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['1']['title']": {
+          "value": "Demo"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['2']['title']": {
+          "value": "Follow-up"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['3']['title']": {
+          "value": "Qualification"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['4']['title']": {
+          "value": "Technical deep dive"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['5']['title']": {
+          "value": "Proposal / pricing review"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['6']['title']": {
+          "value": "Negotiation"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['7']['title']": {
+          "value": "Kickoff / onboarding"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingType']['oneOf']['8']['title']": {
+          "value": "Check-in"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['meetingType']['title']": {
+          "value": "Meeting type"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['priority']['oneOf']['0']['title']": {
+          "value": "Low"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['priority']['oneOf']['1']['title']": {
+          "value": "Medium"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['priority']['oneOf']['2']['title']": {
+          "value": "High"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['priority']['title']": {
+          "value": "Priority"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['prospect']['title']": {
+          "value": "{{ b_O8QlI['data']['taskType'] == 'Generic' ? 'Prospect' : 'Prospect *' }}"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['stepTitle']['title']": {
+          "value": "Title"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['taskType']['oneOf']['0']['title']": {
+          "value": "Email"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['taskType']['oneOf']['1']['title']": {
+          "value": "Call"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['taskType']['oneOf']['2']['title']": {
+          "value": "LinkedIn"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['taskType']['oneOf']['3']['title']": {
+          "value": "Meeting"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['taskType']['oneOf']['4']['title']": {
+          "value": "Generic"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['taskType']['title']": {
+          "value": "Task type"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['templateId']['title']": {
+          "value": "Template"
+        },
+        "b_O8QlI['component']['content']['schema']['schema']['properties']['templateVersionId']['title']": {
+          "value": "Version"
+        },
+        "b_OV6Ek['component']['content']['label']": {
+          "value": "hidden column"
+        },
+        "b_QozeE['component']['content']['value']": {
+          "value": "Keep my edits"
+        },
+        "b_REXp9['component']['content']['label']": {
+          "value": "hidden column"
+        },
+        "b_Rs3le['component']['content']['columns']['0']['label']": {
+          "value": "Task"
+        },
+        "b_Rs3le['component']['content']['columns']['1']['label']": {
+          "value": "Action"
+        },
+        "b_Rs3le['component']['content']['columns']['10']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Rs3le['component']['content']['columns']['10']['label']": {
+          "value": "Completed on"
+        },
+        "b_Rs3le['component']['content']['columns']['2']['label']": {
+          "value": "Contact"
+        },
+        "b_Rs3le['component']['content']['columns']['3']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Rs3le['component']['content']['columns']['3']['label']": {
+          "value": "Account"
+        },
+        "b_Rs3le['component']['content']['columns']['4']['label']": {
+          "value": "Owner"
+        },
+        "b_Rs3le['component']['content']['columns']['5']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Rs3le['component']['content']['columns']['5']['label']": {
+          "value": "Priority"
+        },
+        "b_Rs3le['component']['content']['columns']['6']['label']": {
+          "value": "Due"
+        },
+        "b_Rs3le['component']['content']['columns']['7']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Rs3le['component']['content']['columns']['7']['label']": {
+          "value": "Type"
+        },
+        "b_Rs3le['component']['content']['columns']['8']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Rs3le['component']['content']['columns']['8']['label']": {
+          "value": "Status"
+        },
+        "b_Rs3le['component']['content']['columns']['9']['addOns']['fallbackValue']": {
+          "value": "\u2014"
+        },
+        "b_Rs3le['component']['content']['columns']['9']['label']": {
+          "value": "Created"
+        },
+        "b_S8pik['component']['content']['value']": {
+          "value": "{{ ((func_xpUEi['value'] || {})[b_Rs3le['context']['currentRow']['id']] || {})['subtitle'] }}"
+        },
+        "b_To67f['component']['content']['value']": {
+          "value": "This prospect is on the do-not-contact list. You can still add the task, but check before you reach out."
+        },
+        "b_VFKSA['component']['content']['label']": {
+          "value": "hidden column"
+        },
+        "b_VY5Ei['component']['content']['value']": {
+          "value": "{{ e_6b08a466dfeb7c2b38013f72?.['error'] ? \"Couldn't fill in this prospect's details. The template is shown as written.\" : 'Filling in details for ' + (func_3LuLL?.['value']?.['prospectName'] || 'this prospect') + '\u2026' }}"
+        },
+        "b_VqOAf['component']['content']['value']": {
+          "value": "{{ e_6b08898ddfeb7c2b38fd991a['data'] ? (e_6b08898ddfeb7c2b38fd991a['data']['count'] || 0) : '\u2013' }}"
+        },
+        "b_WuPvD['component']['content']['schema']['schema']['properties']['sequences']['title']": {
+          "value": "Sequences"
+        },
+        "b_YhLUX['component']['content']['value']": {
+          "value": "{{ ((func_xpUEi['value'] || {})[b_Rs3le['context']['currentRow']['id']] || {})['dueText'] }}"
+        },
+        "b_aMM0V['component']['content']['value']": {
+          "value": "Due today"
+        },
+        "b_adnUx['component']['content']['value']": {
+          "value": "Action items, follow-ups and LinkedIn touches that need your attention."
+        },
+        "b_atV3O['component']['content']['value']": {
+          "value": "Tasks"
+        },
+        "b_b6Szl['component']['content']['value']": {
+          "value": "{{ (var_6ZEjM['value'] || []).length ? 'Sequence \u00b7 ' + var_6ZEjM['value'].length : 'Sequence' }}"
+        },
+        "b_bQ2Uy['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_jqZGk['value'] || {})['viewTooltip'] || '' }}"
+        },
+        "b_bQ2Uy['component']['content']['value']": {
+          "value": "Task"
+        },
+        "b_c9pck['component']['content']['inputs']['pageKey']": {
+          "value": "generic_tasks"
+        },
+        "b_dlZ6l['component']['content']['schema']['schema']['properties']['statuses']['items']['oneOf']['0']['title']": {
+          "value": "Pending"
+        },
+        "b_dlZ6l['component']['content']['schema']['schema']['properties']['statuses']['items']['oneOf']['1']['title']": {
+          "value": "In progress"
+        },
+        "b_dlZ6l['component']['content']['schema']['schema']['properties']['statuses']['items']['oneOf']['2']['title']": {
+          "value": "Completed"
+        },
+        "b_dlZ6l['component']['content']['schema']['schema']['properties']['statuses']['items']['oneOf']['3']['title']": {
+          "value": "Skipped"
+        },
+        "b_dlZ6l['component']['content']['schema']['schema']['properties']['statuses']['title']": {
+          "value": "Statuses"
+        },
+        "b_ese2r['component']['content']['value']": {
+          "value": "{{ ((func_xpUEi['value'] || {})[b_Rs3le['context']['currentRow']['id']] || {})['actionType'] || '\u2014' }}"
+        },
+        "b_gGQEF['component']['content']['value']": {
+          "value": "All"
+        },
+        "b_iRVMj['component']['content']['addOns']['tooltip']['content']": {
+          "value": "{{ (func_jqZGk['value'] || {})['viewTooltip'] || '' }}"
+        },
+        "b_iRVMj['component']['content']['value']": {
+          "value": "Add Task"
+        },
+        "b_n8MLJ['component']['content']['value']": {
+          "value": "Replace"
+        },
+        "b_nZjDJ['component']['content']['value']": {
+          "value": "Upcoming"
+        },
+        "b_o4YBa['component']['content']['value']": {
+          "value": "{{ (var_GgsRF['value'] || []).length ? 'Status \u00b7 ' + var_GgsRF['value'].length : 'Status' }}"
+        },
+        "b_onctM['component']['content']['value']": {
+          "value": "Overdue"
+        },
+        "b_pnquu['component']['content']['value']": {
+          "value": "{{ (var_JfpNJ['value'] || []).length ? 'Owner \u00b7 ' + var_JfpNJ['value'].length : 'Owner' }}"
+        },
+        "b_qSDGr['component']['content']['schema']['schema']['properties']['owners']['title']": {
+          "value": "Owners"
+        },
+        "b_r550S['component']['content']['value']": {
+          "value": "Complete"
+        },
+        "b_t5Niv['component']['content']['value']": {
+          "value": "{{ e_6b08898d466277122d4cb619['data'] ? (e_6b08898d466277122d4cb619['data']['count'] || 0) : '\u2013' }}"
+        },
+        "b_tahpl['component']['content']['value']": {
+          "value": "Could not load tasks. Try again."
+        },
+        "b_vKx2g['component']['content']['value']": {
+          "value": "{{ e_6b08898d466277122d4cb61b['data'] ? (e_6b08898d466277122d4cb61b['data']['count'] || 0) : '\u2013' }}"
+        },
+        "b_vg0t5['component']['content']['value']": {
+          "value": "Add Task"
+        },
+        "b_wrKN0['component']['content']['value']": {
+          "value": "Completed this week"
+        },
+        "b_xiLwi['component']['content']['value']": {
+          "value": "Due today"
+        },
+        "b_zCPlB['component']['content']['value']": {
+          "value": "{{ 'Replace your edits with the template for ' + (func_3LuLL?.['value']?.['prospectName'] || 'this prospect') + '?' }}"
+        },
+        "b_zaA0X['component']['content']['value']": {
+          "value": "Clear"
+        },
+        "b_zluPK['component']['content']['value']": {
+          "value": "{{ ((func_xpUEi['value'] || {})[b_Rs3le['context']['currentRow']['id']] || {})['stepLine'] }}"
+        }
+      }
+    },
+    "standard": false,
+    "version": 10
+  },
+  "entityType": "e_i18n_namespace",
+  "id": "e_6b0921e7f778261c3923dbfc",
+  "key": "e_i18n_namespace:e_6b0921e7f778261c3923dbfc",
+  "schemaVersion": 1,
+  "version": 10
+}

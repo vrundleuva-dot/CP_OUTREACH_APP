@@ -1,0 +1,183 @@
+{
+  "entity": {
+    "createdTime": 1794774569281,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322886,
+      "deployedBy": 3,
+      "entityVersion": 21,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af9fbcbb60d057e626703a8",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322892,
+    "modifiedTime": 1796129322892,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_7SoF2",
+              "payload": {
+                "description": "{{ e_6af9fbcbb60d057e626703a8['error']?.['message'] || '' }}",
+                "title": "Could not delete this step. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_jxgBh"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_awb07",
+              "onSuccessActions": [
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_Iioy4",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET"
+                    },
+                    "variableId": "var_0TeHk"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_KdK02",
+                  "payload": {
+                    "dataSourceId": "e_6a509cb995c542323d18ac42",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "showNotification",
+                  "id": "act_ndEwH",
+                  "payload": {
+                    "title": "Step deleted",
+                    "type": "success"
+                  }
+                }
+              ],
+              "payload": {
+                "modalId": "b_61w0j",
+                "operation": "hide"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6af9fbcbb60d057e626703a8['data']?.['ok'] === true) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_H3Apg"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_zZAOA",
+              "payload": {
+                "title": "{{ e_6af9fbcbb60d057e626703a8['data']?.['message'] || 'You do not have access to change this task.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ String(e_6af9fbcbb60d057e626703a8['data']?.['ok'] !== true) }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_VfiEq"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 413
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskId"
+        },
+        {
+          "p": "inputs.parameters.patch"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a509cb995c542323d18ac42",
+          "p": [
+            "e_6a509cb995c542323d18ac42['data']['object']['id']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['genericTasks']",
+            "e_6a509cb995c542323d18ac42['data']['object']['properties']['generic']"
+          ]
+        },
+        {
+          "id": "var_KEnaA",
+          "p": [
+            "var_KEnaA['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6af6eaf3f3af8b4e47544e99",
+        "parameters": {
+          "patch": "{{ { generic: { stepsToComplete: (((e_6a509cb995c542323d18ac42['data']['object']['properties']['genericTasks'] || e_6a509cb995c542323d18ac42['data']['object']['properties']['generic'] || {})['stepsToComplete']) || []).filter((s, i) => i !== Number(var_KEnaA['value'])) } } }}",
+          "taskId": "{{ e_6a509cb995c542323d18ac42['data']['object']['id'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "genericStepsDelete",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 21
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af9fbcbb60d057e626703a8",
+  "key": "e_data_source:e_6af9fbcbb60d057e626703a8",
+  "schemaVersion": 1,
+  "version": 21
+}

@@ -1,0 +1,201 @@
+{
+  "entity": {
+    "createdTime": 1793135513073,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327499,
+      "deployedBy": 3,
+      "entityVersion": 156,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfd14fb373722e3cb16663",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327505,
+    "modifiedTime": 1796129327505,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_XJK4V",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (e_6adfd14fb373722e3cb16663['error'] && (e_6adfd14fb373722e3cb16663['error']['message'] || String(e_6adfd14fb373722e3cb16663['error']))) || 'The rule was not created. Please try again.' }}"
+                },
+                "variableId": "var_zI1Xk"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_pTw0N"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ocVXb",
+              "payload": {
+                "description": "{{ (e_6adfd14fb373722e3cb16663['error'] && (e_6adfd14fb373722e3cb16663['error']['message'] || String(e_6adfd14fb373722e3cb16663['error']))) || 'Please try again.' }}",
+                "title": "Couldn't create the rule",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_O6wiQ"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_vwweq",
+              "payload": {
+                "title": "{{ 'Rule created at priority #' + (((e_6adfd14fb373722e3cb16663['data'] || {})['properties'] || {})['priority'] || '') + '. Matching prospects are being added now.' }}",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_u6NKC"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_vAuM8",
+              "payload": {
+                "dataSourceId": "e_6adfd14ffe800f2db8300f0a",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_5R96o"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_63iTB",
+              "payload": {
+                "blockId": "b_snyvy",
+                "methodName": "resetDropdown",
+                "methodPayload": {
+                  "resetToDefault": false
+                }
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_OaaSC"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_Bz5gq",
+              "payload": {
+                "blockId": "b_YCy12",
+                "methodName": "resetDropdown",
+                "methodPayload": {
+                  "resetToDefault": true
+                }
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_UsyqI"
+          },
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_TGvKy",
+              "payload": {
+                "blockId": "b_yVFrY",
+                "methodName": "resetDropdown",
+                "methodPayload": {
+                  "resetToDefault": false
+                }
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_dkWWg"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_wcMCB",
+              "payload": {
+                "modalId": "b_jp0k5",
+                "operation": "hide"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_0ez4u"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_khDp0",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": ""
+                },
+                "variableId": "var_3eMhR"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_g6rGB"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_create_record",
+        "resourceVersion": 16470
+      },
+      "dP": [
+        {
+          "p": "inputs.record"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_7V6sK",
+          "p": [
+            "func_7V6sK['value']['record']"
+          ]
+        }
+      ],
+      "inputs": {
+        "batching": false,
+        "inlineRefresh": false,
+        "object_type": "sdr_enrollment_rules",
+        "record": "{{ func_7V6sK['value']['record'] }}",
+        "skipIfBlank": false,
+        "useRawPayload": false,
+        "useUuid": false,
+        "writeThroughSessionVariables": false
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "createAutoAddRule",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 156
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfd14fb373722e3cb16663",
+  "key": "e_data_source:e_6adfd14fb373722e3cb16663",
+  "schemaVersion": 1,
+  "version": 156
+}

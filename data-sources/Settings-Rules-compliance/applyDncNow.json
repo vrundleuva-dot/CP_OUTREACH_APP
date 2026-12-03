@@ -1,0 +1,145 @@
+{
+  "entity": {
+    "createdTime": 1793135512844,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327267,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae0aebab373722e3c124df3",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327272,
+    "modifiedTime": 1796129327272,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_1oC8A",
+              "payload": {
+                "description": "{{ (e_6ae0aebab373722e3c124df3['error'] && (e_6ae0aebab373722e3c124df3['error']['message'] || String(e_6ae0aebab373722e3c124df3['error']))) || 'Please try again.' }}",
+                "title": "{{ var_c4APA['value'] + ' Matching prospects were not re-checked yet.' }}",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_qnl5h"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_E7Pgt",
+              "payload": {
+                "title": "{{ var_c4APA['value'] + ' Matching prospects are re-checked within about a minute.' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ String(e_6ae0aebab373722e3c124df3['data']?.['status'] || '') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_A2KiJ"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_RdIk6",
+              "payload": {
+                "description": "{{ e_6ae0aebab373722e3c124df3['data']?.['message'] || 'They pick the change up on their next run.' }}",
+                "title": "{{ var_c4APA['value'] + ' Matching prospects were not re-checked yet.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ String(e_6ae0aebab373722e3c124df3['data']?.['status'] || '') }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_NSZ4O"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3185
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.entryValue"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_iUuWE",
+          "p": [
+            "var_iUuWE['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6adfa7a67a139502c862061d",
+        "executeOnSameVM": false,
+        "parameters": {
+          "entryValue": "{{ var_iUuWE['value'] }}",
+          "reason": "dnc"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "applyDncNow",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae0aebab373722e3c124df3",
+  "key": "e_data_source:e_6ae0aebab373722e3c124df3",
+  "schemaVersion": 1,
+  "version": 155
+}

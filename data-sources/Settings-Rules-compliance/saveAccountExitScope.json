@@ -1,0 +1,163 @@
+{
+  "entity": {
+    "createdTime": 1796045084111,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129319974,
+      "deployedBy": 3,
+      "entityVersion": 1,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0d791c308c2f23b304f6fe",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129319978,
+    "modifiedTime": 1796129319978,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Aoa8g",
+              "payload": {
+                "description": "{{ (e_6b0d791c308c2f23b304f6fe['error'] && (e_6b0d791c308c2f23b304f6fe['error']['message'] || String(e_6b0d791c308c2f23b304f6fe['error']))) || 'Please try again.' }}",
+                "title": "Couldn't save the account-wide exit rule",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_jPXv4"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_JNFW7",
+              "payload": {
+                "operationDetails": {
+                  "operation": "MERGE",
+                  "value": "{{ { \"acctExitScope\": String((var_6JLgx['value'] || {})['acctExitScope'] || 'do_nothing') } }}"
+                },
+                "variableId": "var_MQ8vj"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_CEVHm"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_upsert_record",
+        "resourceVersion": 671
+      },
+      "dP": [
+        {
+          "p": "inputs.updateFields[2].setValue"
+        },
+        {
+          "p": "inputs.updateFields[3].setValue"
+        },
+        {
+          "p": "inputs.updateFields[4].setValue"
+        },
+        {
+          "p": "inputs.updateFields[5].setValue"
+        },
+        {
+          "p": "inputs.updateFields[6].setValue"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6b0d790e308c2f23b304f6c8",
+          "p": [
+            "e_6b0d790e308c2f23b304f6c8['data']['objects'][0]['properties']['value']"
+          ]
+        },
+        {
+          "id": "var_6JLgx",
+          "p": [
+            "var_6JLgx['value']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "id": "default",
+        "object_type": "sdr_sync_settings",
+        "skipIfBlank": false,
+        "skipSchemaValidation": true,
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.settingKey",
+            "setValue": "default"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.scope",
+            "setValue": "org"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.syncContacts",
+            "setValue": "{{ false }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.syncLeads",
+            "setValue": "{{ false }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.value",
+            "setValue": "{{ Object.assign({}, ((v) => (v && typeof v === 'object' && !Array.isArray(v)) ? v : {})(e_6b0d790e308c2f23b304f6c8['data']?.['objects']?.[0]?.['properties']?.['value']), { \"account_wide_exit_scope\": String((var_6JLgx['value'] || {})['acctExitScope'] || 'do_nothing') }) }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.updatedById",
+            "setValue": "{{ String(userContext['id'] || '') }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.updatedAt",
+            "setValue": "{{ Date.now() }}"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "saveAccountExitScope",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 1
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0d791c308c2f23b304f6fe",
+  "key": "e_data_source:e_6b0d791c308c2f23b304f6fe",
+  "schemaVersion": 1,
+  "version": 1
+}

@@ -1,0 +1,304 @@
+{
+  "entity": {
+    "createdTime": 1795799594934,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129321497,
+      "deployedBy": 3,
+      "entityVersion": 7,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0885d4dfeb7c2b38fd059a",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129321502,
+    "modifiedTime": 1796129321502,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_lzdpt",
+              "payload": {
+                "title": "Could not mark the task complete. Try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Wk76x"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_3UarD",
+              "payload": {
+                "title": "Task marked complete.",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (((e_6b0885d4dfeb7c2b38fd059a['data'] || {})['succeeded'] || 0) > 0) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_BQcYf"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_wh3Bi",
+              "payload": {
+                "dataSourceId": "e_6b0885d4dfeb7c2b38fd059b",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (((e_6b0885d4dfeb7c2b38fd059a['data'] || {})['succeeded'] || 0) > 0) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_gLiEW"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_8stNZ",
+              "payload": {
+                "description": "{{ (((e_6b0885d4dfeb7c2b38fd059a['data'] || {})['results'] || [])[0] || {})['note'] || (((e_6b0885d4dfeb7c2b38fd059a['data'] || {})['results'] || [])[0] || {})['error'] || (e_6b0885d4dfeb7c2b38fd059a['data'] || {})['message'] || 'Please try again.' }}",
+                "title": "Could not mark the task complete.",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "no"
+                      },
+                      "property": "{{ (((e_6b0885d4dfeb7c2b38fd059a['data'] || {})['succeeded'] || 0) > 0) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_KrihV"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_9WgUe",
+              "payload": {
+                "dataSourceId": "e_6b08898ddfeb7c2b38fd9918",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (((e_6b0885d4dfeb7c2b38fd059a['data'] || {})['succeeded'] || 0) > 0) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_CWdOS"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_943DX",
+              "payload": {
+                "dataSourceId": "e_6b08898d466277122d4cb61b",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (((e_6b0885d4dfeb7c2b38fd059a['data'] || {})['succeeded'] || 0) > 0) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_v3lC2"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_dW99a",
+              "payload": {
+                "dataSourceId": "e_6b08898d466277122d4cb619",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (((e_6b0885d4dfeb7c2b38fd059a['data'] || {})['succeeded'] || 0) > 0) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_f7oKb"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_NzFL8",
+              "payload": {
+                "dataSourceId": "e_6b08898ddfeb7c2b38fd9920",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (((e_6b0885d4dfeb7c2b38fd059a['data'] || {})['succeeded'] || 0) > 0) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_L5UKd"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_iivSO",
+              "payload": {
+                "dataSourceId": "e_6b08898ddfeb7c2b38fd991a",
+                "method": "trigger"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ (((e_6b0885d4dfeb7c2b38fd059a['data'] || {})['succeeded'] || 0) > 0) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Ip7Om"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation"
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.taskIds"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_0xjbR",
+          "p": [
+            "var_0xjbR['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6add038d97a3bf334da1e60b",
+        "parameters": {
+          "action": "complete",
+          "taskIds": "{{ [var_0xjbR['value']] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b088409466277122d4bd59f",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "completeGenericTaskDs",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 7
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0885d4dfeb7c2b38fd059a",
+  "key": "e_data_source:e_6b0885d4dfeb7c2b38fd059a",
+  "schemaVersion": 1,
+  "version": 7
+}

@@ -1,0 +1,204 @@
+{
+  "entity": {
+    "createdTime": 1793135513435,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327988,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfb1ccb373722e3c95fc5c",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327993,
+    "modifiedTime": 1796129327993,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_1SVmk",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ 'Could not add the holiday: ' + ((e_6adfb1ccb373722e3c95fc5c['error'] && e_6adfb1ccb373722e3c95fc5c['error']['message']) || 'please try again.') }}"
+                },
+                "variableId": "var_f200J"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_TCBZy"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_INFUB",
+              "payload": {
+                "title": "{{ (func_2Hehl['value'] || {})['holidayName'] + ' added. Sends that day move to the next working day.' }}",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_1loqz"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_nJPpc",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "false"
+                },
+                "variableId": "var_m1vDV"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_5QyxI"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_QSoEw",
+              "payload": {
+                "dataSourceId": "e_6adfb12d33138b70ed6472ca",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_kDjUO"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_mQW0s",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "holidays"
+                },
+                "variableId": "var_zDHhq"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_bNLTh"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_H6hMR",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": ""
+                },
+                "variableId": "var_YUl39"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_4o79T"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_HgWhk",
+              "payload": {
+                "dataSourceId": "e_6adfb12dfe800f2db80dbfeb",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_HLHzL"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_create_record",
+        "resourceVersion": 16470
+      },
+      "dP": [
+        {
+          "p": "inputs.record.holidayName"
+        },
+        {
+          "p": "inputs.record.holidayDate"
+        },
+        {
+          "p": "inputs.record.appliesTo"
+        },
+        {
+          "p": "inputs.record.countries"
+        },
+        {
+          "p": "inputs.record.timeZones"
+        },
+        {
+          "p": "inputs.record.addedByEmail"
+        },
+        {
+          "p": "inputs.record.addedByName"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_2Hehl",
+          "p": [
+            "func_2Hehl['value']['holidayName']",
+            "func_2Hehl['value']['holidayDate']",
+            "func_2Hehl['value']['appliesTo']",
+            "func_2Hehl['value']['countries']",
+            "func_2Hehl['value']['timeZones']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['email']",
+            "userContext['name']"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "OBJ_sdr_org_holiday",
+        "record": {
+          "addedByEmail": "{{ String(userContext['email'] || '').toLowerCase() }}",
+          "addedByName": "{{ userContext['name'] || '' }}",
+          "appliesTo": "{{ func_2Hehl['value']['appliesTo'] }}",
+          "countries": "{{ func_2Hehl['value']['countries'] }}",
+          "holidayDate": "{{ func_2Hehl['value']['holidayDate'] }}",
+          "holidayName": "{{ func_2Hehl['value']['holidayName'] }}",
+          "timeZones": "{{ func_2Hehl['value']['timeZones'] }}"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf6441dc07493166d132aa",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "createOrgHoliday",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfb1ccb373722e3c95fc5c",
+  "key": "e_data_source:e_6adfb1ccb373722e3c95fc5c",
+  "schemaVersion": 1,
+  "version": 155
+}

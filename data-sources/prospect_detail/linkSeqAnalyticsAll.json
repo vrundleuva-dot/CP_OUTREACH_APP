@@ -1,0 +1,83 @@
+{
+  "entity": {
+    "createdTime": 1795079233443,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322682,
+      "deployedBy": 3,
+      "entityVersion": 14,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6afcde8411cbb41f95a8b04d",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322687,
+    "modifiedTime": 1796129322687,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_fN4jp",
+              "payload": {
+                "description": "{{ e_6afcde8411cbb41f95a8b04d['error']['message'] || 'Please try again.' }}",
+                "title": "Couldn't load sequence analytics",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_npHCw"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3236
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.timeZone"
+        }
+      ],
+      "dpOn": [],
+      "inputs": {
+        "automationId": "6adb6942ca4f9d2045fc41eb",
+        "parameters": {
+          "endDate": "",
+          "rangeKey": "all_time",
+          "repEmail": "",
+          "startDate": "",
+          "timeZone": "{{ (Intl.DateTimeFormat().resolvedOptions().timeZone) || '' }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5db",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "linkSeqAnalyticsAll",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 14
+  },
+  "entityType": "e_data_source",
+  "id": "e_6afcde8411cbb41f95a8b04d",
+  "key": "e_data_source:e_6afcde8411cbb41f95a8b04d",
+  "schemaVersion": 1,
+  "version": 14
+}

@@ -1,0 +1,102 @@
+{
+  "entity": {
+    "createdTime": 1794313613485,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325182,
+      "deployedBy": 3,
+      "entityVersion": 60,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af2fd7658206354bd19a399",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325187,
+    "modifiedTime": 1796129325187,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_DoSl4",
+              "payload": {
+                "description": "Refresh the page to try again.",
+                "title": "Could not load the tag list",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_2ZzqG"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_62Ods",
+              "payload": {
+                "functionId": "func_O9fSa"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_XbJ1S"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16515
+      },
+      "dpOn": [],
+      "inputs": {
+        "fields": [
+          "properties.tags"
+        ],
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_prospects",
+        "page": {
+          "limit": 1000,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EXISTS"
+              },
+              "property": "properties_tags"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "prospectTagsForOptions",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 60
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af2fd7658206354bd19a399",
+  "key": "e_data_source:e_6af2fd7658206354bd19a399",
+  "schemaVersion": 1,
+  "version": 60
+}

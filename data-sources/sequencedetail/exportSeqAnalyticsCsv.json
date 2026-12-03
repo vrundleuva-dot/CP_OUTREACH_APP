@@ -1,0 +1,213 @@
+{
+  "entity": {
+    "createdTime": 1793376320680,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326531,
+      "deployedBy": 3,
+      "entityVersion": 122,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae4be8e417713780ee08329",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326537,
+    "modifiedTime": 1796129326537,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_6Vgan",
+              "payload": {
+                "description": "{{ e_6ae4be8e417713780ee08329['error']?.['message'] || 'The export did not finish. Try again.' }}",
+                "title": "Could not export analytics",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_d3KFL"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "downloadFile",
+              "id": "act_7MFt8",
+              "payload": {
+                "fileName": "{{ e_6ae4be8e417713780ee08329['data']?.['fileName'] || 'sequence-analytics.csv' }}",
+                "url": "{{ e_6ae4be8e417713780ee08329['data']?.['downloadUrl'] }}"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae4be8e417713780ee08329['data']?.['status'] }}"
+                    },
+                    {
+                      "filter": {
+                        "operator": "EXISTS"
+                      },
+                      "property": "{{ e_6ae4be8e417713780ee08329['data']?.['downloadUrl'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_IZZ4p"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_xbIOa",
+              "payload": {
+                "title": "Analytics exported ({{ e_6ae4be8e417713780ee08329['data']?.['fileName'] || 'CSV' }})",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae4be8e417713780ee08329['data']?.['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Ep9cs"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_mN6bY",
+              "payload": {
+                "description": "{{ e_6ae4be8e417713780ee08329['data']?.['message'] || e_6ae4be8e417713780ee08329['data']?.['error'] || 'The export did not finish. Try again.' }}",
+                "title": "Could not export analytics",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6ae4be8e417713780ee08329['data']?.['status'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ArlWX"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3194
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.sequenceId"
+        },
+        {
+          "p": "inputs.parameters.dateRange"
+        },
+        {
+          "p": "inputs.parameters.fromDate"
+        },
+        {
+          "p": "inputs.parameters.toDate"
+        },
+        {
+          "p": "inputs.parameters.stepKey"
+        },
+        {
+          "p": "inputs.parameters.timeZone"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        },
+        {
+          "id": "func_WLhmg",
+          "p": [
+            "func_WLhmg['value']['dateRange']",
+            "func_WLhmg['value']['fromDate']",
+            "func_WLhmg['value']['toDate']"
+          ]
+        },
+        {
+          "id": "b_oiY5p",
+          "p": [
+            "b_oiY5p['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6ae4bc676c50a7193cb2890a",
+        "executeOnSameVM": false,
+        "parameters": {
+          "dateRange": "{{ func_WLhmg['value']?.['dateRange'] || 'ALL_TIME' }}",
+          "fromDate": "{{ func_WLhmg['value']?.['fromDate'] }}",
+          "repId": "ALL",
+          "scope": "sequence",
+          "sequenceId": "{{ pageInputs['seqId'] || 'e_6adb3217925d28225508ed55' }}",
+          "stepKey": "{{ b_oiY5p['value'] || '' }}",
+          "timeZone": "{{ Intl.DateTimeFormat().resolvedOptions().timeZone }}",
+          "toDate": "{{ func_WLhmg['value']?.['toDate'] }}"
+        },
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "exportSeqAnalyticsCsv",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 122
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae4be8e417713780ee08329",
+  "key": "e_data_source:e_6ae4be8e417713780ee08329",
+  "schemaVersion": 1,
+  "version": 122
+}

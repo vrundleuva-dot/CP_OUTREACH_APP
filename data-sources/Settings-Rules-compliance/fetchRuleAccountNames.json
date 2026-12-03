@@ -1,0 +1,107 @@
+{
+  "entity": {
+    "createdTime": 1793461307211,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129326385,
+      "deployedBy": 3,
+      "entityVersion": 113,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae5e03a417713780e1698b4",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129326391,
+    "modifiedTime": 1796129326391,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_I7iPt",
+              "payload": {
+                "description": "{{ (e_6ae5e03a417713780e1698b4['error'] && (e_6ae5e03a417713780e1698b4['error']['message'] || String(e_6ae5e03a417713780e1698b4['error']))) || 'Please reload the page to try again.' }}",
+                "title": "Couldn't load account names for rules",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_t95kZ"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_aggregate_records",
+        "resourceVersion": 2797
+      },
+      "dpOn": [],
+      "inputs": {
+        "object_type": "charge_point_cm_account",
+        "page": {
+          "limit": 1000,
+          "offset": 0
+        },
+        "projections": [
+          {
+            "aggregationFunction": "GROUP",
+            "alias": "accountName",
+            "name": "properties_accountName"
+          },
+          {
+            "aggregationFunction": "COUNT",
+            "alias": "n",
+            "name": "id"
+          }
+        ],
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EXISTS",
+                "value": true
+              },
+              "property": "properties_accountName"
+            },
+            {
+              "filter": {
+                "operator": "NOT_EQUAL",
+                "value": true
+              },
+              "property": "properties_isDuplicate"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchRuleAccountNames",
+      "options": {
+        "cacheConfig": {}
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 113
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae5e03a417713780e1698b4",
+  "key": "e_data_source:e_6ae5e03a417713780e1698b4",
+  "schemaVersion": 1,
+  "version": 113
+}

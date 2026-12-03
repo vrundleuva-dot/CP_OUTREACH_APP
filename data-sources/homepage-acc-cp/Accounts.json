@@ -1,0 +1,167 @@
+{
+  "entity": {
+    "createdTime": 1792148216527,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796214013343,
+      "deployedBy": 3,
+      "entityVersion": 194,
+      "version": 132
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4e5851ac1c9e6504841516",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796214013349,
+    "modifiedTime": 1796214013349,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_wLtk6",
+              "payload": {
+                "blockId": "b_7Ix9l",
+                "methodName": "selectAllRows"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "true"
+                      },
+                      "property": "{{ var_VmkSb['value'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_nBPjc"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 657
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        },
+        {
+          "p": "inputs.sortBy[0].additionalSorts"
+        },
+        {
+          "p": "inputs.page.limit"
+        },
+        {
+          "p": "inputs.page.offset"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_7Ix9l",
+          "p": [
+            "b_7Ix9l['filters']",
+            "b_7Ix9l['filters']['filter']",
+            "b_7Ix9l['filters']['search']",
+            "b_7Ix9l['filters']['sort']",
+            "b_7Ix9l['content']['page']['size']",
+            "b_7Ix9l['content']['page']['offset']"
+          ]
+        },
+        {
+          "id": "var_NcH7J",
+          "p": [
+            "var_NcH7J['value']"
+          ]
+        },
+        {
+          "id": "b_Vp5hP",
+          "p": [
+            "b_Vp5hP['state']",
+            "b_Vp5hP['state']['dateTimeFilter']",
+            "b_Vp5hP['state']['dateRangePreset']",
+            "b_Vp5hP['state']['fieldFilters']"
+          ]
+        },
+        {
+          "id": "func_mUE3B",
+          "p": [
+            "func_mUE3B['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "charge_point_cm_account",
+        "page": {
+          "limit": "{{ b_7Ix9l['content']['page']['size'] }}",
+          "offset": "{{ b_7Ix9l['content']['page']['offset'] }}",
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_7Ix9l['filters']['search'] }}",
+          "fields": [
+            "properties_accountName",
+            "properties_industryTag"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [
+          {
+            "additionalSorts": "{{ b_7Ix9l['filters']['sort'] }}"
+          }
+        ],
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "resolvedFilter": {
+                "filter": "{{ (function () { var vals = []; var base = b_7Ix9l['filters'] && b_7Ix9l['filters']['filter']; if (base) { vals.push(base); } vals.push({ op: 'OR', values: [{ field: 'properties_isPersonAccount', op: 'MISSING' }, { field: 'properties_isPersonAccount', op: 'NOT_EQUAL', values: [true] }] }); var band = var_NcH7J['value']; if (band === 'healthy') { vals.push({ field: 'properties_healthLabel', op: 'IN', values: ['healthy'] }); } else if (band === 'needs_attention') { vals.push({ field: 'properties_healthLabel', op: 'IN', values: ['needs_attention'] }); } else if (band === 'at_risk') { vals.push({ field: 'properties_healthLabel', op: 'IN', values: ['at_risk', 'critical'] }); } else if (band === 'not_engaged') { vals.push({ field: 'properties_healthLabel', op: 'IN', values: ['not_engaged'] }); } else if (band === 'unscored') { vals.push({ op: 'OR', values: [{ field: 'properties_healthLabel', op: 'MISSING', values: [true] }, { field: 'properties_healthLabel', op: 'IN', values: ['not_engaged'] }] }); } else if (band === 'active_engaged') { vals.push({ op: 'OR', values: [{ field: 'properties_activeSequenceCount', op: 'GT', values: [0] }, { field: 'properties_lastTwoWayTouchAt', op: 'GTE', values: [Math.floor(Date.now() / 86400000) * 86400000 - 30 * 86400000] }] }); } else if (band === 'open_pipeline') { vals.push({ op: 'OR', values: [{ field: 'properties_openOpportunityCount', op: 'GT', values: [0] }, { field: 'properties_openPipelineAmount', op: 'GT', values: [0] }] }); } var dtf = b_Vp5hP['state'] && b_Vp5hP['state']['dateTimeFilter']; var dtPreset = b_Vp5hP['state'] && b_Vp5hP['state']['dateRangePreset']; if (dtPreset !== 'lifetime' && dtf && dtf['epoch'] && dtf['epoch']['startTime'] != null && dtf['epoch']['endTime'] != null) { vals.push({ op: 'AND', values: [{ field: 'properties_lastContactedAt', op: 'GTE', values: [dtf['epoch']['startTime']] }, { field: 'properties_lastContactedAt', op: 'LTE', values: [dtf['epoch']['endTime']] }] }); } var fieldFilters = b_Vp5hP['state'] && b_Vp5hP['state']['fieldFilters']; if (fieldFilters && fieldFilters.length) { fieldFilters.forEach(function (ff) { if (ff && ff.filter) { vals.push(ff.filter); } }); } var own = ((func_mUE3B['value'] || {})['ownerMatchValues']) || []; if (own.length) { vals.push({ field: 'properties_ownerEmail', op: 'IN', values: own }); } if (vals.length === 0) { return undefined; } if (vals.length === 1) { return vals[0]; } return { op: 'AND', values: vals }; })() }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Accounts",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 194
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4e5851ac1c9e6504841516",
+  "key": "e_data_source:e_6a4e5851ac1c9e6504841516",
+  "schemaVersion": 1,
+  "version": 194
+}

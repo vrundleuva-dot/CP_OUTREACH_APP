@@ -1,0 +1,92 @@
+{
+  "entity": {
+    "createdTime": 1795799594598,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129320852,
+      "deployedBy": 3,
+      "entityVersion": 7,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b092fb3f778261c39253bee",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129320856,
+    "modifiedTime": 1796129320856,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16561
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[1].resolvedFilter.filter"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_Or0B9",
+          "p": [
+            "var_Or0B9['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "fields": [
+          "properties.taskStatus"
+        ],
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_tasks_new_build",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "Email"
+              },
+              "property": "properties_taskType"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ ({ op: 'AND', values: [ { field: 'properties_taskType', op: 'EQUAL', values: ['Email'] } ].concat(((var_Or0B9['value'] || []).length ? [ { field: 'properties_userEmail', op: 'IN', values: var_Or0B9['value'] } ] : [])).concat([ { op: 'AND', values: [ { op: 'AND', values: [ { field: 'properties_taskStatus', op: 'NOT_EQUAL', values: ['failed'] }, { op: 'OR', values: [ { field: 'properties_lastSendError', op: 'MISSING', values: [true] }, { field: 'properties_lastSendError', op: 'EQUAL', values: [''] } ] } ] }, { field: 'properties_emailActivity_emailReplied', op: 'NOT_EQUAL', values: [true] }, { op: 'OR', values: [ { field: 'properties_clickCount', op: 'MISSING', values: [true] }, { field: 'properties_clickCount', op: 'LTE', values: [0] } ] }, { field: 'properties_emailActivity_emailOpened', op: 'NOT_EQUAL', values: [true] }, { field: 'properties_taskStatus', op: 'NOT_EQUAL', values: ['in_progress'] }, { op: 'OR', values: [ { field: 'properties_taskStatus', op: 'NOT_EQUAL', values: ['completed'] }, { op: 'OR', values: [ { field: 'properties_emails_sentEmailRefId', op: 'MISSING', values: [true] }, { field: 'properties_emails_sentEmailRefId', op: 'EQUAL', values: [''] } ] } ] }, { op: 'OR', values: [ { field: 'properties_taskStatus', op: 'NOT_IN', values: ['pending', 'waiting', 'deferred'] }, { field: 'properties_dueTime', op: 'MISSING', values: [true] }, { field: 'properties_dueTime', op: 'LTE', values: [Math.floor(Date.now() / 60000) * 60000] } ] } ] } ]) .concat([{ op: 'OR', values: [{ op: 'AND', values: [{ field: 'properties_taskStatus', op: 'EQUAL', values: ['completed'] }, { field: 'properties_completedAt', op: 'GTE', values: [(function(){ var d = new Date(); d.setHours(0,0,0,0); return d.getTime() - 7*24*60*60*1000; })()] }] }, { op: 'AND', values: [{ field: 'properties_taskStatus', op: 'NOT_EQUAL', values: ['completed'] }, { field: 'mTm', op: 'GTE', values: [(function(){ var d = new Date(); d.setHours(0,0,0,0); return d.getTime() - 7*24*60*60*1000; })()] }] }] }])}) }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6b0883f5dfeb7c2b38fcc921",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "outboxCountDrafted",
+      "parentId": "fd_lPlxT",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 7
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b092fb3f778261c39253bee",
+  "key": "e_data_source:e_6b092fb3f778261c39253bee",
+  "schemaVersion": 1,
+  "version": 7
+}

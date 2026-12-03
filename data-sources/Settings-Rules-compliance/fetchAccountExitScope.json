@@ -1,0 +1,123 @@
+{
+  "entity": {
+    "createdTime": 1796045070303,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129319991,
+      "deployedBy": 3,
+      "entityVersion": 1,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0d790e308c2f23b304f6c8",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129319996,
+    "modifiedTime": 1796129319996,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_fnpas",
+              "payload": {
+                "description": "{{ (e_6b0d790e308c2f23b304f6c8['error'] && (e_6b0d790e308c2f23b304f6c8['error']['message'] || String(e_6b0d790e308c2f23b304f6c8['error']))) || 'Please reload the page to try again.' }}",
+                "title": "Couldn't load the account-wide exit rule",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_qjjJF"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_rBFcd",
+              "payload": {
+                "operationDetails": {
+                  "operation": "MERGE",
+                  "value": "{{ { \"acctExitScope\": ((v) => (v === 'pause' || v === 'exit') ? v : 'do_nothing')((e_6b0d790e308c2f23b304f6c8['data']?.['objects']?.[0]?.['properties']?.['value'] || {})['account_wide_exit_scope']) } }}"
+                },
+                "variableId": "var_6JLgx"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_FfEJn"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_h2dqp",
+              "payload": {
+                "operationDetails": {
+                  "operation": "MERGE",
+                  "value": "{{ { \"acctExitScope\": ((v) => (v === 'pause' || v === 'exit') ? v : 'do_nothing')((e_6b0d790e308c2f23b304f6c8['data']?.['objects']?.[0]?.['properties']?.['value'] || {})['account_wide_exit_scope']) } }}"
+                },
+                "variableId": "var_MQ8vj"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_c0tZc"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 672
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sync_settings",
+        "page": {
+          "limit": 1,
+          "offset": 0,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "default"
+              },
+              "property": "properties_settingKey"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchAccountExitScope",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 1
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0d790e308c2f23b304f6c8",
+  "key": "e_data_source:e_6b0d790e308c2f23b304f6c8",
+  "schemaVersion": 1,
+  "version": 1
+}

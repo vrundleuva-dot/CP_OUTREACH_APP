@@ -1,0 +1,110 @@
+{
+  "entity": {
+    "createdTime": 1794313613677,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325686,
+      "deployedBy": 3,
+      "entityVersion": 58,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af2c962db79c463202920c0",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325694,
+    "modifiedTime": 1796129325694,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16515
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6af2c955db79c46320292089",
+          "p": [
+            "e_6af2c955db79c46320292089['data']['objects']"
+          ]
+        },
+        {
+          "id": "b_mVVij",
+          "p": [
+            "b_mVVij['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeTotalCount": true,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_sequences",
+        "page": {
+          "limit": 2000,
+          "paginateBy": "OFFSET"
+        },
+        "searchField": {
+          "expression": "{{ b_mVVij['value'] }}",
+          "fields": [
+            "properties_title"
+          ]
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "NOT_IN",
+                "value": "{{ [...new Set((e_6af2c955db79c46320292089['data']['objects'] || []).map(item => item.properties.sequenceId).filter(Boolean))] }}"
+              },
+              "property": "id"
+            },
+            {
+              "filter": {
+                "operator": "EXISTS"
+              },
+              "property": "properties_currentVersionId"
+            },
+            {
+              "filter": {
+                "operator": "NOT_EQUAL",
+                "value": "Archived"
+              },
+              "property": "properties_status"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "tasksLinkSeqAvailable",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 58
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af2c962db79c463202920c0",
+  "key": "e_data_source:e_6af2c962db79c463202920c0",
+  "schemaVersion": 1,
+  "version": 58
+}

@@ -1,0 +1,109 @@
+{
+  "entity": {
+    "createdTime": 1795799594431,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129320446,
+      "deployedBy": 3,
+      "entityVersion": 10,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b095477466277122d666753",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129320451,
+    "modifiedTime": 1796129320451,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_geO0Q",
+              "payload": {
+                "functionId": "func_ubODs"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_DSsix"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_IbJqQ",
+              "payload": {
+                "functionId": "func_ubODs"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_GrTwr"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16561
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_dWqI1",
+          "p": [
+            "func_dWqI1['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "sdr_snippet_user_stats",
+        "page": {
+          "limit": 2000,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ String((func_dWqI1['value'] || {})['userId'] || '') }}"
+              },
+              "property": "properties_userId"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5c0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchMySnippetStatsTd",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 10
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b095477466277122d666753",
+  "key": "e_data_source:e_6b095477466277122d666753",
+  "schemaVersion": 1,
+  "version": 10
+}

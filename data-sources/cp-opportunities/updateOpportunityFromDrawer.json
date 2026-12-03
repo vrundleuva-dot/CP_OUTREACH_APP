@@ -1,0 +1,176 @@
+{
+  "entity": {
+    "createdTime": 1794355240177,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325057,
+      "deployedBy": 3,
+      "entityVersion": 62,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af31f7d58206354bd1c5379",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325062,
+    "modifiedTime": 1796129325062,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_2wpze",
+              "payload": {
+                "title": "Couldn't update the opportunity. Please try again.",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_zGXCc"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_XlGj8",
+              "payload": {
+                "title": "Opportunity updated",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_B0SpK"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_VaTMm",
+              "payload": {
+                "modalId": "b_qkslW",
+                "operation": "hide"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_zMTxe"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_Wx791",
+              "payload": {
+                "dataSourceId": "e_6a4cfcab9e17db0d2934165e",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_SsRxc"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_update_record_fields_by_id",
+        "resourceVersion": 16487
+      },
+      "dP": [
+        {
+          "p": "inputs.recordId"
+        },
+        {
+          "p": "inputs.updateFields[0].setValue"
+        },
+        {
+          "p": "inputs.updateFields[1].setValue"
+        },
+        {
+          "p": "inputs.updateFields[2].setValue"
+        },
+        {
+          "p": "inputs.updateFields[3].setValue"
+        },
+        {
+          "p": "inputs.updateFields[4].setValue"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_k61KY",
+          "p": [
+            "b_k61KY['selectedRow']['id']"
+          ]
+        },
+        {
+          "id": "b_zz5CP",
+          "p": [
+            "b_zz5CP['data']['stage']",
+            "b_zz5CP['data']['amount']",
+            "b_zz5CP['data']['closeDate']",
+            "b_zz5CP['data']['nextStep']",
+            "b_zz5CP['data']['forecastCategory']"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "OBJ_cm_opportunity",
+        "recordId": "{{ b_k61KY['selectedRow']['id'] }}",
+        "skipIfBlank": false,
+        "skipPermissionCheck": false,
+        "skipSchemaValidation": true,
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.stage",
+            "setValue": "{{ b_zz5CP['data']['stage'] }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.amount",
+            "setValue": "{{ b_zz5CP['data']['amount'] }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.close_date",
+            "setValue": "{{ b_zz5CP['data']['closeDate'] }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.next_steps",
+            "setValue": "{{ b_zz5CP['data']['nextStep'] }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.aiForecastCategory",
+            "setValue": "{{ b_zz5CP['data']['forecastCategory'] }}"
+          }
+        ],
+        "writeThroughSessionVariables": false
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d6",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "updateOpportunityFromDrawer",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 62
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af31f7d58206354bd1c5379",
+  "key": "e_data_source:e_6af31f7d58206354bd1c5379",
+  "schemaVersion": 1,
+  "version": 62
+}

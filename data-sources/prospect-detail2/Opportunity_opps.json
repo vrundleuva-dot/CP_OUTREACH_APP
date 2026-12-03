@@ -1,0 +1,135 @@
+{
+  "entity": {
+    "createdTime": 1792148216118,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129333486,
+      "deployedBy": 3,
+      "entityVersion": 188,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a55e07587cd3b7aa8c249bc",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129333491,
+    "modifiedTime": 1796129333491,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 659
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6a4e4b7af0fc262d964318e9",
+          "p": [
+            "e_6a4e4b7af0fc262d964318e9['data']['properties']['account_id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "OBJ_cm_opportunity",
+        "page": {
+          "limit": 20,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ e_6a4e4b7af0fc262d964318e9['data']['properties']['account_id'] }}"
+              },
+              "property": "properties_account_id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "Opportunity_opps",
+      "options": {
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const counts = {};\n\n(data.objects || []).forEach(obj => {\n  const accountName = obj?.properties?.account_name;\n  if (accountName) {\n    counts[accountName] = (counts[accountName] || 0) + 1;\n  }\n});\n\nreturn counts;",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "properties": {
+          "Alta Warehousing & Logistics": {
+            "type": "integer"
+          },
+          "City Of Racine": {
+            "type": "integer"
+          },
+          "DHL Express [SAMPLE]": {
+            "type": "integer"
+          },
+          "Dusty Transportion LLC": {
+            "type": "integer"
+          },
+          "Munters Corporation": {
+            "type": "integer"
+          },
+          "PROTEK PROPERTY SOLUTIONS, INC": {
+            "type": "integer"
+          },
+          "Toms Thumb Fresh Market, L_L_C_": {
+            "type": "integer"
+          },
+          "Walmart(SAMPLE)": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "target": "page",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 188
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a55e07587cd3b7aa8c249bc",
+  "key": "e_data_source:e_6a55e07587cd3b7aa8c249bc",
+  "schemaVersion": 1,
+  "version": 188
+}

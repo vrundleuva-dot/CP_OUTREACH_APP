@@ -1,0 +1,237 @@
+{
+  "entity": {
+    "createdTime": 1794355240147,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324981,
+      "deployedBy": 3,
+      "entityVersion": 55,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af32aea49de75340f3a5f67",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324986,
+    "modifiedTime": 1796129324986,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_XB87U",
+              "payload": {
+                "description": "{{ e_6af32aea49de75340f3a5f67['error']['message'] || 'Please try again.' }}",
+                "title": "Couldn't link the sequence",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_jBzbK"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_9H1A4",
+              "onSuccessActions": [
+                {
+                  "actionType": "controlModal",
+                  "id": "act_Qu30d",
+                  "payload": {
+                    "modalId": "b_Wtrg2",
+                    "operation": "hide"
+                  }
+                },
+                {
+                  "actionType": "controlDataSource",
+                  "id": "act_RQB0q",
+                  "payload": {
+                    "dataSourceId": "e_6ade0f185236864dd83ca99e",
+                    "method": "trigger"
+                  }
+                },
+                {
+                  "actionType": "setPageVariable",
+                  "id": "act_5vGXQ",
+                  "payload": {
+                    "operationDetails": {
+                      "operation": "SET",
+                      "value": "{{ [] }}"
+                    },
+                    "variableId": "var_iUZsV"
+                  }
+                }
+              ],
+              "payload": {
+                "description": "It now shows on the prospect's Sequences tab.",
+                "title": "{{ (var_iUZsV['value'] || []).length > 1 ? 'Prospect linked to ' + (var_iUZsV['value'] || []).length + ' sequences' : 'Prospect linked to the sequence' }}",
+                "type": "success"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6af32aea49de75340f3a5f67['data']['res'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_sjP0I"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_JXxCO",
+              "payload": {
+                "title": "{{ e_6af32aea49de75340f3a5f67['data']['message'] || 'Some sequences could not be added.' }}",
+                "type": "error"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "NOT_EQUAL",
+                        "value": "ok"
+                      },
+                      "property": "{{ e_6af32aea49de75340f3a5f67['data']['res'] }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ug9hB"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_eugVE",
+              "onSuccessActions": [
+                {
+                  "actionType": "setInterfaceSessionStorage",
+                  "id": "act_esQOw",
+                  "payload": {
+                    "operation": "REMOVE",
+                    "path": "sdrActingAs"
+                  }
+                },
+                {
+                  "actionType": "executeScript",
+                  "id": "act_LULzX",
+                  "payload": {
+                    "script": "setTimeout(function () {\n  e_6ade0f185236864dd83ca99e.trigger();\n  e_6adcba870881d2257a38a851.trigger();\n  e_6adcba58925d282255f85817.trigger();\n  e_6af4b708a6554636e77bb265.trigger();\n}, 500);"
+                  }
+                }
+              ],
+              "payload": {
+                "title": "Your access to {{ sessionStorage['sdrActingAs']?.['ownerName'] || 'your colleague' }}'s work has ended",
+                "type": "warning"
+              },
+              "runCondition": {
+                "payload": {
+                  "filters": [
+                    {
+                      "filter": {
+                        "operator": "EQUAL",
+                        "value": "yes"
+                      },
+                      "property": "{{ ((func_8eVQj['value'] || {})['isActing'] && (['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6af32aea49de75340f3a5f67['data'] || {})['code']) !== -1 || ['NO_GRANT', 'VIEW_ONLY', 'AREA_NOT_GRANTED', 'ACCESS_DENIED'].indexOf((e_6af32aea49de75340f3a5f67['data'] || {})['reasonCode']) !== -1)) ? 'yes' : 'no' }}"
+                    }
+                  ],
+                  "operator": "AND"
+                },
+                "type": "filter"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_IPr6v"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 417
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.recordArray"
+        },
+        {
+          "p": "inputs.parameters.prospectid"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_iUZsV",
+          "p": [
+            "var_iUZsV['value']"
+          ]
+        },
+        {
+          "id": "var_wzo7W",
+          "p": [
+            "var_wzo7W['value']"
+          ]
+        },
+        {
+          "id": "func_8eVQj",
+          "p": [
+            "func_8eVQj['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a58ccf12cabf850a03d441e",
+        "parameters": {
+          "prospectid": "{{ var_wzo7W['value'] }}",
+          "recordArray": "{{ var_iUZsV['value'] }}",
+          "viewAs": "{{ (func_8eVQj['value'] || {})['isActing'] ? ((func_8eVQj['value'] || {})['ownerEmail'] || '') : '' }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5cb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "rowLinkSequenceCall",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 55
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af32aea49de75340f3a5f67",
+  "key": "e_data_source:e_6af32aea49de75340f3a5f67",
+  "schemaVersion": 1,
+  "version": 55
+}

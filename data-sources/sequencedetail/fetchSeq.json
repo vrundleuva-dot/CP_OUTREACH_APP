@@ -1,0 +1,142 @@
+{
+  "entity": {
+    "createdTime": 1792148216948,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334798,
+      "deployedBy": 3,
+      "entityVersion": 183,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4cca1b2dae9d196020c5f9",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334803,
+    "modifiedTime": 1796129334803,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_xE7Sq",
+              "payload": {
+                "title": "Failed to fetch sequence",
+                "type": "success"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_QVkUa"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_CaSle",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ true }}"
+                },
+                "variableId": "var_ntxYO"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_5sdnA"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_xPjZO",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ true }}"
+                },
+                "variableId": "var_ntxYO"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ZQJVa"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 2231
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['seqId']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "SINGLE",
+        "object_type": "sdr_sequences",
+        "page": {
+          "limit": 20,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ pageInputs['seqId'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e1",
+      "name": "fetchSeq",
+      "options": {
+        "cacheConfig": {
+          "enabled": false
+        }
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 183
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4cca1b2dae9d196020c5f9",
+  "key": "e_data_source:e_6a4cca1b2dae9d196020c5f9",
+  "schemaVersion": 1,
+  "version": 183
+}

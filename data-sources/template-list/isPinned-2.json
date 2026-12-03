@@ -1,0 +1,196 @@
+{
+  "entity": {
+    "createdTime": 1792148216964,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334834,
+      "deployedBy": 3,
+      "entityVersion": 183,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4cca1b2dae9d196020c5f3",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334840,
+    "modifiedTime": 1796129334840,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 2391
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[2].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[3].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[4].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[5].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[6].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[7].resolvedFilter.filter"
+        },
+        {
+          "p": "inputs.searchField.expression"
+        },
+        {
+          "p": "inputs.sortBy[0].additionalSorts"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_pF0zF",
+          "p": [
+            "b_pF0zF['state']['filter']",
+            "b_pF0zF['state']['sort']"
+          ]
+        },
+        {
+          "id": "b_fCqSb",
+          "p": [
+            "b_fCqSb['data']['field1']",
+            "b_fCqSb['data']['field3']"
+          ]
+        },
+        {
+          "id": "func_Xvw4O",
+          "p": [
+            "func_Xvw4O['value']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['email']"
+          ]
+        },
+        {
+          "id": "e_6af773de746b8e003d1f5e7f",
+          "p": [
+            "e_6af773de746b8e003d1f5e7f['data']['templateIds']"
+          ]
+        },
+        {
+          "id": "var_LyZMw",
+          "p": [
+            "var_LyZMw['value']"
+          ]
+        },
+        {
+          "id": "b_bqiJr",
+          "p": [
+            "b_bqiJr['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_templates",
+        "page": {
+          "limit": 2000,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "searchField": {
+          "expression": "{{ b_bqiJr['value'] }}",
+          "fields": [
+            "properties_channel",
+            "properties_owner_department",
+            "properties_subject",
+            "properties_templateHeading"
+          ]
+        },
+        "shouldSearchInAnalyticsStore": false,
+        "sortBy": [
+          {
+            "additionalSorts": "{{ b_pF0zF['state']['sort'] }}"
+          }
+        ],
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "true"
+              },
+              "property": "properties_isPinned"
+            },
+            {
+              "filter": {
+                "operator": "EXISTS"
+              },
+              "property": "properties_body"
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ b_pF0zF['state']['filter'] }}"
+              }
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ (b_fCqSb['data']['field1'] === 'Owned by me') ? { field: 'properties_owner_email', op: 'EQUAL', values: [((func_Xvw4O['value'] || {})['actingT'] ? (func_Xvw4O['value'] || {})['ownerEmail'] : userContext['email'])] } : (b_fCqSb['data']['field1'] === 'Shared') ? { field: 'properties_sharing', op: 'IN', values: ['team', 'org'] } : (b_fCqSb['data']['field1'] && b_fCqSb['data']['field1'] !== 'All owners') ? { field: 'properties_owner_department', op: 'EQUAL', values: [b_fCqSb['data']['field1']] } : { field: 'id', op: 'EXISTS', values: [] } }}"
+              }
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ (b_fCqSb['data']['field1'] === 'Owned by me') ? { field: 'properties_owner_email', op: 'EQUAL', values: [((func_Xvw4O['value'] || {})['actingT'] ? (func_Xvw4O['value'] || {})['ownerEmail'] : userContext['email'])] } : (b_fCqSb['data']['field1'] === 'Shared') ? { field: 'properties_sharing', op: 'IN', values: ['team', 'org'] } : (b_fCqSb['data']['field1'] && b_fCqSb['data']['field1'] !== 'All owners') ? { field: 'properties_owner_department', op: 'EQUAL', values: [b_fCqSb['data']['field1']] } : { field: 'id', op: 'EXISTS', values: [] } }}"
+              }
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ (b_fCqSb['data']['field3'] === 'In sequences' && (e_6af773de746b8e003d1f5e7f['data']['templateIds'] || []).length > 0) ? { field: 'id', op: 'IN', values: e_6af773de746b8e003d1f5e7f['data']['templateIds'] } : (b_fCqSb['data']['field3'] === 'Not in sequences' && (e_6af773de746b8e003d1f5e7f['data']['templateIds'] || []).length > 0) ? { field: 'id', op: 'NOT_IN', values: e_6af773de746b8e003d1f5e7f['data']['templateIds'] } : { field: 'id', op: 'EXISTS', values: [] } }}"
+              }
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ (var_LyZMw['value'] === 'Reply Rate 5%+') ? { field: 'properties_replyRate', op: 'GTE', values: [0.05] } : (var_LyZMw['value'] === 'Reply Rate 10%+') ? { field: 'properties_replyRate', op: 'GTE', values: [0.1] } : (var_LyZMw['value'] === 'Reply Rate Under 5%') ? { field: 'properties_replyRate', op: 'LT', values: [0.05] } : { field: 'id', op: 'EXISTS', values: [] } }}"
+              }
+            },
+            {
+              "resolvedFilter": {
+                "filter": "{{ (var_LyZMw['value'] === 'Reply Rate Under 5%') ? { field: 'properties_sentCount', op: 'GTE', values: [1] } : { field: 'id', op: 'EXISTS', values: [] } }}"
+              }
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5ca",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "isPinned",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 183
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4cca1b2dae9d196020c5f3",
+  "key": "e_data_source:e_6a4cca1b2dae9d196020c5f3",
+  "schemaVersion": 1,
+  "version": 183
+}

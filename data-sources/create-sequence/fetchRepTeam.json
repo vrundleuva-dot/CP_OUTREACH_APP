@@ -1,0 +1,118 @@
+{
+  "entity": {
+    "createdTime": 1793717499256,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129325962,
+      "deployedBy": 3,
+      "entityVersion": 75,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ae9f2eb5d720460d9879525",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129325967,
+    "modifiedTime": 1796129325967,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_WcjFo",
+              "payload": {
+                "title": "Couldn't load your rep settings",
+                "type": "warning"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_CSaKY"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16492
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "func_60xwS",
+          "p": [
+            "func_60xwS['value']"
+          ]
+        },
+        {
+          "id": "sessionStorage",
+          "p": [
+            "sessionStorage['sdrActingAs']['ownerId']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "includeCurrentUserPermissions": false,
+        "includeRoleMappings": false,
+        "includeTotalCount": false,
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "OBJ_sdr_rep_setting",
+        "page": {
+          "limit": 1,
+          "paginateBy": "OFFSET"
+        },
+        "readThroughSessionVariables": false,
+        "shouldSearchInAnalyticsStore": false,
+        "translationsOption": "DEFAULT",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ (func_60xwS['value'] || {})['ownerId'] || sessionStorage['sdrActingAs']?.['ownerId'] || userContext['id'] }}"
+              },
+              "property": "properties_owner_id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a564c0fe37aa80dd4ab9c54",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "fetchRepTeam",
+      "options": {
+        "cacheConfig": {}
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 75
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ae9f2eb5d720460d9879525",
+  "key": "e_data_source:e_6ae9f2eb5d720460d9879525",
+  "schemaVersion": 1,
+  "version": 75
+}

@@ -1,0 +1,326 @@
+{
+  "entity": {
+    "createdTime": 1792148215127,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796295042587,
+      "deployedBy": 3,
+      "entityVersion": 432,
+      "version": 134
+    },
+    "entityType": "e_data_source",
+    "id": "e_6ace46e070b66f5702f6448b",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796295042594,
+    "modifiedTime": 1796295042594,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "retryBackoffFactor": 2,
+        "retryCount": 1,
+        "retryDelay": 1500,
+        "retryEnabled": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": true,
+          "runQueryPeriodInterval": 60000,
+          "runQueryPeriodically": true
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_3uDPT",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ String(Date.now()) }}"
+                },
+                "variableId": "var_MfUi2"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_ymJJB"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_bHeeo",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (String((func_3BWMN['value'] || {})['startTime']) + '|' + String((func_3BWMN['value'] || {})['endTime'])) }}"
+                },
+                "variableId": "var_CIPoQ"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_RY8wF"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_0SBZp",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ String(Date.now()) }}"
+                },
+                "variableId": "var_MfUi2"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_0Pfnn"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_14U1F",
+              "payload": {
+                "functionId": "func_IMh0I"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_71ZVJ"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_g3wSr",
+              "payload": {
+                "functionId": "func_W4Km8"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_gnvwa"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_rVcMH",
+              "payload": {
+                "functionId": "func_yXZFq"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_XYfLQ"
+          },
+          {
+            "action": {
+              "actionType": "triggerFunction",
+              "id": "act_HBjmZ",
+              "payload": {
+                "functionId": "func_jHsg1"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Vo4Y7"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_DMmYi",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (String((func_3BWMN['value'] || {})['startTime']) + '|' + String((func_3BWMN['value'] || {})['endTime'])) }}"
+                },
+                "variableId": "var_CIPoQ"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Od8Wh"
+          }
+        ]
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 3154
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.dayOfMonth"
+        },
+        {
+          "p": "inputs.parameters.month"
+        },
+        {
+          "p": "inputs.parameters.year"
+        },
+        {
+          "p": "inputs.parameters.startTime"
+        },
+        {
+          "p": "inputs.parameters.endTime"
+        },
+        {
+          "p": "inputs.parameters.viewAs"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_cQ3h5",
+          "p": [
+            "var_cQ3h5['value']"
+          ]
+        },
+        {
+          "id": "var_iBSpm",
+          "p": [
+            "var_iBSpm['value']"
+          ]
+        },
+        {
+          "id": "var_S7SkY",
+          "p": [
+            "var_S7SkY['value']"
+          ]
+        },
+        {
+          "id": "func_3BWMN",
+          "p": [
+            "func_3BWMN['value']['startTime']",
+            "func_3BWMN['value']['endTime']"
+          ]
+        },
+        {
+          "id": "func_CXg6p",
+          "p": [
+            "func_CXg6p['value']",
+            "func_CXg6p['value']['ownerEmail']"
+          ]
+        },
+        {
+          "id": "sessionStorage",
+          "p": [
+            "sessionStorage['sdrActingAs']['ownerEmail']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a4f75bb49701d62275d500f",
+        "executeOnSameVM": false,
+        "parameters": {
+          "autoExec": "0",
+          "dayOfMonth": "{{ var_cQ3h5['value'] }}",
+          "endTime": "{{ func_3BWMN['value']['endTime'] }}",
+          "month": "{{ var_iBSpm['value'] }}",
+          "skipped": "0",
+          "startTime": "{{ func_3BWMN['value']['startTime'] }}",
+          "taskStatus": "All",
+          "taskType": "All",
+          "viewAs": "{{ (func_CXg6p['value'] ? func_CXg6p['value']['ownerEmail'] : sessionStorage['sdrActingAs']?.['ownerEmail']) || '' }}",
+          "visibility": 1,
+          "year": "{{ var_S7SkY['value'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "scheduleTodayFeed",
+      "options": {
+        "cacheConfig": {},
+        "transformerConfig": {
+          "context": {
+            "appName": "code_by_unifyapps",
+            "resourceName": "code_by_unifyapps_javascript",
+            "type": "APPLICATION"
+          },
+          "enabled": true,
+          "fallbackMode": "FAIL",
+          "id": "transformer",
+          "includeOriginalOutput": true,
+          "inputs": {
+            "code": "const objects = (data && data.objects) || [];\n\nfunction formatDisplayTime(raw) {\n  if (!raw) return '';\n  const bits = String(raw).split(':');\n  let hour = parseInt(bits[0], 10);\n  if (isNaN(hour)) return '';\n  const minute = (bits[1] || '00').padStart(2, '0');\n  const ampm = hour >= 12 ? 'PM' : 'AM';\n  let hour12 = hour % 12;\n  if (hour12 === 0) hour12 = 12;\n  return hour12 + ':' + minute + ' ' + ampm;\n}\n\n// The row's true instant, in epoch milliseconds, or null when the record\n// carries none. This is the ordering key: the string `time` field is a\n// wall-clock value many rows of one day share, so ordering on it put every\n// card at the same moment.\n// The same rule as the task table's Due time column (queueDueTimes func_1Rtn8):\n// utcTimeEpoch, else dueTime, as epoch ms, epoch seconds, a numeric string or\n// an ISO string. So a card and its table row always show the same time.\nfunction toMs(raw) {\n  if (raw === undefined || raw === null || raw === '') return null;\n  if (typeof raw === 'number') return isNaN(raw) ? null : (Math.abs(raw) < 100000000000 ? raw * 1000 : raw);\n  const s = String(raw).trim();\n  if (/^-?\\d+(\\.\\d+)?$/.test(s)) {\n    const n = parseFloat(s);\n    return Math.abs(n) < 100000000000 ? n * 1000 : n;\n  }\n  const parsed = Date.parse(s);\n  return isNaN(parsed) ? null : parsed;\n}\nfunction epochOf(p) {\n  const ms = toMs(p.utcTimeEpoch);\n  return ms === null ? toMs(p.dueTime) : ms;\n}\n\n// Fallback only, for a row with no utcTimeEpoch: converts the wall-clock\n// `time` stamped in the record's own IANA zone into the true UTC instant,\n// with the same two-pass Intl.DateTimeFormat probe scheduleViewerTimes\n// (func_UHa5E) uses, so both kinds of row sort on one millisecond scale.\nfunction zonedWallClockToMs(y, m, d, timeStr, timeZone) {\n  if (!timeStr || !y || !m || !d) return null;\n  try {\n    const bits = String(timeStr).split('.');\n    const hms = bits[0].split(':');\n    const hh = parseInt(hms[0], 10) || 0;\n    const mm = parseInt(hms[1], 10) || 0;\n    const ss = parseInt(hms[2], 10) || 0;\n    const ms = bits[1] ? parseInt((bits[1] + '000').slice(0, 3), 10) : 0;\n    const guessUtcMs = Date.UTC(parseInt(y, 10), parseInt(m, 10) - 1, parseInt(d, 10), hh, mm, ss, ms);\n    if (isNaN(guessUtcMs)) return null;\n    const parts = new Intl.DateTimeFormat('en-US', {\n      timeZone: timeZone || 'UTC', hourCycle: 'h23',\n      year: 'numeric', month: '2-digit', day: '2-digit',\n      hour: '2-digit', minute: '2-digit', second: '2-digit'\n    }).formatToParts(new Date(guessUtcMs));\n    const map = {};\n    parts.forEach(function (part) { map[part.type] = part.value; });\n    const zonedAsUtcMs = Date.UTC(\n      parseInt(map.year, 10), parseInt(map.month, 10) - 1, parseInt(map.day, 10),\n      parseInt(map.hour, 10), parseInt(map.minute, 10), parseInt(map.second, 10), ms\n    );\n    return guessUtcMs - (zonedAsUtcMs - guessUtcMs);\n  } catch (e) {\n    return null;\n  }\n}\n\n// Shape the MEETING rows this source fetches \u2014 it calls the automation with\n// taskType \"Meeting\", so the rail carries meetings only, not the whole queue\n// \u2014 into the shape the schedule row template reads: time, title, sub,\n// duration, taskType, isNowMarker, description, plus the utcTimeEpoch the\n// order and the displayed time are both taken from.\n// meetingType/eventType/attendees/meetingUrl are left undefined here on\n// purpose: this source is the task record, not the calendar fetch the card\n// used to read, so it carries none of those calendar-only fields, and the row\n// template's own visibility checks on them already hide the attendee-count\n// and Join chips when they are missing.\nconst rows = objects.map(function (obj) {\n  const p = (obj && obj.properties) || {};\n  const taskType = p.taskType || 'Generic';\n  const isMeeting = taskType === 'Meeting';\n  const meetingInfo = (isMeeting && p.meetings) || {};\n  const typeKey = String(taskType).trim().toLowerCase();\n  const isEmail = typeKey === 'email';\n  const emailInfo = (isEmail && p.emails) || {};\n  const prospectLabel = p.prospectName || emailInfo.prospectName || '';\n  // An email row shows its own name: the task's stepTitle (or title), else its\n  // email subject, else 'Email \u00b7 <prospect>'. Never the bare type word \u2014\n  // email tasks carry no reasonOfTask, which is why they used to read 'Email'.\n  const firstText = function () {\n    for (let i = 0; i < arguments.length; i++) {\n      const v = arguments[i];\n      if (typeof v === 'string' && v.trim()) return v.trim();\n    }\n    return '';\n  };\n  // The task's own title first: stepTitle (what Create Task and the title edit\n  // write), then title, then the type's own name fields. reasonOfTask is the\n  // last fallback only, and never the creation note \"Added manually from the\n  // Tasks page\", which is not a title (person, 2026-11-18, item 32; the stored\n  // text is unchanged).\n  const genericInfo = p.genericTasks || {};\n  const legacyGeneric = p.generic || {};\n  const reasonText = firstText(p.reasonOfTask);\n  const reasonAsTitle = /^added manually from the tasks page\\.?$/i.test(reasonText) ? '' : reasonText;\n  const title = firstText(\n    p.stepTitle,\n    p.title,\n    isMeeting ? meetingInfo.meetingTitle : '',\n    isMeeting ? meetingInfo.title : '',\n    genericInfo.taskName,\n    legacyGeneric.taskName,\n    isEmail ? emailInfo.subject : '',\n    isEmail ? emailInfo.emailSubject : '',\n    reasonAsTitle\n  ) || (isEmail ? ('Email \u00b7 ' + (prospectLabel || 'No subject')) : taskType);\n  // \"Prospect \u00b7 Account\", without repeating a name when the two are the same.\n  const prospectPart = firstText(p.prospectName);\n  const accountPart = firstText(p.accountName);\n  const sub = (prospectPart && accountPart && prospectPart.toLowerCase() === accountPart.toLowerCase())\n    ? prospectPart\n    : [prospectPart, accountPart].filter(Boolean).join(' \u00b7 ');\n  const epoch = epochOf(p);\n\n  return {\n    id: obj.id,\n    sortKey: p.time || '',\n    sortMs: epoch !== null ? epoch : zonedWallClockToMs(p.year, p.month, p.day, p.time, p.timeZone),\n    utcTimeEpoch: epoch,\n    timeZone: p.timeZone || '',\n    time: formatDisplayTime(p.time),\n    title: title,\n    sub: sub,\n    duration: '',\n    taskType: taskType,\n    description: p.reasonOfTask || '',\n    // Read by scheduleTodayRows (func_yXZFq) to keep manual tasks and\n    // automatic meetings only.\n    source: p.source || '',\n    executionMode: p.execution_mode || '',\n    taskStatus: p.taskStatus || '',\n    // Read by panelCounters for queueCounters' bucket and range rules.\n    completedAt: p.completedAt == null ? null : p.completedAt,\n    skipped: p.skipped == null ? null : p.skipped,\n    isNowMarker: false\n  };\n});\n\n// No day window here: the source is sent the Due range bounds (queueFetchParams\n// func_3BWMN), and scheduleTodayRows (func_yXZFq) and panelCounters gate rows on\n// those same bounds, in the viewer's zone, so every range keeps its rows.\n\n// Ascending by utcTimeEpoch (sortMs carries it, or the converted wall clock\n// where the record had none). A row with no usable time at all sits last\n// rather than jumping to the top of the day.\nrows.sort(function (a, b) {\n  if (a.sortMs === null && b.sortMs === null) {\n    if (a.sortKey < b.sortKey) return -1;\n    if (a.sortKey > b.sortKey) return 1;\n    return 0;\n  }\n  if (a.sortMs === null) return 1;\n  if (b.sortMs === null) return -1;\n  return a.sortMs - b.sortMs;\n});\n\n// Insert a synthetic \"now\" row at its correct chronological slot, the same\n// way the calendar-only card used to get one from the automation \u2014 done\n// here instead, since the automation cannot be changed. Skipped entirely\n// when there are no rows, so an empty day shows the empty state rather\n// than a lone \"Now\" row.\nif (rows.length > 0) {\n  const zoneCarrier = rows.find(function (r) { return r.timeZone; });\n  const zone = (zoneCarrier && zoneCarrier.timeZone) || 'UTC';\n  const nowMs = Date.now();\n\n  let nowSortKey = '';\n  try {\n    const parts = new Intl.DateTimeFormat('en-US', {\n      hour: '2-digit', minute: '2-digit', second: '2-digit',\n      hour12: false, timeZone: zone\n    }).formatToParts(new Date());\n    const map = {};\n    parts.forEach(function (part) { map[part.type] = part.value; });\n    const hh = map.hour === '24' ? '00' : map.hour;\n    nowSortKey = hh + ':' + map.minute + ':' + map.second + '.000';\n  } catch (e) {\n    const now = new Date();\n    nowSortKey = String(now.getUTCHours()).padStart(2, '0') + ':' +\n      String(now.getUTCMinutes()).padStart(2, '0') + ':' +\n      String(now.getUTCSeconds()).padStart(2, '0') + '.000';\n  }\n\n  // The Now row's DISPLAYED time follows the viewer's own device/browser\n  // timezone, detected dynamically \u2014 never the records' timeZone, which is\n  // what this row's chronological POSITION among the real tasks still uses\n  // (now against each row's own instant). Changing the display zone here\n  // does not change where this row lands in the list.\n  let nowDisplayTime = '';\n  try {\n    const deviceZone = Intl.DateTimeFormat().resolvedOptions().timeZone;\n    if (!deviceZone) throw new Error('no device timezone resolved');\n    const dParts = new Intl.DateTimeFormat('en-US', {\n      hour: '2-digit', minute: '2-digit',\n      hour12: false, timeZone: deviceZone\n    }).formatToParts(new Date());\n    const dMap = {};\n    dParts.forEach(function (part) { dMap[part.type] = part.value; });\n    const dHour = dMap.hour === '24' ? '00' : dMap.hour;\n    nowDisplayTime = formatDisplayTime(dHour + ':' + dMap.minute);\n  } catch (e) {\n    try {\n      const fParts = new Intl.DateTimeFormat('en-US', {\n        hour: '2-digit', minute: '2-digit',\n        hour12: false, timeZone: 'America/New_York'\n      }).formatToParts(new Date());\n      const fMap = {};\n      fParts.forEach(function (part) { fMap[part.type] = part.value; });\n      const fHour = fMap.hour === '24' ? '00' : fMap.hour;\n      nowDisplayTime = formatDisplayTime(fHour + ':' + fMap.minute);\n    } catch (e2) {\n      nowDisplayTime = formatDisplayTime(nowSortKey);\n    }\n  }\n\n  let insertAt = rows.findIndex(function (r) { return r.sortMs !== null && r.sortMs > nowMs; });\n  if (insertAt === -1) insertAt = rows.length;\n\n  rows.splice(insertAt, 0, {\n    id: '__now__',\n    sortKey: nowSortKey,\n    sortMs: nowMs,\n    utcTimeEpoch: null,\n    timeZone: zone,\n    time: nowDisplayTime,\n    title: '',\n    sub: '',\n    duration: '',\n    taskType: '',\n    description: '',\n    isNowMarker: true\n  });\n}\n\n// Where this row sits on the rail: trims the vertical line above the first\n// dot and below the last, so it does not overhang the card's padding \u2014\n// same convention the previous (meetings-only) build used.\nrows.forEach(function (row, index) {\n  row.railPosition = index === 0 ? 'first' : (index === rows.length - 1 ? 'last' : 'middle');\n});\n\nreturn { schedule: rows };\n\n",
+            "compile_static": false
+          },
+          "type": "javascript"
+        }
+      },
+      "outputSchema": {
+        "properties": {
+          "schedule": {
+            "items": {
+              "properties": {
+                "completedAt": {
+                  "type": "integer"
+                },
+                "description": {
+                  "type": "string"
+                },
+                "duration": {
+                  "type": "string"
+                },
+                "executionMode": {
+                  "type": "string"
+                },
+                "id": {
+                  "type": "string"
+                },
+                "isNowMarker": {
+                  "type": "boolean"
+                },
+                "railPosition": {
+                  "type": "string"
+                },
+                "sortKey": {
+                  "type": "string"
+                },
+                "sortMs": {
+                  "type": "number"
+                },
+                "source": {
+                  "type": "string"
+                },
+                "sub": {
+                  "type": "string"
+                },
+                "taskStatus": {
+                  "type": "string"
+                },
+                "taskType": {
+                  "type": "string"
+                },
+                "time": {
+                  "type": "string"
+                },
+                "timeZone": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "utcTimeEpoch": {
+                  "type": "number"
+                }
+              },
+              "type": "object"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object"
+      },
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 432
+  },
+  "entityType": "e_data_source",
+  "id": "e_6ace46e070b66f5702f6448b",
+  "key": "e_data_source:e_6ace46e070b66f5702f6448b",
+  "schemaVersion": 1,
+  "version": 432
+}

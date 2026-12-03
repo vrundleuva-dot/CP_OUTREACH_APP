@@ -1,0 +1,151 @@
+{
+  "entity": {
+    "createdTime": 1792148216729,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129334522,
+      "deployedBy": 3,
+      "entityVersion": 188,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a4d4e8795c542323d002651",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129334527,
+    "modifiedTime": 1796129334527,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "executionType": "delay",
+              "id": "act_lQpGR",
+              "payload": {
+                "title": "Variable - {{ e_6a4cca1b2dae9d196020c5eb['data']['objects'][var_WxGSp['value']]['properties']['name'] }} Updated Successfully.",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_Kexp7"
+          },
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "executionType": "delay",
+              "id": "act_bL57M",
+              "payload": {
+                "dataSourceId": "e_6a4cca1b2dae9d196020c5eb",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_EEwtB"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_update_records",
+        "resourceVersion": 653
+      },
+      "dP": [
+        {
+          "p": "inputs.updateFields[0].setValue"
+        },
+        {
+          "p": "inputs.updateFields[1].setValue"
+        },
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_yYrsZ",
+          "p": [
+            "b_yYrsZ['value']"
+          ]
+        },
+        {
+          "id": "b_go99e",
+          "p": [
+            "b_go99e['value']"
+          ]
+        },
+        {
+          "id": "e_6a4cca1b2dae9d196020c5eb",
+          "p": [
+            "e_6a4cca1b2dae9d196020c5eb['data']['objects']"
+          ]
+        },
+        {
+          "id": "var_WxGSp",
+          "p": [
+            "var_WxGSp['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToUpdate": "SINGLE",
+        "object_type": "cp_variable_for_templates",
+        "page": {
+          "limit": 20,
+          "offset": 0
+        },
+        "skipIfBlank": true,
+        "skipSchemaValidation": true,
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ e_6a4cca1b2dae9d196020c5eb['data']['objects'][var_WxGSp['value']]['id'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        },
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.fallbackValue",
+            "setValue": "{{ b_yYrsZ['value'] }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.isRequired",
+            "setValue": "{{ b_go99e['value'] }}"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5c0",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "update_variable",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 188
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a4d4e8795c542323d002651",
+  "key": "e_data_source:e_6a4d4e8795c542323d002651",
+  "schemaVersion": 1,
+  "version": 188
+}

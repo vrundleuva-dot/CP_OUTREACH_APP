@@ -1,0 +1,69 @@
+{
+  "entity": {
+    "createdTime": 1794512744508,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129323563,
+      "deployedBy": 3,
+      "entityVersion": 36,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af5edfdbba6107ebbd4d5b0",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129323568,
+    "modifiedTime": 1796129323568,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "automatic",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_fetch_records",
+        "resourceVersion": 16520
+      },
+      "dpOn": [],
+      "inputs": {
+        "numberOfRecordsToFetch": "MULTIPLE",
+        "object_type": "cp_templates",
+        "page": {
+          "limit": 100,
+          "paginateBy": "OFFSET"
+        },
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "Email"
+              },
+              "property": "properties_channel"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5e7",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "fetchEmailTemplatesForPicker",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 36
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af5edfdbba6107ebbd4d5b0",
+  "key": "e_data_source:e_6af5edfdbba6107ebbd4d5b0",
+  "schemaVersion": 1,
+  "version": 36
+}

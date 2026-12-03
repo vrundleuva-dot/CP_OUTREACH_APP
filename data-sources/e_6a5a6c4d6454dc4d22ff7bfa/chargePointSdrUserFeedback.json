@@ -1,0 +1,95 @@
+{
+  "entity": {
+    "createdTime": 1792148215377,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129331868,
+      "deployedBy": 3,
+      "entityVersion": 179,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a5a7acc271a1b5f9e48e554",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129331874,
+    "modifiedTime": 1796129331874,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 418
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.feedback"
+        },
+        {
+          "p": "inputs.parameters.name"
+        },
+        {
+          "p": "inputs.parameters.email"
+        },
+        {
+          "p": "inputs.parameters.attachment"
+        },
+        {
+          "p": "inputs.parameters.module_name"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_gaoxb",
+          "p": [
+            "b_gaoxb['data']['field2']",
+            "b_gaoxb['data']['field1']",
+            "b_gaoxb['context']['currentField']['data']['field3']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['username']",
+            "userContext['contactDetails']['email']"
+          ]
+        }
+      ],
+      "inputs": {
+        "automationId": "6a5a6fa178da0d1982aa1e61",
+        "parameters": {
+          "attachment": "{{ b_gaoxb['data']['field1'] }}",
+          "email": "{{ userContext['contactDetails']['email'] }}",
+          "feedback": "{{ b_gaoxb['data']['field2'] }}",
+          "module_name": "{{ b_gaoxb['context']['currentField']['data']['field3'] }}",
+          "name": "{{ userContext['username'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a5a6c4d6454dc4d22ff7bfa",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "chargePointSdrUserFeedback",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 179
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a5a7acc271a1b5f9e48e554",
+  "key": "e_data_source:e_6a5a7acc271a1b5f9e48e554",
+  "schemaVersion": 1,
+  "version": 179
+}

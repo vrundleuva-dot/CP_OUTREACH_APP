@@ -1,0 +1,125 @@
+{
+  "entity": {
+    "createdTime": 1796043646853,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129320030,
+      "deployedBy": 3,
+      "entityVersion": 2,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6b0d737e308c2f23b304d3df",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129320037,
+    "modifiedTime": 1796129320037,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_Vl5Fa",
+              "payload": {
+                "title": "Could not link the selected prospects",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_Pec2v"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_oaBMg",
+              "payload": {
+                "title": "Prospects linked to this opportunity",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_tGkpL"
+          },
+          {
+            "action": {
+              "actionType": "controlModal",
+              "id": "act_PaNaO",
+              "payload": {
+                "modalId": "b_9YkDf",
+                "operation": "hide"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_WwFcv"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_bulk_create_records",
+        "resourceVersion": 671
+      },
+      "dP": [
+        {
+          "p": "inputs.records"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_sZ1E3",
+          "p": [
+            "b_sZ1E3['output']['selectedProspects']"
+          ]
+        },
+        {
+          "id": "var_zaSsr",
+          "p": [
+            "var_zaSsr['value']"
+          ]
+        },
+        {
+          "id": "pageInputs",
+          "p": [
+            "pageInputs['opportunityId']"
+          ]
+        },
+        {
+          "id": "e_6a4e4b7af0fc262d964318e9",
+          "p": [
+            "e_6a4e4b7af0fc262d964318e9['data']['properties']['account_id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "sdr_opportunity_contact_roles",
+        "records": "{{ (b_sZ1E3['output']['selectedProspects'] || []).map(function(p){ var match = (var_zaSsr['value'] || []).find(function(r){ return r['prospectId'] === p['id']; }); return { opportunityId: pageInputs['opportunityId'], prospectId: p['id'], accountId: e_6a4e4b7af0fc262d964318e9['data']['properties']['account_id'], role: (match ? match['role'] : 'other') }; }) }}"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "createOpportunityContactRoles",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 2
+  },
+  "entityType": "e_data_source",
+  "id": "e_6b0d737e308c2f23b304d3df",
+  "key": "e_data_source:e_6b0d737e308c2f23b304d3df",
+  "schemaVersion": 1,
+  "version": 2
+}

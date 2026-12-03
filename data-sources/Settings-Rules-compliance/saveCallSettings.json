@@ -1,0 +1,206 @@
+{
+  "entity": {
+    "createdTime": 1793135513145,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129327576,
+      "deployedBy": 3,
+      "entityVersion": 155,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6adfd14fb373722e3cb16652",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129327581,
+    "modifiedTime": 1796129327581,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": false,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_2k4hO",
+              "payload": {
+                "description": "{{ (e_6adfd14fb373722e3cb16652['error'] && (e_6adfd14fb373722e3cb16652['error']['message'] || String(e_6adfd14fb373722e3cb16652['error']))) || 'Please try again.' }}",
+                "title": "Couldn't save the call settings",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_NWh6p"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_1voTx",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ (func_fxt5F['value']['codeMap'] || {})[var_MCqD7['value']] || var_MCqD7['value'] }}"
+                },
+                "variableId": "var_MCqD7"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_x9LVM"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_l5zil",
+              "payload": {
+                "operationDetails": {
+                  "operation": "MERGE",
+                  "value": "{{ { \"requireNotes\": !!func_fxt5F['value']['requireNotes'], \"outcomes\": func_fxt5F['value']['outcomes'] } }}"
+                },
+                "variableId": "var_MQ8vj"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_5Mog9"
+          },
+          {
+            "action": {
+              "actionType": "setPageVariable",
+              "id": "act_RfXtH",
+              "payload": {
+                "operationDetails": {
+                  "operation": "SET",
+                  "value": "{{ func_fxt5F['value']['outcomes'] }}"
+                },
+                "variableId": "var_YHyKw"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_yOxS2"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_xAADf",
+              "payload": {
+                "title": "Saved. Applies to every Log call window.",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_LIe8m"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_upsert_record",
+        "resourceVersion": 16421
+      },
+      "dP": [
+        {
+          "p": "inputs.updateFields[2].setValue"
+        },
+        {
+          "p": "inputs.updateFields[3].setValue"
+        },
+        {
+          "p": "inputs.updateFields[4].setValue"
+        },
+        {
+          "p": "inputs.updateFields[5].setValue"
+        },
+        {
+          "p": "inputs.updateFields[6].setValue"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6adfd14fb373722e3cb16662",
+          "p": [
+            "e_6adfd14fb373722e3cb16662['data']['objects'][0]['properties']['value']"
+          ]
+        },
+        {
+          "id": "func_fxt5F",
+          "p": [
+            "func_fxt5F['value']['requireNotes']",
+            "func_fxt5F['value']['outcomes']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['id']"
+          ]
+        }
+      ],
+      "inputs": {
+        "id": "org_call_settings",
+        "object_type": "sdr_sync_settings",
+        "skipIfBlank": false,
+        "skipSchemaValidation": true,
+        "unsetIfNull": false,
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.settingKey",
+            "setValue": "org_call_settings"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.scope",
+            "setValue": "org"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.syncContacts",
+            "setValue": "{{ false }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.syncLeads",
+            "setValue": "{{ false }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.value",
+            "setValue": "{{ Object.assign({}, ((v) => (v && typeof v === 'object' && !Array.isArray(v)) ? v : {})(e_6adfd14fb373722e3cb16662['data']?.['objects']?.[0]?.['properties']?.['value']), { \"requireNotes\": !!func_fxt5F['value']['requireNotes'], \"outcomes\": func_fxt5F['value']['outcomes'] }) }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.updatedById",
+            "setValue": "{{ String(userContext['id'] || '') }}"
+          },
+          {
+            "actionType": "SET",
+            "fieldName": "properties.updatedAt",
+            "setValue": "{{ Date.now() }}"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6adf644108f9657954457b82",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "saveCallSettings",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 155
+  },
+  "entityType": "e_data_source",
+  "id": "e_6adfd14fb373722e3cb16652",
+  "key": "e_data_source:e_6adfd14fb373722e3cb16652",
+  "schemaVersion": 1,
+  "version": 155
+}

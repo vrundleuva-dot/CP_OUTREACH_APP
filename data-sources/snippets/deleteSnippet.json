@@ -1,0 +1,120 @@
+{
+  "entity": {
+    "createdTime": 1794494505986,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129324112,
+      "deployedBy": 3,
+      "entityVersion": 43,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6af5cdb3746b8e003dfddfdb",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129324118,
+    "modifiedTime": 1796129324118,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "failureEvents": [
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_ZHi1D",
+              "payload": {
+                "title": "Could not delete the snippet",
+                "type": "error"
+              }
+            },
+            "eventType": "onFailure",
+            "id": "evt_7kUfi"
+          }
+        ],
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlDataSource",
+              "id": "act_J7MCK",
+              "payload": {
+                "dataSourceId": "e_6af5cdb3746b8e003dfddfdc",
+                "method": "trigger"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_PgO54"
+          },
+          {
+            "action": {
+              "actionType": "showNotification",
+              "id": "act_n5fIz",
+              "payload": {
+                "autoHideDuration": 2500,
+                "title": "Snippet deleted",
+                "type": "success"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_ykNmR"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_delete_records",
+        "resourceVersion": 16518
+      },
+      "dP": [
+        {
+          "p": "inputs.triggerInputCondition.filters[0].filter.value"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "var_WczP3",
+          "p": [
+            "var_WczP3['value']"
+          ]
+        }
+      ],
+      "inputs": {
+        "numberOfRecordsToDelete": "SINGLE",
+        "object_type": "cp_snippets_for_templates",
+        "triggerInputCondition": {
+          "filters": [
+            {
+              "filter": {
+                "operator": "EQUAL",
+                "value": "{{ var_WczP3['value'] }}"
+              },
+              "property": "id"
+            }
+          ],
+          "operator": "AND"
+        }
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6af5c987bba6107ebbd347eb",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "deleteSnippet",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 43
+  },
+  "entityType": "e_data_source",
+  "id": "e_6af5cdb3746b8e003dfddfdb",
+  "key": "e_data_source:e_6af5cdb3746b8e003dfddfdb",
+  "schemaVersion": 1,
+  "version": 43
+}

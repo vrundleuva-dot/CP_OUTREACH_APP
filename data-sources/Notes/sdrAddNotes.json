@@ -1,0 +1,95 @@
+{
+  "entity": {
+    "createdTime": 1792148215585,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129332316,
+      "deployedBy": 3,
+      "entityVersion": 182,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6a58ccbb87cd3b7aa8d251bf",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129332321,
+    "modifiedTime": 1796129332321,
+    "ownerUserId": 3,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "context": {
+        "appName": "callables",
+        "resourceName": "callables_call_automation",
+        "resourceVersion": 417
+      },
+      "dP": [
+        {
+          "p": "inputs.parameters.content"
+        },
+        {
+          "p": "inputs.parameters.timestamp"
+        },
+        {
+          "p": "inputs.parameters.user"
+        },
+        {
+          "p": "inputs.parameters.email"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "b_Xq7yf",
+          "p": [
+            "b_Xq7yf['value']"
+          ]
+        },
+        {
+          "id": "func_qOdjB",
+          "p": [
+            "func_qOdjB['value']"
+          ]
+        },
+        {
+          "id": "userContext",
+          "p": [
+            "userContext['name']",
+            "userContext['contactDetails']['email']"
+          ]
+        }
+      ],
+      "inputs": {
+        "parameters": {
+          "category": "Test4",
+          "content": "{{ b_Xq7yf['value'] }}",
+          "email": "{{ userContext['contactDetails']['email'] }}",
+          "timestamp": "{{ func_qOdjB['value'] }}",
+          "user": "{{ userContext['name'] }}"
+        },
+        "runtimeConnections": {},
+        "synchronous": true,
+        "version": "-1"
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a5280c1ac1c9e6504a937d4",
+      "metadata": {
+        "isManuallyRenamed": false
+      },
+      "name": "sdrAddNotes",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 182
+  },
+  "entityType": "e_data_source",
+  "id": "e_6a58ccbb87cd3b7aa8d251bf",
+  "key": "e_data_source:e_6a58ccbb87cd3b7aa8d251bf",
+  "schemaVersion": 1,
+  "version": 182
+}

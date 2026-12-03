@@ -1,0 +1,97 @@
+{
+  "entity": {
+    "createdTime": 1795171884444,
+    "deleted": false,
+    "deploymentState": {
+      "deployedAt": 1796129322371,
+      "deployedBy": 3,
+      "entityVersion": 12,
+      "version": 122
+    },
+    "entityType": "e_data_source",
+    "id": "e_6afff5c2a7d815412bec27c6",
+    "lastModifiedBy": 3,
+    "lastPlatformUpdateBy": 3,
+    "lastPlatformUpdateOn": 1796129322376,
+    "modifiedTime": 1796129322376,
+    "ownerUserId": 795,
+    "properties": {
+      "advancedOptions": {
+        "refetchOnWindowFocus": true,
+        "runBehaviour": "manual",
+        "timing": {
+          "runQueryOnPageLoad": false,
+          "runQueryPeriodically": false
+        }
+      },
+      "callbacks": {
+        "successEvents": [
+          {
+            "action": {
+              "actionType": "controlBlockMethod",
+              "id": "act_vMmd5",
+              "payload": {
+                "blockId": "b_9NCWq",
+                "methodName": "refetchData"
+              }
+            },
+            "eventType": "onSuccess",
+            "id": "evt_eowwl"
+          }
+        ]
+      },
+      "context": {
+        "appName": "storage_by_unifyapps",
+        "resourceName": "storage_by_unifyapps_update_record_fields_by_id",
+        "resourceVersion": 16499
+      },
+      "dP": [
+        {
+          "p": "inputs.recordId"
+        },
+        {
+          "p": "inputs.updateFields[0].setValue"
+        }
+      ],
+      "dpOn": [
+        {
+          "id": "e_6afeb469b59baa08e088df9e",
+          "p": [
+            "e_6afeb469b59baa08e088df9e['data']['prospectRecordId']"
+          ]
+        },
+        {
+          "id": "e_6a4e4b7af0fc262d964318e9",
+          "p": [
+            "e_6a4e4b7af0fc262d964318e9['data']"
+          ]
+        }
+      ],
+      "inputs": {
+        "object_type": "charge_point_cm_prospects",
+        "recordId": "{{ e_6afeb469b59baa08e088df9e['data']['prospectRecordId'] }}",
+        "updateFields": [
+          {
+            "actionType": "SET",
+            "fieldName": "properties.effectsOpportunity",
+            "setValue": "{{ [((e_6a4e4b7af0fc262d964318e9['data'] || {})['properties'] || {})['source_opportunity_id']].filter(Boolean) }}"
+          }
+        ]
+      },
+      "interfaceId": "ai-sdr",
+      "interfacePageId": "e_6a4cca1b2dae9d196020c5d4",
+      "metadata": {
+        "isManuallyRenamed": true
+      },
+      "name": "linkNewProspectToOpportunity",
+      "type": "APPLICATION"
+    },
+    "standard": false,
+    "version": 12
+  },
+  "entityType": "e_data_source",
+  "id": "e_6afff5c2a7d815412bec27c6",
+  "key": "e_data_source:e_6afff5c2a7d815412bec27c6",
+  "schemaVersion": 1,
+  "version": 12
+}
