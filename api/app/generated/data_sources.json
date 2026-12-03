@@ -1,0 +1,7049 @@
+[
+  {
+    "id": "e_6b016c42de3d7c5af9e8164c",
+    "name": "myActingGrants",
+    "page": "Acting-as-strip",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b015d718d70e65485021e51",
+    "paginated": false
+  },
+  {
+    "id": "e_6b097c8c466277122d7afc90",
+    "name": "getColumnPrefs",
+    "page": "Column-Chooser",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b09764bfcc0c3006d57f2b2",
+    "paginated": false
+  },
+  {
+    "id": "e_6b097c8cf778261c392e7ead",
+    "name": "resetColumnPrefs",
+    "page": "Column-Chooser",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b0976c5fcc0c3006d57f9a2",
+    "paginated": false
+  },
+  {
+    "id": "e_6b097c8c466277122d7afc8e",
+    "name": "saveColumnPrefs",
+    "page": "Column-Chooser",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b0976bd5c69c40aa500bf87",
+    "paginated": false
+  },
+  {
+    "id": "e_6a58e1fce37aa80dd4b98233",
+    "name": "Fetch_Notes",
+    "page": "Notes",
+    "kind": "other",
+    "objectType": null,
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6a590ff46454dc4d22f7c6b5",
+    "name": "Fetch_Notes_copy",
+    "page": "Notes",
+    "kind": "other",
+    "objectType": null,
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6a58c6316454dc4d22f47070",
+    "name": "Notes",
+    "page": "Notes",
+    "kind": "object",
+    "objectType": "sdr_notes",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a58ccbb87cd3b7aa8d251bf",
+    "name": "sdrAddNotes",
+    "page": "Notes",
+    "kind": "other",
+    "objectType": null,
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6a5912d387cd3b7aa8d6647a",
+    "name": "sdrAddNotes1",
+    "page": "Notes",
+    "kind": "other",
+    "objectType": null,
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6ade01070881d2257a5aa829",
+    "name": "exportAuditLog",
+    "page": "Sequence-History-Drawer",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addfec66112da3e23a57d63",
+    "paginated": false
+  },
+  {
+    "id": "e_6ade0107925d2822552ca277",
+    "name": "getAuditLog",
+    "page": "Sequence-History-Drawer",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addfe82f3cd5f19ed8e7be8",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae722d4b4f0d14b27d837bb",
+    "name": "fetchHealthModel",
+    "page": "Settings-Health-score",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae7233a417713780e49e5b0",
+    "name": "saveHealthModel",
+    "page": "Settings-Health-score",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6adfb9da33138b70ed663cfc",
+    "name": "applyComplianceNow",
+    "page": "Settings-Rules-compliance",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adfa7a67a139502c862061d",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae0aebab373722e3c124df3",
+    "name": "applyDncNow",
+    "page": "Settings-Rules-compliance",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adfa7a67a139502c862061d",
+    "paginated": false
+  },
+  {
+    "id": "e_6adfd14fb373722e3cb16663",
+    "name": "createAutoAddRule",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "sdr_enrollment_rules",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6adfb9dab373722e3c982913",
+    "name": "createDncEntry",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "OBJ_sdr_do_not_contact",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6adfb9dafe800f2db8105376",
+    "name": "deleteDncEntry",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "OBJ_sdr_do_not_contact",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6b0d790e308c2f23b304f6c8",
+    "name": "fetchAccountExitScope",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adfd14ffe800f2db8300f0a",
+    "name": "fetchAutoAddRules",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "sdr_enrollment_rules",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adfd14fb373722e3cb1665e",
+    "name": "fetchAutoAddSetting",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adfd14fb373722e3cb16662",
+    "name": "fetchCallSettings",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adfb9dafe800f2db8105370",
+    "name": "fetchComplianceSettings",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adfb9dafe800f2db8105374",
+    "name": "fetchDoNotContact",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "OBJ_sdr_do_not_contact",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adfc80bb373722e3cb04618",
+    "name": "fetchEnrolmentChecks",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adfc3a1b373722e3caf90a4",
+    "name": "fetchExitRules",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae5e03a417713780e1698b4",
+    "name": "fetchRuleAccountNames",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "charge_point_cm_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adfd14ffe800f2db8300f09",
+    "name": "fetchRuleAdds7d",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6aedd322db79c46320b765be",
+    "name": "fetchRuleAddsTotal",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adfd14fb373722e3cb16651",
+    "name": "fetchRuleRepOptions",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "OBJ_sdr_rep_setting",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adfd14f33138b70ed83375e",
+    "name": "fetchRuleSequences",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae5e3e4417713780e170bb5",
+    "name": "previewAutoAddRule",
+    "page": "Settings-Rules-compliance",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae5e2162d67f044db1fa6b8",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0d791c308c2f23b304f6fe",
+    "name": "saveAccountExitScope",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6adfd14f33138b70ed833764",
+    "name": "saveAutoAddPaused",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6adfd14fb373722e3cb16652",
+    "name": "saveCallSettings",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6adfb9dafe800f2db8105372",
+    "name": "saveComplianceSettings",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6adfc80bfe800f2db82ed880",
+    "name": "saveEnrolmentChecks",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6adfc3a1fe800f2db82cd99e",
+    "name": "saveExitRules",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6adfd14fb373722e3cb16660",
+    "name": "writeRuleFields",
+    "page": "Settings-Rules-compliance",
+    "kind": "object",
+    "objectType": "sdr_enrollment_rules",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6adfb12dfe800f2db80dbfeb",
+    "name": "applyOrgSettingsNow",
+    "page": "Settings-Sending-deliverability",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adfa7a67a139502c862061d",
+    "paginated": false
+  },
+  {
+    "id": "e_6adfb1ccb373722e3c95fc5c",
+    "name": "createOrgHoliday",
+    "page": "Settings-Sending-deliverability",
+    "kind": "object",
+    "objectType": "OBJ_sdr_org_holiday",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6adfb1cc33138b70ed647744",
+    "name": "deleteOrgHoliday",
+    "page": "Settings-Sending-deliverability",
+    "kind": "object",
+    "objectType": "OBJ_sdr_org_holiday",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6adfb12d33138b70ed6472cc",
+    "name": "fetchMailboxStatuses",
+    "page": "Settings-Sending-deliverability",
+    "kind": "object",
+    "objectType": "OBJ_sdr_mailbox_status",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adfb12d33138b70ed6472ca",
+    "name": "fetchOrgHolidays",
+    "page": "Settings-Sending-deliverability",
+    "kind": "object",
+    "objectType": "OBJ_sdr_org_holiday",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adfb12db373722e3c95f66c",
+    "name": "fetchOrgSendingSettings",
+    "page": "Settings-Sending-deliverability",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adfb12dfe800f2db80dbfea",
+    "name": "fetchRepMailboxes",
+    "page": "Settings-Sending-deliverability",
+    "kind": "object",
+    "objectType": "OBJ_sdr_rep_setting",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adfb12db373722e3c95f66b",
+    "name": "fetchTodaySendsByMailbox",
+    "page": "Settings-Sending-deliverability",
+    "kind": "object",
+    "objectType": "sdr_track_email",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae63aee417713780e3ae48d",
+    "name": "mailboxRepList",
+    "page": "Settings-Sending-deliverability",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae639956c50a7193c02806a",
+    "paginated": false
+  },
+  {
+    "id": "e_6adfb1ccb373722e3c95fc5a",
+    "name": "pauseMailbox",
+    "page": "Settings-Sending-deliverability",
+    "kind": "object",
+    "objectType": "OBJ_sdr_mailbox_status",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6adf9ca7fe800f2db80685b6",
+    "name": "prospectDistinctCountries",
+    "page": "Settings-Sending-deliverability",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adf9ca7fe800f2db80685b4",
+    "name": "prospectDistinctTimeZones",
+    "page": "Settings-Sending-deliverability",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adfb1ccb373722e3c95fc58",
+    "name": "resumeMailbox",
+    "page": "Settings-Sending-deliverability",
+    "kind": "object",
+    "objectType": "OBJ_sdr_mailbox_status",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6adfb1ccfe800f2db80dc5a7",
+    "name": "saveOrgSendingSettings",
+    "page": "Settings-Sending-deliverability",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6b06b456dfeb7c2b38c17b78",
+    "name": "syncLogCountAll",
+    "page": "Settings-Sync-log",
+    "kind": "object",
+    "objectType": "sdr_sync_logs",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b06b456466277122d09d47b",
+    "name": "syncLogCountFailed",
+    "page": "Settings-Sync-log",
+    "kind": "object",
+    "objectType": "sdr_sync_logs",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b06b456dfeb7c2b38c17b6b",
+    "name": "syncLogCountPreview",
+    "page": "Settings-Sync-log",
+    "kind": "object",
+    "objectType": "sdr_sync_logs",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b06b456f778261c39ddf8b4",
+    "name": "syncLogCountQueued",
+    "page": "Settings-Sync-log",
+    "kind": "object",
+    "objectType": "sdr_sync_logs",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b06b456dfeb7c2b38c17b80",
+    "name": "syncLogCountSuccess",
+    "page": "Settings-Sync-log",
+    "kind": "object",
+    "objectType": "sdr_sync_logs",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b06b456dfeb7c2b38c17b68",
+    "name": "syncLogList",
+    "page": "Settings-Sync-log",
+    "kind": "object",
+    "objectType": "sdr_sync_logs",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b06b456f778261c39ddf8ab",
+    "name": "syncSettingsDefault",
+    "page": "Settings-Sync-log",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b016cdbde3d7c5af9e81d80",
+    "name": "tmpAccessActivity",
+    "page": "Settings-Temporary-access",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b015ef93fa3c76e54a5c69b",
+    "paginated": false
+  },
+  {
+    "id": "e_6b016cdbb8650556602ee1fb",
+    "name": "tmpAccessEndEarly",
+    "page": "Settings-Temporary-access",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b01656080d33e4285f49eb0",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae05e6933138b70edce68a9",
+    "name": "tmpAccessGive",
+    "page": "Settings-Temporary-access",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae05c248c08de54d7fb2ff3",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae05e6933138b70edce68ab",
+    "name": "tmpAccessListGrants",
+    "page": "Settings-Temporary-access",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae05c51b72f9a5df2adf168",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae05e69b373722e3cfdf953",
+    "name": "tmpAccessPeople",
+    "page": "Settings-Temporary-access",
+    "kind": "object",
+    "objectType": "OBJ_sdr_rep_setting",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae63aeeb4f0d14b27c9e22b",
+    "name": "tmpAccessRepList",
+    "page": "Settings-Temporary-access",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae639956c50a7193c02806a",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae05edf33138b70edce7fab",
+    "name": "tmpAccessRevoke",
+    "page": "Settings-Temporary-access",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae05c7b51bd784a8ddd3e8a",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae98e6690081806a689b00d",
+    "name": "tmpAccessUpdate",
+    "page": "Settings-Temporary-access",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae98b32542ef25d8b4b88d9",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae6126ab4f0d14b27b7cab1",
+    "name": "viewAsAccessInForce",
+    "page": "Viewing-as",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae05d2a8c08de54d7fb7ee1",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae5f1db7a5baa53a9a8f252",
+    "name": "adminHistoryExport",
+    "page": "admin-settings",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addfec66112da3e23a57d63",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae5f1dbb4f0d14b27a47cce",
+    "name": "adminHistoryLog",
+    "page": "admin-settings",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addfe82f3cd5f19ed8e7be8",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae98d63ae865d00f414a3fe",
+    "name": "sdrAdminCheck",
+    "page": "admin-settings",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae98a5ce1b032214b1b79be",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae25d7b29ad2148060d651e",
+    "name": "bookMeeting",
+    "page": "book",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae2581436c5dc7be2111b9c",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae384ef95bd7673ceabc3d7",
+    "name": "getOrCancelBookingModal",
+    "page": "book",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae257a7272f45409e334227",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae25d7b18c68d63d6f49bb1",
+    "name": "getPageData",
+    "page": "book",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae258219564b77e5f25a726",
+    "paginated": false
+  },
+  {
+    "id": "e_6aeae4c6336f1b3fe2162928",
+    "name": "bookingProfileSettings",
+    "page": "calendly-settings",
+    "kind": "object",
+    "objectType": "OBJ_sdr_booking_profile",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6ae25ce018c68d63d6ea3948",
+    "name": "getPageDataInit",
+    "page": "calendly-settings",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae258219564b77e5f25a726",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae25ce229ad2148060d5a7b",
+    "name": "getPageDataPreview",
+    "page": "calendly-settings",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae258219564b77e5f25a726",
+    "paginated": false
+  },
+  {
+    "id": "e_6b01a307227d6877f31243d9",
+    "name": "repBookingSettings",
+    "page": "calendly-settings",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b01985c78687c490ee104db",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae25cdd18c68d63d6ea391b",
+    "name": "repSetting",
+    "page": "calendly-settings",
+    "kind": "object",
+    "objectType": "OBJ_sdr_rep_setting",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6af2edfa49de75340f33b11a",
+    "name": "saveCommsAvailability",
+    "page": "calendly-settings",
+    "kind": "object",
+    "objectType": "OBJ_sdr_rep_setting",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6af31e628d8b477b073416b2",
+    "name": "saveMeetingReminderDefaults",
+    "page": "calendly-settings",
+    "kind": "object",
+    "objectType": "OBJ_sdr_booking_profile",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6af305398d8b477b07320109",
+    "name": "saveReminderSettings",
+    "page": "calendly-settings",
+    "kind": "object",
+    "objectType": "OBJ_sdr_rep_setting",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6ae25ce518c68d63d6ea397a",
+    "name": "saveSettings",
+    "page": "calendly-settings",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae25816272f45409e33541c",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0924e3f778261c3924297a",
+    "name": "callFacetsFetch",
+    "page": "calls-log",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b0924e3466277122d5f68ae",
+    "name": "callFilterIdsFetch",
+    "page": "calls-log",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b08a1c3466277122d50f9c4",
+    "name": "callOutcomesFetch",
+    "page": "calls-log",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b092cd8dfeb7c2b380b2ead",
+    "name": "callTileCountsFetch",
+    "page": "calls-log",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b092cd8f778261c3924fe39",
+    "name": "callTotalFetch",
+    "page": "calls-log",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b088641466277122d4c13c1",
+    "name": "callsFetch",
+    "page": "calls-log",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae25ab118c68d63d6ea0acb",
+    "name": "bookingProfileLookup",
+    "page": "confirmed",
+    "kind": "object",
+    "objectType": "OBJ_sdr_booking_profile",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae25aa718c68d63d6ea0a0b",
+    "name": "getOrCancelBooking",
+    "page": "confirmed",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae257a7272f45409e334227",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae25aa795bd7673ce58be37",
+    "name": "repLookup",
+    "page": "confirmed",
+    "kind": "object",
+    "objectType": "OBJ_sdr_rep_setting",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a57563387cd3b7aa8cc4725",
+    "name": "TaskForActivity",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ace146870b66f5702f04e27",
+    "name": "accountPickerOptions",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "charge_point_cm_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ace1468b29ae70459dac3f3",
+    "name": "championProspectOptions",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc43",
+    "name": "chargePointFetchOpportunities",
+    "page": "cp-opportunities",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a436e70d9815a217ad9939c",
+    "paginated": false
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc44",
+    "name": "chargePointFetchOpportunities1",
+    "page": "cp-opportunities",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4386d841071419fd0c7bff",
+    "paginated": false
+  },
+  {
+    "id": "e_6ace14d870b66f5702f05637",
+    "name": "createOpportunityFromApp",
+    "page": "cp-opportunities",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ace0c836d44391ce13db165",
+    "paginated": false
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc42",
+    "name": "dashboard",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "cp_account_opportunities_dashboard",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af2e8b68d8b477b072e02fa",
+    "name": "fetchContactRoles",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "sdr_opportunity_contact_roles",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af2efce58206354bd1703ae",
+    "name": "fetchOpportunitiesForKanban",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cfcab9e17db0d2934165e",
+    "name": "fetchRecordsSdrOpportunity",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af4a238a6554636e772bcbe",
+    "name": "fetchStakeholderProspectNames",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a5731fce37aa80dd4b0b756",
+    "name": "future_task",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af371a79a20772fa2ffad10",
+    "name": "kanbanOwnerOptionsFetch",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b0999e2f778261c3931eea8",
+    "name": "oppStageClosedLostCount",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b0999e2dfeb7c2b3826dae7",
+    "name": "oppStageClosedWonCount",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adcba60925d282255f8634f",
+    "name": "oppStageDiscoveryCount",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adcba605236864dd81f2bab",
+    "name": "oppStageNegotiationCount",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b0ace1af778261c3957c6b1",
+    "name": "oppStageOtherCount",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af38ad89a20772fa201495b",
+    "name": "oppStageProposalCount",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af38ad89a20772fa2014960",
+    "name": "oppStageQualificationCount",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adcba600881d2257a38a6bc",
+    "name": "oppStageTotalCount",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adcdd310881d2257a3f45cc",
+    "name": "oppTotalCount",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc41",
+    "name": "opportunity",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "cp_opportunities_object",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b06b369f778261c39ddd42b",
+    "name": "salesforceSyncSwitchOpp",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af5ecdabba6107ebbd4c479",
+    "name": "stageOptionsFetch",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b0202894ca0e24bf1a0613a",
+    "name": "updateOppAmountGuarded",
+    "page": "cp-opportunities",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b01f74a53064d20415894e9",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0202aa1f109f7608691caf",
+    "name": "updateOppCloseDateGuarded",
+    "page": "cp-opportunities",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b01f74a53064d20415894e9",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0202aaa7df17570a745035",
+    "name": "updateOppForecastGuarded",
+    "page": "cp-opportunities",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b01f74a53064d20415894e9",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0202aaa7df17570a745034",
+    "name": "updateOppFromDrawerGuarded",
+    "page": "cp-opportunities",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b01f74a53064d20415894e9",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0202aaa7df17570a745031",
+    "name": "updateOppNextStepGuarded",
+    "page": "cp-opportunities",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b01f74a53064d20415894e9",
+    "paginated": false
+  },
+  {
+    "id": "e_6b020289a7df17570a744eeb",
+    "name": "updateOppOwnerGuarded",
+    "page": "cp-opportunities",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b01f74a53064d20415894e9",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0202891f109f7608691abe",
+    "name": "updateOppStageGuarded",
+    "page": "cp-opportunities",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b01f74a53064d20415894e9",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0202891f109f7608691ac0",
+    "name": "updateOppTagsGuarded",
+    "page": "cp-opportunities",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b01f74a53064d20415894e9",
+    "paginated": false
+  },
+  {
+    "id": "e_6afbf3ae6f788476adade3d7",
+    "name": "updateOpportunityAmountInline",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6afbf3aec16eeb7a445a4915",
+    "name": "updateOpportunityCloseDateInline",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6afbf3aeae536b70604af7f9",
+    "name": "updateOpportunityForecastCategoryInline",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6af31f7d58206354bd1c5379",
+    "name": "updateOpportunityFromDrawer",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6afbf3aec16eeb7a445a4917",
+    "name": "updateOpportunityNextStepInline",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6af5ed13bba6107ebbd4c6f7",
+    "name": "updateOpportunityOwnerInline",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6af5ed13178a66120f7353b8",
+    "name": "updateOpportunityStageInline",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6af5ed13178a66120f7353b6",
+    "name": "updateOpportunityTagsInline",
+    "page": "cp-opportunities",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6a564c0fe37aa80dd4ab9c5f",
+    "name": "AddProspectManually",
+    "page": "create-sequence",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a54e2c478da0d1982ced003",
+    "paginated": false
+  },
+  {
+    "id": "e_6a58f44987cd3b7aa8d2c654",
+    "name": "FetchSeqCanvas",
+    "page": "create-sequence",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6afda164e1f9d609a0c08859",
+    "name": "countOpenTasksForDeletedStep",
+    "page": "create-sequence",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a564c0fe37aa80dd4ab9c61",
+    "name": "createRecordCpProspects",
+    "page": "create-sequence",
+    "kind": "object",
+    "objectType": "cp_prospects",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6a564c0fe37aa80dd4ab9c5a",
+    "name": "createRecordSdrSequenceWiseProspectsLatest",
+    "page": "create-sequence",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6a564c0fe37aa80dd4ab9c5e",
+    "name": "dataFetchingAutomation",
+    "page": "create-sequence",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a550490e040400970d3fb49",
+    "paginated": false
+  },
+  {
+    "id": "e_6a564c0fe37aa80dd4ab9c5b",
+    "name": "deleteRecordByIdSdrSequenceWiseProspectsLatest",
+    "page": "create-sequence",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6a564c0fe37aa80dd4ab9c63",
+    "name": "delete_prospect_from_seq",
+    "page": "create-sequence",
+    "kind": "object",
+    "objectType": "cp_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae9f2eb5d720460d9879525",
+    "name": "fetchRepTeam",
+    "page": "create-sequence",
+    "kind": "object",
+    "objectType": "OBJ_sdr_rep_setting",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a564c0fe37aa80dd4ab9c62",
+    "name": "fetchSeq",
+    "page": "create-sequence",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a564c0fe37aa80dd4ab9c55",
+    "name": "fetchTasksExit",
+    "page": "create-sequence",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_tasks",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a564c0fe37aa80dd4ab9c58",
+    "name": "fetchTemplate",
+    "page": "create-sequence",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a55fbe75ace31237e967e37",
+    "paginated": false
+  },
+  {
+    "id": "e_6a564c0fe37aa80dd4ab9c60",
+    "name": "fetchTemplatePreview",
+    "page": "create-sequence",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a58866e6454dc4d22f3941b",
+    "name": "fetchTemplatePreview_conditional",
+    "page": "create-sequence",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ad9fb10ceac1b55f2dde03a",
+    "name": "fetchTemplateVersionsForVariants",
+    "page": "create-sequence",
+    "kind": "object",
+    "objectType": "sdr_template_versions",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a58864ee37aa80dd4b85827",
+    "name": "fetchTemplate_conditional",
+    "page": "create-sequence",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a55fbe75ace31237e967e37",
+    "paginated": false
+  },
+  {
+    "id": "e_6a564c0fe37aa80dd4ab9c59",
+    "name": "fetch_sequence_json",
+    "page": "create-sequence",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a55d98ae040400970ee32c9",
+    "paginated": false
+  },
+  {
+    "id": "e_6a564c0fe37aa80dd4ab9c5d",
+    "name": "fetch_tasks_without_editable",
+    "page": "create-sequence",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a54e23e1b404c75d00339f4",
+    "paginated": false
+  },
+  {
+    "id": "e_6adf73b7b373722e3c81097a",
+    "name": "loadSequenceSettings1",
+    "page": "create-sequence",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb18f229bf78219e235478",
+    "paginated": false
+  },
+  {
+    "id": "e_6adfd0d8b373722e3cb159d8",
+    "name": "orgCallSettings2",
+    "page": "create-sequence",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adc8f5c5236864dd8147c7a",
+    "name": "publishSequenceVersion1",
+    "page": "create-sequence",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ad92502e7d884757a634bbd",
+    "paginated": false
+  },
+  {
+    "id": "e_6a564c0fe37aa80dd4ab9c57",
+    "name": "save_sequence",
+    "page": "create-sequence",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a534af41b404c75d0e236b3",
+    "paginated": false
+  },
+  {
+    "id": "e_6a564c0fe37aa80dd4ab9c5c",
+    "name": "sdrAddEditStepInSequence",
+    "page": "create-sequence",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a524138ad148a19ae22cc8b",
+    "paginated": false
+  },
+  {
+    "id": "e_6a58eca187cd3b7aa8d2b3b2",
+    "name": "sdrFetchAllSequenceStepsDropdown",
+    "page": "create-sequence",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a58c694b75e4008f9932085",
+    "paginated": false
+  },
+  {
+    "id": "e_6a564c0fe37aa80dd4ab9c56",
+    "name": "sdrFetchPreviousSequenceStepsDropdown",
+    "page": "create-sequence",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a5617eae040400970f72566",
+    "paginated": false
+  },
+  {
+    "id": "e_6b01e8701f109f760867562d",
+    "name": "sequenceAccess1",
+    "page": "create-sequence",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae61416659a54485d5e5a5f",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae21cf918c68d63d6dd9095",
+    "name": "timelineTemplates",
+    "page": "create-sequence",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a5a7acc271a1b5f9e48e554",
+    "name": "chargePointSdrUserFeedback",
+    "page": "e_6a5a6c4d6454dc4d22ff7bfa",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a5a6fa178da0d1982aa1e61",
+    "paginated": false
+  },
+  {
+    "id": "e_6b092fb3dfeb7c2b380b5c20",
+    "name": "outboxCountClicked",
+    "page": "email-outbox",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b092fb3f778261c39253bec",
+    "name": "outboxCountDelivering",
+    "page": "email-outbox",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b092fb3f778261c39253bee",
+    "name": "outboxCountDrafted",
+    "page": "email-outbox",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b092fb3dfeb7c2b380b5c1d",
+    "name": "outboxCountFailed",
+    "page": "email-outbox",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b092fb3466277122d60d5cc",
+    "name": "outboxCountOpened",
+    "page": "email-outbox",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b092fb3466277122d60d5ca",
+    "name": "outboxCountReplied",
+    "page": "email-outbox",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b092fb3466277122d60d5c8",
+    "name": "outboxCountScheduled",
+    "page": "email-outbox",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b092fb3dfeb7c2b380b5c1e",
+    "name": "outboxCountUnopened",
+    "page": "email-outbox",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b088581dfeb7c2b38fcf89f",
+    "name": "outboxEmailTasks",
+    "page": "email-outbox",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09240d466277122d5f4da2",
+    "name": "outboxSenders",
+    "page": "email-outbox",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09240ddfeb7c2b380a36b4",
+    "name": "outboxStateCounts",
+    "page": "email-outbox",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b0885d4dfeb7c2b38fd059a",
+    "name": "completeGenericTaskDs",
+    "page": "generic-tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6add038d97a3bf334da1e60b",
+    "paginated": false
+  },
+  {
+    "id": "e_6b08a466dfeb7c2b38013f72",
+    "name": "genericAddTaskPreviewBody",
+    "page": "generic-tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4d577b2fc16c1d83dd47dd",
+    "paginated": false
+  },
+  {
+    "id": "e_6b08a466f778261c391bab53",
+    "name": "genericAddTaskPreviewSubject",
+    "page": "generic-tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4d577b2fc16c1d83dd47dd",
+    "paginated": false
+  },
+  {
+    "id": "e_6b08a414466277122d512a14",
+    "name": "genericAddTaskProspects",
+    "page": "generic-tasks",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b08a414f778261c391ba594",
+    "name": "genericAddTaskTemplateVersions",
+    "page": "generic-tasks",
+    "kind": "object",
+    "objectType": "sdr_template_versions",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b08a414dfeb7c2b380138d5",
+    "name": "genericAddTaskTemplates",
+    "page": "generic-tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a55fbe75ace31237e967e37",
+    "paginated": false
+  },
+  {
+    "id": "e_6b08898ddfeb7c2b38fd991a",
+    "name": "genericCompletedWeekCount",
+    "page": "generic-tasks",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6b08a466466277122d513004",
+    "name": "genericCreateTaskCallable",
+    "page": "generic-tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae61686662b51356c8b6b91",
+    "paginated": false
+  },
+  {
+    "id": "e_6b08898d466277122d4cb619",
+    "name": "genericDueTodayCount",
+    "page": "generic-tasks",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6b08898ddfeb7c2b38fd9918",
+    "name": "genericOpenCount",
+    "page": "generic-tasks",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6b08898d466277122d4cb61b",
+    "name": "genericOverdueCount",
+    "page": "generic-tasks",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6b092f4edfeb7c2b380b53ac",
+    "name": "genericTaskOwnerOptions",
+    "page": "generic-tasks",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b08898ddfeb7c2b38fd9920",
+    "name": "genericUpcomingCount",
+    "page": "generic-tasks",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6b0885d4dfeb7c2b38fd059b",
+    "name": "openGenericTasksFetch",
+    "page": "generic-tasks",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09c7a3dfeb7c2b382f4a6c",
+    "name": "taskSequenceOptions",
+    "page": "generic-tasks",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae5e2c5417713780e16e55e",
+    "name": "ensureRepSettingsApp",
+    "page": "global-page-of-ai-sdr",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adcc59997a3bf334d63ff71",
+    "paginated": false
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c60d",
+    "name": "fetchProspectData",
+    "page": "global-page-of-ai-sdr",
+    "kind": "object",
+    "objectType": "cp_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4f732cd92545720039872c",
+    "name": "Opportunity",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ad0ab1770b66f57020c89cb",
+    "name": "addProspectAccountOptions",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ad9d883ceac1b55f2d82e3d",
+    "name": "aiGenerateConditions",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ad9d65d62fef87b0c6e1c01",
+    "paginated": false
+  },
+  {
+    "id": "e_6ad9d883a965b115459546a4",
+    "name": "aiRulePreviewProspects",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ad9d656f3b40669f5476364",
+    "paginated": false
+  },
+  {
+    "id": "e_6af32aea49de75340f3a5f65",
+    "name": "assignOwnerOptions",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af3890efe6f61465b203462",
+    "name": "assignOwnerRepList",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae639956c50a7193c02806a",
+    "paginated": false
+  },
+  {
+    "id": "e_6af4a519a9e4d66ca4d3b08a",
+    "name": "bulkAddTagUpdate",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6ed2b8822890b99605223",
+    "paginated": false
+  },
+  {
+    "id": "e_6af4b3f1a9e4d66ca4da0e19",
+    "name": "bulkAddToSequenceCall",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af4a3155add295706026920",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0abdb5f778261c39556ef2",
+    "name": "bulkArchiveProspectsCall",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af4a3155add295706026920",
+    "paginated": false
+  },
+  {
+    "id": "e_6af4b1baa6554636e77b2f5d",
+    "name": "bulkAssignOwnerCall",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af4a3155add295706026920",
+    "paginated": false
+  },
+  {
+    "id": "e_6af4a519a6554636e772e6a7",
+    "name": "bulkDeleteProspects",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b01f7924ca0e24bf19fdf1f",
+    "name": "bulkDeleteProspectsCall",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af4a3155add295706026920",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0abdb5dfeb7c2b3850ec8f",
+    "name": "bulkOptInProspectsCall",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af4a3155add295706026920",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0abdb5466277122da2671c",
+    "name": "bulkOptOutProspectsCall",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af4a3155add295706026920",
+    "paginated": false
+  },
+  {
+    "id": "e_6af4a519a9e4d66ca4d3b08c",
+    "name": "bulkRemoveTagUpdate",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6ed2b8822890b99605223",
+    "paginated": false
+  },
+  {
+    "id": "e_6afcc06d11cbb41f95a6def4",
+    "name": "bulkSeqAnalytics",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb6942ca4f9d2045fc41eb",
+    "paginated": false
+  },
+  {
+    "id": "e_6afcc06d2aca7d6fd9562443",
+    "name": "bulkSeqEnrolledCounts",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6afcc06d11cbb41f95a6def6",
+    "name": "bulkSeqExistingEnrollments",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af4b3f1a9e4d66ca4da0e1b",
+    "name": "bulkSeqSequences",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6afcc06dc0465237528b14a5",
+    "name": "bulkSeqStepsPreview",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a55d98ae040400970ee32c9",
+    "paginated": false
+  },
+  {
+    "id": "e_6af4b6fda9e4d66ca4da6db8",
+    "name": "bulkStageOptions",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af4b75ab3157039e436e6ed",
+    "name": "bulkUpdateStage",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6ed2b8822890b99605223",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0ea36e308c2f23b30d5de3",
+    "name": "convertProspectToContactLocal",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6ad0ab1770b66f57020c89cc",
+    "name": "createProspectCall",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ad0a8986cac1d327e353077",
+    "paginated": false
+  },
+  {
+    "id": "e_6af4b70fa6554636e77bb2f5",
+    "name": "createSavedView",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "sdr_saved_views",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6af4b70ba9e4d66ca4da6e8c",
+    "name": "fetchOverdueTaskProspectIds",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a6853359e57cf2cf5ad6066",
+    "name": "fetchRecordsSdrAccounts",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a5a257387cd3b7aa8da54c9",
+    "name": "fetchRecordsSdrActivityLatest",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af4b708a6554636e77bb265",
+    "name": "fetchSavedViews",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "sdr_saved_views",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a572fe787cd3b7aa8cbd805",
+    "name": "future_task",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af5ed28746b8e003dff2f8c",
+    "name": "inlineAssignOwnerCall",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af32aca5fccb60184f9784d",
+    "paginated": false
+  },
+  {
+    "id": "e_6af5ed28746b8e003dff2f8a",
+    "name": "inlineUpdateStageCall",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6ed2b8822890b99605223",
+    "paginated": false
+  },
+  {
+    "id": "e_6af5ed28178a66120f73542d",
+    "name": "inlineUpdateTagsCall",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6ed2b8822890b99605223",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0eac91308c2f23b30dc55c",
+    "name": "linkProspectToExistingOpportunity",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ad0a8986cac1d327e353077",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0eac91308c2f23b30dc560",
+    "name": "openOpportunitiesForProspectAccount",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af335148d8b477b0735c5ba",
+    "name": "prospectEditCall",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af32aca5fccb60184f9784d",
+    "paginated": false
+  },
+  {
+    "id": "e_6af32de549de75340f3a86b6",
+    "name": "prospectQuickActionCall",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af32aca5fccb60184f9784d",
+    "paginated": false
+  },
+  {
+    "id": "e_6adcba870881d2257a38a851",
+    "name": "prospectStatInSequenceCount",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adcba58925d282255f85817",
+    "name": "prospectStatTotal",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adc78fc5236864dd81158ff",
+    "name": "prospectTableActiveEnrolments",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af3215b49de75340f39b4a0",
+    "name": "prospectTableLatestActivity",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af32d7349de75340f3a7f62",
+    "name": "prospectTableLatestOpens",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "sdr_track_email",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af37891fe6f61465b1f1bd6",
+    "name": "prospectTableSeqVersionSteps",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "sdr_sequence_version_steps",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adc78fc925d282255ed885d",
+    "name": "prospectTableTasks",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af2fd7658206354bd19a399",
+    "name": "prospectTagsForOptions",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ade0f185236864dd83ca99e",
+    "name": "prospectsTableRows",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6afab9818483d94941b557ff",
+    "name": "removeProspectFromSequenceBulkCall",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af4a3155add295706026920",
+    "paginated": false
+  },
+  {
+    "id": "e_6afd580cc046523752931020",
+    "name": "rowLinkSeqAnalytics",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb6942ca4f9d2045fc41eb",
+    "paginated": false
+  },
+  {
+    "id": "e_6afd580e11cbb41f95aeecba",
+    "name": "rowLinkSeqEnrolledCounts",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af32aea49de75340f3a5f63",
+    "name": "rowLinkSeqEnrolments",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af32c1058206354bd1d4b23",
+    "name": "rowLinkSeqSequences",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6afd580ec046523752931066",
+    "name": "rowLinkSeqStepsPreview",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a55d98ae040400970ee32c9",
+    "paginated": false
+  },
+  {
+    "id": "e_6af32aea49de75340f3a5f67",
+    "name": "rowLinkSequenceCall",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a58ccf12cabf850a03d441e",
+    "paginated": false
+  },
+  {
+    "id": "e_6b06a38ddfeb7c2b38be1604",
+    "name": "salesforceSyncSettings2",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6afab77ab60d057e6275c4d3",
+    "name": "sendProspectEmailBulkCall",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af32ae3525c4d593f719316",
+    "paginated": false
+  },
+  {
+    "id": "e_6af32de558206354bd1d5e07",
+    "name": "sendProspectEmailCall",
+    "page": "home-prospect-main",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af32ae3525c4d593f719316",
+    "paginated": false
+  },
+  {
+    "id": "e_6b09531a466277122d663b7b",
+    "name": "stageCount_bounce",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09531af778261c39299c9f",
+    "name": "stageCount_closed",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09531adfeb7c2b38100170",
+    "name": "stageCount_closedBadTiming",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09531adfeb7c2b38100168",
+    "name": "stageCount_closedLeftCompany",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09531a466277122d663b82",
+    "name": "stageCount_closedLostNurture",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09531a466277122d663b7d",
+    "name": "stageCount_closedNoBudget",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09531a466277122d663b7a",
+    "name": "stageCount_closedNoReply",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09531a466277122d663b75",
+    "name": "stageCount_closedNotInterested",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09531adfeb7c2b3810016c",
+    "name": "stageCount_inProgressWithRep",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09531a466277122d663b76",
+    "name": "stageCount_meetingBooked",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09531af778261c39299c9d",
+    "name": "stageCount_mql",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09531af778261c39299ca1",
+    "name": "stageCount_noStage",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09531adfeb7c2b38100173",
+    "name": "stageCount_notStarted",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09531a466277122d663b77",
+    "name": "stageCount_notStartedAddedToSequence",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09531adfeb7c2b3810016a",
+    "name": "stageCount_opportunityOpened",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b0ad0e6dfeb7c2b3852dc34",
+    "name": "stageCount_other",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09531a466277122d663b71",
+    "name": "stageCount_prospectNurture",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09531a466277122d663b7f",
+    "name": "stageCount_replied",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09531adfeb7c2b3810016e",
+    "name": "stageCount_unresponsive",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adcba58925d282255f85815",
+    "name": "unusedProspectStatActiveSequences",
+    "page": "home-prospect-main",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4e5851ac1c9e6504841516",
+    "name": "Accounts",
+    "page": "homepage-acc-cp",
+    "kind": "object",
+    "objectType": "charge_point_cm_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a57161e6454dc4d22ed1add",
+    "name": "Amount_opportunity",
+    "page": "homepage-acc-cp",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a572991271a1b5f9e35fbd4",
+    "name": "Future_Status",
+    "page": "homepage-acc-cp",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4f63d895c542323d0ce73e",
+    "name": "Opportunity",
+    "page": "homepage-acc-cp",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4e535ed925457200328562",
+    "name": "Prospects",
+    "page": "homepage-acc-cp",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a574d77e37aa80dd4b1041d",
+    "name": "Task_sample",
+    "page": "homepage-acc-cp",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af2d9ccdb79c463202a0d86",
+    "name": "accountOwnerOptions",
+    "page": "homepage-acc-cp",
+    "kind": "object",
+    "objectType": "charge_point_cm_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc37",
+    "name": "accounts_object",
+    "page": "homepage-acc-cp",
+    "kind": "object",
+    "objectType": "cp_account_object",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c608",
+    "name": "accounts_object",
+    "page": "homepage-acc-cp",
+    "kind": "object",
+    "objectType": "charge_point_cm_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a43e4baaf3d5c1cca72af18",
+    "name": "accounts_object",
+    "page": "homepage-acc-cp",
+    "kind": "object",
+    "objectType": "cp_account_object",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af2eb468d8b477b072e397a",
+    "name": "activeSequenceProspects",
+    "page": "homepage-acc-cp",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af2f17658206354bd172942",
+    "name": "allMatchingAccountIdsDS",
+    "page": "homepage-acc-cp",
+    "kind": "object",
+    "objectType": "charge_point_cm_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af2d9ccdb79c463202a0d85",
+    "name": "bulkAccountActionDS",
+    "page": "homepage-acc-cp",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af2d21a4af7464ef197173e",
+    "paginated": false
+  },
+  {
+    "id": "e_6ace35198abd0f27850e0474",
+    "name": "createAccountFromApp",
+    "page": "homepage-acc-cp",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ace2e82cac97b0432bda8ac",
+    "paginated": false
+  },
+  {
+    "id": "e_6af36e08b4559c7df65ab70d",
+    "name": "createProspectFromAccountsPage",
+    "page": "homepage-acc-cp",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ad0a8986cac1d327e353077",
+    "paginated": false
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc38",
+    "name": "dataSource2",
+    "page": "homepage-acc-cp",
+    "kind": "object",
+    "objectType": "cp_account_opportunities_dashboard",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a43e4baaf3d5c1cca72af19",
+    "name": "dataSource2",
+    "page": "homepage-acc-cp",
+    "kind": "object",
+    "objectType": "cp_account_opportunities_dashboard",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6aca3b6a7164fd5ad7d2396a",
+    "name": "ds_homepage_stats",
+    "page": "homepage-acc-cp",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6aca3abcac17cb36be503a61",
+    "paginated": false
+  },
+  {
+    "id": "e_6a5a1dd06454dc4d22fb3f44",
+    "name": "fetchRecordsSdrActivityLatest",
+    "page": "homepage-acc-cp",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a54fc71e37aa80dd4a3245d",
+    "name": "manualAccountData",
+    "page": "homepage-acc-cp",
+    "kind": "object",
+    "objectType": "charge_point_cm_account",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6af2eb4658206354bd16a26d",
+    "name": "markAccountInactive",
+    "page": "homepage-acc-cp",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b01f6b7fb34914f419aaa37",
+    "paginated": false
+  },
+  {
+    "id": "e_6b06a340466277122d073bc3",
+    "name": "salesforceSyncSettings1",
+    "page": "homepage-acc-cp",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6af2d9cc8650c21ecc18c4dc",
+    "name": "sequenceOptionsForBulk",
+    "page": "homepage-acc-cp",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af4614fb3157039e41f5da0",
+    "name": "updateAccountFromModal",
+    "page": "homepage-acc-cp",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b01f6b7fb34914f419aaa37",
+    "paginated": false
+  },
+  {
+    "id": "e_6af5ed92746b8e003dff36eb",
+    "name": "updateAccountOwnerInline",
+    "page": "homepage-acc-cp",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b01f6b7fb34914f419aaa37",
+    "paginated": false
+  },
+  {
+    "id": "e_6af5ed92178a66120f735a55",
+    "name": "updateAccountTagsInline",
+    "page": "homepage-acc-cp",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b01f6b7fb34914f419aaa37",
+    "paginated": false
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c5fa",
+    "name": "fetch_seq_details",
+    "page": "homepage-cp",
+    "kind": "object",
+    "objectType": "chargepoint_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6afd8349e1f9d609a0bd7078",
+    "name": "addTaskPreviewBody",
+    "page": "homepage-tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4d577b2fc16c1d83dd47dd",
+    "paginated": false
+  },
+  {
+    "id": "e_6afd834939cba84a93b616bf",
+    "name": "addTaskPreviewSubject",
+    "page": "homepage-tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4d577b2fc16c1d83dd47dd",
+    "paginated": false
+  },
+  {
+    "id": "e_6add08a5925d28225517db46",
+    "name": "bulkTaskAction",
+    "page": "homepage-tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6add038d97a3bf334da1e60b",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae48ee77a5baa53a94bbfdd",
+    "name": "cancelMeetingBeforeDeleteDs",
+    "page": "homepage-tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae3d30b6c50a7193ce92b20",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae61c94b4f0d14b27c30bdb",
+    "name": "createTaskCallable",
+    "page": "homepage-tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae61686662b51356c8b6b91",
+    "paginated": false
+  },
+  {
+    "id": "e_6aeb23e600c509147d8a808b",
+    "name": "deleteTaskHomeCallable",
+    "page": "homepage-tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6aeb1c1603b6cd105e6819fe",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae48ede7a5baa53a94bbe92",
+    "name": "deleteTaskMeetingLookupDs",
+    "page": "homepage-tasks",
+    "kind": "object",
+    "objectType": "sdr_calendar",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af5ebc5bba6107ebbd4b4ac",
+    "name": "editTaskFetchDs",
+    "page": "homepage-tasks",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6af5ebc5178a66120f734295",
+    "name": "editTaskUpdateDs",
+    "page": "homepage-tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae1e4d941396c4fb6bf075c",
+    "name": "fetchTemplateHomepageTasks",
+    "page": "homepage-tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a55fbe75ace31237e967e37",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae1e4d9e5de100499339473",
+    "name": "fetchTemplateVersionsHomepageTasks",
+    "page": "homepage-tasks",
+    "kind": "object",
+    "objectType": "sdr_template_versions",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adcfda80881d2257a421243",
+    "name": "queueProspectZones",
+    "page": "homepage-tasks",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b06a0caf778261c39db2b26",
+    "name": "salesforceSyncSwitch1",
+    "page": "homepage-tasks",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ace46e070b66f5702f6448b",
+    "name": "scheduleTodayFeed",
+    "page": "homepage-tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4f75bb49701d62275d500f",
+    "paginated": false
+  },
+  {
+    "id": "e_6a4f7c9dd92545720039a9fc",
+    "name": "sdrOutreachStationDataFetch",
+    "page": "homepage-tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4f75bb49701d62275d500f",
+    "paginated": false
+  },
+  {
+    "id": "e_6a4f9d8e95c542323d0fbfb7",
+    "name": "sdrTopTasksFetch",
+    "page": "homepage-tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4f9c2a8f2ac13ab091d0a2",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada3ac7ceac1b55f2e6846b",
+    "name": "sequenceLookup",
+    "page": "homepage-tasks",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ada3ac71a10ec0c91374dc8",
+    "name": "sequenceStepsLookup",
+    "page": "homepage-tasks",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_tasks",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ad8d4c4c32eef320f9faf21",
+    "name": "taskProspectsDs",
+    "page": "homepage-tasks",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b08a3aedfeb7c2b38012aad",
+    "name": "createLinkedInTaskDs",
+    "page": "linkedin-tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae61686662b51356c8b6b91",
+    "paginated": false
+  },
+  {
+    "id": "e_6b08851ff778261c39178258",
+    "name": "doneLinkedInTaskDs",
+    "page": "linkedin-tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6add038d97a3bf334da1e60b",
+    "paginated": false
+  },
+  {
+    "id": "e_6b08a279466277122d5100ee",
+    "name": "linkedInOpenCount",
+    "page": "linkedin-tasks",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6b08a279dfeb7c2b38010712",
+    "name": "linkedInSequenceStepsDs",
+    "page": "linkedin-tasks",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_tasks",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b08a279dfeb7c2b38010714",
+    "name": "linkedInSequencesDs",
+    "page": "linkedin-tasks",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b08a279dfeb7c2b38010716",
+    "name": "linkedInTaskProspectsDs",
+    "page": "linkedin-tasks",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b08851ff778261c3917825a",
+    "name": "linkedInTasksDs",
+    "page": "linkedin-tasks",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b01a33043e6812bfbbe291e",
+    "name": "Acting_Rep_Booking_Settings",
+    "page": "meetings",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b01985c78687c490ee104db",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae3731f95bd7673cea3faa6",
+    "name": "Cancel_Meeting",
+    "page": "meetings",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae3d30b6c50a7193ce92b20",
+    "paginated": false
+  },
+  {
+    "id": "e_6aeb2401336f1b3fe21cad76",
+    "name": "Check_Schedule_Conflict",
+    "page": "meetings",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adcb126cac0655fe37d46cd",
+    "paginated": false
+  },
+  {
+    "id": "e_6adcb7395236864dd81c69f9",
+    "name": "Create_Teams_Meeting",
+    "page": "meetings",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adcb0cbf3cd5f19ed4467bc",
+    "paginated": false
+  },
+  {
+    "id": "e_6b01a330343da0002a0ecb49",
+    "name": "Meeting_Activity",
+    "page": "meetings",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b019837367e8729fce0f8df",
+    "paginated": false
+  },
+  {
+    "id": "e_6af2ce2c50d3391987096c90",
+    "name": "Meetings_Month",
+    "page": "meetings",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adcb126cac0655fe37d46cd",
+    "paginated": false
+  },
+  {
+    "id": "e_6adcb737925d282255f5bef2",
+    "name": "Meetings_Next",
+    "page": "meetings",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adcb126cac0655fe37d46cd",
+    "paginated": false
+  },
+  {
+    "id": "e_6adcb7355236864dd81c6963",
+    "name": "Meetings_Today",
+    "page": "meetings",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adcb126cac0655fe37d46cd",
+    "paginated": false
+  },
+  {
+    "id": "e_6adcb7330881d2257a36cb5e",
+    "name": "Meetings_Week",
+    "page": "meetings",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adcb126cac0655fe37d46cd",
+    "paginated": false
+  },
+  {
+    "id": "e_6adcb73d0881d2257a36cc80",
+    "name": "Prospect_Dropdown",
+    "page": "meetings",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae3d9297a5baa53a913a892",
+    "name": "Reschedule_Meeting",
+    "page": "meetings",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae3d30b6c50a7193ce92b20",
+    "paginated": false
+  },
+  {
+    "id": "e_6af305b149de75340f37870c",
+    "name": "repDefaultAgenda",
+    "page": "meetings",
+    "kind": "object",
+    "objectType": "OBJ_sdr_rep_setting",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6b06a0d4466277122d06f19e",
+    "name": "salesforceSyncSettings",
+    "page": "meetings",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6ae25f5895bd7673ce59247e",
+    "name": "activityOverTime",
+    "page": "overall-analytics",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb68baf4431f44e3e3bd11",
+    "paginated": false
+  },
+  {
+    "id": "e_6adb6d050881d2257a8df8e1",
+    "name": "addSeqAddProspect",
+    "page": "overall-analytics",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a54e2c478da0d1982ced003",
+    "paginated": false
+  },
+  {
+    "id": "e_6adb6ce95236864dd8cd4443",
+    "name": "addSeqProspectRecord",
+    "page": "overall-analytics",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adb6ce90881d2257a8df616",
+    "name": "analyticsFunnel",
+    "page": "overall-analytics",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb68b092718f6a64e76f68",
+    "paginated": false
+  },
+  {
+    "id": "e_6adb6cf10881d2257a8df752",
+    "name": "analyticsOverview1",
+    "page": "overall-analytics",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb6880eb71d135d6ee8205",
+    "paginated": false
+  },
+  {
+    "id": "e_6adb6ce95236864dd8cd4447",
+    "name": "analyticsRepActivity",
+    "page": "overall-analytics",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb68baf4431f44e3e3bd11",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae6223d417713780e32f5ee",
+    "name": "analyticsReplySentiment",
+    "page": "overall-analytics",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae615a63687116aede5082d",
+    "paginated": false
+  },
+  {
+    "id": "e_6adb6ce95236864dd8cd4445",
+    "name": "analyticsSequences",
+    "page": "overall-analytics",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb6942ca4f9d2045fc41eb",
+    "paginated": false
+  },
+  {
+    "id": "e_6adb6ce95236864dd8cd4449",
+    "name": "analyticsTeam",
+    "page": "overall-analytics",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb6947f65c3055ad6d3766",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae4be4e7a5baa53a9522af6",
+    "name": "exportAnalyticsCsv",
+    "page": "overall-analytics",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae4bc676c50a7193cb2890a",
+    "paginated": false
+  },
+  {
+    "id": "e_6adfd0dbfe800f2db82ffd1e",
+    "name": "orgCallSettings3",
+    "page": "overall-analytics",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adb6ce95236864dd8cd4451",
+    "name": "publishedSequences",
+    "page": "overall-analytics",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af59c7cbba6107ebbcfafb2",
+    "name": "repOptions",
+    "page": "overall-analytics",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae639956c50a7193c02806a",
+    "paginated": false
+  },
+  {
+    "id": "e_6a50dbbb95c542323d1a5be0",
+    "name": "Activity_tab",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a59d52787cd3b7aa8d92b39",
+    "name": "FetchNotes_copy",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "sdr_notes",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4e7b7fd9254572003310da",
+    "name": "Opportunity",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a587d88271a1b5f9e3d32c1",
+    "name": "OpportunityForDigit",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c60b",
+    "name": "Overview",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "charge_point_cm_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a58a13e271a1b5f9e3d9361",
+    "name": "TasksForActivityOpportunity",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a509893ac1c9e65049842d2",
+    "name": "TasksForActivityProspectTab",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a50b59ad9254572004794aa",
+    "name": "Tasks_Table",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6add1456925d282255196008",
+    "name": "accountProspects",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adc9e9e0881d2257a29a245",
+    "name": "aoOppActiveEnrolments",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adc9e8d0881d2257a29a115",
+    "name": "aoOppProspectRecords",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adc9e9e925d282255f23773",
+    "name": "aoOppUpcomingMeetings",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "sdr_calendar",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adc9e8d5236864dd81993a0",
+    "name": "aoProspectActiveEnrolments",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adc9e8d5236864dd819939b",
+    "name": "aoProspectOpenTasks",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adc9e8d0881d2257a29a111",
+    "name": "aoSeqCompletedTasks",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adc9e8d5236864dd81993a1",
+    "name": "aoSeqVersionSteps",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "sdr_sequence_version_steps",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a69bef6c0cadb553b40e45b",
+    "name": "chart",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a59d521271a1b5f9e42bd78",
+    "name": "createNotes_copy",
+    "page": "overview-accounts-cp",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6edd73f29a2164a036908",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0d68cc308c2f23b304c2c5",
+    "name": "createOpportunityFromAccountOverview",
+    "page": "overview-accounts-cp",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ace0c836d44391ce13db165",
+    "paginated": false
+  },
+  {
+    "id": "e_6afeb366b59baa08e088cd53",
+    "name": "createProspectCallAO",
+    "page": "overview-accounts-cp",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ad0a8986cac1d327e353077",
+    "paginated": false
+  },
+  {
+    "id": "e_6ad08b68b29ae7045905cfe0",
+    "name": "dataSource155",
+    "page": "overview-accounts-cp",
+    "kind": "other",
+    "objectType": null,
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6adbd473925d282255d4f40c",
+    "name": "fetchAccountTaskProspectIds",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adbd57c925d282255d5062f",
+    "name": "fetchAccountTasks",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a59e5d16454dc4d22fa8002",
+    "name": "fetchRecordsSdrActivityLatest",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a6742d3271a1b5f9e85f081",
+    "name": "fetchRecordsSdrActivityLatest_copy",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4e4394d9254572003238cf",
+    "name": "fetchRecordsSdrAiSignals",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "sdr_accounts_overview",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a579f91e37aa80dd4b1e19f",
+    "name": "fetchRecordsSdrOpportunity",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a61e08187cd3b7aa807c45e",
+    "name": "fetchRecordsSdrOpportunity1",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a61b98487cd3b7aa8043a91",
+    "name": "fetchRecordsSdrOpportunityNotes",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a56292a87cd3b7aa8c490c8",
+    "name": "fetchRecordsSdrProspects",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a61b8ba6454dc4d222185d6",
+    "name": "fetchRecordsSdrProspectsNotes",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ad08eb98abd0f278538d68c",
+    "name": "fetchRecordsSdrSequenceWiseProspectsLatest",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a58d74d271a1b5f9e3e6152",
+    "name": "future_task_opps_tab",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a58d4ac87cd3b7aa8d26a27",
+    "name": "future_task_prospect_tab",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae0b04533138b70ede7d3ea",
+    "name": "orgCallSettingsAo",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a587caf87cd3b7aa8d14c7f",
+    "name": "prospectForDigit",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b06a011466277122d06d74e",
+    "name": "salesforceSwitchAo",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a5637ea6454dc4d22e88ce7",
+    "name": "sequence",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a587f8d87cd3b7aa8d15510",
+    "name": "sequenceForDigit",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adf00ef6e8cff53fad12679",
+    "name": "taskSequenceLookup1",
+    "page": "overview-accounts-cp",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b106429308c2f23b31fbf6a",
+    "name": "updateBillingAddressAO",
+    "page": "overview-accounts-cp",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b01f6b7fb34914f419aaa37",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0d51d0308c2f23b304274a",
+    "name": "Pipeline_sourced_opportunities",
+    "page": "pipeline",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a58f5b7e37aa80dd4b9b485",
+    "name": "FetchNotes",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "sdr_notes",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a55e07587cd3b7aa8c249bc",
+    "name": "Opportunity_opps",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a58a6f487cd3b7aa8d1c404",
+    "name": "TasksForActivityProspect",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a6b0c03aaa69b1c76b52196",
+    "name": "chart",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a58f4ff87cd3b7aa8d2c844",
+    "name": "createNotes",
+    "page": "prospect-detail2",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6edd73f29a2164a036908",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0d737e308c2f23b304d3df",
+    "name": "createOpportunityContactRoles",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "sdr_opportunity_contact_roles",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6afeb469b59baa08e088df9e",
+    "name": "createProspectCallOpp",
+    "page": "prospect-detail2",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ad0a8986cac1d327e353077",
+    "paginated": false
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc2d",
+    "name": "dataSource2",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "cp_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc3e",
+    "name": "dataSource3",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "cp_opportunities_object",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc3f",
+    "name": "dataSource4",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "cp_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc2b",
+    "name": "dataSource41",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "cp_opportunities_object",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc40",
+    "name": "dataSource7",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "chargepoint_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ace0e0270b66f5702efcb15",
+    "name": "fetchOpportunityChampion",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adbd6995236864dd8f19efb",
+    "name": "fetchOpportunityTasks",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4e4b7af0fc262d964318e9",
+    "name": "fetchRecordsAiSdrOpportunities",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6aca4f0616518439fe7142ec",
+    "name": "fetchRecordsCmOpportunities",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a54cfb86454dc4d22e06a12",
+    "name": "fetchRecordsSdrAccounts",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "charge_point_cm_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a59e876e37aa80dd4c0be7b",
+    "name": "fetchRecordsSdrActivityLatest",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a67467598cb7c7677d75400",
+    "name": "fetchRecordsSdrActivityLatest1",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4e5243f0fc262d96433b70",
+    "name": "fetchRecordsSdrAiSignals",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "sdr_accounts_overview",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4e7a37f0fc262d9643bf9f",
+    "name": "fetchRecordsSdrProspects",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a6a650698cb7c7677f3a413",
+    "name": "fetchRecordsSdrProspects1",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a61c1e7271a1b5f9e6f5e24",
+    "name": "fetchRecordsSdrProspectsNotes",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a54cc5fe37aa80dd4a22649",
+    "name": "fetchRecordsSdrTasks",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a58d9b66454dc4d22f4a79a",
+    "name": "future_task_prospect",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6afff5c2a7d815412bec27c6",
+    "name": "linkNewProspectToOpportunity",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6b01fe914ca0e24bf1a035c5",
+    "name": "linkProspectGuarded",
+    "page": "prospect-detail2",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b01f74a53064d20415894e9",
+    "paginated": false
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c60f",
+    "name": "opportunitesold",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "cp_opportunities_object",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae0b045b373722e3c127413",
+    "name": "orgCallSettingsOd",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6add298c0881d2257a4a6f11",
+    "name": "prospectTabActiveEnrolments",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6add298c5236864dd82a5b2e",
+    "name": "prospectTabTasks",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b06a04ff778261c39db1c54",
+    "name": "salesforceSyncSettingsOd",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a575f2187cd3b7aa8cc5f94",
+    "name": "sequences",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adc8f5b925d282255f0a611",
+    "name": "taskFilterSkippedCount",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adf00f1bae51e4d7ab187ac",
+    "name": "taskSequenceLookup2",
+    "page": "prospect-detail2",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a59e2686454dc4d22fa780b",
+    "name": "FetchNotes_copy_copy",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_notes",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a58a3f9e37aa80dd4b8a863",
+    "name": "TasksForActivityOpportunity",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4fd542ac1c9e6504929d60",
+    "name": "Tasks_copy",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a6b0ff9a15e2e3e18d221e2",
+    "name": "chart",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b0e810a308c2f23b30c7eee",
+    "name": "convertLeadToContact",
+    "page": "prospect_detail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae1caa6ee6a624e0e6b4f43",
+    "paginated": false
+  },
+  {
+    "id": "e_6a59e2626454dc4d22fa77d8",
+    "name": "createNotes_copy_copy",
+    "page": "prospect_detail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6edd73f29a2164a036908",
+    "paginated": false
+  },
+  {
+    "id": "e_6aeb23e600c509147d8a808d",
+    "name": "createProspectTaskCallable",
+    "page": "prospect_detail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae61686662b51356c8b6b91",
+    "paginated": false
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c61a",
+    "name": "dataSource3old",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "cp_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6afceee811cbb41f95a931cc",
+    "name": "emailTaskEngagementForProspect",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b0ea58e308c2f23b30d6dfa",
+    "name": "fetchOpenOpportunitiesForAccount",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4e551dac1c9e650483f96d",
+    "name": "fetchRecordsSdrAccounts",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "charge_point_cm_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a59d8a1e37aa80dd4c08970",
+    "name": "fetchRecordsSdrActivityLatest",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a674c0b9e57cf2cf5a57edc",
+    "name": "fetchRecordsSdrActivityLatest1",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4e469295c542323d044406",
+    "name": "fetchRecordsSdrAiSignals",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_accounts_overview",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4e88f4ac1c9e6504880fb8",
+    "name": "fetchRecordsSdrOpportunity",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a61c0d6271a1b5f9e6eb6a2",
+    "name": "fetchRecordsSdrOpportunityNotes",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4e49aaf0fc262d964315e9",
+    "name": "fetchRecordsSdrProspects",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a56294e6454dc4d22e864b5",
+    "name": "fetchRecordsSdrSequenceWiseProspectsLatest",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a58c87c271a1b5f9e3e33dc",
+    "name": "fetchRecordsSdrSequences",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4f99d595c542323d0fb40d",
+    "name": "fetchRecordsSdrTasks",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a561cb0271a1b5f9e2fa527",
+    "name": "fetchRecordsSdrTasks_copy",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6acdf24970b66f5702ed4133",
+    "name": "fetchSequenceDefsForProspect",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b0d743e308c2f23b304e760",
+    "name": "fetchSequenceExitEvents",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af472e6a9e4d66ca4c60044",
+    "name": "fetchTemplateProspectDetailTasks",
+    "page": "prospect_detail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a55fbe75ace31237e967e37",
+    "paginated": false
+  },
+  {
+    "id": "e_6af472e6b3157039e420fef2",
+    "name": "fetchTemplateVersionsProspectDetailTasks",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_template_versions",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a58d904e37aa80dd4b9647b",
+    "name": "future_task_opps",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b0b2381308c2f23b3ebcf94",
+    "name": "genesysAccessTokenPD",
+    "page": "prospect_detail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6aec7221850e2006408e40cd",
+    "paginated": false
+  },
+  {
+    "id": "e_6af6f7cd746b8e003d11cd56",
+    "name": "genesysCallPlace",
+    "page": "prospect_detail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6f4611f80814e6f3d847f",
+    "paginated": false
+  },
+  {
+    "id": "e_6af6fe87746b8e003d127ebd",
+    "name": "genesysEndCallPD",
+    "page": "prospect_detail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6f4691f80814e6f3d84e1",
+    "paginated": false
+  },
+  {
+    "id": "e_6af6fe87bba6107ebbe7f060",
+    "name": "genesysGetCallDataPD",
+    "page": "prospect_detail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6f468cbdeda4054c59b0f",
+    "paginated": false
+  },
+  {
+    "id": "e_6af6fe87178a66120f8690ed",
+    "name": "genesysUpdateParticipantPD",
+    "page": "prospect_detail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6f46619d05d538bdc5a41",
+    "paginated": false
+  },
+  {
+    "id": "e_6adc81d05236864dd8130aa4",
+    "name": "lastStepCompletedTasks",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adc81d05236864dd8130aa3",
+    "name": "lastStepVersionSteps",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_sequence_version_steps",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6afcde8411cbb41f95a8b04d",
+    "name": "linkSeqAnalyticsAll",
+    "page": "prospect_detail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb6942ca4f9d2045fc41eb",
+    "paginated": false
+  },
+  {
+    "id": "e_6afcde84c0465237528cd9c8",
+    "name": "linkSeqEnrolledCounts",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6afcde84c0465237528cd9c3",
+    "name": "linkSeqStepsPreview",
+    "page": "prospect_detail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a55d98ae040400970ee32c9",
+    "paginated": false
+  },
+  {
+    "id": "e_6a58ceac6454dc4d22f485a6",
+    "name": "linkSequence",
+    "page": "prospect_detail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a58ccf12cabf850a03d441e",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0e810a308c2f23b30c7ef0",
+    "name": "logConvertNote",
+    "page": "prospect_detail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6edd73f29a2164a036908",
+    "paginated": false
+  },
+  {
+    "id": "e_6af6fe87bba6107ebbe7f062",
+    "name": "logTaskActivityPD",
+    "page": "prospect_detail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ad1e649baada8326ed7602e",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae0b04533138b70ede7d3ee",
+    "name": "orgCallSettingsPd",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6afff71d9d78210625ceb994",
+    "name": "pauseResumeEnrolmentToggle",
+    "page": "prospect_detail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb08f3b358c85bcc1878f2",
+    "paginated": false
+  },
+  {
+    "id": "e_6b06a089f778261c39db20a1",
+    "name": "pdSalesforceSwitch",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b06a0dfdfeb7c2b38bdb418",
+    "name": "prospectArchiveOptIn",
+    "page": "prospect_detail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af32aca5fccb60184f9784d",
+    "paginated": false
+  },
+  {
+    "id": "e_6af37ce7b4559c7df65bd08d",
+    "name": "prospectSeqStatusEnrolments",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af37cf5b4559c7df65bd0e5",
+    "name": "prospectSeqStatusSteps",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_sequence_version_steps",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ada90c10905960470863ef4",
+    "name": "prospectSequenceStepsLookup",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_tasks",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6afcf09f2aca7d6fd958613e",
+    "name": "prospectTagsForOptions1",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ada90c106a1ec756ea6fb9b",
+    "name": "prospectTaskTypeCountsDs",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af37867b4559c7df65b81c6",
+    "name": "sendProspectEmailPd",
+    "page": "prospect_detail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af32ae3525c4d593f719316",
+    "paginated": false
+  },
+  {
+    "id": "e_6adf00ed6e8cff53fad12647",
+    "name": "taskSequenceLookup",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b0e811b308c2f23b30c7f11",
+    "name": "updateProspectAfterConvert",
+    "page": "prospect_detail",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6af2fe8a58206354bd19bce6",
+    "name": "updateProspectTags",
+    "page": "prospect_detail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6ed2b8822890b99605223",
+    "paginated": false
+  },
+  {
+    "id": "e_6a43e4baaf3d5c1cca72af1f",
+    "name": "dataSource3",
+    "page": "prospect_detail_old",
+    "kind": "object",
+    "objectType": "cp_opportunities_object",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a43e4baaf3d5c1cca72af20",
+    "name": "dataSource4",
+    "page": "prospect_detail_old",
+    "kind": "object",
+    "objectType": "cp_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a43e4baaf3d5c1cca72af21",
+    "name": "dataSource7",
+    "page": "prospect_detail_old",
+    "kind": "object",
+    "objectType": "chargepoint_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af4b123a6554636e77b284d",
+    "name": "createSavedView",
+    "page": "prospects",
+    "kind": "object",
+    "objectType": "sdr_saved_views",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6adce62e0881d2257a405707",
+    "name": "fetchLiveProspects",
+    "page": "prospects",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af4b03eb3157039e43532c9",
+    "name": "fetchOverdueTaskProspectIds",
+    "page": "prospects",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af4b03ea9e4d66ca4d8c6e0",
+    "name": "fetchSavedViews",
+    "page": "prospects",
+    "kind": "object",
+    "objectType": "sdr_saved_views",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6aca1897937520128a44acd1",
+    "name": "ds_allAccounts",
+    "page": "sdr-accounts",
+    "kind": "object",
+    "objectType": "OBJ_sdr_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6aca18971188472afbae7d2c",
+    "name": "ds_atRiskAccounts",
+    "page": "sdr-accounts",
+    "kind": "object",
+    "objectType": "OBJ_sdr_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6aca1d6c937520128a4a3a4f",
+    "name": "ds_createAccount",
+    "page": "sdr-accounts",
+    "kind": "object",
+    "objectType": "OBJ_sdr_account",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6aca18971188472afbae7d2e",
+    "name": "ds_healthyAccounts",
+    "page": "sdr-accounts",
+    "kind": "object",
+    "objectType": "OBJ_sdr_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6aca18971188472afbae7d2b",
+    "name": "ds_openOpps",
+    "page": "sdr-accounts",
+    "kind": "object",
+    "objectType": "OBJ_sdr_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6aca1c0902d1e665829a28df",
+    "name": "ds_pipeline",
+    "page": "sdr-accounts",
+    "kind": "object",
+    "objectType": "OBJ_sdr_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6aca18971188472afbae7d30",
+    "name": "ds_totalAccounts",
+    "page": "sdr-accounts",
+    "kind": "object",
+    "objectType": "OBJ_sdr_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a54e5c287cd3b7aa8baf3c6",
+    "name": "AddProspectManually",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a54e2c478da0d1982ced003",
+    "paginated": false
+  },
+  {
+    "id": "e_6adb6ae8925d282255603742",
+    "name": "aiAnalyticsSummary",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb691eeb71d135d6eed6a1",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada1f5e1a10ec0c91345a35",
+    "name": "aiEnrollProspects",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ada1e74f3b40669f5831086",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada33ef1a10ec0c91368ae1",
+    "name": "aiEnrollSelected",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ada2817b4bca45ceaf0f674",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada33efa965b11545a374dc",
+    "name": "aiFindMatches",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ada2856b4bca45ceaf0feb7",
+    "paginated": false
+  },
+  {
+    "id": "e_6ad9dbe81a10ec0c9129d4cf",
+    "name": "aiGenerateConditions1",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ad9d65d62fef87b0c6e1c01",
+    "paginated": false
+  },
+  {
+    "id": "e_6ad9dbe7a965b11545958cc7",
+    "name": "aiPreviewProspects",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ad9d656f3b40669f5476364",
+    "paginated": false
+  },
+  {
+    "id": "e_6adf5394dc07493166cf4b9f",
+    "name": "allSeqEnrolmentsLite",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adb44c80881d2257a7c631f",
+    "name": "analyticsAbTest",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb4374cac0655fe301b2ba",
+    "paginated": false
+  },
+  {
+    "id": "e_6adb44c8925d282255251266",
+    "name": "analyticsChannels",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb435916cea46a5bb481cc",
+    "paginated": false
+  },
+  {
+    "id": "e_6adb44c8925d282255251268",
+    "name": "analyticsOverview",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb43a6ca4f9d2045c936bb",
+    "paginated": false
+  },
+  {
+    "id": "e_6adb44c85236864dd8ae251c",
+    "name": "analyticsStepsContent",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb437e6112da3e23ae1dd5",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae0899bfe800f2db88e160b",
+    "name": "applyPendingAbWinners",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae0893d51bd784a8dfde4d8",
+    "paginated": false
+  },
+  {
+    "id": "e_6addbf40925d282255266cef",
+    "name": "applySequenceSettingsNow",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addbdd992718f6a64dd2725",
+    "paginated": false
+  },
+  {
+    "id": "e_6adca516925d282255f33b2b",
+    "name": "bulkEnrolmentAction",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adca286f4431f44e3c135c8",
+    "paginated": false
+  },
+  {
+    "id": "e_6afda16439cba84a93b8f18b",
+    "name": "countOpenTasksForDeletedStepDetail",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adc772b925d282255ed1d57",
+    "name": "countSequenceEnrolments",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a53d93a87cd3b7aa8abd7fe",
+    "name": "createRecordCpProspects",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "cp_prospects",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6a5568016454dc4d22e5810e",
+    "name": "createRecordSdrSequenceWiseProspectsLatest",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6a5506476454dc4d22e188af",
+    "name": "dataFetchingAutomation",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a550490e040400970d3fb49",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada3ff9a965b11545a4e92b",
+    "name": "dataSource159",
+    "page": "sequencedetail",
+    "kind": "other",
+    "objectType": null,
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6a554e226454dc4d22e549ba",
+    "name": "deleteRecordByIdSdrSequenceWiseProspectsLatest",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c5f4",
+    "name": "delete_prospect_from_seq",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "cp_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae4be8e417713780ee08329",
+    "name": "exportSeqAnalyticsCsv",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae4bc676c50a7193cb2890a",
+    "paginated": false
+  },
+  {
+    "id": "e_6af2d6c38650c21ecc189e6e",
+    "name": "fetchAllSequenceTags",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ada811d60be2b6a71a67724",
+    "name": "fetchEnrolledProspectDetails",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adca2bd925d282255f2ced4",
+    "name": "fetchEnrolmentLastStepTasks",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adb45ba925d28225526a839",
+    "name": "fetchEnrolmentRuleNames",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_enrollment_rules",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adb45ba925d28225526a82c",
+    "name": "fetchEnrolmentTaskActivity",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adb45ba0881d2257a7c6d88",
+    "name": "fetchEnrolmentVersionSteps",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sequence_version_steps",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae47b1eb4f0d14b274c5643",
+    "name": "fetchKnownTemplateVariables",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "cp_variable_for_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c5f9",
+    "name": "fetchSeq",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af5c890178a66120f71cd33",
+    "name": "fetchSeqProspectLiveCount",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adb9bee0881d2257aa26ec0",
+    "name": "fetchSequenceEnrolments",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adca2bd925d282255f2ced6",
+    "name": "fetchSequenceVersionStepKeys",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sequence_version_steps",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a562c696454dc4d22e86dbb",
+    "name": "fetchTasksExit",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_tasks",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a560059e37aa80dd4aa286b",
+    "name": "fetchTemplate",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a55fbe75ace31237e967e37",
+    "paginated": false
+  },
+  {
+    "id": "e_6a58a3b1271a1b5f9e3d9933",
+    "name": "fetchTemplateConditional",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a55fbe75ace31237e967e37",
+    "paginated": false
+  },
+  {
+    "id": "e_6a54d7606454dc4d22e08031",
+    "name": "fetchTemplatePreview",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a58a3d0271a1b5f9e3d996e",
+    "name": "fetchTemplatePreviewConditional",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a55dd9de37aa80dd4a95737",
+    "name": "fetch_sequence_json",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a55d98ae040400970ee32c9",
+    "paginated": false
+  },
+  {
+    "id": "e_6a5519e86454dc4d22e3f4da",
+    "name": "fetch_tasks_without_editable",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a54e23e1b404c75d00339f4",
+    "paginated": false
+  },
+  {
+    "id": "e_6adfc3a1b373722e3caf90a2",
+    "name": "globalExitRulesSetting",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adb2bfa925d282255fcf784",
+    "name": "loadExitConditions",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb29a7a570c02c3d254869",
+    "paginated": false
+  },
+  {
+    "id": "e_6adb1b2e0905960470b15221",
+    "name": "loadSequenceSettings",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb18f229bf78219e235478",
+    "paginated": false
+  },
+  {
+    "id": "e_6ade01075236864dd83bd2ff",
+    "name": "logSequenceLaunchAudit",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addfdad6112da3e23a51041",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0d7973308c2f23b3050347",
+    "name": "orgAccountWideExitDefault",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae09d6ab373722e3c1085f5",
+    "name": "orgAutoAddSetting",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adfd0d6fe800f2db82ffc96",
+    "name": "orgCallSettings1",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adfc893b373722e3cb0617c",
+    "name": "orgEnrolmentSetting",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae096eafe800f2db89274a9",
+    "name": "orgSendingSetting",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adb0ca160be2b6a71d12151",
+    "name": "pauseResumeEnrolment",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb08f3b358c85bcc1878f2",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada825d60be2b6a71a6a2a8",
+    "name": "prospectAccountOptions",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ada825d090596047084889d",
+    "name": "prospectOwnerOptions",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adb102c60be2b6a71d1c687",
+    "name": "prospectSearchMatches",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ada825d06a1ec756ea53cfb",
+    "name": "prospectStageOptions",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ada9467090596047086977e",
+    "name": "publishSequenceVersion",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ad92502e7d884757a634bbd",
+    "paginated": false
+  },
+  {
+    "id": "e_6af46977a6554636e763e23e",
+    "name": "requestSequenceSharingPublic",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af46384dd35571f7163ec67",
+    "paginated": false
+  },
+  {
+    "id": "e_6af46977a9e4d66ca4c53d5a",
+    "name": "requestSequenceSharingTeam",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af46384dd35571f7163ec67",
+    "paginated": false
+  },
+  {
+    "id": "e_6adb2bfa5236864dd899c10d",
+    "name": "saveExitConditions",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb29d889c09520f1baa7b6",
+    "paginated": false
+  },
+  {
+    "id": "e_6adb1b2e06a1ec756edde8ab",
+    "name": "saveSequenceSettings",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adb1945b358c85bcc40be86",
+    "paginated": false
+  },
+  {
+    "id": "e_6af2d6c3db79c4632029e8c9",
+    "name": "saveSequenceTags",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6ea2e3f29a2164adbf2f6",
+    "paginated": false
+  },
+  {
+    "id": "e_6a5609816454dc4d22e7adf0",
+    "name": "save_sequence",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a534af41b404c75d0e236b3",
+    "paginated": false
+  },
+  {
+    "id": "e_6a551db487cd3b7aa8bf7f62",
+    "name": "sdrAddEditStepInSequence",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a524138ad148a19ae22cc8b",
+    "paginated": false
+  },
+  {
+    "id": "e_6a58c6ca271a1b5f9e3e2d44",
+    "name": "sdrFetchAllSequenceStepsDropdown",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a58c694b75e4008f9932085",
+    "paginated": false
+  },
+  {
+    "id": "e_6a561e9d87cd3b7aa8c4777d",
+    "name": "sdrFetchPreviousSequenceStepsDropdown",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a5617eae040400970f72566",
+    "paginated": false
+  },
+  {
+    "id": "e_6a56bc5a6454dc4d22ec5ec7",
+    "name": "sdrLaunchSequence",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a56bbd8b75e4008f9477ab1",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae61787417713780e2ce177",
+    "name": "sequenceAccess",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae61416659a54485d5e5a5f",
+    "paginated": false
+  },
+  {
+    "id": "e_6addcd45925d282255282e61",
+    "name": "sequenceLockStatus",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addcb8c92718f6a64f4d0c3",
+    "paginated": false
+  },
+  {
+    "id": "e_6addcd4c0881d2257a562920",
+    "name": "sequenceLockToggle",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addcb8c92718f6a64f4d0c3",
+    "paginated": false
+  },
+  {
+    "id": "e_6adf588d08f9657954442ad3",
+    "name": "sequenceRuleSummary",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adf57bcf3cd5f19ed7c11d0",
+    "paginated": false
+  },
+  {
+    "id": "e_6adf5394dc07493166cf4b9d",
+    "name": "stepAbTestVariants",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_step_variants",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ad9fb28a965b115459b662c",
+    "name": "stepCfgTemplateVersions",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_template_versions",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ad9fb281a10ec0c912e7759",
+    "name": "stepCfgTemplates",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b0fbbc4308c2f23b3140e5d",
+    "name": "stepCreateBlankTemplateAdd",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6b0fbbc4308c2f23b3140e5c",
+    "name": "stepCreateBlankTemplateEdit",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6addffeb0881d2257a5a9822",
+    "name": "stopAbTest",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addfc476112da3e23a4fcc2",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae0619e33138b70edcf2b87",
+    "name": "stopAbTestFromBuilder",
+    "page": "sequencedetail",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addfc476112da3e23a4fcc2",
+    "paginated": false
+  },
+  {
+    "id": "e_6a56966d271a1b5f9e34b72b",
+    "name": "update_status_paused",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a569618e37aa80dd4af640f",
+    "name": "update_status_pending",
+    "page": "sequencedetail",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af2d50b50d339198709dd96",
+    "name": "apAddProspectManually",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a54e2c478da0d1982ced003",
+    "paginated": false
+  },
+  {
+    "id": "e_6af2d50b8650c21ecc18820d",
+    "name": "apAiEnrollSelected",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ada2817b4bca45ceaf0f674",
+    "paginated": false
+  },
+  {
+    "id": "e_6af2d50bdb79c4632029cc67",
+    "name": "apAiFindMatches",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ada2856b4bca45ceaf0feb7",
+    "paginated": false
+  },
+  {
+    "id": "e_6af2d50b50d339198709dd94",
+    "name": "apAiGenerateConditions",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ad9d65d62fef87b0c6e1c01",
+    "paginated": false
+  },
+  {
+    "id": "e_6af2d50b8650c21ecc18820b",
+    "name": "apOrgEnrolmentSetting",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af2d50b50d339198709dd98",
+    "name": "apProspectAccountOptions",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af2d50bdb79c4632029cc65",
+    "name": "apProspectOwnerOptions",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af2d50b8650c21ecc188206",
+    "name": "apProspectStageOptions",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af46a30b3157039e4204d3e",
+    "name": "approveSequenceSharingAction",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af463e564c31201994856d4",
+    "paginated": false
+  },
+  {
+    "id": "e_6a52933c95c542323d28386a",
+    "name": "archiveRecord",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6ea2e3f29a2164adbf2f6",
+    "paginated": false
+  },
+  {
+    "id": "e_6a5294bbac1c9e6504aa1cd4",
+    "name": "archiveSearch",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6addcd6b0881d2257a562e0d",
+    "name": "cloneSequenceRow",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addcc5692718f6a64f4ecd8",
+    "paginated": false
+  },
+  {
+    "id": "e_6a528f2c95c542323d28248b",
+    "name": "createSeq",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6ad93e12db112605d1277c12",
+    "name": "createSeqExitRules",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequence_exit_conditions",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6b01fb58a7df17570a73d670",
+    "name": "createSequenceGuarded",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b01e6ff8083cc3fd0f8a84c",
+    "paginated": false
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c5fb",
+    "name": "deleteSeq",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6ea2e3f29a2164adbf2f6",
+    "paginated": false
+  },
+  {
+    "id": "e_6adcc6375236864dd82068e0",
+    "name": "ensureRepSettings1",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adcc59997a3bf334d63ff71",
+    "paginated": false
+  },
+  {
+    "id": "e_6a5481c1271a1b5f9e21650e",
+    "name": "fetchBlueprint",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequence_blueprint_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af4793da6554636e7650c35",
+    "name": "fetchIsAdmin",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "OBJ_sdr_rep_setting",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a538410271a1b5f9e17c31a",
+    "name": "fetchSeq",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af46977b3157039e4203b22",
+    "name": "listPendingSequenceSharingRequests",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af4639ee94b3123649dc5c5",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae617797a5baa53a9b7a6ff",
+    "name": "listSequencesViewAs",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae613d56db84f2d7521c608",
+    "paginated": false
+  },
+  {
+    "id": "e_6ade01095236864dd83bd304",
+    "name": "logSequenceArchived",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addfdad6112da3e23a51041",
+    "paginated": false
+  },
+  {
+    "id": "e_6ade01090881d2257a5aa82f",
+    "name": "logSequenceCreated",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addfdad6112da3e23a51041",
+    "paginated": false
+  },
+  {
+    "id": "e_6ade01090881d2257a5aa82d",
+    "name": "logSequenceDeleted",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addfdad6112da3e23a51041",
+    "paginated": false
+  },
+  {
+    "id": "e_6af2d74850d33919870a0b6d",
+    "name": "pauseResumeSequence",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af2d3a75fccb60184edad68",
+    "paginated": false
+  },
+  {
+    "id": "e_6af46a30a9e4d66ca4c55006",
+    "name": "rejectSequenceSharingAction",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af463e564c31201994856d4",
+    "paginated": false
+  },
+  {
+    "id": "e_6af5c82e178a66120f71c863",
+    "name": "requestSequenceSharingFromRow",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af46384dd35571f7163ec67",
+    "paginated": false
+  },
+  {
+    "id": "e_6af47bc5b3157039e421b013",
+    "name": "requestSequenceSharingOnCreate",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af46384dd35571f7163ec67",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0f0ec8308c2f23b310df71",
+    "name": "seqCardActiveCount",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b0f0ec8308c2f23b310df6f",
+    "name": "seqCardAttentionCount",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b0f0ec8308c2f23b310df74",
+    "name": "seqCardDraftCount",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b0f0ec8308c2f23b310df6e",
+    "name": "seqCardPausedCount",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b0f0ec8308c2f23b310df77",
+    "name": "seqCardTotalCount",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adc9aaa0881d2257a2923d7",
+    "name": "seqTableCompletedTasks",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6adc9aaa925d282255f1adf0",
+    "name": "seqTableEnrolments",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af2d50bdb79c4632029cc60",
+    "name": "seqTableStepRows",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_tasks",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a528f7eac1c9e6504aa06c5",
+    "name": "sequenceCloning",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a5289b1dbde30775456fb4d",
+    "paginated": false
+  },
+  {
+    "id": "e_6af85ac191ea966fc34e2939",
+    "name": "sequenceFilterOptionsSource",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af2d708db79c4632029ec7b",
+    "name": "sequenceTagsForOptions",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae07df333138b70eddac41f",
+    "name": "sequenceTitlesForDuplicateCheck",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af2fb1449de75340f35fb00",
+    "name": "sequencesFilterWatch",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af3005a49de75340f36ebf3",
+    "name": "sequencesTablePage",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af2d934db79c463202a04d7",
+    "name": "setBlueprintSequenceTags",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6a6b0968a15e2e3e18cef85e",
+    "name": "unarchiveRecords",
+    "page": "sequences-table",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6ea2e3f29a2164adbf2f6",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae626a2417713780e34ab83",
+    "name": "viewAsSeqCompletedTasks",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae626a2417713780e34ab85",
+    "name": "viewAsSeqEnrolments",
+    "page": "sequences-table",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af5cdb3bba6107ebbd369f2",
+    "name": "createSnippet",
+    "page": "snippets",
+    "kind": "object",
+    "objectType": "cp_snippets_for_templates",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6af5cdb3746b8e003dfddfdb",
+    "name": "deleteSnippet",
+    "page": "snippets",
+    "kind": "object",
+    "objectType": "cp_snippets_for_templates",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6af5cdb3746b8e003dfddfdc",
+    "name": "fetchSnippets",
+    "page": "snippets",
+    "kind": "object",
+    "objectType": "cp_snippets_for_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b02e7574ca0e24bf1ed9757",
+    "name": "guardedCreateSnippet",
+    "page": "snippets",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b02dd3d8287ce3c2fa7e327",
+    "paginated": false
+  },
+  {
+    "id": "e_6b02e7571f109f760896cd4a",
+    "name": "guardedDeleteSnippet",
+    "page": "snippets",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b02dd3d8287ce3c2fa7e327",
+    "paginated": false
+  },
+  {
+    "id": "e_6b02e7574ca0e24bf1ed9755",
+    "name": "guardedUpdateSnippet",
+    "page": "snippets",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b02dd3d8287ce3c2fa7e327",
+    "paginated": false
+  },
+  {
+    "id": "e_6af5cdb3746b8e003dfddfd8",
+    "name": "updateSnippet",
+    "page": "snippets",
+    "kind": "object",
+    "objectType": "cp_snippets_for_templates",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6addd843925d28225528f320",
+    "name": "AccountOpportunitiesIdLookup",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a54d5df6454dc4d22e07d1e",
+    "name": "Account_Data",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a54d4d6290afb09224f8252",
+    "paginated": false
+  },
+  {
+    "id": "e_6a572d7987cd3b7aa8cbd183",
+    "name": "Activity_tab",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a57450c87cd3b7aa8cc15ec",
+    "name": "AttachmentUpdater",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a562bc42cabf850a0d8b24e",
+    "paginated": false
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c625",
+    "name": "Cp_Account",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "charge_point_cm_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a560a386454dc4d22e7b04a",
+    "name": "Fetch_Prospects_Data",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a5609553e134e5497a58e08",
+    "paginated": false
+  },
+  {
+    "id": "e_6a55263a87cd3b7aa8bf9094",
+    "name": "activeTaskFetcher",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4f75bb49701d62275d500f",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0972bef778261c392d10aa",
+    "name": "appendTaskSnippetIds",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6a59095ee37aa80dd4bbcc8b",
+    "name": "callLogger",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6adc5b1a925d282255e5be6d",
+    "name": "callPrepTaskRecord",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6af61eef178a66120f763643",
+    "name": "cancelScheduledTaskEmail",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af5ed2d19be8879e9ce2495",
+    "paginated": false
+  },
+  {
+    "id": "e_6a6c564bf7a75d0e2bc50aba",
+    "name": "chart_copy",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6aeb23e6336f1b3fe21ca961",
+    "name": "deleteTaskDetailCallable",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6aeb1c1603b6cd105e6819fe",
+    "paginated": false
+  },
+  {
+    "id": "e_6af5f499178a66120f73e230",
+    "name": "editTaskUpdateFields",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada79d060be2b6a71a597ed",
+    "name": "emailAttachmentsAdd",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada79d060be2b6a71a597eb",
+    "name": "emailAttachmentsRemove",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada74bd06a1ec756ea3c089",
+    "name": "emailBccAdd",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada74bd090596047082d2f4",
+    "name": "emailBccClear",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada74bd60be2b6a71a5157c",
+    "name": "emailBccRemove",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6adab3ca06a1ec756eaaa841",
+    "name": "emailBccSetAll",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada74bd06a1ec756ea3c08b",
+    "name": "emailCcAdd",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada74bd60be2b6a71a5157a",
+    "name": "emailCcClear",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada74bd090596047082d2f2",
+    "name": "emailCcRemove",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6adab3ca090596047089f059",
+    "name": "emailCcSetAll",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada79d006a1ec756ea437db",
+    "name": "emailLinksAdd",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada79d006a1ec756ea437da",
+    "name": "emailLinksRemove",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada8bf509059604708590f1",
+    "name": "emailToAdd",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada8bf560be2b6a71a7b31d",
+    "name": "emailToRemove",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6a57aa2f271a1b5f9e376054",
+    "name": "fetchActivity",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a579fcbe040400970355603",
+    "paginated": false
+  },
+  {
+    "id": "e_6af624b4bba6107ebbd86485",
+    "name": "fetchCallTemplatesForPicker",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af5edfdbba6107ebbd4d5b0",
+    "name": "fetchEmailTemplatesForPicker",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af624b4746b8e003d02af73",
+    "name": "fetchLinkedInTemplatesForPicker",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae1e5e1a6043b291a57dcdf",
+    "name": "fetchOpenTaskTemplate",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6af5edfd746b8e003dff402a",
+    "name": "fetchSnippetsForPicker",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "cp_snippets_for_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ada79d006a1ec756ea437d7",
+    "name": "genericAttachmentsAdd",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada79d0090596047083540e",
+    "name": "genericAttachmentsRemove",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada79d0090596047083541a",
+    "name": "genericLinksAdd",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada79d0090596047083540c",
+    "name": "genericLinksRemove",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6adab3b360be2b6a71abed18",
+    "name": "genericStepsAdd",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6af9fbcbb60d057e626703a8",
+    "name": "genericStepsDelete",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0b23bb308c2f23b3ebcfb6",
+    "name": "genesysAccessToken",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6aec7221850e2006408e40cd",
+    "paginated": false
+  },
+  {
+    "id": "e_6af6f81e178a66120f85fb62",
+    "name": "genesysEndCall",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6f4691f80814e6f3d84e1",
+    "paginated": false
+  },
+  {
+    "id": "e_6af6f81e178a66120f85fb64",
+    "name": "genesysGetCallData",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6f468cbdeda4054c59b0f",
+    "paginated": false
+  },
+  {
+    "id": "e_6af6f81e746b8e003d11d5a9",
+    "name": "genesysPlaceCall",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6f4611f80814e6f3d847f",
+    "paginated": false
+  },
+  {
+    "id": "e_6af6f81ebba6107ebbe773e2",
+    "name": "genesysUpdateParticipant",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6f46619d05d538bdc5a41",
+    "paginated": false
+  },
+  {
+    "id": "e_6afe98ed9eba0b41aa9ce447",
+    "name": "headerSequenceLookup",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6ad1e79e99f8a5651724a0c8",
+    "name": "logTaskActivity",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ad1e649baada8326ed7602e",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae32b8f18c68d63d61db2c8",
+    "name": "loggedCallActivity",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "sdr_activity_latest",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae5d9d6b4f0d14b279e9a04",
+    "name": "meetingOutcomeAccountRecord",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "charge_point_cm_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae5d9d67a5baa53a9a0ab74",
+    "name": "meetingOutcomeCalendarRow",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "sdr_calendar",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6ae5dae87a5baa53a9a0dafb",
+    "name": "meetingOutcomeCreateOpportunity",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ace0c836d44391ce13db165",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae5dae8b4f0d14b279ecd79",
+    "name": "meetingOutcomeLogResult",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae5d5d53687116aedc7df00",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae5dae8b4f0d14b279ecd77",
+    "name": "meetingOutcomeReschedule",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae3d30b6c50a7193ce92b20",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae5f627b4f0d14b27a4ef58",
+    "name": "meetingProspectRecord",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6a524dbe95c542323d24dd85",
+    "name": "msgRephraser",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a524a3837c2541258153ff7",
+    "paginated": false
+  },
+  {
+    "id": "e_6ad9e8e3a965b1154597621d",
+    "name": "noteCreator",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "sdr_notes",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6ad91c83f74f296705c5910a",
+    "name": "noteReader",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6ad91ac5db112605d1247c7f",
+    "name": "noteUpdater",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "sdr_notes",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6adfcfe533138b70ed82cd82",
+    "name": "orgCallSettings",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae3220b18c68d63d61cc54d",
+    "name": "previousCallTranscriptFetch",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae34aae95bd7673ce9ee65b",
+    "name": "previousSequenceTasksFetch",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "cp_tasks_new_build",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af624b4746b8e003d02af77",
+    "name": "renderPickedTemplateForProspect",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4d577b2fc16c1d83dd47dd",
+    "paginated": false
+  },
+  {
+    "id": "e_6af5edfdbba6107ebbd4d5ae",
+    "name": "renderTemplateBodyForProspect",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4d577b2fc16c1d83dd47dd",
+    "paginated": false
+  },
+  {
+    "id": "e_6af5edfd178a66120f736164",
+    "name": "renderTemplateSubjectForProspect",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4d577b2fc16c1d83dd47dd",
+    "paginated": false
+  },
+  {
+    "id": "e_6b06a0b8dfeb7c2b38bdb01e",
+    "name": "salesforceSyncSwitch",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "sdr_sync_settings",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b01a402227d6877f3124933",
+    "name": "saveTaskNoteGuarded",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b019e4c8d70e654858b896a",
+    "paginated": false
+  },
+  {
+    "id": "e_6af61eef746b8e003d02478e",
+    "name": "scheduleTaskEmail",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af5ed11cbdeda40544c9cdd",
+    "paginated": false
+  },
+  {
+    "id": "e_6a59f51b87cd3b7aa8d98f1f",
+    "name": "sdrActivityManualTask",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a59e82778da0d19828f0cef",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae3ddf67a5baa53a913eea4",
+    "name": "sdrCancelMeetingTask",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae3d30b6c50a7193ce92b20",
+    "paginated": false
+  },
+  {
+    "id": "e_6a578bf687cd3b7aa8ccd0d3",
+    "name": "sdrMeetingFieldsUpdater",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a5624d33e134e5497aa66f1",
+    "paginated": false
+  },
+  {
+    "id": "e_6a509cb995c542323d18ac42",
+    "name": "sdrOutreachStationDataFetch",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4f75bb49701d62275d500f",
+    "paginated": false
+  },
+  {
+    "id": "e_6a564a32271a1b5f9e30223b",
+    "name": "sdrRealTimeFieldsUpdater",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a56430478da0d1982fd3932",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae3ddf6417713780eb06a2b",
+    "name": "sdrRescheduleMeetingTask",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae3d30b6c50a7193ce92b20",
+    "paginated": false
+  },
+  {
+    "id": "e_6a5793a587cd3b7aa8cce4aa",
+    "name": "sdrScheduleMeeting",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6adcb0cbf3cd5f19ed4467bc",
+    "paginated": false
+  },
+  {
+    "id": "e_6a563b40271a1b5f9e2ffa78",
+    "name": "sdrSendEmail",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a55f11778da0d1982ef8dba",
+    "paginated": false
+  },
+  {
+    "id": "e_6a56537be37aa80dd4abf670",
+    "name": "sdrTasksCcBcc",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a525649d50bec0db4e8462e",
+    "paginated": false
+  },
+  {
+    "id": "e_6a55d93d271a1b5f9e2ded21",
+    "name": "sdrTasksComplete",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a55d8125ace31237e91b78e",
+    "paginated": false
+  },
+  {
+    "id": "e_6a58ac1387cd3b7aa8d1d0e5",
+    "name": "sdrTranscriptDataFetch",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a58aa2778da0d19825864f2",
+    "paginated": false
+  },
+  {
+    "id": "e_6aeb246b336f1b3fe21cb602",
+    "name": "skipTaskBulkCallable",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6add038d97a3bf334da1e60b",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0972bfdfeb7c2b3812fc14",
+    "name": "snippetActingContext",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b02dd3d8287ce3c2fa7e327",
+    "paginated": false
+  },
+  {
+    "id": "e_6aff0928b55068176a59ba9b",
+    "name": "taskMeetingLookupDs",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "sdr_calendar",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ad9e8e3a965b1154597621a",
+    "name": "taskNoteFetchDs",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "sdr_notes",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6a5670996454dc4d22eb3a02",
+    "name": "taskTickerUpdate",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a55eef93e134e5497a1f790",
+    "paginated": false
+  },
+  {
+    "id": "e_6af2c962db79c463202920c0",
+    "name": "tasksLinkSeqAvailable",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "sdr_sequences",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af2c955db79c46320292089",
+    "name": "tasksLinkSeqEnrolled",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "sdr_sequence_wise_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af2c9628650c21ecc17d617",
+    "name": "tasksLinkSequence",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a58ccf12cabf850a03d441e",
+    "paginated": false
+  },
+  {
+    "id": "e_6af2c9e78650c21ecc17d8a1",
+    "name": "tasksResolvedProspectSF",
+    "page": "tasks",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6afdaf3639cba84a93ba44fa",
+    "name": "unskipTaskUpdater",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada47e3ceac1b55f2e7f6eb",
+    "name": "updateCallScript",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6a5732dd87cd3b7aa8cbe123",
+    "name": "updateGenericNotes",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6af624b4746b8e003d02af7f",
+    "name": "updateTaskCallScriptFromTemplate",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada47e31a10ec0c9138d915",
+    "name": "updateTaskDescription",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada811b60be2b6a71a676a1",
+    "name": "updateTaskEmailBody",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6af624b4746b8e003d02af76",
+    "name": "updateTaskLinkedInDraftFromTemplate",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6ada811b06a1ec756ea50816",
+    "name": "updateTaskSubject",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6af624b4746b8e003d02af81",
+    "name": "updateTaskTemplateId",
+    "page": "tasks",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af6eaf3f3af8b4e47544e99",
+    "paginated": false
+  },
+  {
+    "id": "e_6af85d262d46782e062f6df1",
+    "name": "createSnippetFromTemplate",
+    "page": "template-details-page",
+    "kind": "object",
+    "objectType": "cp_snippets_for_templates",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6a4e6045f0fc262d96439916",
+    "name": "create_variable",
+    "page": "template-details-page",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4e5c702fc16c1d83ff7b86",
+    "paginated": false
+  },
+  {
+    "id": "e_6b095477466277122d666753",
+    "name": "fetchMySnippetStatsTd",
+    "page": "template-details-page",
+    "kind": "object",
+    "objectType": "sdr_snippet_user_stats",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4e5596ac1c9e650483fb85",
+    "name": "fetch_selected_version",
+    "page": "template-details-page",
+    "kind": "object",
+    "objectType": "sdr_template_versions",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4d0efcf0fc262d963903da",
+    "name": "fetch_snippet_for_search",
+    "page": "template-details-page",
+    "kind": "object",
+    "objectType": "cp_snippets_for_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc1d",
+    "name": "fetch_snippets",
+    "page": "template-details-page",
+    "kind": "object",
+    "objectType": "cp_snippets_for_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c5ee",
+    "name": "fetch_snippets_with_category",
+    "page": "template-details-page",
+    "kind": "object",
+    "objectType": "cp_snippets_for_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4d22f19e17db0d293467ee",
+    "name": "fetch_snippets_with_filter",
+    "page": "template-details-page",
+    "kind": "object",
+    "objectType": "cp_snippets_for_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c5ec",
+    "name": "fetch_template",
+    "page": "template-details-page",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc1b",
+    "name": "fetch_template",
+    "page": "template-details-page",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c5eb",
+    "name": "fetch_variables",
+    "page": "template-details-page",
+    "kind": "object",
+    "objectType": "cp_variable_for_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc1a",
+    "name": "fetch_variables",
+    "page": "template-details-page",
+    "kind": "object",
+    "objectType": "cp_variable_for_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ae9c9f05d720460d9779874",
+    "name": "fetch_variables_catalog_full",
+    "page": "template-details-page",
+    "kind": "object",
+    "objectType": "cp_variable_for_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4e42b0ac1c9e65048399f9",
+    "name": "fetch_versions",
+    "page": "template-details-page",
+    "kind": "object",
+    "objectType": "sdr_template_versions",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4e3c24ac1c9e6504839184",
+    "name": "publish_template",
+    "page": "template-details-page",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4e0fea2fc16c1d83f5d273",
+    "paginated": false
+  },
+  {
+    "id": "e_6b0977cff778261c392d4a1d",
+    "name": "snippetAccessContext",
+    "page": "template-details-page",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b02dd3d8287ce3c2fa7e327",
+    "paginated": false
+  },
+  {
+    "id": "e_6b095477f778261c3929c29a",
+    "name": "snippetActionPersonal",
+    "page": "template-details-page",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b02dd3d8287ce3c2fa7e327",
+    "paginated": false
+  },
+  {
+    "id": "e_6b02e8424ca0e24bf1ed9b7c",
+    "name": "snippetCreateActing",
+    "page": "template-details-page",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b02dd3d8287ce3c2fa7e327",
+    "paginated": false
+  },
+  {
+    "id": "e_6b02e8421f109f760896d36f",
+    "name": "tdEditAuditActing",
+    "page": "template-details-page",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b02dc4a158e1608a3c9cc69",
+    "paginated": false
+  },
+  {
+    "id": "e_6adeee37bae51e4d7aad0d9f",
+    "name": "tdLogTemplateCreated",
+    "page": "template-details-page",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addfdad6112da3e23a51041",
+    "paginated": false
+  },
+  {
+    "id": "e_6ade058c925d2822552cf8d8",
+    "name": "tdLogTemplateEdited",
+    "page": "template-details-page",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addfdad6112da3e23a51041",
+    "paginated": false
+  },
+  {
+    "id": "e_6ade058c0881d2257a5af4f8",
+    "name": "tdLogTemplateVersion",
+    "page": "template-details-page",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addfdad6112da3e23a51041",
+    "paginated": false
+  },
+  {
+    "id": "e_6b02e842a7df17570ab6426f",
+    "name": "tdPublishActing",
+    "page": "template-details-page",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b02dc4a158e1608a3c9cc69",
+    "paginated": false
+  },
+  {
+    "id": "e_6a4d4e8795c542323d002651",
+    "name": "update_variable",
+    "page": "template-details-page",
+    "kind": "object",
+    "objectType": "cp_variable_for_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ad10502875ed2429a95a5c5",
+    "name": "variable_sample_account",
+    "page": "template-details-page",
+    "kind": "object",
+    "objectType": "charge_point_cm_account",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6aeb78c45d720460d9b4e9dd",
+    "name": "variable_sample_opportunity",
+    "page": "template-details-page",
+    "kind": "object",
+    "objectType": "OBJ_cm_opportunity",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ad10502875ed2429a95a5c7",
+    "name": "variable_sample_prospect",
+    "page": "template-details-page",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c5f0",
+    "name": "allTemplate_filter",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc1f",
+    "name": "allTemplate_filter",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c5fd",
+    "name": "allTemplates",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc2c",
+    "name": "allTemplates",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6ad1289f99f8a5651705071c",
+    "name": "createRecordSdrTemplates",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6af5efae746b8e003dff678f",
+    "name": "createSnippetTab",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_snippets_for_templates",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6a4e0a5095c542323d035d6e",
+    "name": "dataSource28",
+    "page": "template-list",
+    "kind": "other",
+    "objectType": null,
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6af5efaebba6107ebbd4fbad",
+    "name": "deleteSnippetTab",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_snippets_for_templates",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6a4e340795c542323d0410e8",
+    "name": "duplicateTemplate",
+    "page": "template-list",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4df48a6b246469ad6d86f1",
+    "paginated": false
+  },
+  {
+    "id": "e_6a4eaa6bf0fc262d96472dcb",
+    "name": "fetchRecordsCpTemplates",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a5618616454dc4d22e83987",
+    "name": "fetchSeqofaTemplate",
+    "page": "template-list",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a561005b75e4008f928a13c",
+    "paginated": false
+  },
+  {
+    "id": "e_6af5ef9a178a66120f738410",
+    "name": "fetchSnippetsTab",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_snippets_for_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af2c8b58650c21ecc17cc2a",
+    "name": "fetchTemplatesTable",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c5f3",
+    "name": "isPinned",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc22",
+    "name": "isPinned",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c5ef",
+    "name": "isPinned_filter",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc1e",
+    "name": "isPinned_filter",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4d431fac1c9e65047e0ce8",
+    "name": "modalData",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b0fbec4308c2f23b3141db9",
+    "name": "refreshTemplateRollups",
+    "page": "template-list",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af5f2da8822890b993b1e36",
+    "paginated": false
+  },
+  {
+    "id": "e_6b02e7b04ca0e24bf1ed98a4",
+    "name": "templateActionGuarded",
+    "page": "template-list",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6b02dc4a158e1608a3c9cc69",
+    "paginated": false
+  },
+  {
+    "id": "e_6a4e13cb9e17db0d293b93d6",
+    "name": "templateDelete",
+    "page": "template-list",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4e0651429ded42c841f8ea",
+    "paginated": false
+  },
+  {
+    "id": "e_6af773de746b8e003d1f5e7f",
+    "name": "templateIdsInSequences",
+    "page": "template-list",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6af76c338822890b995ad478",
+    "paginated": false
+  },
+  {
+    "id": "e_6ade00b70881d2257a5aa5a7",
+    "name": "thExportAuditLog",
+    "page": "template-list",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addfec66112da3e23a57d63",
+    "paginated": false
+  },
+  {
+    "id": "e_6ade00b7925d2822552c9fc1",
+    "name": "thGetAuditLog",
+    "page": "template-list",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addfe82f3cd5f19ed8e7be8",
+    "paginated": false
+  },
+  {
+    "id": "e_6ade00b70881d2257a5aa5a9",
+    "name": "thLogAuditEvent",
+    "page": "template-list",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6addfdad6112da3e23a51041",
+    "paginated": false
+  },
+  {
+    "id": "e_6a4e293cac1c9e6504836e8d",
+    "name": "updateArchived",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c5f2",
+    "name": "updatePinned",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc21",
+    "name": "updatePinned",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af5efaebba6107ebbd4fbaf",
+    "name": "updateSnippetTab",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_snippets_for_templates",
+    "automationId": null,
+    "paginated": false
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c5f1",
+    "name": "updateUnpinned",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cc5e6d97cb61ead55cc20",
+    "name": "updateUnpinned",
+    "page": "template-list",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6b09500d466277122d65f57f",
+    "name": "fetchMySnippetStats",
+    "page": "template-snippet-module",
+    "kind": "object",
+    "objectType": "sdr_snippet_user_stats",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cca1b2dae9d196020c5ed",
+    "name": "fetchRecordsCpSnippetsForTemplates",
+    "page": "template-snippet-module",
+    "kind": "object",
+    "objectType": "cp_snippets_for_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4d6b6495c542323d0157f8",
+    "name": "fetch_prospects",
+    "page": "template-test-preview-module",
+    "kind": "object",
+    "objectType": "charge_point_cm_prospects",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6a4cd21a95c542323dfb9ad3",
+    "name": "fetch_template",
+    "page": "template-test-preview-module",
+    "kind": "object",
+    "objectType": "cp_templates",
+    "automationId": null,
+    "paginated": true
+  },
+  {
+    "id": "e_6af82f30bba6107ebbfbb1e1",
+    "name": "sdrTestTemplateSubjectWithProspects",
+    "page": "template-test-preview-module",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4d577b2fc16c1d83dd47dd",
+    "paginated": false
+  },
+  {
+    "id": "e_6a4de9e195c542323d02e736",
+    "name": "sdrTestTemplateWithProspects",
+    "page": "template-test-preview-module",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6a4d577b2fc16c1d83dd47dd",
+    "paginated": false
+  },
+  {
+    "id": "e_6ae62565b4f0d14b27c47dde",
+    "name": "applyUnsubscribe",
+    "page": "unsubscribe",
+    "kind": "automation",
+    "objectType": null,
+    "automationId": "6ae623591e12162b2eb46955",
+    "paginated": false
+  }
+]

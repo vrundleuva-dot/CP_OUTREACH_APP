@@ -1,15 +1,88 @@
-# Ai SDR — app configuration snapshot
+# CP Outreach — Ai SDR
 
-Version-controlled snapshot of the **Ai SDR** application's configuration on the
-UnifyApps tenant `yoda-qa.chargepoint.teleport.sh`.
+Two things live here:
+
+1. **`web/` + `api/`** — a real, building codebase generated from the app's actual
+   definitions: TypeScript interfaces for all 65 storage objects, a typed client
+   for all 783 data sources, the route table, and a Python service that serves
+   them. See [Codebase](#codebase).
+2. **`app.json`, `pages/`, `data-sources/`, `i18n/`, `icons/`** — the
+   version-controlled configuration snapshot of the app as it exists on the
+   UnifyApps tenant. See [Configuration snapshot](#configuration-snapshot).
 
 | | |
 |---|---|
 | App | `ai-sdr` — "Ai SDR" |
-| Mode | `config` (no-code) — built in the UnifyApps app builder, not from source code |
+| Mode on the platform | `config` (no-code) |
 | Tenant | `yoda-qa.chargepoint.teleport.sh` |
 | Solution | `Ai SDR Outreach` (`e_6acde80970b66f5702ec433e`) |
 | Saved config version | see `manifest.json` → `app.interfaceVersion` |
+
+## Codebase
+
+```
+web/                     React 18 + TypeScript + Vite
+  src/generated/           GENERATED — do not hand-edit
+    objects.ts               65 interfaces from the object JSON Schemas
+    dataSources.ts           783 typed functions + a registry
+    pages.ts                 64 pages, 37 with routes
+  src/components/          hand-written React
+api/                     FastAPI + Pydantic
+  app/main.py              serves objects and data sources
+  app/generated/           GENERATED — 65 Pydantic models, schemas, ds registry
+  requirements.txt
+tools/generate_code.py   regenerates everything under the two generated/ folders
+Dockerfile               multi-stage: builds web, serves it from the API image
+docker-compose.yml
+```
+
+### Run it
+
+```bash
+# backend
+cd api && python3 -m venv venv && ./venv/bin/pip install -r requirements.txt
+./venv/bin/uvicorn app.main:app --reload
+
+# frontend (separate shell)
+cd web && npm install && npm run dev     # http://localhost:5173
+```
+
+Or `docker compose up --build`.
+
+### What is real, and what is not
+
+Everything under `generated/` is derived mechanically from the tenant's own
+records — object field names and types, data source ids and their backing object
+or automation, page names and routes. It compiles under `strict` TypeScript and
+the API has been run against it.
+
+What it is **not** is a reimplementation of the app's screens. The platform
+stores each page as a tree of builder blocks, and that does not translate
+mechanically into React components, so the UI here is a working shell that
+renders each real page with its real data sources and lets you call them. Build
+the actual screens on top of the generated types.
+
+Two more honest limits:
+
+- **Object-backed data sources return synthesised records.** The shapes come from
+  the real schemas; the values are generated. Set `UPSTREAM_BASE_URL` to point at
+  a tenant for live data.
+- **Automation-backed data sources (310 of them) return HTTP 501.** They call
+  UnifyApps workflows; without a tenant there is nothing to call, so the service
+  says so rather than faking a success.
+
+### Regenerating
+
+```bash
+node /Users/vb/.claude/plugins/cache/unifyapps-headless/ua/3.76.5/scripts/nebula.mjs solution refresh   # in the solution folder
+python3 tools/snapshot.py        # refresh the config snapshot
+python3 tools/generate_code.py   # regenerate types, client, routes, models
+```
+
+Each script writes only its own paths and never touches `.git`, the READMEs or
+hand-written source.
+
+## Configuration snapshot
 
 ## Read this first: what this repo is and is not
 

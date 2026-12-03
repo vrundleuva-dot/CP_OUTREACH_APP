@@ -1,0 +1,59 @@
+:root {
+  --bg: #ffffff;
+  --fg: #16181d;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+  --accent: #2563eb;
+  --code-bg: #f6f7f9;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1115;
+    --fg: #e6e8ec;
+    --muted: #9aa1ad;
+    --line: #272b33;
+    --accent: #6ea8fe;
+    --code-bg: #171a20;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+}
+.shell { display: flex; min-height: 100vh; }
+.nav {
+  width: 280px; flex: 0 0 280px; border-right: 1px solid var(--line);
+  padding: 20px 16px; overflow-y: auto; max-height: 100vh;
+}
+.nav h1 { font-size: 16px; margin: 0 0 4px; }
+.meta { color: var(--muted); font-size: 12px; margin: 0 0 12px; }
+.navlink {
+  display: block; padding: 6px 8px; border-radius: 6px;
+  color: var(--fg); text-decoration: none; font-size: 13px;
+}
+.navlink:hover { background: var(--code-bg); }
+.navlink.active { background: var(--accent); color: #fff; }
+.content { flex: 1; padding: 24px 28px; min-width: 0; }
+h2 { margin: 0 0 4px; font-size: 20px; }
+h3 { margin: 24px 0 8px; font-size: 14px; text-transform: uppercase; color: var(--muted); letter-spacing: .04em; }
+code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; font-size: 12px; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 12px 0; }
+.empty { color: var(--muted); }
+.dslist { list-style: none; padding: 0; margin: 0; }
+.dslist li { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin-bottom: 8px; }
+.dshead { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.dshead button { margin-left: auto; cursor: pointer; }
+.tag { font-size: 11px; padding: 1px 6px; border-radius: 999px; border: 1px solid var(--line); }
+.tag-object { color: #047857; }
+.tag-automation { color: #b45309; }
+pre {
+  background: var(--code-bg); padding: 10px; border-radius: 6px;
+  overflow: auto; max-height: 320px; font-size: 12px; margin: 8px 0 0;
+}
+pre.err { color: #b91c1c; }
+.filter { padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; margin: 8px 0 12px; width: 280px; background: var(--bg); color: var(--fg); }
+.objtable { border-collapse: collapse; }
+.objtable th, .objtable td { text-align: left; padding: 5px 16px 5px 0; border-bottom: 1px solid var(--line); }

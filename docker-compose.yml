@@ -1,0 +1,8 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      MOCK_ROW_COUNT: "5"
+      # UPSTREAM_BASE_URL: https://yoda-qa.chargepoint.teleport.sh
